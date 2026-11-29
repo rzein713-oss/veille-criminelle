@@ -111,6 +111,10 @@ def main():
                 continue
             if e.code in (500, 502, 503, 504):
                 echecs += 1
+            elif e.code == 404:
+                print(f"{model} indisponible pour cette clé : modèle suivant.", file=sys.stderr)
+                m_idx, echecs = m_idx + 1, 0
+                continue
             elif e.code in (401, 403):
                 print(f"Clé refusée ({e.code}) : {msg!r}", file=sys.stderr)
                 break
@@ -127,22 +131,22 @@ def main():
         else:
             echecs = 0
             queue.pop(0)
-            faits = str(out.get("faits", "")).strip()
+            faits = re.sub(r"\*+", "", str(out.get("faits", ""))).strip()
             if len(faits) >= 40:
                 item["faits"] = item["resume"] = faits
                 for k in ("questions", "motifs", "resultat"):
-                    v = str(out.get(k, "")).strip()
+                    v = re.sub(r"\*+", "", str(out.get(k, ""))).strip()
                     if v and not re.search(r"non précisé|n'est pas (indiqué|précisé)|ne (le )?précise pas", v, re.I):
                         item[k] = v
                 item["ia_libre"] = model
                 done += 1
             time.sleep(PAUSE)
             continue
-        if echecs >= 2:
+        if echecs >= 3:
             print(f"{model} surchargé ou lent : on passe au modèle suivant.", file=sys.stderr)
             m_idx, echecs = m_idx + 1, 0
         else:
-            time.sleep(5)
+            time.sleep(12)
     datastore.save(store, changed=done > 0)
     used = sorted({i.get("ia_libre") for i in todo if i.get("ia_libre")})
     print(f"{done} résumés rédigés avec Gemini ({', '.join(used) or 'aucun modèle'}).", file=sys.stderr)
