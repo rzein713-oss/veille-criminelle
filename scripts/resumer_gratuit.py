@@ -39,29 +39,28 @@ def request(url, key, body=None):
     req = urllib.request.Request(url, data=json.dumps(body).encode() if body else None,
                                  method="POST" if body else "GET",
                                  headers={"x-goog-api-key": key, "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=90) as r:
+    with urllib.request.urlopen(req, timeout=45) as r:
         return json.loads(r.read())
 
 
-def pick_model(key):
-    """Choisit le modèle « flash » le plus récent offert à cette clé (rapide et inclus dans le palier gratuit)."""
+def candidate_models(key):
+    """Modèles « flash » offerts à cette clé, du plus récent au plus ancien, puis les versions « lite » en dernier recours."""
     preferred = os.environ.get("MODELE_GEMINI")
     if preferred:
-        return preferred
-    names = []
-    url = f"{API}/models?pageSize=200"
-    data = request(url, key)
-    for m in data.get("models", []):
+        return [preferred]
+    flash, lite = [], []
+    for m in request(f"{API}/models?pageSize=200", key).get("models", []):
         name = m.get("name", "").split("/")[-1]
-        if "generateContent" in m.get("supportedGenerationMethods", []) and "flash" in name \
-                and not re.search(r"lite|image|tts|audio|live|thinking|exp|preview", name):
-            names.append(name)
+        if "generateContent" not in m.get("supportedGenerationMethods", []) or "flash" not in name \
+                or re.search(r"image|tts|audio|live|thinking|exp|preview", name):
+            continue
+        (lite if "lite" in name else flash).append(name)
 
     def version(n):
         v = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
         return float(v.group(1)) if v else 0.0
-    names.sort(key=lambda n: (version(n), "latest" not in n), reverse=True)
-    return names[0] if names else "gemini-flash-latest"
+    order = lambda xs: sorted(set(xs), key=lambda n: (version(n), "latest" not in n), reverse=True)
+    return (order(flash) + order(lite)) or ["gemini-flash-latest"]
 
 
 def summarize(model, item, key):
@@ -90,42 +89,63 @@ def main():
         print("Aucune décision à résumer.", file=sys.stderr)
         return
     try:
-        model = pick_model(key)
+        models = candidate_models(key)
     except urllib.error.HTTPError as e:
         print(f"Gemini indisponible ({e.code}) : {e.read()[:200]!r}", file=sys.stderr)
         return
     except urllib.error.URLError as e:
         print(f"Gemini injoignable : {e}", file=sys.stderr)
         return
-    print(f"Gemini : modèle {model}", file=sys.stderr)
-    done = 0
-    for item in todo[:MAX]:
+    print("Gemini : modèles candidats " + ", ".join(models[:6]), file=sys.stderr)
+    done, m_idx, echecs = 0, 0, 0
+    queue = list(todo[:MAX])
+    while queue and m_idx < len(models):
+        item, model = queue[0], models[m_idx]
         try:
             out = summarize(model, item, key)
         except urllib.error.HTTPError as e:
             msg = e.read()[:200]
             if e.code == 429:
-                print("Limite gratuite atteinte : on reprendra à la prochaine collecte.", file=sys.stderr)
+                print(f"Limite gratuite atteinte pour {model} : modèle suivant.", file=sys.stderr)
+                m_idx, echecs = m_idx + 1, 0
+                continue
+            if e.code in (500, 502, 503, 504):
+                echecs += 1
+            elif e.code in (401, 403):
+                print(f"Clé refusée ({e.code}) : {msg!r}", file=sys.stderr)
                 break
-            print(f"Erreur {e.code} pour {item['titre'][:50]} : {msg!r}", file=sys.stderr)
-            if e.code in (400, 401, 403, 404):
-                break
-            continue
-        except (urllib.error.URLError, TimeoutError, ValueError, KeyError, IndexError) as e:
+            else:
+                print(f"Erreur {e.code} pour {item['titre'][:50]} avec {model} : {msg!r}", file=sys.stderr)
+                queue.pop(0)
+                continue
+        except (urllib.error.URLError, TimeoutError) as e:
+            echecs += 1
+        except (ValueError, KeyError, IndexError) as e:
             print(f"Réponse inutilisable pour {item['titre'][:50]} : {str(e)[:150]}", file=sys.stderr)
+            queue.pop(0)
             continue
-        faits = str(out.get("faits", "")).strip()
-        if len(faits) >= 40:
-            item["faits"] = item["resume"] = faits
-            for k in ("questions", "motifs", "resultat"):
-                v = str(out.get(k, "")).strip()
-                if v and not re.search(r"non précisé|n'est pas (indiqué|précisé)|ne (le )?précise pas", v, re.I):
-                    item[k] = v
-            item["ia_libre"] = model
-            done += 1
-        time.sleep(PAUSE)
+        else:
+            echecs = 0
+            queue.pop(0)
+            faits = str(out.get("faits", "")).strip()
+            if len(faits) >= 40:
+                item["faits"] = item["resume"] = faits
+                for k in ("questions", "motifs", "resultat"):
+                    v = str(out.get(k, "")).strip()
+                    if v and not re.search(r"non précisé|n'est pas (indiqué|précisé)|ne (le )?précise pas", v, re.I):
+                        item[k] = v
+                item["ia_libre"] = model
+                done += 1
+            time.sleep(PAUSE)
+            continue
+        if echecs >= 2:
+            print(f"{model} surchargé ou lent : on passe au modèle suivant.", file=sys.stderr)
+            m_idx, echecs = m_idx + 1, 0
+        else:
+            time.sleep(5)
     datastore.save(store, changed=done > 0)
-    print(f"{done} résumés rédigés avec Gemini ({model}).", file=sys.stderr)
+    used = sorted({i.get("ia_libre") for i in todo if i.get("ia_libre")})
+    print(f"{done} résumés rédigés avec Gemini ({', '.join(used) or 'aucun modèle'}).", file=sys.stderr)
 
 
 if __name__ == "__main__":
