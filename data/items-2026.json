@@ -3,6 +3,99 @@
  "items": [
   {
    "col": "presse",
+   "categorie": "Police et enquêtes",
+   "titre": "Rafle policière sur une conférence propalestinienne : qui est Masar Badil, alias Samidoun?",
+   "date": "2026-12-01",
+   "resume": "84 personnes ont été arrêtées dimanche à Toronto. Masar Badil avait été désigné terroriste 6 jours plus tôt.",
+   "url": "https://ici.radio-canada.ca/article/info/2304135/rafle-conference-propalestinienne-toronto-masar-badil-samidoun",
+   "source": "Radio-Canada",
+   "id": "presse:rafle policière sur une conférence propalestinienne qui est masar badil alias samidoun ",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Crimes et procès",
+   "titre": "Enlèvement du « roi de la crypto » : l’entrepreneur accusé nie tout à la barre",
+   "date": "2026-12-01",
+   "resume": "Akil Heywood est accusé d'avoir orchestré l'enlèvement du roi autoproclamé de la crypto à Toronto en 2022.",
+   "url": "https://ici.radio-canada.ca/article/info/2304040/proces-rapt-roi-crypto-heywood-henry-paladino",
+   "source": "Radio-Canada",
+   "id": "presse:enlèvement du roi de la crypto l entrepreneur accusé nie tout à la barre",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Police et enquêtes",
+   "titre": "Haïti : « vaste opération » de la police dans le fief d’un gang",
+   "date": "2026-12-01",
+   "resume": "Des maisons qui servaient de planque aux membres de gangs ont été détruites, selon la police.",
+   "url": "https://ici.radio-canada.ca/article/info/2304130/haiti-operation-gangs-port-au-prince",
+   "source": "Radio-Canada",
+   "id": "presse:haïti vaste opération de la police dans le fief d un gang",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "juridique",
+   "categorie": "Législation",
+   "titre": "C-236 (45-1) - Loi sur la lutte contre la victimisation continue des familles des victimes d'homicide",
+   "date": "2026-11-30",
+   "resume": "Le texte modifie le Code criminel pour que le refus d’une personne déclarée coupable de certaines infractions de révéler aux personnes en autorité des renseignements concernant l’emplacement d’un corps ou de restes humains soit considéré comme une circonstance aggravante aux fins de la détermination de la peine et comme un motif pour retarder la libération conditionnelle. Il modifie également la Loi sur le système correctionnel et la mise en liberté sous condition et la Loi sur les prisons et les maisons de correction pour qu’un tel refus soit ajouté aux éléments à considérer dans la prise de certaines décisions sous le régime de ces lois. Disponible sur le site Web de la Chambre des communes à l’adresse suivante : www.noscommunes.ca — — 1 re session, 45 e législature, 3 - 4 Charles III, 2025 CHAMBRE DES COMMUNES DU CANADA PROJET DE LOI C-236 Loi modifiant le Code criminel, la Loi sur…",
+   "etape": "Présentation du rapport de comité avec des amendements le 30 novembre 2026 (Chambre des communes)",
+   "url": "https://www.parl.ca/legisinfo/fr/projet-de-loi/45-1/c-236",
+   "doc": "https://www.parl.ca/DocumentViewer/fr/45-1/projet-loi/C-236/premiere-lecture",
+   "source": "Parlement du Canada (LEGISinfo)",
+   "id": "juridique:C-236 (45-1) - Loi sur la lutte contre la victimisation continue des familles des victimes d'homicide|Dernière activité: Présentation du rapport de comité avec des amendements le 30 novembre 2026 (Chambre des communes)",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Crimes et procès",
+   "titre": "Crimes aux enchères : jusqu’à 200 000 $ pour un meurtre dans un réseau où tout s’achetait",
+   "date": "2026-11-30",
+   "resume": "Pour être payé, le stratège devait prouver le crime par une vidéo ou un article de presse relatant les faits.",
+   "url": "https://ici.radio-canada.ca/article/info/2304118/marche-noir-crimes-vendus-encheres",
+   "source": "Radio-Canada",
+   "id": "presse:crimes aux enchères jusqu à 200 000 pour un meurtre dans un réseau où tout s achetait",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Police et enquêtes",
+   "titre": "Un labo clandestin de drogue trouvé par hasard à Repentigny",
+   "date": "2026-11-30",
+   "resume": "Des policiers qui répondaient à un appel de routine samedi soir à Repentigny sont tombés sur un laboratoire clandestin de production de stupéfiants.",
+   "url": "https://www.journaldemontreal.com/2026/11/30/un-labo-clandestin-de-drogue-trouve-par-hasard-a-repentigny",
+   "source": "Journal de Montréal",
+   "id": "presse:un labo clandestin de drogue trouvé par hasard à repentigny",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Tendances et société",
+   "titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Un mort et trois blessés graves dans une collision avec un arbre",
+   "date": "2026-11-29",
+   "resume": "Une perte de contrôle automobile a coûté la vie à une personne et en a blessé trois autres, dimanche après-midi, après qu’une voiture a percuté un arbre dans un parc de l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce, à Montréal.",
+   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-29/cote-des-neiges-notre-dame-de-grace/un-mort-et-trois-blesses-graves-dans-une-collision-avec-un-arbre.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+   "source": "La Presse",
+   "id": "presse:côte des neiges notre dame de grâce un mort et trois blessés graves dans une collision ave",
+   "trouve_le": "2026-12-01",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
    "categorie": "Crimes et procès",
    "titre": "Condamné à trois ans de pénitencier | Faible risque de récidive pour un pédophile qui a agressé neuf enfants",
    "date": "2026-11-30",
@@ -379,19 +472,6 @@
    "route": false
   },
   {
-   "col": "presse",
-   "categorie": "Tendances et société",
-   "titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Un mort et trois blessés graves dans une collision avec un arbre",
-   "date": "2026-11-29",
-   "resume": "Une perte de contrôle automobile a coûté la vie à une personne et en a blessé trois autres, dimanche après-midi, après qu’une voiture a percuté un arbre dans un parc de l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce, à Montréal.",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-11-29/cote-des-neiges-notre-dame-de-grace/un-mort-et-trois-blesses-graves-dans-une-collision-avec-un-arbre.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-   "source": "La Presse",
-   "id": "presse:côte des neiges notre dame de grâce un mort et trois blessés graves dans une collision ave",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
    "col": "decisions",
    "titre": "Alimi c. R.",
    "reference": "2026 QCCA 1581",
@@ -493,7 +573,7 @@
    "faits": "M. Singh est impliqué dans un stratagème frauduleux planifié et sophistiqué portant sur la fabrication de nombreux faux permis de conduire, ce qui compromet la sécurité des usagers de la route. L'accusé n'a pas d'antécédents judiciaires et a fait des aveux.",
    "motifs": "Le tribunal refuse l'absolution au motif qu'elle serait contraire à l'intérêt public, compte tenu de la gravité subjective, de la cupidité et de la nécessité de dénonciation et de dissuasion (arrêts Harbour et Ivanov appliqués). En application des principes de proportionnalité et de parité (arrêts Lacasse et Ipeelee), le tribunal retient une fourchette de peine de 24 à 30 mois en pesant les facteurs aggravants et atténuants. La réduction d'un jour pour rendre la peine admissible à un sursis en vertu de l'article 742.1 du Code criminel est jugée sans objet, les conditions de l'emprisonnement avec sursis n'étant pas remplies.",
    "domaine": "criminel",
-   "route": false,
+   "route": true,
    "ia_libre": "gemini-3.6-flash"
   },
   {
@@ -640,7 +720,7 @@
    "faits": "M. Onetiu-Bonilla fait face à des accusations de tentative de meurtre, de voies de fait graves et de vol qualifié. Il lui est reproché d'avoir participé à une attaque en groupe filmée, d'avoir porté des coups de couteau à la victime, puis de s'être enfui en volant un bracelet. Dans le cadre de son enquête sur la mise en liberté provisoire, il propose un plan de sortie prévoyant un couvre-feu et un hébergement chez ses parents avec une caution.",
    "motifs": "Le Tribunal ordonne la détention provisoire de l'accusé en vertu des deuxième et troisième motifs prévus à l'article 515(10)b) et c) du Code criminel. S'appuyant sur l'arrêt R. c. Rondeau, le Tribunal conclut qu'il existe une probabilité marquée de récidive et que le plan de sortie est insuffisant, les contradictions dans les témoignages entachant la confiance envers la caution proposée. De plus, conformément aux critères de l'arrêt R. c. St-Cloud, la gravité objective des infractions, l'utilisation d'une arme blanche et la force apparente de la preuve vidéo font en sorte qu'une mise en liberté minerait la confiance du public envers l'administration de la justice.",
    "domaine": "criminel",
-   "route": false,
+   "route": true,
    "ia_libre": "gemini-3.6-flash"
   },
   {
