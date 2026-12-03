@@ -491,7 +491,7 @@ FOREIGN_RE = re.compile(
     r"FBI|Sarkozy|Depardieu|Iglesias|Bruel|Houellebecq|Huawei|Britanniques?|eurodéputée?|Donald|Biden|Netanyahu|Erdogan|"
     r"Kremlin|Maison-Blanche|Pentagone|Interpol|Cour pénale internationale|CPI)\b")
 CANADA_RE = re.compile(
-    r"Québec|Canada|canadien|Montréal|Laval|Gatineau|Longueuil|Sherbrooke|Trois-Rivières|Saguenay|Granby|Ottawa|Ontario|"
+    r"Québec|québécois(?:e|es)?|Canada|canadien|Montréal|montréalaise?s?|lavalloise?s?|gatinoise?s?|Laval|Gatineau|Longueuil|Sherbrooke|Trois-Rivières|Saguenay|Granby|Ottawa|Ontario|"
     r"Toronto|Vancouver|Alberta|Manitoba|Saskatchewan|Colombie-Britannique|Nouveau-Brunswick|Nouvelle-Écosse|Terre-Neuve|"
     r"SPVM|SPVQ|\bSQ\b|Sûreté du Québec|\bGRC\b|\bBEI\b|\bDPCP\b|\bIVAC\b|\bSAAQ\b|\bPQ\b|\bCAQ\b|Assemblée nationale|"
     r"Code criminel|arrêt Jordan|Rimouski|Val-d.Or|Abitibi|Lanaudière|Laurentides|Montérégie|Estrie|Mauricie|Outaouais|"
