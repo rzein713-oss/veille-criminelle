@@ -42,19 +42,6 @@
   },
   {
    "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Bahreïn : 57 religieux chiites condamnés à la prison à vie en pleine guerre contre l’Iran",
-   "date": "2026-12-03",
-   "resume": "Les chiites constituent entre 60 et 70 % de la population de ce pays dirigé par une dynastie sunnite.",
-   "url": "https://ici.radio-canada.ca/article/info/2304368/bahrein-guerre-iran-condamnation-religieux-chiites",
-   "source": "Radio-Canada",
-   "id": "presse:bahreïn 57 religieux chiites condamnés à la prison à vie en pleine guerre contre l iran",
-   "trouve_le": "2026-12-03",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
    "categorie": "Police et enquêtes",
    "titre": "La GRC perquisitionne une « ferme d’ordinateurs » en Colombie-Britannique",
    "date": "2026-12-03",
@@ -62,6 +49,19 @@
    "url": "https://ici.radio-canada.ca/article/info/2304604/perquisition-cb-surrey-grc-ordinateurs-coree",
    "source": "Radio-Canada",
    "id": "presse:la grc perquisitionne une ferme d ordinateurs en colombie britannique",
+   "trouve_le": "2026-12-03",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "juridique",
+   "categorie": "Barreau et associations",
+   "titre": "Un procureur de la Couronne au cabinet de la ministre de la Justice",
+   "date": "2026-12-03",
+   "resume": "Un procureur aux poursuites criminelles et pénales est nommé conseiller politique au cabinet de la ministre de la Justice.",
+   "url": "https://droit-inc.com/conseils-carriere/nominations/un-procureur-de-la-couronne-au-cabinet-de-la-ministre-de-la-justice",
+   "source": "Droit-inc",
+   "id": "juridique:https://droit-inc.com/conseils-carriere/nominations/un-procureur-de-la-couronne-au-cabinet-de-la-ministre-de-la-justice",
    "trouve_le": "2026-12-03",
    "domaine": "criminel",
    "route": false
@@ -205,19 +205,6 @@
    "domaine": "criminel",
    "route": false,
    "ia_libre": "gemini-3.5-flash-lite"
-  },
-  {
-   "col": "presse",
-   "categorie": "Police et enquêtes",
-   "titre": "Floride | Arrestation musclée d’une Québécoise à Miami Beach",
-   "date": "2026-12-02",
-   "resume": "Une Québécoise de 25 ans est actuellement incarcérée à Miami après avoir été plaquée au sol par un policier et arrêtée dimanche.",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-02/floride/arrestation-musclee-d-une-quebecoise-a-miami-beach.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-   "source": "La Presse",
-   "id": "presse:floride arrestation musclée d une québécoise à miami beach",
-   "trouve_le": "2026-12-02",
-   "domaine": "criminel",
-   "route": false
   },
   {
    "col": "presse",
@@ -384,19 +371,6 @@
    "url": "https://www.journaldemontreal.com/2026/12/02/enqueteur-accuse-de-crimes-sexuels--les-delits-seraient-survenus-sur-pres-de-deux-ans",
    "source": "Journal de Montréal",
    "id": "presse:enquêteur accusé de crimes sexuels les délits seraient survenus sur près de deux ans",
-   "trouve_le": "2026-12-02",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Fini la liberté pour une Québécoise accusée d’avoir tué son conjoint au Mexique",
-   "date": "2026-12-02",
-   "resume": "Une femme qui sera jugée au Québec pour avoir tué son conjoint au Mexique au printemps a finalement pris le chemin de la détention, mercredi.",
-   "url": "https://www.journaldemontreal.com/2026/12/02/fini-la-liberte-pour-une-quebecoise-accusee-davoir-tue-son-conjoint-au-mexique",
-   "source": "Journal de Montréal",
-   "id": "presse:fini la liberté pour une québécoise accusée d avoir tué son conjoint au mexique",
    "trouve_le": "2026-12-02",
    "domaine": "criminel",
    "route": false
@@ -902,19 +876,6 @@
    "route": false
   },
   {
-   "col": "presse",
-   "categorie": "Police et enquêtes",
-   "titre": "Haïti : « vaste opération » de la police dans le fief d’un gang",
-   "date": "2026-12-01",
-   "resume": "Des maisons qui servaient de planque aux membres de gangs ont été détruites, selon la police.",
-   "url": "https://ici.radio-canada.ca/article/info/2304130/haiti-operation-gangs-port-au-prince",
-   "source": "Radio-Canada",
-   "id": "presse:haïti vaste opération de la police dans le fief d un gang",
-   "trouve_le": "2026-12-01",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
    "col": "juridique",
    "categorie": "Barreau et associations",
    "titre": "La facture qui dort sur votre bureau",
@@ -1332,19 +1293,6 @@
   },
   {
    "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "En appel, Nicolas Sarkozy est reconnu coupable d’« association de malfaiteurs »",
-   "date": "2026-11-30",
-   "resume": "Au total, les juges ont prononcé trois acquittements sur quatre infractions.",
-   "url": "https://ici.radio-canada.ca/article/info/2303946/sarkozy-nicolas-president-appel-coupable-malfaiteurs-association",
-   "source": "Radio-Canada",
-   "id": "presse:en appel nicolas sarkozy est reconnu coupable d association de malfaiteurs ",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
    "categorie": "Police et enquêtes",
    "titre": "84 personnes arrêtées à un événement qui aurait été organisé par une entité terroriste",
    "date": "2026-11-30",
@@ -1385,71 +1333,6 @@
   {
    "col": "presse",
    "categorie": "Crimes et procès",
-   "titre": "On vous explique le jugement contre l’ex-président français Sarkozy",
-   "date": "2026-11-30",
-   "resume": "En appel, l’ancien président français Nicolas Sarkozy a été reconnu coupable d'« association de malfaiteurs ». L’immunité présidentielle lui évite la prison.",
-   "url": "https://ici.radio-canada.ca/en-bref/90-18052/nicolas-sarkozy-peine-prison-immunite-president-francais",
-   "source": "Radio-Canada",
-   "id": "presse:on vous explique le jugement contre l ex président français sarkozy",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Accusé de crimes contre l’humanité : le procès d’un ex-président philippin s’ouvre",
-   "date": "2026-11-30",
-   "resume": "Le procès de l'ancien président philippin Rodrigo Duterte, accusé de crimes contre l'humanité pour des meurtres commis lors de sa campagne contre la drogue, s'ouvre devant la Cour pénale internationale, en présence de victimes déterminées à le voir « répondre de ses actes ». Les détails de Raphaël Bouvier-Auclair.",
-   "url": "https://ici.radio-canada.ca/videos/1-10821981/accuse-crimes-contre-humanite-proces-un-ex-president-philippin-s-ouvre",
-   "source": "Radio-Canada",
-   "id": "presse:accusé de crimes contre l humanité le procès d un ex président philippin s ouvre",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Un tribunal maintient la peine de cinq ans de prison de Nicolas Sarkozy",
-   "date": "2026-11-30",
-   "resume": "Le parquet a confirmé sa condamnation, mais n’a pas ordonné son retour en détention.",
-   "url": "https://www.ledevoir.com/actualites/justice/1028711/nicolas-sarkozy-connaitra-lundi-sort-devant-justice",
-   "source": "Le Devoir",
-   "id": "presse:un tribunal maintient la peine de cinq ans de prison de nicolas sarkozy",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "L’eurodéputée française Rima Hassan condamnée à six mois de prison avec sursis",
-   "date": "2026-11-30",
-   "resume": "Elle était poursuivie pour un message publié sur X, puis supprimé, au sujet d’un attentat de 1972.",
-   "url": "https://www.ledevoir.com/monde/europe/1028933/eurodeputee-francaise-rima-hassan-condamnee-six-mois-prison-sursis",
-   "source": "Le Devoir",
-   "id": "presse:l eurodéputée française rima hassan condamnée à six mois de prison avec sursis",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Système carcéral",
-   "titre": "Israël prolonge la détention d’un journaliste palestinien collaborant avec l’AFP",
-   "date": "2026-11-30",
-   "resume": "Mohammad Ateeq a été arrêté le 15 novembre lors d’un raid nocturne à son domicile de Burqin, près de Jénine.",
-   "url": "https://www.ledevoir.com/monde/moyen-orient/1028801/israel-prolonge-detention-journaliste-palestinien-collaborant-afp",
-   "source": "Le Devoir",
-   "id": "presse:israël prolonge la détention d un journaliste palestinien collaborant avec l afp",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
    "titre": "Un policier de Québec accusé de production et de possession de pornographie juvénile",
    "date": "2026-11-30",
    "resume": "L’agent faisait partie de l’équipe d’enquête de l’Unité de l’exploitation sexuelle des mineurs, selon «Le Soleil».",
@@ -1482,19 +1365,6 @@
    "url": "https://www.journaldemontreal.com/2026/11/30/feriez-vous-partie-du-jury-au-megaproces-des-leaders-de-la-mafia-montrealaise-jusquen-mai-2027",
    "source": "Journal de Montréal",
    "id": "presse:feriez vous partie du jury au mégaprocès des leaders de la mafia montréalaise jusqu en mai",
-   "trouve_le": "2026-11-30",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Association de malfaiteurs: Nicolas Sarkozy condamné en appel à 5 ans de prison",
-   "date": "2026-11-30",
-   "resume": "L'ex-président français Nicolas Sarkozy a été reconnu coupable lundi matin d'association de malfaiteurs par la Cour d'appel de Paris.",
-   "url": "https://www.journaldemontreal.com/2026/11/30/nicolas-sarkozy-reconnu-coupable-dassociation-de-malfaiteurs",
-   "source": "Journal de Montréal",
-   "id": "presse:association de malfaiteurs nicolas sarkozy condamné en appel à 5 ans de prison",
    "trouve_le": "2026-11-30",
    "domaine": "criminel",
    "route": false
@@ -2025,19 +1895,6 @@
   {
    "col": "presse",
    "categorie": "Crimes et procès",
-   "titre": "Israël envisage la peine de mort pour le Palestinien accusé du meurtre d’un colon",
-   "date": "2026-11-29",
-   "resume": "La peine de mort existe en Israël, mais n’a été appliquée qu’à deux reprises depuis 1948.",
-   "url": "https://www.ledevoir.com/monde/moyen-orient/1028609/israel-envisage-peine-mort-palestinien-accuse-meurtre-colon",
-   "source": "Le Devoir",
-   "id": "presse:israël envisage la peine de mort pour le palestinien accusé du meurtre d un colon",
-   "trouve_le": "2026-11-29",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
    "titre": "Une avocate déchue ment sur son état de santé pour être libérée",
    "date": "2026-12-31",
    "resume": "Une avocate déchue détenue au pénitencier pour avoir commandé le meurtre de son ex aurait feint d'avoir à subir une chirurgie afin d’être libérée.",
@@ -2258,32 +2115,6 @@
   },
   {
    "col": "presse",
-   "categorie": "Tendances et société",
-   "titre": "Trump dit souhaiter que Poutine « mette fin à toute agression militaire » en Europe",
-   "date": "2026-11-27",
-   "resume": "Un changement de ton pour le président, qui, il y a une semaine, avait qualifié le dirigeant russe d'« ami ».",
-   "url": "https://ici.radio-canada.ca/article/info/2303395/trump-dit-souhaiter-poutine-mette-fin-agression-militaire-europe",
-   "source": "Radio-Canada",
-   "id": "presse:trump dit souhaiter que poutine mette fin à toute agression militaire en europe",
-   "trouve_le": "2026-11-27",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Gérard Depardieu renvoyé en procès pour un des viols allégués par Charlotte Arnould",
-   "date": "2026-11-27",
-   "resume": "Le comédienne Charlotte Arnould a été la première femme à porter plainte contre Depardieu en 2018.",
-   "url": "https://ici.radio-canada.ca/article/info/2303182/gerard-depardieu-renvoi-proces-viol-charlotte-arnould",
-   "source": "Radio-Canada",
-   "id": "presse:gérard depardieu renvoyé en procès pour un des viols allégués par charlotte arnould",
-   "trouve_le": "2026-11-27",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
    "categorie": "Crimes et procès",
    "titre": "Ottawa accusé de traîner les pieds face au déclin du français dans l’armée",
    "date": "2026-11-27",
@@ -2304,19 +2135,6 @@
    "url": "https://droit-inc.com/conseils-carriere/nominations/du-dpcp-a-cain-lamarre",
    "source": "Droit-inc",
    "id": "juridique:https://droit-inc.com/conseils-carriere/nominations/du-dpcp-a-cain-lamarre",
-   "trouve_le": "2026-11-27",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Police et enquêtes",
-   "titre": "États-Unis | La police poursuit une dinde sauvage sur une autoroute",
-   "date": "2026-11-27",
-   "resume": "Des images diffusées par la police de l'État du New Jersey sur les réseaux sociaux montrent un policier poursuivant une dinde sauvage sur l'autoroute Garden State Parkway.",
-   "url": "https://www.lapresse.ca/actualites/insolite/2026-11-27/etats-unis/la-police-poursuit-une-dinde-sauvage-sur-une-autoroute.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites",
-   "source": "La Presse",
-   "id": "presse:états unis la police poursuit une dinde sauvage sur une autoroute",
    "trouve_le": "2026-11-27",
    "domaine": "criminel",
    "route": false
@@ -3337,19 +3155,6 @@
    "route": false
   },
   {
-   "col": "presse",
-   "categorie": "Système carcéral",
-   "titre": "La prison pour un homme violent qui pousse sa conjointe au suicide?",
-   "date": "2026-11-26",
-   "resume": "Regard sur ce qui se fait en France et en Écosse.",
-   "url": "https://www.ledevoir.com/actualites/societe/1027736/prison-homme-violent-pousse-conjointe-suicide",
-   "source": "Le Devoir",
-   "id": "presse:la prison pour un homme violent qui pousse sa conjointe au suicide ",
-   "trouve_le": "2026-11-26",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
    "col": "juridique",
    "categorie": "Législation",
    "titre": "S-8 (45-1) - Loi visant à lutter contre les crimes financiers et le trafic de drogues",
@@ -3659,19 +3464,6 @@
    "url": "https://www.journaldemontreal.com/2026/11/25/un-meurtre-vieux-de-27-ans-resolu-par-la-sq",
    "source": "Journal de Montréal",
    "id": "presse:un meurtre vieux de 27 ans résolu par la sq",
-   "trouve_le": "2026-11-26",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Patrick Bruel visé par une nouvelle plainte pour viol",
-   "date": "2026-11-25",
-   "resume": "Une nouvelle plainte pour viol a été déposée contre le chanteur et comédien français Patrick Bruel, déjà accusé pour viol et agression sexuellee",
-   "url": "https://www.journaldequebec.com/2026/11/25/patrick-bruel-vise-par-une-nouvelle-plainte-pour-viol",
-   "source": "Journal de Québec",
-   "id": "presse:patrick bruel visé par une nouvelle plainte pour viol",
    "trouve_le": "2026-11-26",
    "domaine": "criminel",
    "route": false
@@ -4056,19 +3848,6 @@
   },
   {
    "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Huawei reconnu coupable de vol de secrets industriels aux États-Unis",
-   "date": "2026-11-24",
-   "resume": "Le géant chinois juge les accusations «dénuées de tout fondement» et envisage des recours.",
-   "url": "https://www.ledevoir.com/economie/1027532/huawei-reconnu-coupable-vol-secrets-industriels-etats-unis",
-   "source": "Le Devoir",
-   "id": "presse:huawei reconnu coupable de vol de secrets industriels aux états unis",
-   "trouve_le": "2026-11-25",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
    "categorie": "Police et enquêtes",
    "titre": "Cambriolage et intrusion dans une résidence du prince William et de son épouse Kate: deux suspects arrêtés",
    "date": "2026-11-24",
@@ -4352,19 +4131,6 @@
   {
    "col": "presse",
    "categorie": "Crimes et procès",
-   "titre": "Le géant chinois des technologies Huawei coupable de complot, selon un jury américain",
-   "date": "2026-11-24",
-   "resume": "Les procureurs soutenaient que Huawei avait volé des secrets technologiques à des concurrents américains.",
-   "url": "https://ici.radio-canada.ca/article/info/2302838/huawei-coupable-complot-jury-etats-unis",
-   "source": "Radio-Canada",
-   "id": "presse:le géant chinois des technologies huawei coupable de complot selon un jury américain",
-   "trouve_le": "2026-11-24",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
    "titre": "Un homme de La Baie accusé du meurtre de son bébé de 3 mois",
    "date": "2026-11-24",
    "resume": "Un homme de La Baie a été accusé du meurtre de sa fillette de 3 mois en lien avec des événements survenus en 2024. Rosalie Dumais-Beaulieu revient sur le fil des événements.",
@@ -4384,19 +4150,6 @@
    "url": "https://ici.radio-canada.ca/article/info/2302832/yves-francoeur-menaces-de-mort-spvm-enquete",
    "source": "Radio-Canada",
    "id": "presse:menacé de mort deux fois le président du syndicat des policiers de montréal porte plainte",
-   "trouve_le": "2026-11-24",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Nicolas Sarkozy et son épouse Carla Bruni renvoyés en procès",
-   "date": "2026-11-24",
-   "resume": "Ils seront jugés dans l’affaire de la rétractation de Ziad Takieddine, liée aux soupçons de financement libyen.",
-   "url": "https://www.ledevoir.com/monde/europe/1027337/nicolas-sarkozy-epouse-carla-bruni-renvoyes-proces",
-   "source": "Le Devoir",
-   "id": "presse:nicolas sarkozy et son épouse carla bruni renvoyés en procès",
    "trouve_le": "2026-11-24",
    "domaine": "criminel",
    "route": false
@@ -4755,19 +4508,6 @@
   {
    "col": "presse",
    "categorie": "Police et enquêtes",
-   "titre": "Le Mexique arrête un baron de la drogue recherché par le FBI",
-   "date": "2026-11-21",
-   "resume": "La police fédérale (FBI) offrait une récompense de cinq millions de dollars pour son arrestation.",
-   "url": "https://www.ledevoir.com/actualites/justice/1026836/mexique-arrete-baron-drogue-recherche-fbi",
-   "source": "Le Devoir",
-   "id": "presse:le mexique arrête un baron de la drogue recherché par le fbi",
-   "trouve_le": "2026-11-22",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Police et enquêtes",
    "titre": "Racisme au SPVM à Montréal-Nord: après l’arrestation de deux policiers, la population en demande plus",
    "date": "2026-11-21",
    "resume": "L’arrestation de deux policiers de Montréal-Nord soulage la population du quartier, qui attend toujours de réels changements.",
@@ -4943,32 +4683,6 @@
    "url": "https://www.lapresse.ca/actualites/grand-montreal/2026-11-20/manifestation-etudiante/le-spvm-estime-avoir-bien-agi.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites",
    "source": "La Presse",
    "id": "presse:manifestation étudiante le spvm estime avoir bien agi",
-   "trouve_le": "2026-11-20",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Système carcéral",
-   "titre": "Turquie : la justice empêche le maire emprisonné d’Istanbul de briguer la présidence",
-   "date": "2026-11-20",
-   "resume": "L'opposition a trouvé un successeur au maire emprisonné pour l’élection présidentielle.",
-   "url": "https://ici.radio-canada.ca/article/info/2301984/turquie-justice-istanbul-candidat-election-presidentielle",
-   "source": "Radio-Canada",
-   "id": "presse:turquie la justice empêche le maire emprisonné d istanbul de briguer la présidence",
-   "trouve_le": "2026-11-20",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Haïti : la police dit avoir tué 34 membres de gang à Port-au-Prince",
-   "date": "2026-11-20",
-   "resume": "L'opération a visé « une base du chef de gang Ti Lapli » dans le quartier Martissant de la capitale.",
-   "url": "https://ici.radio-canada.ca/article/info/2301974/haiti-police-tue-membres-gang",
-   "source": "Radio-Canada",
-   "id": "presse:haïti la police dit avoir tué 34 membres de gang à port au prince",
    "trouve_le": "2026-11-20",
    "domaine": "criminel",
    "route": false
@@ -5193,19 +4907,6 @@
    "url": "https://www.ledevoir.com/culture/ecrans/1026353/geants-lumiere-brute-agressions-jalonnent-quotidien-femmes",
    "source": "Le Devoir",
    "id": "presse: géants lumière brute sur les agressions qui jalonnent le quotidien des femmes",
-   "trouve_le": "2026-11-20",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Depardieu et Houellebecq visés par une enquête pour un présumé viol collectif",
-   "date": "2026-11-20",
-   "resume": "Les faits se seraient produits lors du tournage du film «Thalasso», réalisé par Guillaume Nicloux, qui est aussi accusé.",
-   "url": "https://www.ledevoir.com/culture/cinema/1026557/depardieu-houellebecq-vises-enquete-presume-viol-reunion",
-   "source": "Le Devoir",
-   "id": "presse:depardieu et houellebecq visés par une enquête pour un présumé viol collectif",
    "trouve_le": "2026-11-20",
    "domaine": "criminel",
    "route": false
@@ -5463,19 +5164,6 @@
   {
    "col": "presse",
    "categorie": "Crimes et procès",
-   "titre": "Quatre Britanniques coupables de violences sexuelles contre une femme droguée par son mari",
-   "date": "2026-11-19",
-   "resume": "La victime, Joanne Young, a renoncé à son droit à l'anonymat, comme Gisèle Pelicot l'a fait en France.",
-   "url": "https://ici.radio-canada.ca/article/info/2301795/angleterre-coupables-viol-femme-droguee-mari-young-pelicot",
-   "source": "Radio-Canada",
-   "id": "presse:quatre britanniques coupables de violences sexuelles contre une femme droguée par son mari",
-   "trouve_le": "2026-11-19",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
    "titre": "Un chauffeur de covoiturage arrêté et accusé d’agression sexuelle",
    "date": "2026-11-19",
    "resume": "Le véhicule impliqué est décrit comme une Volkswagen Jetta noire 2026.",
@@ -5508,19 +5196,6 @@
    "url": "https://ici.radio-canada.ca/article/info/2301852/recherche-victimes-potentielles-agressions-sexuelles-spvq",
    "source": "Radio-Canada",
    "id": "presse:le spvq recherche des victimes potentielles d un présumé agresseur sexuel",
-   "trouve_le": "2026-11-19",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Le Myanmar reconnu coupable de génocide contre les Rohingyas : « un jugement historique »",
-   "date": "2026-11-19",
-   "resume": "Le Myanmar a été reconnu coupable du crime de génocide contre la minorité Rohingya par la Cour internationale de justice à La Haye, aux Pays-Bas, jeudi. Le verdict, rendu à 9 juges contre 6, aura-t-il des conséquences sur le Myanmar et à quel genre de réparations les Rohingyas peuvent-ils s’attendre? Olivier Bourque en discute avec Fannie Lafontaine, professeure à la faculté de droit de l’Université Laval.",
-   "url": "https://ici.radio-canada.ca/videos/1-10813230/myanmar-reconnu-coupable-genocide-contre-rohingyas-un-jugement-historique",
-   "source": "Radio-Canada",
-   "id": "presse:le myanmar reconnu coupable de génocide contre les rohingyas un jugement historique ",
    "trouve_le": "2026-11-19",
    "domaine": "criminel",
    "route": false
@@ -5918,19 +5593,6 @@
   },
   {
    "col": "presse",
-   "categorie": "Police et enquêtes",
-   "titre": "Enquête ouverte sur le chanteur Julio Iglesias après des plaintes pour agressions sexuelles",
-   "date": "2026-11-18",
-   "resume": "Enquête ouverte sur le chanteur Julio Iglesias après des plaintes pour agressions sexuelles.",
-   "url": "https://www.journaldequebec.com/2026/11/18/enquete-ouverte-sur-le-chanteur-julio-iglesias-apres-des-plaintes-pour-agressions-sexuelles",
-   "source": "Journal de Québec",
-   "id": "presse:enquête ouverte sur le chanteur julio iglesias après des plaintes pour agressions sexuelle",
-   "trouve_le": "2026-11-18",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
    "categorie": "Crimes et procès",
    "titre": "Meurtre de Jérémy Bastien-Perron en 2008 | Pas de « dernière chance » pour la belle-mère meurtrière, tranche le jury",
    "date": "2026-11-18",
@@ -6122,19 +5784,6 @@
    "url": "https://ici.radio-canada.ca/article/info/2301067/lindsay-clancy-nouveau-proces-mort-3-enfants",
    "source": "Radio-Canada",
    "id": "presse:lindsay clancy subira un nouveau procès en mars pour la mort de ses 3 enfants",
-   "trouve_le": "2026-11-18",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Crimes et procès",
-   "titre": "Agressions sexuelles : Depardieu renonce à son procès en appel et présente ses excuses",
-   "date": "2026-11-16",
-   "resume": "Sa condamnation à 18 mois de prison avec sursis prononcée en mai 2025 est ainsi définitive.",
-   "url": "https://ici.radio-canada.ca/article/info/2301042/agressions-sexuelles-depardieu-renonce-appel-excuses",
-   "source": "Radio-Canada",
-   "id": "presse:agressions sexuelles depardieu renonce à son procès en appel et présente ses excuses",
    "trouve_le": "2026-11-18",
    "domaine": "criminel",
    "route": false

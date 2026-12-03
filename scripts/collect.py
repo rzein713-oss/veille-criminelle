@@ -482,6 +482,30 @@ NEWS_CATS = [
 CIVIL_RE = re.compile(r"poursuivie?s? pour [\d  ]+|action collective|recours collectif|poursuite civile|dommages-intérêts", re.I)
 
 
+# Revue de presse : seulement ce qui se passe au Canada
+FOREIGN_RE = re.compile(
+    r"\b(Bahreïn|Bahrein|France|Paris|États-Unis|Washington|Trump|New York|Floride|Miami|Texas|Californie|Massachusetts|"
+    r"Turquie|Istanbul|Myanmar|Rohingyas?|Ukraine|Russie|Poutine|Moscou|Israël|Gaza|Cisjordanie|Palestiniens?|Iran|Chine|"
+    r"Pékin|Inde|Mexique|Brésil|Royaume-Uni|Londres|Angleterre|Écosse|Allemagne|Italie|Espagne|Belgique|Suisse|Haïti|"
+    r"Port-au-Prince|Liban|Syrie|Irak|Afghanistan|Pakistan|Japon|Corée|Venezuela|Colombie|Argentine|Australie|Europe|"
+    r"FBI|Sarkozy|Depardieu|Iglesias|Bruel|Houellebecq|Huawei|Britanniques?|eurodéputée?|Donald|Biden|Netanyahu|Erdogan|"
+    r"Kremlin|Maison-Blanche|Pentagone|Interpol|Cour pénale internationale|CPI)\b")
+CANADA_RE = re.compile(
+    r"Québec|Canada|canadien|Montréal|Laval|Gatineau|Longueuil|Sherbrooke|Trois-Rivières|Saguenay|Granby|Ottawa|Ontario|"
+    r"Toronto|Vancouver|Alberta|Manitoba|Saskatchewan|Colombie-Britannique|Nouveau-Brunswick|Nouvelle-Écosse|Terre-Neuve|"
+    r"SPVM|SPVQ|\bSQ\b|Sûreté du Québec|\bGRC\b|\bBEI\b|\bDPCP\b|\bIVAC\b|\bSAAQ\b|\bPQ\b|\bCAQ\b|Assemblée nationale|"
+    r"Code criminel|arrêt Jordan|Rimouski|Val-d.Or|Abitibi|Lanaudière|Laurentides|Montérégie|Estrie|Mauricie|Outaouais|"
+    r"Côte-Nord|Gaspésie|Brossard|Terrebonne|Lévis|Chicoutimi|Rouyn|Drummondville|Repentigny|Mirabel|Blainville|\bSaint-|\bSainte-",
+    re.I)
+
+
+def is_foreign(title, resume=""):
+    """Vrai si l'article porte sur un événement à l'étranger (aucun lien avec le Canada)."""
+    if FOREIGN_RE.search(title) and not CANADA_RE.search(title):
+        return True
+    return bool(FOREIGN_RE.search(resume or "")) and not CANADA_RE.search(title + " " + (resume or ""))
+
+
 def news_category(text_):
     for rx, cat in NEWS_CATS:
         if rx.search(text_):
@@ -732,6 +756,10 @@ def main():
     store["items"], doublons = dedupe_news(store["items"])
     if doublons:
         log(f"{len(doublons)} doublons retirés de la revue de presse")
+    avant = len(store["items"])
+    store["items"] = [i for i in store["items"] if i["col"] != "presse" or not is_foreign(i["titre"], i.get("resume", ""))]
+    if avant != len(store["items"]):
+        log(f"{avant - len(store['items'])} articles sur l'étranger retirés de la revue de presse")
     # chaque article de la revue de presse doit avoir un résumé
     store["items"] = [i for i in store["items"] if i["col"] != "presse" or i.get("resume")]
     for i in store["items"]:
