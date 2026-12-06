@@ -4,6 +4,32 @@
   {
    "col": "presse",
    "categorie": "Crimes et procès",
+   "titre": "Un influenceur canadien détenu aux États-Unis attend la date de son procès",
+   "date": "2026-12-05",
+   "resume": "Il a été arrêté quelques jours après s’être aventuré sur la rivière de Los Angeles à bord d’un radeau pendant une tempête.",
+   "url": "https://www.ledevoir.com/actualites/1030442/influenceur-canadien-detenu-etats-unis-attend-date-proces",
+   "source": "Le Devoir",
+   "id": "presse:un influenceur canadien détenu aux états unis attend la date de son procès",
+   "trouve_le": "2026-12-06",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Tendances et société",
+   "titre": "Laval | Un café italien poursuit Loto-Québec pour près de 6 millions",
+   "date": "2026-12-03",
+   "resume": "Le propriétaire d’un café italien de Laval, qui vient de gagner sa cause devant la Régie des alcools, des courses et des jeux, poursuit Loto-Québec pour près de 6 millions pour perte de revenus, après que la société d’État lui a retiré, sans préavis, déplore-t-il, ses appareils de loterie vidéo.",
+   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-03/laval/un-cafe-italien-poursuit-loto-quebec-pour-pres-de-6-millions.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+   "source": "La Presse",
+   "id": "presse:laval un café italien poursuit loto québec pour près de 6 millions",
+   "trouve_le": "2026-12-06",
+   "domaine": "criminel",
+   "route": false
+  },
+  {
+   "col": "presse",
+   "categorie": "Crimes et procès",
    "titre": "Deux adolescents arrêtés pour un meurtre commis à Kanata",
    "date": "2026-12-05",
    "resume": "Une agression au couteau est survenue au centre commercial Kanata Centrum, le 28 novembre dernier.",
@@ -140,19 +166,6 @@
    "url": "https://www.journaldequebec.com/2026/12/04/lenqueteur-du-spvq-accuse-de-crimes-sexuels-remis-en-liberte",
    "source": "Journal de Québec",
    "id": "presse:l enquêteur du spvq accusé de crimes sexuels devra aller vivre chez ses parents",
-   "trouve_le": "2026-12-05",
-   "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Tendances et société",
-   "titre": "Laval | Un café italien poursuit Loto-Québec pour près de 6 millions",
-   "date": "2026-12-03",
-   "resume": "Le propriétaire d’un café italien de Laval, qui vient de gagner sa cause devant la Régie des alcools, des courses et des jeux, poursuit Loto-Québec pour près de 6 millions pour perte de revenus, après que la société d’État lui a retiré, sans préavis, déplore-t-il, ses appareils de loterie vidéo.",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-03/laval/un-cafe-italien-poursuit-loto-quebec-pour-pres-de-6-millions.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-   "source": "La Presse",
-   "id": "presse:laval un café italien poursuit loto québec pour près de 6 millions",
    "trouve_le": "2026-12-05",
    "domaine": "criminel",
    "route": false
