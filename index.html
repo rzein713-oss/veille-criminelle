@@ -500,63 +500,80 @@ body.locked { overflow: hidden; }
     }
     return h.map(x => (x >>> 0).toString(16).padStart(8, "0")).join("");
   }
-  /* Choix de la version (praticien / étudiant), conservé pour la durée de l'onglet */
+  /* Navigation : mot de passe → choix de la version → Praticien ou Étudiant.
+     Chaque écran est une entrée de l'historique du navigateur : le bouton Retour revient à l'écran précédent. */
   const MODE = "src-version";
-  let loadedOnce = false;
-  function showMode(mode) {
-    $("chooser").hidden = true;
-    $("menu-btn").hidden = false;
-    document.querySelectorAll("[data-profile]").forEach(b => b.setAttribute("aria-current", String(b.dataset.profile === mode)));
-    try { sessionStorage.setItem(MODE, mode); } catch (e) { /* stockage indisponible */ }
-    if (mode === "praticien") {
-      $("app").hidden = true; $("pro").hidden = false; document.body.classList.add("locked");
-    } else {
-      $("pro").hidden = true; $("app").hidden = false; document.body.classList.remove("locked");
-      if (!loadedOnce) { loadedOnce = true; load(); }
-    }
-    window.scrollTo(0, 0);
-  }
-  function askMode() {
-    $("menu-btn").hidden = true;
-    $("app").hidden = true; $("pro").hidden = true; $("chooser").hidden = false; document.body.classList.add("locked");
-  }
-  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => showMode(b.dataset.mode)));
+  let loadedOnce = false, unlocked = false;
   function setMenu(open) {
     document.body.classList.toggle("menu-open", open);
     $("menu-btn").setAttribute("aria-expanded", String(open));
     $("drawer").setAttribute("aria-hidden", String(!open));
     if (open) $("drawer-close").focus();
   }
+  function show(screen) {
+    if (screen !== "acces" && !unlocked) screen = "acces";
+    setMenu(false);
+    ["gate", "chooser", "pro", "app"].forEach(id => { $(id).hidden = true; });
+    $("menu-btn").hidden = true;
+    document.body.classList.add("locked");
+    if (screen === "acces") {
+      $("gate").hidden = false; $("gate-err").textContent = ""; $("pw").value = ""; $("pw").focus();
+    } else if (screen === "choix") {
+      $("chooser").hidden = false;
+    } else {
+      $("menu-btn").hidden = false;
+      document.querySelectorAll("[data-profile]").forEach(b => b.setAttribute("aria-current", String(b.dataset.profile === screen)));
+      try { sessionStorage.setItem(MODE, screen); } catch (e) { /* stockage indisponible */ }
+      if (screen === "praticien") {
+        $("pro").hidden = false;
+      } else {
+        $("app").hidden = false; document.body.classList.remove("locked");
+        if (!loadedOnce) { loadedOnce = true; load(); }
+      }
+    }
+    window.scrollTo(0, 0);
+  }
+  function go(screen) {
+    history.pushState({ s: screen }, "", screen === "acces" ? location.pathname : "#" + screen);
+    show(screen);
+  }
+  window.addEventListener("popstate", e => show((e.state && e.state.s) || "acces"));
+
+  document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => go(b.dataset.mode)));
   $("menu-btn").addEventListener("click", () => setMenu(true));
   $("drawer-close").addEventListener("click", () => setMenu(false));
   $("scrim").addEventListener("click", () => setMenu(false));
   document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
-  document.querySelectorAll("[data-profile]").forEach(b => b.addEventListener("click", () => { setMenu(false); showMode(b.dataset.profile); }));
-  function unlock() {
-    $("gate").remove();
-    let mode = null;
-    try { mode = sessionStorage.getItem(MODE); } catch (e) { /* stockage indisponible */ }
-    if (mode === "praticien" || mode === "etudiant") showMode(mode); else askMode();
-  }
-  let remembered = false;
+  document.querySelectorAll("[data-profile]").forEach(b => b.addEventListener("click", () => {
+    setMenu(false);
+    if (b.getAttribute("aria-current") !== "true") go(b.dataset.profile);
+  }));
+
   // Accès valable pour l'onglet ouvert seulement : conservé si on actualise, redemandé si on ferme et rouvre.
   try { localStorage.removeItem(KEY); } catch (e) { /* ancienne mémorisation permanente */ }
-  try { remembered = sessionStorage.getItem(KEY) === ACCESS; } catch (e) { /* stockage indisponible */ }
-  if (remembered) unlock();
-  else {
-    $("pw").focus();
-    $("gate-form").addEventListener("submit", (e) => {
-      e.preventDefault();
-      if (sha256($("pw").value.trim()) === ACCESS) {
-        try { sessionStorage.setItem(KEY, ACCESS); } catch (err) { /* stockage indisponible */ }
-        unlock();
-      } else {
-        $("gate-err").textContent = "Mot de passe incorrect.";
-        const g = $("gate"); g.classList.remove("shake"); void g.offsetWidth; g.classList.add("shake");
-        $("pw").select();
-      }
-    });
+  try { unlocked = sessionStorage.getItem(KEY) === ACCESS; } catch (e) { /* stockage indisponible */ }
+  $("gate-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (sha256($("pw").value.trim()) === ACCESS) {
+      unlocked = true;
+      try { sessionStorage.setItem(KEY, ACCESS); } catch (err) { /* stockage indisponible */ }
+      go("choix");
+    } else {
+      $("gate-err").textContent = "Mot de passe incorrect.";
+      const g = $("gate"); g.classList.remove("shake"); void g.offsetWidth; g.classList.add("shake");
+      $("pw").select();
+    }
+  });
+  // Écran de départ : celui de l'adresse (#etudiant, #praticien, #choix) si l'accès est déjà ouvert, sinon le mot de passe.
+  let start = "acces";
+  if (unlocked) {
+    const h = location.hash.slice(1);
+    let saved = null;
+    try { saved = sessionStorage.getItem(MODE); } catch (e) { /* stockage indisponible */ }
+    start = ["choix", "praticien", "etudiant"].includes(h) ? h : (saved === "praticien" || saved === "etudiant" ? saved : "choix");
   }
+  history.replaceState({ s: start }, "", start === "acces" ? location.pathname : "#" + start);
+  show(start);
 })();
 </script>
 </body>
