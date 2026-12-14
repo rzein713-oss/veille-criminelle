@@ -181,6 +181,33 @@ footer .fbrand span { color: var(--gold); font: 500 11px var(--f-mono); letter-s
 .hero { position: relative; }
 .mode-tag { font: 500 11px var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); border: 1px solid rgba(180,154,108,.5); border-radius: 999px; padding: 3px 10px; }
 @media (max-width: 520px) { .choices { grid-template-columns: 1fr; } }
+/* Menu latéral */
+.menu-btn { position: fixed; z-index: 55; top: calc(12px + env(safe-area-inset-top, 0px)); left: max(12px, env(safe-area-inset-left, 0px));
+  width: 42px; height: 42px; border-radius: 12px; border: 1px solid rgba(255,255,255,.22); background: rgba(28,38,59,.72);
+  backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #fff; cursor: pointer; display: grid; place-items: center; }
+.menu-btn:hover { background: rgba(28,38,59,.9); }
+.menu-btn[hidden] { display: none; }
+.scrim { position: fixed; inset: 0; z-index: 60; background: rgba(10,14,24,.45); opacity: 0; pointer-events: none; transition: opacity .2s; }
+.drawer { position: fixed; z-index: 61; top: 0; bottom: 0; left: 0; width: min(300px, 84vw); background: var(--navy); color: #fff;
+  transform: translateX(-102%); transition: transform .25s ease; display: flex; flex-direction: column; gap: 18px;
+  padding: calc(18px + env(safe-area-inset-top, 0px)) 18px calc(18px + env(safe-area-inset-bottom, 0px)) max(18px, env(safe-area-inset-left, 0px));
+  box-shadow: 8px 0 32px rgba(0,0,0,.35); }
+body.menu-open .drawer { transform: none; }
+body.menu-open .scrim { opacity: 1; pointer-events: auto; }
+.drawer-head { display: flex; align-items: center; gap: 12px; }
+.drawer-head img { width: 46px; height: 46px; }
+.drawer-head .b { font-family: var(--f-display); font-weight: 600; font-size: 21px; color: var(--gold); line-height: 1.1; }
+.drawer-close { margin-left: auto; background: none; border: 0; color: #aab2c2; font-size: 22px; cursor: pointer; padding: 4px 8px; }
+.drawer .sec { font: 500 10.5px var(--f-mono); letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 6px 0 -6px; }
+.profile { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; font: 500 15px var(--f-body); color: #dfe3ea;
+  background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.1); border-radius: 12px; padding: 12px 14px; cursor: pointer; }
+.profile:hover { background: rgba(255,255,255,.09); }
+.profile small { display: block; font-size: 12px; color: #9aa3b4; font-weight: 400; margin-top: 2px; }
+.profile[aria-current="true"] { border-color: var(--gold); background: rgba(180,154,108,.14); color: #fff; }
+.profile .dot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid #8a93a6; flex: none; }
+.profile[aria-current="true"] .dot { background: var(--gold); border-color: var(--gold); }
+.drawer .foot { margin-top: auto; font-size: 12px; color: #7f889a; }
+@media (prefers-reduced-motion: reduce) { .drawer, .scrim { transition: none; } }
 body.locked { overflow: hidden; }
 #app[hidden], .gate[hidden] { display: none !important; }
 
@@ -205,6 +232,22 @@ body.locked { overflow: hidden; }
     </form>
   </div>
 </div>
+<button class="menu-btn" type="button" id="menu-btn" aria-label="Ouvrir le menu" aria-controls="drawer" aria-expanded="false" hidden>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+<div class="scrim" id="scrim"></div>
+<nav class="drawer" id="drawer" aria-label="Menu" aria-hidden="true">
+  <div class="drawer-head">
+    <img src="assets/medaillon.png" width="440" height="440" alt="">
+    <div class="b">Sub Rosa Connect</div>
+    <button class="drawer-close" type="button" id="drawer-close" aria-label="Fermer le menu">✕</button>
+  </div>
+  <div class="sec">Profil</div>
+  <button class="profile" type="button" data-profile="praticien"><span class="dot"></span><span>Praticien<small>Avocats en exercice</small></span></button>
+  <button class="profile" type="button" data-profile="etudiant"><span class="dot"></span><span>Étudiant<small>Fiches détaillées des décisions</small></span></button>
+  <div class="foot">Revue en droit criminel et pénal</div>
+</nav>
+
 <div class="gate chooser" id="chooser" role="dialog" aria-labelledby="chooser-title" hidden>
   <div class="gate-inner" style="width:min(620px,100%)">
     <img class="medal" src="assets/medaillon.png" width="440" height="440" alt="Logo Sub Rosa Connect">
@@ -241,7 +284,6 @@ body.locked { overflow: hidden; }
 
 <div id="app" hidden>
 <header class="hero">
-  <button class="switch" type="button" id="switch">Changer de version</button>
   <div class="container">
     <img class="medal" src="assets/medaillon.png" width="440" height="440" alt="Logo Sub Rosa Connect : balance de la justice surmontée d'une rose">
     <div class="brand">Sub Rosa Connect</div>
@@ -463,6 +505,8 @@ body.locked { overflow: hidden; }
   let loadedOnce = false;
   function showMode(mode) {
     $("chooser").hidden = true;
+    $("menu-btn").hidden = false;
+    document.querySelectorAll("[data-profile]").forEach(b => b.setAttribute("aria-current", String(b.dataset.profile === mode)));
     try { sessionStorage.setItem(MODE, mode); } catch (e) { /* stockage indisponible */ }
     if (mode === "praticien") {
       $("app").hidden = true; $("pro").hidden = false; document.body.classList.add("locked");
@@ -473,10 +517,21 @@ body.locked { overflow: hidden; }
     window.scrollTo(0, 0);
   }
   function askMode() {
+    $("menu-btn").hidden = true;
     $("app").hidden = true; $("pro").hidden = true; $("chooser").hidden = false; document.body.classList.add("locked");
   }
   document.querySelectorAll("[data-mode]").forEach(b => b.addEventListener("click", () => showMode(b.dataset.mode)));
-  $("switch").addEventListener("click", askMode);
+  function setMenu(open) {
+    document.body.classList.toggle("menu-open", open);
+    $("menu-btn").setAttribute("aria-expanded", String(open));
+    $("drawer").setAttribute("aria-hidden", String(!open));
+    if (open) $("drawer-close").focus();
+  }
+  $("menu-btn").addEventListener("click", () => setMenu(true));
+  $("drawer-close").addEventListener("click", () => setMenu(false));
+  $("scrim").addEventListener("click", () => setMenu(false));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+  document.querySelectorAll("[data-profile]").forEach(b => b.addEventListener("click", () => { setMenu(false); showMode(b.dataset.profile); }));
   function unlock() {
     $("gate").remove();
     let mode = null;
