@@ -28,43 +28,53 @@
    "route": false
   },
   {
-   "col": "presse",
-   "categorie": "Tendances et société",
-   "titre": "Un piéton de 80 ans dans un état critique à Québec",
-   "date": "2026-12-13",
-   "resume": "Un piéton de 80 ans se trouve dans un état critique après avoir été happé par un véhicule à Québec, dimanche après-midi.",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-13/un-pieton-de-80-ans-dans-un-etat-critique-a-quebec.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-   "source": "La Presse",
-   "id": "presse:un piéton de 80 ans dans un état critique à québec",
+   "col": "decisions",
+   "titre": "R. c. Anderson",
+   "reference": "2026 CSC 44",
+   "tribunal": "Cour suprême du Canada",
+   "date": "2026-12-10",
+   "resume": "La Cour suprême du Canada se prononce en matière de pourvoi (cour d’appel). Éléments de contexte : jugement rendu oralement; rejet du pourvoi « essentiellement pour les motifs » de la Cour d’appel; pourvoi portant sur l’issue au fond en matière criminelle.",
+   "url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc44/2026csc44.html",
+   "source": "CanLII",
+   "id": "decisions:2026 CSC 44",
    "trouve_le": "2026-12-14",
+   "source_resume": "Infractions criminelles et réglementaires — Pourvoi — Cour d’appel — Pourvoi entendu — Jugement rendu oralement — Rejet du pourvoi « essentiellement pour les motifs » de la Cour d’appel — Pourvoi portant sur l’issue au fond en matière criminelle — Appel rejeté — Infractions criminelles et réglementaires — Verdict — Caractère déraisonnable — Le verdict était-il déraisonnable ? — Position commune de la majorité et de la dissidence sur l’appréciation du verdict — Conclusion que le verdict « n’était pas déraisonnable » — Pourvoi rejeté — Procédure — Disposition réparatrice — Appel — La disposition réparatrice devait-elle s’appliquer ? — Divergence entre majorité et dissidence sur l’application de la disposition réparatrice — Refus d’appliquer la disposition réparatrice selon la dissidence — Pourvoi rejeté — Procédure — Redressement — Nouveau procès — Le redressement approprié était-il le rejet du pourvoi ou l’ordonnance d’un nouveau procès ? — Dissidence fondée sur les motifs dissidents (par. 76–94) — Nouveau procès envisagé, Toutefois pourvoi rejeté par la majorité — Pourvoi rejeté",
+   "questions": "Le verdict était-il déraisonnable? La disposition réparatrice devait-elle s’appliquer? Le redressement approprié était-il le rejet du pourvoi ou l’ordonnance d’un nouveau procès?",
+   "resultat": "Appel rejeté; Pourvoi rejeté; Toutefois pourvoi rejeté par la majorité",
+   "dispositions": "",
+   "faits": "La Cour suprême du Canada se prononce en matière de pourvoi (cour d’appel). Éléments de contexte : jugement rendu oralement; rejet du pourvoi « essentiellement pour les motifs » de la Cour d’appel; pourvoi portant sur l’issue au fond en matière criminelle.",
+   "motifs": "Position commune de la majorité et de la dissidence sur l’appréciation du verdict. Conclusion que le verdict « n’était pas déraisonnable ». Refus d’appliquer la disposition réparatrice selon la dissidence.",
    "domaine": "criminel",
-   "route": true
+   "route": false,
+   "sujets": [
+    "Appel"
+   ]
   },
   {
-   "col": "presse",
-   "categorie": "Tendances et société",
-   "titre": "Laval | Incendie majeur dans un immeuble de 24 logements",
-   "date": "2026-12-11",
-   "resume": "Un incendie majeur fait rage depuis vendredi après-midi dans un immeuble de 24 logements du secteur Chomedey, à Laval. De 80 à 100 personnes ont été évacuées et le sort de leur domicile, à deux semaines du temps des Fêtes, est incertain pour le moment.",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-11/laval/incendie-majeur-dans-un-immeuble-de-24-logements.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-   "source": "La Presse",
-   "id": "presse:laval incendie majeur dans un immeuble de 24 logements",
+   "col": "decisions",
+   "titre": "Mathieu c. R.",
+   "reference": "2026 QCCA 1635",
+   "tribunal": "Cour d'appel du Québec",
+   "date": "2026-12-04",
+   "resume": "La Cour d'appel du Québec se prononce en matière de peine (détermination). Éléments de contexte : voies de fait graves; coaccusé et recommandation commune; peine concurrente contestée.",
+   "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1635/2026qcca1635.html",
+   "source": "CanLII",
+   "id": "decisions:2026 QCCA 1635",
    "trouve_le": "2026-12-14",
+   "source_resume": "Infractions criminelles et réglementaires — Peine — Détermination — Facteurs atténuants et aggravants — Voies de fait graves — Séquestration — Le juge a-t-il erré dans l’appréciation des facteurs atténuants et aggravants ? — Absence de préméditation au sens strict, dépendance à la cocaïne — Peine proportionnelle à la gravité et à la culpabilité morale — Appel rejeté — Infractions criminelles et réglementaires — Peine — Harmonisation — Coaccusé et recommandation commune — Peine concurrente contestée — Paulhus c. R. — Le principe d’harmonisation imposait-il de considérer la peine du coaccusé ? — Recommandation commune, intérêt public — Fourchette des peines, conflit entre groupes criminalisés — Requête en autorisation accueillie, appel rejeté — Procédure — Appel — Sentence — Autorisation d’appel de la sentence — Norme d’intervention, discrétion du juge — Erreur de principe alléguée — La Cour pouvait-elle intervenir sans erreur de principe ayant une incidence ? — Exercice de la discrétion confirmé — Intervention non justifiée, norme applicable respectée — Requête en autorisation accueillie, appel rejeté",
+   "questions": "Le juge a-t-il erré dans l’appréciation des facteurs atténuants et aggravants? Le principe d’harmonisation imposait-il de considérer la peine du coaccusé? La Cour pouvait-elle intervenir sans erreur de principe ayant une incidence?",
+   "resultat": "Appel rejeté; Requête en autorisation accueillie; appel rejeté; Exercice de la discrétion confirmé",
+   "dispositions": "",
+   "faits": "La Cour d'appel du Québec se prononce en matière de peine (détermination). Éléments de contexte : voies de fait graves; coaccusé et recommandation commune; peine concurrente contestée.",
+   "motifs": "Facteurs atténuants et aggravants. Absence de préméditation au sens strict, dépendance à la cocaïne. Peine proportionnelle à la gravité et à la culpabilité morale. Fourchette des peines, conflit entre groupes criminalisés.",
    "domaine": "criminel",
-   "route": false
-  },
-  {
-   "col": "presse",
-   "categorie": "Tendances et société",
-   "titre": "Bas-Saint-Laurent | Collision frontale mortelle impliquant un poids lourd",
-   "date": "2026-12-11",
-   "resume": "Une personne a perdu la vie lors d’une collision avec un poids lourd, vendredi après-midi, à Sainte-Angèle-de-Mérici, dans la région du Bas-Saint-Laurent.",
-   "url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-11/bas-saint-laurent/collision-frontale-mortelle-impliquant-un-poids-lourd.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-   "source": "La Presse",
-   "id": "presse:bas saint laurent collision frontale mortelle impliquant un poids lourd",
-   "trouve_le": "2026-12-14",
-   "domaine": "criminel",
-   "route": false
+   "route": false,
+   "sujets": [
+    "Appel",
+    "Drogue",
+    "Voies de fait",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "presse",
@@ -670,7 +680,17 @@
    "motifs": "Les parties ont convenu d'une procédure sans audition à la suite d'une conférence de facilitation pénale pour corriger le crédit de détention provisoire accordé. Entérinant la demande conjointe des parties, la Cour d'appel ajuste les peines de 99, 60 et 30 jours visant plusieurs dossiers afin de les réduire à une journée concurrente. Elle prend acte de la situation et prononce une déclaration confirmant que l’appelant a purgé l’entièreté de ses peines d'emprisonnement.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Enquête caution",
+    "Appel",
+    "Plaidoyers",
+    "Violence conjugale",
+    "Peine (principes)",
+    "Suggestion commune (Anthony-Cook)",
+    "Crédit pour détention présentencielle",
+    "Sentence – violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -691,7 +711,10 @@
    "motifs": "La Cour d'appel examine l'admissibilité de la nouvelle preuve recueillie ainsi que la possibilité de procéder à un contre-interrogatoire pour la contester. Les motifs spécifiques et le raisonnement de la Cour ne sont pas détaillés dans la classification fournie.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -712,7 +735,11 @@
    "motifs": "La progression de l'appel est suspendue à l'accomplissement de démarches préalables visant la représentation de l'appelant et la confection du dossier. Présente à l'audience, la Commission des services juridiques a offert un mandat d'assistance pour orienter M. Andreino vers le service de référence du Barreau du Québec et l'aider à obtenir les transcriptions requises. Prenant acte de ces engagements, la Cour ordonne le report de la cause au rôle spécial afin de permettre au dossier d'évoluer.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -733,7 +760,10 @@
    "motifs": "En application de l'article 80 du Règlement de la Cour d'appel du Québec en matière criminelle, le tribunal exerce son pouvoir de gestion de l'instance à la suite de la suspension des procédures et des observations des parties. La Cour accorde un délai déterminé pour déposer les pièces requises au greffe et reconnaît conditionnellement la possibilité de déposer une requête modifiée afin de mieux préciser les moyens d'appel. Elle établit en conséquence le calendrier et fixe la date de présentation de la requête dans une salle désignée.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -754,7 +784,10 @@
    "motifs": "La Cour d'appel conclut à l'existence d'un vice de compétence, soulignant que l'appel visant des infractions sommaires aurait dû être interjeté devant la Cour supérieure. Vu la nature des infractions en cause, la Cour d'appel n'est pas le tribunal d'appel approprié pour se saisir du litige. Faisant application des modalités de l'article 80 du Règlement de la Cour d'appel du Québec en matière criminelle, le tribunal rejette l'appel séance tenante.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "presse",
@@ -1375,7 +1408,15 @@
    "motifs": "La Cour d'appel rappelle la déférence applicable à l'appréciation de la crédibilité et de la fiabilité des témoins en première instance, confirmant qu'aucune erreur révisable n'a été commise malgré les allégations d'intoxication ou de contradictions. De plus, la juge a valablement conclu à l'absence de consentement et n'a pas commis d'erreur illogique ou irrationnelle dans ses inférences relatives à la preuve d'ADN. Enfin, le poids accordé aux éléments de corroboration, incluant les propos des employés d'hôtel et d'une amie, était raisonnable.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "ADN",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Intoxication / intoxication extrême",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -1396,7 +1437,11 @@
    "motifs": "Appliquant les enseignements de l'arrêt R. c. Oland, la Cour conclut que les moyens d'appel franchissent le seuil minimal requis et ne sont pas frivoles. Le respect antérieur des conditions de mise en liberté, la résidence stable de M. Panine, l'expiration de son passeport et l'affidavit d'une caution démontrent qu'il se livrera aux autorités conformément à l'ordonnance. Enfin, après avoir soupesé le risque pour la sécurité publique, le caractère exécutoire et la révisabilité des jugements en vertu d'Oland et de Véronneau c. R., la Cour juge que la détention n'est pas requise dans l'intérêt public.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Enquête caution",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -1417,7 +1462,17 @@
    "motifs": "La requête soulève des moyens sérieux qui ne sont pas dépourvus de toute chance de succès, justifiant que la demande d'autorisation d'appel soit déférée à une formation de la Cour. Par ailleurs, l'intérêt de la justice exige la suspension de l'ordonnance de probation afin d'éviter que l'appel ne devienne théorique. Enfin, les conditions de non-communication, d'éloignement, relatives aux armes et aux médias sociaux convenues entre les parties sont appropriées pour encadrer la mise en liberté dans l'attente de l'appel.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Appel",
+    "Voies de fait",
+    "Violence conjugale",
+    "Peine (principes)",
+    "Absolution",
+    "Sursis",
+    "Ordonnances accessoires",
+    "Sentence – violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -1438,7 +1493,17 @@
    "motifs": "En application des principes d'individualisation et de proportionnalité guidés notamment par les arrêts Friesen, Cloutier et Lacasse, le tribunal privilégie les objectifs de dénonciation et de dissuasion au détriment de la réhabilitation. L'âge et l'état de santé de l'accusé ne reçoivent qu'un poids limité en l'absence de preuve relative à son expectative de vie, et la gravité des agressions répétées justifie une peine supérieure à deux ans, rendant inapplicable l'emprisonnement avec sursis. Le tribunal impose en outre les ordonnances accessoires requises — dont l'interdiction de communiquer, les ordonnances en vertu des articles 109(1)a) et 161 C.cr., l'inscription perpétuelle au registre et le prélèvement d'ADN — tout en dispensant l'accusé de la suramende compensatoire.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "ADN",
+    "Biens saisis",
+    "Plaidoyers",
+    "Infractions sexuelles envers les enfants",
+    "Peine (principes)",
+    "Sursis",
+    "Ordonnances accessoires",
+    "Sentence – agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -1459,7 +1524,12 @@
    "motifs": "Le tribunal retient que la Banque du Canada n'ayant pas de vocation commerciale, les lettres de change ne pouvaient être honorées, ce qui exclut la fraude consommée à défaut de risque de privation réelle, mais justifie l'application de l'article 24(1) C.cr. pour tentative malgré cette impossibilité. La responsabilité conjointe à titre de coauteurs au sens de l'alinéa 21(1)a) C.cr. est confirmée en raison de la présence répétée des accusés et de l'existence d'un dessein commun avec un porte-parole. Enfin, la motion de non-lieu est déclarée tardive et non fondée, la preuve testimoniale de la directrice et l'examen direct des documents étant suffisants.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Violence conjugale",
+    "Vol, fraude, introduction par effraction",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "decisions",
@@ -1480,7 +1550,13 @@
    "motifs": "La Cour supérieure conclut que les motifs oraux du juge de première instance étaient suffisants au sens de l'arrêt R. c. Sheppard pour permettre l'exercice du droit d'appel et qu'il n'y a pas eu d'erreur dans l'application de l'arrêt R. c. W. (D.) face à un témoignage jugé non fiable et empreint de contradictions. Le tribunal confirme qu'un geste unique peut matérialiser un comportement menaçant selon l'alinéa 264(2)d) du Code criminel et que la crainte de la plaignante pour sa sécurité était tant subjective qu'objectivement raisonnable à la lumière du contexte relationnel et du témoignage policier. Enfin, l'insouciance suffit à établir la mens rea en matière de harcèlement criminel, aucun élément ne justifiant d'intervenir.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Preuve vidéo et numérique",
+    "Appel",
+    "Harcèlement criminel"
+   ]
   },
   {
    "col": "decisions",
@@ -1501,7 +1577,10 @@
    "motifs": "La Cour rappelle qu'un critère strict exigeant des circonstances exceptionnelles s'applique pour autoriser un nouveau moyen en appel, conformément aux enseignements de la jurisprudence. M. Engler ne fournit aucune explication valable pour justifier son omission de soulever cette question au procès, le caractère inédit de la question ne suffisant pas. De plus, le dossier s'avère incomplet quant à la justification sous l'article premier de la Charte, ce qui empêche un examen complet, juste et fiable.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -1522,7 +1601,12 @@
    "motifs": "Le tribunal rappelle que la première étape impose un seuil très bas de pertinence vraisemblable, mais exige de préciser l'usage au procès. Les questions entourant l'autre agression sexuelle subie par la plaignante sont écartées au regard de l'article 276(1) du Code criminel, de la jurisprudence applicable (R. c. Goldfinch, R. c. Quesnelle) et de la protection de sa dignité et de sa vie privée, car elles reposent sur des mythes interdits. La preuve des comportements allégués à l'école est également rejetée pour absence de lien avec les infractions, tandis que les sujets 3 et 4 franchissent le seuil préliminaire et permettent la tenue d'une audience sur leur admissibilité.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Dossiers de tiers (O'Connor/Mills)",
+    "Agression sexuelle",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -1543,7 +1627,16 @@
    "motifs": "La preuve nouvelle a été admise selon les critères jurisprudentiels applicables puisqu'elle était susceptible d'influer sur la pondération du premier juge. En reprenant l'analyse, le tribunal a conclu que le plan de sortie proposé et les mesures d'encadrement neutralisaient le risque pour la sécurité du public au sens de l'alinéa 515(10)b) C.cr. Enfin, compte tenu des principes régissant le cautionnement raisonnable, la remise en liberté du requérant ne mine pas la confiance du public selon l'alinéa 515(10)c) C.cr.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Enquête caution",
+    "Révision de la mise en liberté (520-521)",
+    "Détention",
+    "ADN",
+    "Expert",
+    "Armes à feu",
+    "Drogue"
+   ]
   },
   {
    "col": "presse",
@@ -1785,7 +1878,14 @@
    "motifs": "La Cour d'appel juge admissible la preuve nouvelle sous une approche souple fondée sur les fins de la justice plutôt que sur les critères stricts de l'arrêt Palmer. Elle conclut que l'admission du dossier de la DPJ découle d'une faute professionnelle de l'avocat ayant causé une erreur judiciaire au sens du sous-alinéa 686(1)a)(iii) du Code criminel. Par ailleurs, bien qu'un vice de procédure touchant le choix du mode de procès soit constaté, il n'a causé aucun préjudice et la disposition réparatrice s'applique.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Appel",
+    "Enquête préliminaire",
+    "Jury",
+    "LSJPA (adolescents)"
+   ]
   },
   {
    "col": "decisions",
@@ -1806,7 +1906,15 @@
    "motifs": "La Cour supérieure retient qu'elle doit faire preuve de déférence envers les constats de crédibilité et de fiabilité de la juge d'instance, sans refaire le procès ni substituer son opinion. La juge de première instance n'a pas erré en jugeant le témoignage peu fiable et en rejetant des hypothèses non enracinées dans la preuve. Elle n'a pas non plus imposé de fardeau de persuasion indu à la défense, ayant valablement exigé une preuve pertinente et précise pour soulever un doute raisonnable face à la preuve prima facie.",
    "domaine": "penal",
    "route": true,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Cinémomètre / photo radar",
+    "Excès de vitesse",
+    "Code de procédure pénale",
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -1827,7 +1935,12 @@
    "motifs": "En application des critères des arrêts R. c. W.D. et R. c. Villaroman, le tribunal a analysé le témoignage de l'accusée ainsi que la preuve circonstancielle présentée. Bien que l'expertise démontre la contrefaçon probable de la signature, la preuve ne permet pas de conclure que la culpabilité est la seule inférence raisonnable. La connaissance subjective de la contrefaçon n'ayant pas été établie hors de tout doute raisonnable, le tribunal retient ce doute au bénéfice de l'accusée.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Expert",
+    "Possession",
+    "Vol, fraude, introduction par effraction"
+   ]
   },
   {
    "col": "presse",
@@ -2160,7 +2273,14 @@
    "motifs": "En appliquant les principes de l'arrêt Matte c. R., la Cour estime que les moyens soulevés par M. Martorana présentent un caractère suffisamment sérieux pour justifier l'octroi de la permission d'appeler. De plus, conformément aux critères de l'alinéa 679(3) du Code criminel et aux arrêts R. c. Oland et R. c. Farinacci, l'examen du risque de fuite, de la sécurité publique et de l'intérêt public permet de lui accorder la mise en liberté provisoire sous conditions. L'affaire est par ailleurs dirigée vers la voie accélérée.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Enquête caution",
+    "Facultés affaiblies (symptômes)",
+    "Appel",
+    "Peine (principes)",
+    "Sentence – facultés affaiblies"
+   ]
   },
   {
    "col": "decisions",
@@ -2181,7 +2301,16 @@
    "motifs": "Le tribunal conclut que l'emprisonnement avec sursis est constitutionnellement disponible en application de l'al. 11i) de la Charte et des arrêts R. c. Poulin et Québec c. Senneville, mais l'écarte au profit d'une peine ferme en raison de facteurs aggravants majeurs. S'appuyant sur l'al. 725(1)c) C.cr. ainsi que sur les arrêts R. c. Larche et R. c. Di Paola, le tribunal juge équitable de prendre en compte les faits liés à l'accusation distincte. Une peine d'incarcération ferme au pénitencier est donc imposée, assortie de l'ordonnance obligatoire sous la LERDS et d'interdictions d'utiliser Internet.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Biens saisis",
+    "Preuve vidéo et numérique",
+    "Plaidoyers",
+    "Infractions sexuelles envers les enfants",
+    "Peine (principes)",
+    "Sursis",
+    "Peine minimale obligatoire"
+   ]
   },
   {
    "col": "decisions",
@@ -2202,7 +2331,12 @@
    "motifs": "La Cour d'appel conclut que le jugement est entaché d'une erreur de droit, le raisonnement du juge étant incompréhensible au regard de l'ensemble du dossier. En s'appuyant sur les arrêts R. c. Kruk, R. c. Polo, R. c. Sheppard et R. c. Dinardo, la Cour souligne que le juge a omis d'analyser des éléments significatifs défavorables à la poursuite et n'a pas expliqué comment les incohérences ont été résolues pour écarter le doute raisonnable. Cette appréciation déficiente de la preuve et l'insuffisance des motifs justifient l'annulation du jugement.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -2223,7 +2357,15 @@
    "motifs": "La Cour d'appel conclut que le seuil d'intervention en abus de procédure n'est pas atteint, le ministère public n'ayant pas porté atteinte à l'équité du procès selon les enseignements des arrêts R. c. Anderson et Boucher v. The Queen. De plus, la confrontation de l'accusé à ses déclarations antérieures tirées de l'entrevue polygraphique respectait l'article 10(1) de la Loi sur la preuve au Canada, sans transgresser l'inadmissibilité des résultats du polygraphe établie dans R. c. Béland. Enfin, aucune erreur n'a été démontrée dans l'analyse du doute raisonnable, le juge ayant valablement évalué la fiabilité des témoignages de la tante et des amies, qui présentaient des réponses évasives et des souvenirs insuffisants.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Arrêt des procédures",
+    "Agression sexuelle",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -2244,7 +2386,14 @@
    "motifs": "La Cour d'appel ne relève aucune erreur viciant l'évaluation de la crédibilité de la plaignante ou de l'accusé, rejetant le reproche de double standard dans l'analyse de la preuve. En appliquant les arrêts R. c. Tran et R. c. Colida (ainsi que R. c. Davis et R. c. Park), la Cour confirme que la défense de croyance sincère, mais erronée au consentement ne trouve pas application en présence de récits diamétralement opposés.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Défenses",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -2265,7 +2414,15 @@
    "motifs": "La Cour d'appel conclut que le verdict s'appuie sur une interprétation raisonnable de l'ensemble de la preuve et que les divergences dans le témoignage de l'enfant étaient mineures, ne révélant aucune erreur manifeste et déterminante selon la grille d'analyse de R. c. W. (D). En ce qui concerne l'ordonnance LERDS, le tribunal estime que la motivation du premier juge, bien que sommaire, s'avère intelligible et suffisante à la lumière du dossier global, conformément à la jurisprudence (R. c. Sheppard, R. c. R.E.M.). De plus, l'analyse des facteurs prévus au paragraphe 490.012(4) C.cr. démontre que l'ordonnance ne produit pas un effet nettement démesuré au sens de l'arrêt R. c. Ndhlovu.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "ADN",
+    "Biens saisis",
+    "Crédibilité (W.(D.))",
+    "Expert",
+    "Appel",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -2286,7 +2443,16 @@
    "motifs": "Le tribunal conclut que l'entrée en vigueur de l'article 718.4 du Code criminel rend l'avis d'inconstitutionnalité sans objet. En se fondant notamment sur les arrêts R. c. Lloyd et Québec (Procureur général) c. Denis, la cour estime que le fardeau de démontrer une peine cruelle et inusitée n'a pas été rencontré et applique la peine minimale. Enfin, l'octroi d'un emprisonnement avec sursis est jugé illégal et exclu en vertu de l'article 742.1 du Code criminel.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "Charte 12 (peine cruelle)",
+    "Biens saisis",
+    "Infractions sexuelles envers les enfants",
+    "Peine (principes)",
+    "Sursis",
+    "Peine minimale obligatoire",
+    "Ordonnances accessoires"
+   ]
   },
   {
    "col": "decisions",
@@ -2307,7 +2473,12 @@
    "motifs": "En appliquant les critères de l'arrêt R. c. W.(D.) à l'ensemble de la preuve, le Tribunal a retenu la crédibilité des plaignantes et écarté la version non crédible de M. Moraru. Conformément à l'arrêt R. c. Handy, la preuve de faits similaires a été jugée admissible en raison du mode opératoire similaire et de l'improbabilité objective d'une coïncidence. Le Tribunal a également rejeté tout raisonnement stéréotypé fondé sur la preuve de bonne réputation de l'accusé ou l'apparente satisfaction de la clientèle pour évaluer la crédibilité des victimes.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Faits similaires / preuve de caractère",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -2328,7 +2499,15 @@
    "motifs": "La Cour d'appel a conclu que le juge de première instance a erré dans l'appréciation de la valeur probante de l'identification oculaire et de la preuve vidéo, tout en commettant une erreur en concluant à l'improbabilité du transfert indirect d'ADN sans preuve. Appliquant le standard d'intervention en appel issu de l'affaire R. c. Yebes, la Cour a déterminé que le verdict de culpabilité était déraisonnable, la preuve ne permettant pas de retenir l'identification comme seule conclusion raisonnable.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Identification",
+    "ADN",
+    "Délit de fuite",
+    "Preuve vidéo et numérique",
+    "Expert",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -2349,7 +2528,13 @@
    "motifs": "Le tribunal a appliqué le cadre juridique des arrêts R. c. Jordan et R. c. Cody, constatant que le délai net calculé entre la dénonciation et la fin prévue du procès dépassait le plafond de 18 mois sans justification suffisante, notamment en raison de la gestion déficiente et de l'effet domino de la divulgation tardive de la preuve par la poursuite qui n'a pas réfuté l'atteinte.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 11 (délais)",
+    "Preuve vidéo et numérique",
+    "Communication de la preuve (Stinchcombe)",
+    "Arrêt des procédures"
+   ]
   },
   {
    "col": "decisions",
@@ -2370,7 +2555,16 @@
    "motifs": "Le tribunal a analysé l'admissibilité de la preuve selon le Code criminel et la jurisprudence, notamment l'arrêt R. c. McIvor, en écartant une portion du témoignage sur l'interrogatoire tout en retenant les déclarations admissibles. En distinguant l'affaire Crookes c. Newton, le tribunal a conclu que l'intégration et la republication de captures d'écran constituaient une appropriation du contenu et une référence directe à la victime en violation de l'ordonnance. Évaluant la gravité moyenne du manquement et pesant les facteurs aggravants et atténuants, le tribunal a repoussé la présomption découlant de l'arrêt Proulx pour imposer une mesure individualisée.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Détention",
+    "Bris de conditions (145)",
+    "Confessions",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Voir-dire",
+    "Preuve vidéo et numérique",
+    "Sursis"
+   ]
   },
   {
    "col": "decisions",
@@ -2391,7 +2585,13 @@
    "motifs": "Le Tribunal a appliqué les principes de proportionnalité, d’harmonisation et de modération ainsi que les enseignements jurisprudentiels pertinents, notamment en matière de détermination de la peine et d'appréciation de la preuve. Il a évalué la mise en balance des facteurs aggravants et atténuants, tout en écartant certains éléments probants jugés insuffisants quant aux causes pendantes et aux manquements disciplinaires.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Preuve vidéo et numérique",
+    "Jury",
+    "Homicide / meurtre",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -2412,7 +2612,16 @@
    "motifs": "Le tribunal a appliqué les principes découlant de la Charte canadienne des droits et libertés, notamment l'article 8, ainsi que la jurisprudence applicable en matière de voir-dire Garofoli, incluant les arrêts R. c. Garofoli, R. c. Lising, Latendresse c. R., R. c. Campbell et R. c. Baptiste. Il a évalué la régularité de l'autorisation préalable, la portée du contre-interrogatoire du sous-dénonciateur et les règles de gestion de l'instance relativement au témoignage et au chevauchement entre le voir-dire et le procès au fond.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 9 (détention arbitraire, motifs)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Crédibilité (W.(D.))",
+    "Voir-dire",
+    "Communication de la preuve (Stinchcombe)",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "decisions",
@@ -2433,7 +2642,16 @@
    "motifs": "Le tribunal a procédé à une évaluation limitée de la preuve, sans se prononcer sur la crédibilité, conformément aux principes applicables en matière de verdict imposé. Il a conclu que les éléments de preuve directe et circonstancielle, incluant les témoignages et les images vidéo, permettent à un jury équitable de tirer des inférences raisonnables quant à la participation appréciable de l'accusé, à sa connaissance et à son état d'esprit.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Lésions",
+    "Crédibilité (W.(D.))",
+    "Preuve vidéo et numérique",
+    "Jury",
+    "Voies de fait",
+    "Homicide / meurtre",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "decisions",
@@ -2454,7 +2672,15 @@
    "motifs": "Le tribunal applique l'exception Edgar ainsi que les enseignements des arrêts R. v. Liard et R. c. Schneider pour analyser le ouï-dire, la condition temporelle, la spontanéité et l'absence de risque de fabrication. Constatant que la déclaration est essentiellement conforme à l'interrogatoire mis en preuve et que l'accusé témoignera tout en étant contre-interrogé, le juge exerce son pouvoir discrétionnaire pour l'admettre tout en expliquant les limites d'utilisation au jury.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Interception (636 C.s.r. et common law)",
+    "Déclarations",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Voir-dire",
+    "Jury",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -2475,7 +2701,14 @@
    "motifs": "Le tribunal a examiné la pertinence et la règle d'exclusion de la preuve par ouï-dire selon les critères applicables, concluant que les déclarations visant l'état d'esprit et les intentions de la victime, ainsi que celles relevant du res gestae, satisfont aux conditions reconnues par la jurisprudence. De plus, une directive au jury a été jugée appropriée pour encadrer l'inférence logique et éviter tout usage interdit de ces paroles avec l'ensemble de la preuve circonstancielle.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 24(2) (exclusion de la preuve)",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Voir-dire",
+    "Jury",
+    "Violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -2496,7 +2729,17 @@
    "motifs": "Le tribunal conclut que le couteau, la drogue et l'argent n'ont aucun lien logique avec le meurtre reproché et manquent de valeur probante. En l'absence de pertinence et considérant que cette preuve invite à un raisonnement interdit de propension en exposant une conduite indigne, l'effet préjudiciable l'emporte nettement sur la valeur probante conformément aux enseignements de la Cour suprême.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Faits similaires / preuve de caractère",
+    "Preuve vidéo et numérique",
+    "Jury",
+    "Drogue",
+    "Possession",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -2517,7 +2760,11 @@
    "motifs": "Le tribunal a appliqué les dispositions pertinentes du Code criminel, notamment les paragraphes 745.61(1) et 745.63(1), ainsi que la jurisprudence applicable en matière d'admissibilité de la preuve, de pondération des facteurs et de retenue judiciaire constitutionnelle. Il a procédé à l'évaluation du dossier en soupesant la valeur probante par rapport à l'effet préjudiciable des éléments contestés et en analysant le critère de la probabilité marquée d'accueil par un jury.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Secret professionnel (ambulanciers)",
+    "Jury"
+   ]
   },
   {
    "col": "presse",
@@ -3283,7 +3530,13 @@
    "motifs": "Suivant les critères de W.(D.) et de Kruk, le tribunal a écarté la version de l'accusé comme non crédible en se fondant sur le bon sens et en rejetant des hypothèses logiques infondées. En évaluant le témoignage de l'enfant selon les enseignements des arrêts D.F. et J.D., le tribunal a conclu que les contradictions périphériques et l'ajout tardif d'éléments ne créaient pas de doute raisonnable sur les éléments constitutifs des infractions. Enfin, en application de l'arrêt Kienapple, un arrêt des procédures a été prononcé sur les chefs multiples reposant sur les mêmes faits afin d'éviter un cumul indu de déclarations de culpabilité.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-flash-latest"
+   "ia_libre": "gemini-flash-latest",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Arrêt des procédures",
+    "Agression sexuelle",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -3304,7 +3557,16 @@
    "motifs": "Le tribunal a analysé la preuve documentaire médicale en l'absence de témoignage d'expert et a refusé de tirer une inférence négative. Appliquant les principes régissant la crédibilité, la fiabilité et le fardeau de preuve énoncés dans la jurisprudence, notamment R. c. W(D), le juge a conclu que le témoignage de l'accusé était candide et suffisait à soulever un doute raisonnable. Enfin, l'utilisation des propos de l'accusé a été limitée en l'absence de la tenue d'un voir-dire par la poursuite.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Facultés affaiblies (symptômes)",
+    "Garde et contrôle",
+    "Crédibilité (W.(D.))",
+    "Voir-dire",
+    "Expert",
+    "Intoxication / intoxication extrême",
+    "Amnésie / blackout / GHB"
+   ]
   },
   {
    "col": "decisions",
@@ -3325,7 +3587,21 @@
    "motifs": "Le tribunal a analysé la légalité de la détention pour fin d'enquête en appliquant les arrêts R. c. Mann et R. c. Legoute pour conclure qu'elle était fondée, et a examiné la question des meilleurs délais pour les échantillons d'haleine ainsi que la suspension du droit à l'avocat pendant l'utilisation de l'appareil de détection approuvé selon R. c. Piazza. Le tribunal a toutefois reconnu une violation du droit à l'avocat de choix, les policières ayant manqué à leur devoir de diligence raisonnable concernant les appels, mais a procédé à une mise en balance des facteurs selon R. c. Singer pour évaluer l'impact sur l'administration de la justice.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 9 (détention arbitraire, motifs)",
+    "Charte 10a) (information des motifs)",
+    "Charte 10b) (droit à l'avocat)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Détention pour fins d'enquête",
+    "Facultés affaiblies (symptômes)",
+    "ADA (appareil de détection approuvé)",
+    "Échantillons d'haleine",
+    "Dès que matériellement possible",
+    "Dépistage obligatoire (320.27-320.28)",
+    "Appel",
+    "Défenses"
+   ]
   },
   {
    "col": "decisions",
@@ -3346,7 +3622,13 @@
    "motifs": "S'appuyant sur les arrêts R. c. Calnen, Facchino c. le Roi et Dejala c. R., le tribunal conclut que les déclarations sont libres et volontaires, que leur valeur probante l'emporte sur l'effet préjudiciable sans susciter d'inférences inadmissibles de propension, et que l'absence de notes contemporaines relève de l'appréciation du jury.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Déclarations",
+    "Crédibilité (W.(D.))",
+    "Faits similaires / preuve de caractère",
+    "Jury"
+   ]
   },
   {
    "col": "decisions",
@@ -3367,7 +3649,15 @@
    "motifs": "Le tribunal a appliqué les facteurs de l'article 745.4 du Code criminel, analysé les objectifs de détermination de la peine de la partie XXIII, examiné les fourchettes jurisprudentielles telles que dans l'arrêt R. v. Shropshire et évalué la culpabilité morale à la lumière des principes des arrêts R. v. Gladue et R. v. Ipeelee sous l'article 718.2(e), tout en considérant l'article 718.04 eu égard au meurtre d'une partenaire intime.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Plaidoyers",
+    "Violence conjugale",
+    "Homicide / meurtre",
+    "Peine (principes)",
+    "Délinquants autochtones (Gladue)",
+    "Sentence – violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -3388,7 +3678,14 @@
    "motifs": "S'appuyant sur la jurisprudence applicable en matière de preuve de comportement après le fait, le tribunal a évalué la pertinence, la valeur probante et les effets préjudiciables de ces éléments, distinguant leur utilité potentielle pour apprécier l'absence de provocation de leur utilisation interdite pour inférer l'intention de tuer, ce qui a nécessité un ajustement rigoureux des directives finales remises au jury.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Voir-dire",
+    "Jury",
+    "Remise (ajournement)",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -3409,7 +3706,15 @@
    "motifs": "Le tribunal applique les enseignements jurisprudentiels pertinents, notamment les arrêts R. c. Jordan pour le délai raisonnable et R. c. O'Connor, R. c. Regan ainsi que R. c. Babos pour l'abus de procédure. Il rappelle le cadre d'analyse applicable à l'arrêt des procédures qualifié d'« ultime réparation » et conclut que les conditions requises ne sont pas satisfaites, qualifiant par ailleurs les demandes de communication de la preuve non ciblées d'« expédition de pêche ».",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Charte 11 (délais)",
+    "Voir-dire",
+    "Communication de la preuve (Stinchcombe)",
+    "Dossiers de tiers (O'Connor/Mills)",
+    "Arrêt des procédures"
+   ]
   },
   {
    "col": "decisions",
@@ -3430,7 +3735,15 @@
    "motifs": "S'appuyant sur la jurisprudence applicable, notamment les arrêts R. c. Schneider, R. c. Whittle et R. c. Shearing, le tribunal conclut que la valeur probante de la déclaration l'emporte sur son effet préjudiciable et que l'état d'intoxication, de fatigue ou de stress de l'accusé n'affecte pas sa recevabilité, son appréciation étant laissée au jury qui sera adéquatement instruit. De plus, l'admission de la preuve ne compromet pas le droit à un procès équitable ni le droit au silence.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Déclarations",
+    "Voir-dire",
+    "Preuve vidéo et numérique",
+    "Jury",
+    "Intoxication / intoxication extrême"
+   ]
   },
   {
    "col": "decisions",
@@ -3451,7 +3764,14 @@
    "motifs": "S'appuyant sur les arrêts R. c. Arp et R. c. Calnen, le tribunal analyse la pertinence de la preuve en vérifiant si elle tend à accroître ou diminuer la probabilité d'un fait en litige, concluant qu'elle n'est ni trop conjecturale ni dépourvue de valeur probante minimale, l'appréciation finale étant laissée aux jurés. En vertu de l'article 648 du Code criminel et de ses pouvoirs inhérents, la Cour supérieure maintient également l'ordonnance de non-publication relative au voir-dire.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Déclarations",
+    "Voir-dire",
+    "Preuve vidéo et numérique",
+    "Jury",
+    "Intoxication / intoxication extrême"
+   ]
   },
   {
    "col": "decisions",
@@ -3472,7 +3792,12 @@
    "motifs": "Le tribunal applique les critères de nécessité et de fiabilité issus de la jurisprudence, notamment R. c. Khelawon, ainsi que l'exception traditionnelle relative à l'état d'esprit et à la res gestae. Il conclut que la déclaration a été faite de manière naturelle, que sa valeur probante surpasse l'effet préjudiciable, tout en soulignant l'interdiction d'utiliser cette preuve pour démontrer les intentions d'un tiers et la nécessité de directives appropriées au jury.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Voir-dire",
+    "Jury"
+   ]
   },
   {
    "col": "decisions",
@@ -3493,7 +3818,8 @@
    "motifs": "Le tribunal analyse les demandes relatives au caviardage et évalue le caractère préjudiciable des informations discutées à Saint-François. L'analyse juridique porte sur la nécessité de protéger les renseignements sensibles tout en garantissant l'équité procédurale.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": []
   },
   {
    "col": "decisions",
@@ -3514,7 +3840,14 @@
    "motifs": "Le tribunal applique l'article 515(10) du Code criminel ainsi que les enseignements jurisprudentiels issus des arrêts R. c. Charest et R. c. St-Cloud pour évaluer le changement important de circonstances, la fiabilité des cautions proposées — notamment le rôle du père et l'engagement de la sœur —, ainsi que la nécessité d'imposer les conditions les moins contraignantes possibles pour assurer la protection du public et préserver la confiance envers l'administration de la justice.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Cellulaire au volant",
+    "Preuve vidéo et numérique",
+    "Drogue"
+   ]
   },
   {
    "col": "decisions",
@@ -3535,7 +3868,11 @@
    "motifs": "Le tribunal a évalué la force de la cause de la poursuite, la gravité de l'infraction, la peine d'emprisonnement à perpétuité obligatoire, la présomption d'innocence ainsi que la jurisprudence applicable, notamment l'arrêt St.Cloud. Il a conclu que le plan de mise en liberté était solide et que les critères de détention n'étaient pas satisfaits, écartant les risques de fuite et de récidive.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -3556,7 +3893,13 @@
    "motifs": "Le Tribunal applique les principes relatifs à la Charte canadienne, à l'attente raisonnable de vie privée selon l'arrêt Marakah, ainsi qu'aux critères de révision des mandats de perquisition prévus par les arrêts Garofoli et Collins. Il conclut à l'absence d'attente raisonnable de vie privée dans le téléphone d'un tiers, juge la perquisition non abusive et confirme que l'extraction informatique était ciblée et conforme aux règles applicables en matière de preuve et d'objets bien en vue.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 9 (détention arbitraire, motifs)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Plain view / plain smell"
+   ]
   },
   {
    "col": "decisions",
@@ -3577,7 +3920,15 @@
    "motifs": "Le tribunal a appliqué les critères régissant la mise en liberté provisoire et le fardeau de preuve applicable aux accusations de meurtre, notamment les enseignements des arrêts R. c. St-Cloud, R. c. Morales et R. c. Myers. L'analyse a porté sur l'appréciation sommaire de la preuve, la solidité des moyens de défense soulevés, l'évaluation du plan d'élargissement proposé ainsi que la pondération des motifs de détention sous l'angle de la perspective de la personne raisonnable et bien informée.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Défenses",
+    "Légitime défense",
+    "Homicide / meurtre",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "presse",
@@ -3663,7 +4014,10 @@
    "motifs": "La Cour suprême a rendu son jugement oralement en procédant à l'examen du jugement attaqué et en retenant essentiellement les motifs de la dissidence de la Cour d'appel, tout en écartant ceux de la majorité.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "presse",
@@ -3996,7 +4350,10 @@
    "motifs": "La Cour suprême du Canada, ayant entendu l'appel et rendu son jugement oralement, a rejeté le pourvoi à la majorité en adoptant essentiellement les motifs des juges majoritaires de la Cour d'appel, tandis qu'une dissidence exprimait un désaccord sur l'issue.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -4017,7 +4374,11 @@
    "motifs": "Le tribunal a analysé les critères applicables en matière de prolongation du délai et a jugé que les exigences étaient satisfaites compte tenu de l'argumentation conjointe présentée pour les deux dossiers.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Violence conjugale",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -4038,7 +4399,11 @@
    "motifs": "En l'absence de contestation par le ministère public et les parties étant dispensées de se présenter, la Cour d'appel a rendu un jugement séance tenante pour accueillir la requête, permettant ainsi de suspendre l'exécution de la mesure jusqu'à la décision définitive sur l'appel.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Biens infractionnels",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -4059,7 +4424,13 @@
    "motifs": "La Cour d'appel a appliqué les critères de la vraisemblance et de la preuve la plus favorable à l'accusé en s'appuyant sur la jurisprudence, notamment les arrêts R. c. Cinous et R. c. Primeau. Elle a déterminé que le juge avait l'obligation d'instruire le jury sur les moyens de défense vraisemblables révélés par la preuve, et que l'omission de le faire ne pouvait être sauvée par la disposition réparatrice.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel",
+    "Jury",
+    "Défenses",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -4080,7 +4451,10 @@
    "motifs": "La Cour rappelle les dispositions applicables du Code criminel ainsi que les enseignements jurisprudentiels issus notamment des arrêts J.D. c. R. et Lajoie c. R. concernant la compétence. Elle souligne également l'obligation de respecter les Règles de la Cour d'appel du Québec en matière criminelle, notamment en ce qui a trait au formulaire de gestion d'appel pour les allégations d'assistance inadéquate et à la présentation d'une requête en autorisation pour toute preuve nouvelle.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -4101,7 +4475,18 @@
    "motifs": "La Cour d'appel a conclu que l'identité du conducteur avait été établie hors de tout doute raisonnable et que l'appréciation de la preuve par le juge ne révélait aucune erreur manifeste et déterminante, les inférences tirées étant compatibles avec l'ensemble de la preuve selon la jurisprudence applicable. Concernant la divulgation et la conservation de la preuve au sens de l'arrêt Stinchcombe, la violation alléguée de l'article 7 de la Charte n'a pas démontré une utilité suffisante justifiant l'arrêt des procédures, rendant le refus de cette réparation exempte d'erreur.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Identification",
+    "Facultés affaiblies (symptômes)",
+    "Crédibilité (W.(D.))",
+    "Preuve vidéo et numérique",
+    "Communication de la preuve (Stinchcombe)",
+    "Appel",
+    "Arrêt des procédures",
+    "Possession"
+   ]
   },
   {
    "col": "decisions",
@@ -4122,7 +4507,11 @@
    "motifs": "Le tribunal a appliqué les critères de l'arrêt Palmer relatifs à la preuve nouvelle et les principes régissant le secret du délibéré en vertu de l'article 649 du Code criminel. Il a conclu que la requête était sans objet puisqu'il n'y avait pas de preuve nouvelle, que le résumé judiciaire transmis était suffisant et que les allégations portaient sur des éléments intrinsèques aux délibérations.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel",
+    "Jury"
+   ]
   },
   {
    "col": "decisions",
@@ -4143,7 +4532,15 @@
    "motifs": "La Cour d'appel examine la gestion du dossier d'appel, l'admissibilité de la preuve nouvelle et la qualification des délais par le juge de première instance. La décision aborde le principe voulant que la formation au fond soit généralement en meilleure position pour évaluer l'admissibilité et la valeur probante d'une telle preuve.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 11 (délais)",
+    "Preuve vidéo et numérique",
+    "Communication de la preuve (Stinchcombe)",
+    "Appel",
+    "Arrêt des procédures",
+    "Possession"
+   ]
   },
   {
    "col": "decisions",
@@ -4164,7 +4561,11 @@
    "motifs": "Le tribunal a appliqué la notion de « plan bien arrêté » et la jurisprudence R. c. Boudreault. Il a conclu à l'absence de danger réaliste sans spéculation et a estimé que la présomption liée à l'occupation de la place du conducteur était repoussée par une preuve jugée crédible et fiable démontrant l'absence d'intention de conduire.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Facultés affaiblies (symptômes)",
+    "Garde et contrôle"
+   ]
   },
   {
    "col": "decisions",
@@ -4185,7 +4586,15 @@
    "motifs": "Le tribunal a appliqué les principes de proportionnalité, d'harmonisation ainsi que les facteurs aggravants et atténuants prévus au Code criminel, tout en évaluant la fourchette applicable pour le quasi-meurtre. Il a pris en compte les troubles mentaux de l'accusé, incluant le TSPT et le trouble de l'usage de substances, tout en relativisant le poids de l'expertise et en écartant le récit de dissociation en raison de contradictions avec la preuve. Enfin, le tribunal a analysé le crédit pour la détention préventive selon l'article 719(3.1).",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Détention",
+    "Expert",
+    "Non-responsabilité criminelle (troubles mentaux)",
+    "Homicide / meurtre",
+    "Peine (principes)",
+    "Crédit pour détention présentencielle"
+   ]
   },
   {
    "col": "decisions",
@@ -4206,7 +4615,11 @@
    "motifs": "Le tribunal a analysé la crédibilité et la fiabilité des témoignages en appliquant les critères jurisprudentiels pertinents, notamment ceux concernant l'appréciation de la preuve et la technique du suivi. Il a écarté le témoignage du défendeur en raison de son manque de précision et des contradictions relevées, concluant que l'analyse de la preuve ne laisse subsister aucun doute raisonnable.",
    "domaine": "penal",
    "route": true,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Excès de vitesse",
+    "Crédibilité (W.(D.))"
+   ]
   },
   {
    "col": "decisions",
@@ -4227,7 +4640,15 @@
    "motifs": "Le tribunal a conclu que les infractions découlent de la même affaire en raison de leur proximité temporelle et spatiale, ainsi que d'un lien factuel et juridique intime, conformément à la jurisprudence applicable. Bien que la preuve vidéo présente un caractère inflammatoire et crée un préjudice moral, la présomption que les jurés suivront les directives du juge, combinée aux impératifs d'efficacité judiciaire et à l'application des critères de pondération, justifie le rejet de la requête.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Interception (636 C.s.r. et common law)",
+    "Faits similaires / preuve de caractère",
+    "Preuve vidéo et numérique",
+    "Jury",
+    "Voies de fait",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -4248,7 +4669,13 @@
    "motifs": "Le Tribunal a analysé les facteurs prévus à l'article 672.64(2) du Code criminel ainsi que la preuve d'expertise psychiatrique relative au trouble schizo-affectif de l'accusé. Se fondant sur la jurisprudence applicable, le Tribunal a conclu à l'existence d'un risque réel de préjudice grave et a déterminé les restrictions appropriées.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Détention",
+    "TAQ (révision)",
+    "Expert",
+    "Non-responsabilité criminelle (troubles mentaux)"
+   ]
   },
   {
    "col": "decisions",
@@ -4269,7 +4696,13 @@
    "motifs": "S'appuyant sur les principes énoncés dans R. c. Schrauwen, la Cour supérieure a évalué le pouvoir inhérent de surveillance et de contrôle de l'instance ainsi que la nécessité d'une mesure exceptionnelle en matière criminelle. Le Tribunal a conclu que la preuve documentaire non contredite, incluant les affidavits et la considération du consentement libre et éclairé, ne démontrait pas une possibilité réaliste que la confidentialité ou l'indépendance professionnelle soient compromises, notamment en raison d'une pratique autonome sans partage d'honoraires.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Voir-dire",
+    "Secret professionnel (ambulanciers)",
+    "Jury",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -4290,7 +4723,12 @@
    "motifs": "Le tribunal a appliqué le critère de la personne raisonnable, sensée et bien renseignée ainsi que la forte présomption d'intégrité du juge, en s'appuyant notamment sur l'affaire Duguay c. Procureur général du Québec. Il a conclu que les requérants n'avaient pas renversé cette présomption et que les motifs invoqués ne démontraient pas une crainte raisonnable de partialité fondée sur des motifs sérieux.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Dossiers de tiers (O'Connor/Mills)",
+    "Récusation"
+   ]
   },
   {
    "col": "decisions",
@@ -4311,7 +4749,10 @@
    "motifs": "Le tribunal rappelle la présomption forte en faveur de la publicité des débats judiciaires et applique les critères de nécessité et de proportionnalité issus des arrêts de principe applicables, concluant que le risque n'a pas été démontré et que les mesures alternatives et les critères du test applicable n'ont pas été satisfaits. De plus, le moyen procédural fondé sur les pouvoirs inhérents a été jugé inapproprié en raison de la primauté des recours prévus et du mécanisme de l'article 24(1) de la Charte canadienne.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Confessions"
+   ]
   },
   {
    "col": "decisions",
@@ -4332,7 +4773,13 @@
    "motifs": "Le tribunal relève que la mise sous scellés décidée par la mise en cause contrevient à l'ordonnance initiale du juge de paix magistrat. Il distingue le secret professionnel de l'avocat du secret professionnel du comptable, ce dernier ne justifiant pas l'application du privilège générique ni d'une requête de type Lavallee pour empêcher l'accès aux documents.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Secret professionnel (ambulanciers)",
+    "Remise (ajournement)",
+    "Drogue"
+   ]
   },
   {
    "col": "presse",
@@ -4576,7 +5023,16 @@
    "motifs": "La Cour d'appel rappelle la norme de contrôle hautement déférentielle en matière de détermination de la peine, particulièrement dans un contexte carcéral exigeant une dénonciation accrue. L'écart de peine avec les coaccusés est justifié par l'infraction distincte, l'absence de suggestion commune, une gravité subjective accrue liée à la possession de l'arme et l'absence d'indice de réhabilitation. De plus, les lacunes du dossier d'appel, notamment l'absence des notes sténographiques et de preuve comparative, empêchent d'évaluer adéquatement les facteurs retenus en première instance.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Lésions",
+    "Appel",
+    "Plaidoyers",
+    "Possession",
+    "Voies de fait",
+    "Peine (principes)",
+    "Suggestion commune (Anthony-Cook)"
+   ]
   },
   {
    "col": "juridique",
@@ -4610,7 +5066,14 @@
    "motifs": "La Cour d'appel retient que la déclaration antérieure n'était admissible que sur la crédibilité, les critères de nécessité et de fiabilité n'étant pas remplis pour une admission quant à sa véracité. Elle juge également que la théorie de la séquestration et de la domination illégale continue reposait sur un fondement probatoire suffisant pour être soumise au jury. Enfin, suivant un examen fonctionnel de l'exposé dans son ensemble, les directives données aux jurés étaient adéquates et ne comportaient aucune erreur justifiant une intervention.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Jury",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -4631,7 +5094,18 @@
    "motifs": "En application des critères des arrêts Anthony-Cook et Nahanee, le tribunal conclut que la recommandation conjointe n'est pas contraire à l'intérêt public et ne déconsidère pas l'administration de la justice. La peine respecte le principe de proportionnalité tout en conciliant la dénonciation, la dissuasion générale et la réinsertion sociale, à la lumière des facteurs Gladue prévus à l'alinéa 718.2e) du Code criminel. En conséquence, une peine d'emprisonnement et une période de probation sont imposées, assorties d'ordonnances accessoires comprenant l'interdiction d'armes avec levée pour subsistance et le prélèvement d'échantillons d'ADN.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.8-flash"
+   "ia_libre": "gemini-3.8-flash",
+   "sujets": [
+    "ADN",
+    "Plaidoyers",
+    "Violence conjugale",
+    "Homicide / meurtre",
+    "Peine (principes)",
+    "Suggestion commune (Anthony-Cook)",
+    "Délinquants autochtones (Gladue)",
+    "Ordonnances accessoires",
+    "Sentence – violence conjugale"
+   ]
   },
   {
    "col": "presse",
@@ -4938,7 +5412,10 @@
    "motifs": "En vertu des règles de procédure applicables à la gestion des dossiers d'appel en matière criminelle (notamment l'article 75 des anciennes règles et l'article 80 des R.C.a.Q.m.c.), un appel inscrit au rôle spécial peut être déclaré abandonné. L'omission répétée de faire progresser l'instance malgré les avis du greffe et l'absence de l'appelant à l'audience justifient qu'il soit mis fin aux procédures.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -4959,7 +5436,14 @@
    "motifs": "En vertu des arrêts Carter et Mapara, le tribunal exclut la déclaration extrajudiciaire de la coconspiratrice non appelée à témoigner pour sa véracité, la nécessité n'ayant pas été établie. Concernant l'identification, le tribunal la retient et en apprécie le poids probant en s'appuyant sur des éléments d'analyse indépendants, soit une facture et le témoignage de la fille de l'accusé. Enfin, conformément aux enseignements des arrêts Villaroman et Carter, la preuve circonstancielle démontre hors de tout doute raisonnable l'existence de l'entente et l'adhésion de M. Réginald.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Identification",
+    "Déclarations",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Drogue",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "decisions",
@@ -4980,7 +5464,17 @@
    "motifs": "Concernant la conduite avec facultés affaiblies, le tribunal applique les principes des arrêts R. c. Bernshaw et R. c. Stellato pour conclure que la preuve n'établit pas hors de tout doute raisonnable l'incapacité de conduire de Mme Lelièvre. Sur le chef de refus, le tribunal confirme la validité de l'ordre donné selon l'article 320.27 C.cr. En se référant aux arrêts R. c. Tremblay, Huppé c. R. et Boucher c. R., le tribunal infère une intention non coopérative constituant un refus comportemental. Enfin, l'excuse raisonnable tirée de son état de santé est écartée en raison de l'absence de rapport d'expert et de la non-utilisation volontaire de son inhalateur.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Charte 9 (détention arbitraire, motifs)",
+    "Plain view / plain smell",
+    "Facultés affaiblies (symptômes)",
+    "ADA (appareil de détection approuvé)",
+    "Refus (ADA, échantillons)",
+    "Échantillons d'haleine",
+    "Dépistage obligatoire (320.27-320.28)",
+    "Expert"
+   ]
   },
   {
    "col": "decisions",
@@ -5001,7 +5495,13 @@
    "motifs": "S'appuyant sur l'arrêt Boutarene c. R., le tribunal retient que l'identification en salle de cour n'est pas une exigence probatoire indispensable et possède une faible valeur probante lorsqu'une seule personne est présente à la barre. En citant la décision Ledain c. R., le tribunal juge que la corroboration des renseignements par l'agent au CRPQ ainsi que la citation à comparaître signée confirment l'identité du conducteur hors de tout doute raisonnable. L'hypothèse d'une erreur d'identité est jugée illogique et les moyens alternatifs d'identification sont acceptés.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Enquête caution",
+    "Interception (636 C.s.r. et common law)",
+    "Identification",
+    "Facultés affaiblies (symptômes)"
+   ]
   },
   {
    "col": "decisions",
@@ -5022,7 +5522,13 @@
    "motifs": "Le tribunal refuse l'absolution au motif qu'elle serait contraire à l'intérêt public, compte tenu de la gravité subjective, de la cupidité et de la nécessité de dénonciation et de dissuasion (arrêts Harbour et Ivanov appliqués). En application des principes de proportionnalité et de parité (arrêts Lacasse et Ipeelee), le tribunal retient une fourchette de peine de 24 à 30 mois en pesant les facteurs aggravants et atténuants. La réduction d'un jour pour rendre la peine admissible à un sursis en vertu de l'article 742.1 du Code criminel est jugée sans objet, les conditions de l'emprisonnement avec sursis n'étant pas remplies.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Confessions",
+    "Peine (principes)",
+    "Absolution",
+    "Sursis"
+   ]
   },
   {
    "col": "decisions",
@@ -5043,7 +5549,12 @@
    "motifs": "Le tribunal retient le préjudice réel lié aux conséquences d'une condamnation sur le statut d'immigration de l'accusée, conformément aux enseignements des arrêts Cha et R. c. Pham. Bien que les infractions présentent une gravité subjective élevée en raison de la vulnérabilité de la victime, le tribunal conclut, à la lumière de la jurisprudence citée (Hudon, Ivanov), que l'absolution ne nuit pas à l'intérêt public. Il privilégie la modération et estime qu'une absolution conditionnelle, assortie d'une probation stricte et de travaux communautaires, réconcilie adéquatement les objectifs de dénonciation et de dissuasion prévus au Code criminel.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Voies de fait",
+    "Peine (principes)",
+    "Absolution"
+   ]
   },
   {
    "col": "decisions",
@@ -5064,7 +5575,13 @@
    "motifs": "La Cour rappelle l'arrêt Hunter c. Southam Inc. et constate que l'autorisation judiciaire préalable n'a pas joué son rôle, le juge de paix ne pouvant décerner l'ordonnance en l'absence de preuve démontrant une infraction. L'ordonnance de communication est donc cassée. En appliquant les critères de l'arrêt R. c. Grant et en citant R. c. Larouche, le tribunal souligne que l'absence de mauvaise foi ne correspond pas à la bonne foi, et conclut que la gravité de l'atteinte et son incidence marquée justifient l'exclusion de la preuve sous l'article 24(2) de la Charte canadienne afin de ne pas déconsidérer l'administration de la justice.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Charte 24(2) (exclusion de la preuve)",
+    "Identification",
+    "Preuve vidéo et numérique",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -5085,7 +5602,12 @@
    "motifs": "Le tribunal écarte la négligence inacceptable concernant l'obligation de conserver la preuve et constate que M. Marticotte n'a pas démontré de préjudice concret au sens de la jurisprudence R. c. La et R. c. Bjelland. De plus, aucune défaillance de la mémoire liée au délai préinculpatoire n'a été établie pour justifier un abus de procédure. En l'absence d'une atteinte à l'équité globale du procès, le seuil exceptionnel requis pour ordonner l'arrêt des procédures n'est pas atteint.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Communication de la preuve (Stinchcombe)",
+    "Arrêt des procédures"
+   ]
   },
   {
    "col": "decisions",
@@ -5106,7 +5628,16 @@
    "motifs": "En appliquant la norme du public raisonnable et bien informé tirée de l'arrêt R. c. Saint-Cloud, le tribunal retient que la détention est nécessaire puisque la probabilité de condamnation est forte et que les infractions se situent dans la partie supérieure de l'échelle de gravité objective en raison de leur caractère structuré. De plus, conformément aux principes applicables en matière de mise en liberté provisoire, les accusés n'ont pas repoussé l'inversion du fardeau, leurs plans de sortie ayant été jugés inadéquats.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Enquête caution",
+    "Bris de conditions (145)",
+    "Drogue",
+    "Possession",
+    "Vol, fraude, introduction par effraction",
+    "Peine (principes)",
+    "Sentence – trafic de stupéfiants"
+   ]
   },
   {
    "col": "decisions",
@@ -5127,7 +5658,16 @@
    "motifs": "En appliquant les principes de l'arrêt R. c. Antic, le tribunal ne retient pas le risque de fuite (al. 515(10)a) C.cr.), constatant l'absence de preuve d'une volonté de se soustraire au processus judiciaire. Toutefois, la détention est ordonnée en vertu des alinéas 515(10)b) et c) du Code criminel, le profil criminel de M. Lefrançois, le risque de récidive et ses antécédents de non-respect des conditions démontrant que le plan de thérapie proposé ne suffit pas à garantir la protection du public ni la confiance envers la justice.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Armes à feu",
+    "Drogue",
+    "Peine (principes)",
+    "Sentence – trafic de stupéfiants",
+    "Sentence – armes"
+   ]
   },
   {
    "col": "decisions",
@@ -5148,7 +5688,17 @@
    "motifs": "Le tribunal ordonne la détention sous l'angle de la protection du public en raison d'une probabilité marquée de récidive, ainsi que sous l'angle du maintien de la confiance du public conformément aux critères de l'arrêt R. c. St-Cloud, vu la gravité des infractions et la fuite initiale de l'accusé. De plus, la preuve révèle un manque de transparence de la part de l'accusé et démontre que les cautions ont une connaissance limitée de son mode de vie, de ses revenus et de ses fréquentations, rendant les garanties proposées insuffisantes.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Conduite dangereuse",
+    "Délit de fuite",
+    "Crédibilité (W.(D.))",
+    "Remise (ajournement)",
+    "Possession",
+    "Vol, fraude, introduction par effraction"
+   ]
   },
   {
    "col": "decisions",
@@ -5169,7 +5719,15 @@
    "motifs": "Le Tribunal ordonne la détention provisoire de l'accusé en vertu des deuxième et troisième motifs prévus à l'article 515(10)b) et c) du Code criminel. S'appuyant sur l'arrêt R. c. Rondeau, le Tribunal conclut qu'il existe une probabilité marquée de récidive et que le plan de sortie est insuffisant, les contradictions dans les témoignages entachant la confiance envers la caution proposée. De plus, conformément aux critères de l'arrêt R. c. St-Cloud, la gravité objective des infractions, l'utilisation d'une arme blanche et la force apparente de la preuve vidéo font en sorte qu'une mise en liberté minerait la confiance du public envers l'administration de la justice.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Enquête caution",
+    "Preuve vidéo et numérique",
+    "Voies de fait",
+    "Homicide / meurtre",
+    "Vol, fraude, introduction par effraction",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "decisions",
@@ -5190,7 +5748,13 @@
    "motifs": "S'appuyant sur l'article 548(1) du Code criminel et la jurisprudence comme l'arrêt R. c. Arcuri, le tribunal rappelle que son rôle est limité à vérifier si la preuve, si elle était crue, permettrait raisonnablement à un jury ayant reçu des directives appropriées de déclarer l'accusé coupable. La preuve circonstancielle soumise, incluant la vitesse excessive et la séquence vidéo révélant la distance parcourue après l'impact, constitue une preuve prima facie d'un écart marqué et permet d'inférer la mens rea requise pour le délit de fuite.",
    "domaine": "criminel",
    "route": true,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Conduite dangereuse",
+    "Délit de fuite",
+    "Preuve vidéo et numérique",
+    "Enquête préliminaire"
+   ]
   },
   {
    "col": "decisions",
@@ -5211,7 +5775,12 @@
    "motifs": "La Cour rappelle la fonction limitée du juge lors de l'enquête préliminaire et conclut que la procédure régie par les articles 276 et 278.1 et suivants du Code criminel est réservée au juge du procès. En se fondant sur l'interprétation législative et la jurisprudence, le tribunal détermine qu'il n'a pas la compétence requise pour statuer sur ces requêtes à ce stade des procédures.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Dossiers de tiers (O'Connor/Mills)",
+    "Enquête préliminaire",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -5232,7 +5801,13 @@
    "motifs": "En se fondant sur les principes des arrêts Arcuri, Skogman et S.J.L., le tribunal rappelle que le renvoi à procès requiert la présence d'un soupçon de preuve sur chaque élément essentiel, sans apprécier la crédibilité et sans se fonder sur des conjectures. L'accusation de meurtre au premier degré doit être écartée au profit du meurtre au deuxième degré, car la preuve circonstancielle de préméditation repose sur des inférences purement conjecturales. En revanche, l'analyse des faits antérieurs, concurrents et postérieurs, incluant l'agression et la projection dans la rivière, offre une preuve suffisante de l'intention spécifique de tuer pour maintenir l'accusation de tentative de meurtre.",
    "domaine": "criminel",
    "route": false,
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Enquête préliminaire",
+    "Homicide / meurtre",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "presse",
@@ -5814,7 +6389,14 @@
    "route": false,
    "faits": "M. Provost a été condamné pour des infractions criminelles incluant l'usage d'une fausse arme à feu et une invasion de domicile accompagnée de violence. Le juge de première instance lui a imposé une peine d'emprisonnement discontinu de 90 jours assortie d'une ordonnance de probation comportant 240 heures de travaux communautaires. La décision sur la peine fait l'objet d'un appel contestant notamment la légalité de la peine consécutive et sa proportionnalité.",
    "motifs": "La Cour d'appel retient qu'une erreur de principe a eu une incidence sur la peine et que la démarche souffre d'un manque de transparence la rendant incompréhensible, ce qui permet de reprendre l'exercice sans déférence selon les principes des arrêts R. c. Lacasse, R. c. Cope et R. c. Sheppard. La peine de 90 jours d'emprisonnement discontinu apparaît manifestement non indiquée et disproportionnée compte tenu des circonstances aggravantes, de la dissuasion spécifique requise et de la fourchette établie pour une invasion de domicile avec violence (R. c. Sandel), ainsi que de l'exigence de peines consécutives prévue à l'article 85 C.cr. En conséquence, la peine d'emprisonnement est ajustée et la condition de probation exigeant des travaux communautaires est retirée en vertu des alinéas 732.1(3)f) et 732.2(2)b) C.cr.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Appel",
+    "Armes à feu",
+    "Peine (principes)",
+    "Ordonnances accessoires",
+    "Sentence – armes"
+   ]
   },
   {
    "col": "presse",
@@ -5913,7 +6495,10 @@
    "route": false,
    "faits": "Dans le cadre d'un appel en matière criminelle concernant M. Montour, plusieurs requérants ont demandé l'autorisation d'intervenir à titre d'amis de la cour. La Cour d'appel devait déterminer si ces interventions répondaient aux critères d'utilité et d'intérêt public, si une nouvelle question de droit et de la preuve supplémentaire pouvaient être introduites, et quelles parties pourraient présenter des répliques écrites.",
    "motifs": "En appliquant l'article 187 du Code de procédure civile, le Règlement de la Cour d'appel en matière criminelle et la jurisprudence issue notamment des affaires R. c. Barton, R. c. Morgentaler et Gravel c. Denis, la Cour confirme que quatre interventions présentent un intérêt public et une utilité. Toutefois, elle rappelle qu'un intervenant ne peut élargir le débat en soulevant une nouvelle question pour la première fois en appel et limite les interventions au dossier factuel constitué devant la Cour supérieure, interdisant toute preuve additionnelle. Enfin, pour des motifs d'équité, seules des répliques écrites conjointes des appelants et une réplique unique du procureur général du Canada sont autorisées, les intimés et la partie mise en cause se voyant refuser ce droit.",
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -5934,7 +6519,14 @@
    "route": false,
    "faits": "À la suite d'un plaidoyer de culpabilité, M. Tchouanguep conteste la constitutionnalité du régime d'ordonnance de prélèvement de substances corporelles prévu à l'article 487.051(1) du Code criminel. Il soutient que le prélèvement d'un échantillon d'ADN porte atteinte à sa liberté de conscience et de religion.",
    "motifs": "La Cour conclut que M. Tchouanguep n'a pas établi d'atteinte constitutionnelle à sa liberté de religion. La preuve soumise présente de faibles éléments probants, marqués par des incongruités entre une lettre déposée et son contre-interrogatoire, l'absence de témoignage d'une autorité religieuse et l'absence de cohérence avec ses pratiques antérieures. N'ayant pas franchi la seconde étape du test d'atteinte développé notamment dans les affaires Amselem et Saguenay, la contestation est rejetée sans qu'il soit nécessaire d'effectuer l'analyse selon l'arrêt Oakes.",
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "ADN",
+    "Crédibilité (W.(D.))",
+    "Plaidoyers",
+    "Entrave",
+    "Ordonnances accessoires"
+   ]
   },
   {
    "col": "decisions",
@@ -5955,7 +6547,14 @@
    "route": false,
    "faits": "Dans un contexte de violence conjugale s'échelonnant sur plusieurs années, l'accusé fait face à cinq chefs d'accusation, incluant l'empêchement de la plaignante de sortir du logement en bloquant la porte, ainsi que des voies de fait armées et des menaces de mort en lui mettant un couteau sur la gorge. L'accusé n'a présenté aucune défense à l'encontre de la preuve de la poursuite.",
    "motifs": "Le Tribunal conclut que le témoignage de la plaignante est digne de foi et fiable, son récit demeurant cohérent sur les éléments essentiels des infractions malgré le passage du temps, une chronologie contestée et des contradictions sur des faits périphériques. De plus, le récit de la plaignante est corroboré par une proche quant à un événement et les déclarations de l'accusé démontrent l'établissement des éléments constitutifs des infractions réclamées, dont la séquestration et les voies de fait armées.",
-   "ia_libre": "gemini-3.5-flash"
+   "ia_libre": "gemini-3.5-flash",
+   "sujets": [
+    "Déclarations",
+    "Crédibilité (W.(D.))",
+    "Menaces",
+    "Voies de fait",
+    "Violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -5976,7 +6575,14 @@
    "route": true,
    "faits": "La Municipalité Canton de Gore reproche à Mme Bilodeau d'avoir conduit un véhicule muni d'une plaque amovible « X » d'une catégorie autre, en violation du Code de la sécurité routière, l'usage réel du véhicule étant contesté.",
    "motifs": "Le tribunal applique l'interprétation législative des dispositions pertinentes, considérant la jurisprudence applicable ainsi que l'absence de production du document de prêt exigé par la réglementation, tout en concluant que l'identification de la conductrice et l'infraction sont établies hors de tout doute raisonnable.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Identification",
+    "Facultés affaiblies (symptômes)",
+    "Code de procédure pénale",
+    "Drogue",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -5997,7 +6603,14 @@
    "route": false,
    "faits": "L'adolescent faisait l'objet d'une requête de la Directrice provinciale visant le maintien sous garde pour le reliquat de la peine en raison de motifs raisonnables de croire à la commission d'une infraction grave avec violence, impliquant des menaces récurrentes et des gestes simulant une arme. La poursuite et la Directrice provinciale soutenaient que les conditions de surveillance dans la collectivité ne pouvaient empêcher adéquatement l'infraction, tandis que la défense invoquait un détournement de procédure.",
    "motifs": "Le tribunal a appliqué les articles 98(1), 98(3) et 98(4) de la LSJPA ainsi que la jurisprudence, notamment R. v. M.J., tout en distinguant R. c. I.M. Concernant la norme de preuve, le sens du terme « convaincu » dans l'analyse des motifs raisonnables a été interprété pour exiger un fardeau élevé, sans être hors de tout doute raisonnable. Le tribunal a évalué le risque à partir des propos et comportements en garde ouverte, écartant les arguments de détournement de procédure, et a conclu qu'aucune mesure de surveillance ne pouvait protéger adéquatement le public.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 9 (détention arbitraire, motifs)",
+    "Détention",
+    "LSJPA (adolescents)",
+    "Menaces",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6018,7 +6631,16 @@
    "route": false,
    "faits": "M. Sarmientos est accusé de tentative de meurtre et de voies de fait graves à la suite d'une agression impliquant des coups répétés à la tête d'une victime au sol, caractérisée par un acharnement malgré des avertissements et documentée par des images de caméras de surveillance.",
    "motifs": "Le tribunal applique le critère de l'article 548 du Code criminel, rappelant que le juge de l'enquête préliminaire doit vérifier la suffisance prima facie sans trancher la crédibilité, conformément à la jurisprudence dont R. c. Arcuri. Il conclut que la convergence de la preuve circonstancielle d'identification et la nature des gestes permettent à un jury raisonnable d'inférer l'intention de tuer et l'implication de l'accusé.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Identification",
+    "Crédibilité (W.(D.))",
+    "Preuve vidéo et numérique",
+    "Enquête préliminaire",
+    "Voies de fait",
+    "Homicide / meurtre",
+    "Participation, complot, tentative"
+   ]
   },
   {
    "col": "decisions",
@@ -6039,7 +6661,13 @@
    "route": false,
    "faits": "L'accusé a fait face à des accusations criminelles relatives à une agression sexuelle sur un enfant et à l'exposition d'une vidéo sexuellement explicite à une personne de moins de 16 ans, incluant la projection d'un contenu pour indiquer comment faire une fellation, tout en faisant l'objet d'allégations portant sur un abus de confiance et d'autorité.",
    "motifs": "Le tribunal a appliqué les principes de détermination de la peine, notamment la proportionnalité, la gravité objective et subjective des crimes sexuels commis contre des enfants, ainsi que la jurisprudence applicable telle que l'arrêt Friesen, tout en considérant les fourchettes jurisprudentielles et le caractère continu des gestes issus d'une même transaction criminelle pour statuer sur la concomitance des peines.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Preuve vidéo et numérique",
+    "Agression sexuelle",
+    "Peine (principes)",
+    "Sentence – agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -6060,7 +6688,14 @@
    "route": false,
    "faits": "M. Meus était accusé de contacts sexuels et d'agression sexuelle à l'égard de la plaignante. Il a nié les accusations en invoquant le caractère accidentel des gestes et l'absence de tout but sexuel.",
    "motifs": "Le tribunal a analysé les versions contradictoires en appliquant le critère de R. c. W. (D.), le critère objectif de R. c. Chase pour l'agression sexuelle, ainsi qu'en écartant les mythes et stéréotypes selon R. c. Kruk. Il a également examiné la valeur probante limitée de la preuve scientifique relative à l'absence d'ADN et le témoignage d'enfants.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "ADN",
+    "Cellulaire au volant",
+    "Crédibilité (W.(D.))",
+    "Agression sexuelle",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -6081,7 +6716,12 @@
    "route": false,
    "faits": "M. Houjeily fait face à des accusations dans le cadre d'une procédure relative à une mise en liberté provisoire. La poursuite s'oppose à sa libération en invoquant les motifs prévus par le Code criminel.",
    "motifs": "Le tribunal applique les critères jurisprudentiels régissant la mise en liberté provisoire, notamment l'analyse des motifs de détention et du fardeau de la poursuite. En soupesant les circonstances, la gravité objective des infractions, la perspective d'une longue peine et la force de la preuve, le tribunal conclut que la détention est nécessaire pour maintenir la confiance du public envers l'administration de la justice, bien que le deuxième motif ne soit pas retenu.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6102,7 +6742,16 @@
    "route": false,
    "faits": "L'accusée Kiwangala Mubwaka a fait l'objet d'interrogatoires policiers enregistrés sur support audiovisuel dans le cadre d'une enquête pour homicide, à la suite desquels elle conteste l'admissibilité de ses déclarations en raison d'allégations de ruse, d'oppression et de violations de ses droits constitutionnels à l'information et à l'assistance d'un avocat.",
    "motifs": "Le tribunal a analysé le caractère libre et volontaire des déclarations selon la règle des confessions et a évalué les atteintes aux alinéas 10a) et 10b) de la Charte en raison d'un déficit informationnel et d'une information inadéquate, pour ensuite procéder à la mise en balance des facteurs pertinents en vertu du paragraphe 24(2) de la Charte.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 10a) (information des motifs)",
+    "Charte 10b) (droit à l'avocat)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Confessions",
+    "Déclarations",
+    "Voir-dire",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -6123,7 +6772,20 @@
    "route": true,
    "faits": "M. Brunel fait face à des accusations en matière de capacité affaiblie en vertu des alinéas 320.14(1)a) et 320.14(1)b) du Code criminel. Dans le cadre d'un voir-dire constitutionnel, il conteste la légalité de son arrestation et de la preuve recueillie au regard de plusieurs dispositions de la Charte canadienne des droits et libertés.",
    "motifs": "Le tribunal a analysé la question de la détention et l'application des critères de R. c. Grant et R. c. Le, concluant à l'absence de détention arbitraire et à la présence de soupçons raisonnables. S'appuyant notamment sur les arrêts R. c. Milette et R. c. Kawkab, le tribunal a jugé que le « souffle au visage » ne constitue pas une perquisition abusive au sens de l'article 8. Enfin, en s'appuyant sur R. c. Orbanski et R. c. Elias, le tribunal a déterminé que le droit à l'avocat a été accordé à la première occasion raisonnable.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 9 (détention arbitraire, motifs)",
+    "Charte 10a) (information des motifs)",
+    "Charte 10b) (droit à l'avocat)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Soupçons raisonnables",
+    "Facultés affaiblies (symptômes)",
+    "ADA (appareil de détection approuvé)",
+    "Voir-dire",
+    "Nécessité / contrainte"
+   ]
   },
   {
    "col": "decisions",
@@ -6144,7 +6806,12 @@
    "route": false,
    "faits": "M. Bouchard fait face à une accusation de meurtre au deuxième degré en lien avec des dispositions du Code criminel. La poursuite et la défense débattent de la détermination de la peine, notamment quant au délai d'inadmissibilité et à l'impact des séquelles subies après un incendie en détention sur son état de santé.",
    "motifs": "Le tribunal applique les principes de détermination de la peine prévus aux articles 718 et 718.2 du Code criminel, ainsi que la jurisprudence applicable en la matière, dont les arrêts Shropshire, Lacasse, Bissonnette et Suter. Il conclut que l'état de santé du contrevenant constitue une situation personnelle pertinente sans pour autant mener à un allégement exceptionnel, ce facteur n'étant pas déterminant.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Échantillons sanguins",
+    "Homicide / meurtre",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6165,7 +6832,12 @@
    "route": false,
    "faits": "M. Bezeau a fait face à des accusations en lien avec la Loi sur les pêches, plaidant coupable à la première occasion tout en ayant un antécédent de pêche illégale. La poursuite et la défense ont débattu de la fixation d'une amende proportionnelle tenant compte de sa capacité de payer et du cumul des peines pour un incident unique.",
    "motifs": "Le tribunal a analysé les principes de détermination de la peine, notamment la dénonciation, la dissuasion et la parité, en s'appuyant sur les arrêts R. c. Friesen, R. c. Ipeelee, R. c. Bertrand Marchand et R. c. Lacasse. Il a évalué le budget et la crédibilité du défendeur, la nécessité d'éviter une sévérité excessive face au démembrement d'une seule activité en plusieurs infractions, ainsi que la possibilité de travaux compensatoires.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Plaidoyers",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6186,7 +6858,16 @@
    "route": false,
    "faits": "M. Dazulmé fait face à des accusations dans une affaire à caractère sexuel. La poursuite et la défense débattent de l'admissibilité d'une courte vidéo tournée sur un balcon concernant d'autres activités sexuelles et l'état apparent d'intoxication.",
    "motifs": "Le tribunal applique le cadre législatif des articles 276 et 278.92 du Code criminel ainsi que la jurisprudence pertinente, notamment les arrêts R. c. Darrach et R. c. Goldfinch. Il analyse la condition d'admissibilité en deux étapes, examine la valeur probante par rapport à l'effet préjudiciable et encadre l'utilisation de la preuve à des fins limitées assorties de directives au jury.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Voir-dire",
+    "Preuve vidéo et numérique",
+    "Dossiers de tiers (O'Connor/Mills)",
+    "Jury",
+    "Intoxication / intoxication extrême",
+    "Drogue",
+    "Possession"
+   ]
   },
   {
    "col": "decisions",
@@ -6207,7 +6888,18 @@
    "route": false,
    "faits": "M. Alhabib fait face à des accusations criminelles et réglementaires dans le cadre d'une demande de mise en liberté provisoire. La poursuite invoque notamment le défaut de comparaître à une ordonnance de mise en liberté antérieure, des infractions d'armes à feu, une ordonnance d'interdiction ainsi que des allégations de participation et de possession conjointe.",
    "motifs": "Le tribunal applique le fardeau imposé à la défense selon l'article 515(6) du Code criminel, en tenant compte des critères de sécurité du public de l'alinéa 515(10)b) et de la confiance du public de l'alinéa 515(10)c), éclairés par la jurisprudence dont R. c. St-Cloud, R. c. Rondeau, R. c. Pearson, R. c. Morales et R. c. Antic. Il évalue la probabilité de dangerosité, la gravité objective et subjective ainsi que la crédibilité jugée faible de la preuve offerte pour statuer sur la nécessité de la détention au regard de la Charte canadienne des droits et libertés.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Crédibilité (W.(D.))",
+    "Armes à feu",
+    "Possession",
+    "Possession conjointe",
+    "Violence conjugale",
+    "Participation, complot, tentative",
+    "Ordonnances accessoires"
+   ]
   },
   {
    "col": "decisions",
@@ -6228,7 +6920,13 @@
    "route": false,
    "faits": "M. Lacombe a fait l'objet d'un constat d'infraction après une inspection municipale lui reprochant d'avoir effectué des travaux de démolition de murs extérieurs au-delà de son permis et sans l'autorisation du conseil municipal.",
    "motifs": "Le tribunal a appliqué la méthode d'interprétation moderne des règlements municipaux pour évaluer le seuil de démolition et les rapports d'experts contradictoires, concluant que la preuve de la poursuite était suffisante pour établir la culpabilité hors de tout doute raisonnable.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Code de procédure pénale",
+    "Expert",
+    "Défenses",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6249,7 +6947,12 @@
    "route": false,
    "faits": "L'accusé a été déclaré coupable de meurtre au deuxième degré et le jury n'a formulé aucune recommandation concernant le délai d'inadmissibilité à la libération conditionnelle, ce qui a mené à une procédure de détermination de la peine où la poursuite devait établir les faits aggravants.",
    "motifs": "Le tribunal a appliqué les principes de proportionnalité, de dénonciation, de dissuasion et de protection de la société prévus au Code criminel, en tenant compte des facteurs aggravants et atténuants tels que la brutalité de l'attaque, la vulnérabilité de la victime, les antécédents judiciaires et les troubles de consommation, tout en s'appuyant sur la jurisprudence applicable, notamment les arrêts R. c. Lacasse, R. c. Bissonnette, R. c. Shropshire et R. c. Ferguson.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Jury",
+    "Homicide / meurtre",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6270,7 +6973,15 @@
    "route": false,
    "faits": "L'accusé fait face à des accusations criminelles en matière sexuelle en vertu du Code criminel. La défense conteste la fiabilité des plaignantes, invoque des incohérences, des pressions lors des démarches de plainte, ainsi que de la collusion et de la mémoire recouvrée.",
    "motifs": "Le tribunal applique les critères de l'arrêt R. c. W.(D.) pour évaluer la preuve et la crédibilité des témoignages. Il analyse également la recevabilité des verbalisations faites à un proche pour la crédibilité et la fiabilité, ainsi que la demande relative à la preuve de faits similaires et de propension à la lumière de la jurisprudence applicable.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Déclarations",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Faits similaires / preuve de caractère",
+    "Agression sexuelle",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -6291,7 +7002,15 @@
    "route": false,
    "faits": "L'appelant M. Azubuike a interjeté appel d'un verdict de culpabilité pour fraude d'une valeur de plus de 5 000 $ prononcé à l'issue d'un procès devant juge et jury, puis a présenté diverses requêtes en révision, en suspension de la sentence, en sursis des procédures d'expulsion et en production de documents.",
    "motifs": "La Cour a statué que ses pouvoirs sont définis et limités par la loi, en l'absence de disposition législative habilitante permettant de réviser la décision d'un de ses juges ou de suspendre les mesures de renvoi, tout en rappelant qu'il incombe à l'appelant d'obtenir et de produire les transcriptions conformément aux règles applicables.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel",
+    "Jury",
+    "Drogue",
+    "Vol, fraude, introduction par effraction",
+    "Peine (principes)",
+    "Sursis"
+   ]
   },
   {
    "col": "decisions",
@@ -6312,7 +7031,11 @@
    "route": false,
    "faits": "L'accusé M. Lacroix-Maisonneuve subissait un procès pour agression sexuelle. La poursuite reprochait des gestes à caractère sexuel commis sans le consentement de la plaignante, alors que la capacité de consentir était compromise par l'alcool et l'endormissement.",
    "motifs": "Le tribunal a appliqué les principes relatifs à l'actus reus et au consentement selon les arrêts R. c. Ewanchuk et R. c. G. F., concluant que l'absence de consentement était établie. Toutefois, en examinant la mens rea et la défense de croyance sincère mais erronée au consentement conformément aux arrêts R. c. Barton et R. c. Ewanchuk, le tribunal a accordé le bénéfice du doute raisonnable à l'accusé.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Confessions",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -6333,7 +7056,14 @@
    "route": false,
    "faits": "M. Lennon subit un procès devant jury pour meurtre au deuxième degré et fait l'objet d'une requête de type Corbett visant à encadrer ou à exclure son contre-interrogatoire sur ses antécédents judiciaires.",
    "motifs": "Le tribunal applique le critère jurisprudentiel issu de l'arrêt Corbett et évalue la valeur probante par rapport à l'effet préjudiciable des condamnations antérieures, notamment en tenant compte de la proximité temporelle et du risque de voir le jury verser dans un raisonnement prohibé par propension. Il conclut que l'absence de proximité et la multiplication des antécédents affaiblissent l'inférence de crédibilité au point où le préjudice l'emporte sur la valeur probante.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Faits similaires / preuve de caractère",
+    "Voir-dire",
+    "Jury",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -6354,7 +7084,12 @@
    "route": false,
    "faits": "L'accusé a fait face à des accusations d'enlèvement parental et de méfait public en vertu du Code criminel. La poursuite et la défense ont plaidé sur la détermination de la peine en tenant compte de divers facteurs aggravants et atténuants.",
    "motifs": "Le tribunal a jugé que la dénonciation et la dissuasion étaient prioritaires, écartant ainsi l'emprisonnement avec sursis. Des peines consécutives ont été ordonnées en raison d'intérêts sociétaux différents, et les accusations pendantes ont été exclues comme facteurs aggravants tout en étant examinées pour le caractère.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Plaidoyers",
+    "Peine (principes)",
+    "Sursis"
+   ]
   },
   {
    "col": "decisions",
@@ -6375,7 +7110,17 @@
    "route": false,
    "faits": "M. Pouyes fait face à des accusations d'infractions criminelles et réglementaires, soit du harcèlement criminel et des voies de fait dans un contexte de violence conjugale envers un partenaire intime. L'affaire soulève la question de la détermination de la peine et de l'admissibilité d'une absolution au regard du casier judiciaire allégué.",
    "motifs": "Le tribunal applique les principes de détermination de la peine prévus au Code criminel, notamment la dénonciation, la dissuasion et la réhabilitation, tout en pondérant l'existence de violence conjugale. S'appuyant sur la jurisprudence, il conclut que l'intérêt véritable de l'accusé n'est pas démontré quant aux conséquences sur l'emploi et que l'intérêt public, lésé par les facteurs aggravants, commande le refus de l'absolution.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Voies de fait",
+    "Violence conjugale",
+    "Harcèlement criminel",
+    "Peine (principes)",
+    "Absolution",
+    "Sursis",
+    "Ordonnances accessoires",
+    "Sentence – violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -6396,7 +7141,18 @@
    "route": false,
    "faits": "M. Harmali faisait face à une accusation de tentative de meurtre et contestait son ordonnance de détention provisoire. Il a présenté une requête en révision de cette ordonnance en invoquant une preuve nouvelle et en arguant que sa détention portait atteinte à la confiance du public.",
    "motifs": "Le Tribunal a rappelé que le pouvoir de révision en vertu de l'article 520 du Code criminel est limité et que l'intervention requiert une erreur de droit ou une décision manifestement inappropriée, selon les balises de l'arrêt St-Cloud. La preuve nouvelle offerte a été jugée inadmissible en raison de son caractère de ouï-dire, de sa nature préconstituée et de son incompatibilité avec les caméras de surveillance. En l'absence de preuve nouvelle admissible, le Tribunal a refusé de reprendre l'analyse et a conclu, au vu de la gravité de l'infraction, du casier judiciaire et de la peine envisagée, que le maintien en détention était nécessaire pour la protection du public et ne minait pas la confiance envers l'administration de la justice.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Révision de la mise en liberté (520-521)",
+    "Détention",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Preuve vidéo et numérique",
+    "Homicide / meurtre",
+    "Participation, complot, tentative",
+    "Peine (principes)",
+    "Crédit pour détention présentencielle"
+   ]
   },
   {
    "col": "decisions",
@@ -6417,7 +7173,10 @@
    "route": false,
    "faits": "Le poursuivant a présenté une requête en certiorari en Cour supérieure afin de contester une décision de la Cour du Québec ordonnant la tenue d'une enquête préliminaire en vertu de l'article 535 du Code criminel, invoquant une erreur de compétence du juge saisi de l'affaire.",
    "motifs": "La Cour supérieure a rappelé que le contrôle judiciaire par voie de certiorari est ouvert en présence d'une erreur juridictionnelle malgré la règle contre la fragmentation des instances criminelles. Analysant l'interprétation législative de l'article 535 du Code criminel à la lumière de la jurisprudence, notamment les enseignements sur l'application immédiate du _stare decisis_, la Cour a conclu que l'enquête préliminaire ne pouvait se poursuivre.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête préliminaire"
+   ]
   },
   {
    "col": "decisions",
@@ -6438,7 +7197,12 @@
    "route": false,
    "faits": "M. Hernandez Pelaez fait face à des accusations de meurtre au deuxième degré et d'incendie criminel. Il conteste sa mise en liberté provisoire en cherchant à faire valoir un plan de sortie et la force de la preuve.",
    "motifs": "Le tribunal applique les dispositions du Code criminel ainsi que la jurisprudence applicable, notamment les arrêts R. c. St-Cloud, R. c. Rondeau et R. c. Zora. Il évalue la nécessité de la détention pour la protection du public et la confiance envers l'administration de la justice en analysant la force de la preuve, la probabilité d'une condamnation et l'insuffisance des conditions ainsi que du plan de sortie proposés.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Identification",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -6459,7 +7223,12 @@
    "route": true,
    "faits": "M. Chouinard fait face à des infractions criminelles et réglementaires, notamment pour conduite dangereuse, ce qui amène la poursuite à contester sa mise en liberté provisoire en vertu des motifs de détention prévus au Code criminel.",
    "motifs": "Le tribunal applique les critères des arrêts La Reine c. Rondeau, La Reine c. St-Cloud et La Reine c. Creighton, en évaluant la sécurité du public, la confiance du public, la qualité de la preuve par ouï-dire et la causalité juridique. Il tient également compte du principe de la retenue et de la présomption d'innocence selon l'article 493.1 du Code criminel pour déterminer les conditions les moins sévères possibles.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Conduite dangereuse",
+    "Ouï-dire / déclarations antérieures (KGB)"
+   ]
   },
   {
    "col": "decisions",
@@ -6480,7 +7249,15 @@
    "route": false,
    "faits": "L'accusé fait face à des accusations criminelles et réglementaires. La poursuite s'oppose à sa mise en liberté provisoire en invoquant les motifs secondaire et tertiaire, tandis qu'une irrégularité dans la dénonciation initiale a fait l'objet d'une régularisation par le dépôt d'une nouvelle dénonciation assermentée.",
    "motifs": "Le tribunal applique les enseignements des arrêts Antic, Kadoura, Rondeau et St-Cloud en analysant le fardeau du prévenu, la règle de la mise en liberté, la question des garanties proposées jugées insuffisantes quant à la capacité de surveillance et d'ascendant, la gravité de la possession d'une arme de poing en milieu urbain ainsi que la probabilité élevée de condamnation si la preuve est admise et crue.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Remise (ajournement)",
+    "Réouverture d'enquête",
+    "Armes à feu",
+    "Possession"
+   ]
   },
   {
    "col": "decisions",
@@ -6501,7 +7278,13 @@
    "route": true,
    "faits": "M. Lapointe-Roberts fait face à des infractions criminelles et réglementaires et demande sa mise en liberté provisoire, tandis que la poursuite s'oppose à celle-ci en invoquant le renversement du fardeau et les motifs secondaire et tertiaire.",
    "motifs": "Le tribunal applique les dispositions du Code criminel ainsi que la jurisprudence pertinente, notamment les arrêts R. c. St-Cloud, R. c. Rondeau, R. c. Ruest et R. c. Morales, pour évaluer le fardeau du prévenu, la probabilité de récidive, la confiance du public et la nécessité de la détention.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Délit de fuite",
+    "Peine (principes)",
+    "Sentence – délit de fuite"
+   ]
   },
   {
    "col": "decisions",
@@ -6522,7 +7305,11 @@
    "route": false,
    "faits": "M. Lévesque fait face à des accusations dans le cadre d'une procédure criminelle et demande sa mise en liberté provisoire. La poursuite s'oppose à sa libération en invoquant le renversement du fardeau et les motifs liés à la protection du public ainsi qu'à la confiance envers l'administration de la justice.",
    "motifs": "Le Tribunal applique les critères prévus au Code criminel et la jurisprudence applicable, notamment les arrêts R. c. Rondeau, R. c. St-Cloud et R. c. Morales, en procédant à la pondération des circonstances. Il évalue le plan de sortie, les garanties offertes par le père, les limites applicables au contre-interrogatoire lors de l'enquête sur mise en liberté ainsi que la nécessité d'imposer des conditions les moins sévères possible et adaptées conformément au principe de proportionnalité.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Preuve vidéo et numérique"
+   ]
   },
   {
    "col": "decisions",
@@ -6543,7 +7330,13 @@
    "route": false,
    "faits": "M. Ste-Marie fait face à des accusations dans le cadre d'une instance criminelle. La défense conteste les conditions et modalités de divulgation de la preuve imposées par le poursuivant concernant des entrevues vidéo, alléguant une atteinte au droit à une défense pleine et entière.",
    "motifs": "Le tribunal a procédé à une mise en balance entre la vie privée, la sécurité et l'équité procédurale, en tenant compte du pouvoir discrétionnaire du poursuivant quant à la forme et au moment de la divulgation. Les conditions imposées ont été jugées raisonnables pour contrer le risque de diffusion et protéger la vie privée des plaignantes, écartant ainsi la violation alléguée de l'article 7 de la Charte.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 7 (silence, justice fondamentale)",
+    "Preuve vidéo et numérique",
+    "Communication de la preuve (Stinchcombe)",
+    "Drogue"
+   ]
   },
   {
    "col": "decisions",
@@ -6564,7 +7357,14 @@
    "route": false,
    "faits": "L'accusé fait face à des accusations d'infractions sexuelles contre des enfants, impliquant des plaignants vulnérables, un abus d'autorité allégué ainsi que des éléments de preuve tels qu'un enregistrement vidéo par caméra dissimulée et des déclarations corroborées.",
    "motifs": "S'appuyant notamment sur les arrêts R. c. St-Cloud, R. c. Friesen et R. c. Antic, le tribunal évalue la force probante sommaire de la preuve, la gravité des infractions et la perspective d'une longue peine d'incarcération. Il conclut que la détention est nécessaire pour maintenir la confiance du public envers l'administration de la justice.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Détention",
+    "Cellulaire au volant",
+    "Preuve vidéo et numérique",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -6585,7 +7385,15 @@
    "route": false,
    "faits": "L'accusé subit un procès pour une infraction à caractère sexuel. Le ministère public présente une requête afin de faire admettre en preuve une déclaration vidéo en application de l'art. 715.1 C.cr.",
    "motifs": "Le Tribunal analyse la notion de « délai raisonnable » selon les circonstances en s'appuyant sur les arrêts R. c. L. (D.O.) et R. c. F. (C.C.), concluant que le délai n'est pas déraisonnable. Il applique ensuite les critères de fiabilité selon la balance des probabilités en s'inspirant de R. v. R.A.H. et R. v. Ramos, estimant que le récit demeure cohérent malgré certaines hésitations et que la distinction entre le seuil de fiabilité et la fiabilité ultime est respectée. Enfin, s'appuyant sur R. c. F. (C.C.) quant au pouvoir discrétionnaire, il constate que l'accusé n'a pas démontré de préjudice l'emportant sur la valeur probante et que l'admission est conforme à l'intérêt public.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Déclarations",
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Voir-dire",
+    "Preuve vidéo et numérique",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "presse",
@@ -6972,7 +7780,10 @@
    "route": false,
    "faits": "M. Leblanc est impliqué dans un appel en matière criminelle où la partie intimée a présenté une demande de prorogation du délai pour la notification et le dépôt de son mémoire. La requête a été introduite conformément à l'article 82 des Règles de la Cour d’appel du Québec en matière criminelle.",
    "motifs": "La Cour a pris en considération les explications fournies au soutien de la demande ainsi que l'absence de contestation de la part de la partie appelante. Aucun autre motif ou critère jurisprudentiel n'est mentionné dans la classification.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -6993,7 +7804,13 @@
    "route": false,
    "faits": "M. St-Fleur demande la prorogation du délai d'appel en vertu du paragraphe 678(2) du Code criminel après un retard de 21 mois. Il invoque des difficultés liées à l'aide juridique, à l'accès au requérant détenu et un jugement prononcé par défaut en première instance, tandis que la poursuite conteste l'intention initiale et la diligence.",
    "motifs": "La Cour applique les critères relatifs à la prorogation du délai d'appel en analysant l'intérêt de la justice, l'intention d'interjeter appel démontrée par la déclaration assermentée de l'avocate, la diligence raisonnable malgré les retards de l'avocat et les difficultés d'accès au détenu, ainsi que le caractère sérieux des moyens d'appel fondés sur les articles 8 et 9 de la Charte, en s'appuyant sur la jurisprudence pertinente.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Appel",
+    "Défenses"
+   ]
   },
   {
    "col": "decisions",
@@ -7014,7 +7831,12 @@
    "route": false,
    "faits": "L'appelant Majka-Duquette a présenté une requête en mise en liberté provisoire en appel selon le paragraphe 679(1) du Code criminel et l'article 33 des Règles de la Cour d'appel du Québec en matière criminelle. La requête a été soutenue par une déclaration sous serment et n'a pas été contestée par l'intimé.",
    "motifs": "La Cour a évalué les critères prévus au paragraphe 679(3) du Code criminel, concluant que l'appel n'est pas futile, que l'engagement à se livrer en conformité avec l'ordonnance sera respecté et que la détention n'est pas nécessaire dans l'intérêt public. Tenant compte des échanges sur les conditions de mise en liberté et de leur caractère raisonnable et suffisant, la Cour a imposé les conditions suggérées conjointement, incluant l'interdiction de troubler l'ordre public, l'interdiction de quitter le Canada, le dépôt du passeport au greffe et l'interdiction de posséder des documents d'identité non délivrés au nom véritable.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Engagement de ne pas troubler la paix (810)",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -7035,7 +7857,15 @@
    "route": false,
    "faits": "Donais-Cadieux est impliqué dans une instance criminelle où il conteste une décision de culpabilité ainsi qu'une peine, ayant notamment formulé une demande de retrait de son plaidoyer de culpabilité et soulevé des questions relatives à la procédure de détermination de la peine et au calcul du crédit pour la détention provisoire.",
    "motifs": "La Cour prend acte du désistement de l'appelant quant à la culpabilité, constatant l'abandon de la requête en autorisation sur ce volet. Elle constate en outre, avec l'accord des parties, un manquement procédural quant à l'absence d'audience requise pour la détermination de la peine à la suite d'une rupture d'entente. Enfin, après examen des dossiers et constatant une solution raisonnable proposée, elle conclut que le calcul du crédit pour la détention provisoire justifie de soustraire des jours additionnels de la peine.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Appel",
+    "Retrait de plaidoyer",
+    "Peine (principes)",
+    "Suggestion commune (Anthony-Cook)",
+    "Crédit pour détention présentencielle"
+   ]
   },
   {
    "col": "decisions",
@@ -7056,7 +7886,14 @@
    "route": false,
    "faits": "M. Roberge contestait une décision de la Cour du Québec relative à la confiscation de la caution et à la récusation. Il reprochait divers manquements liés notamment à la remise de l'audience et au questionnement du mandat.",
    "motifs": "La Cour d'appel a appliqué les principes découlant de R. c. Awashish, Lacoste-Méthot c. Cour du Québec et R. c. Haevischer concernant le critère de frivolité manifeste et la portée du certiorari. Elle a conclu que le recours était manifestement voué à l'échec et que la forte présomption d'intégrité judiciaire et d'impartialité n'avait pas été renversée par une crainte raisonnable de partialité.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Biens infractionnels",
+    "Appel",
+    "Remise (ajournement)",
+    "Récusation"
+   ]
   },
   {
    "col": "presse",
@@ -7415,7 +8252,12 @@
    "route": false,
    "faits": "M. Forget est l'auteur d'un appel et de requêtes visant l'autorisation d'appel de la sentence, la mise en liberté provisoire en attendant l'appel ainsi que l'encadrement des conditions de cet élargissement. L'intimé ne conteste pas la requête en mise en liberté provisoire.",
    "motifs": "La Cour d'appel applique les dispositions pertinentes du Code criminel ainsi que les règles de pratique régissant la voie accélérée, la gestion du dossier et les critères applicables à la mise en liberté en attendant l'appel. L'instance se poursuit donc sans mémoire selon un échéancier fixé, et les conditions de l'engagement sont ordonnées conformément aux ententes et aux critères légaux.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Appel",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -7436,7 +8278,11 @@
    "route": false,
    "faits": "Mme Pryde a formulé une quatrième demande de prolongation pour déposer son mémoire et son exposé dans le cadre de son appel. L'intimé a contesté cette demande et sollicité l'inscription des dossiers au rôle spécial en vue de faire déclarer les appels abandonnés en raison d'un manque de diligence et de pièces manquantes au dossier sur la peine.",
    "motifs": "Le tribunal a examiné la gestion d'instance, la diligence requise, les critères relatifs à la prorogation de délai ainsi que le pouvoir discrétionnaire axé sur l'intérêt de la justice et la finalité des jugements, en tenant compte des préjudices allégués par l'appelante et la famille de la victime au regard de la jurisprudence applicable.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel",
+    "Peine (principes)"
+   ]
   },
   {
    "col": "decisions",
@@ -7457,7 +8303,14 @@
    "route": false,
    "faits": "M. Vega a interjeté appel d'une déclaration de culpabilité pour agression sexuelle prononcée en première instance, laquelle a été suivie d'une peine d'emprisonnement et d'une probation. Il a présenté une requête pour être remis en liberté pendant l'instance d'appel.",
    "motifs": "Le tribunal a conclu que les critères de l'article 679(1)a) du Code criminel étaient satisfaits, estimant que les motifs d'appel n'étaient pas futiles, qu'il n'y avait pas de raison de croire à un défaut de se livrer et que la détention n'était pas nécessaire pour la sécurité ou la protection du public. Il a également jugé que les conditions conjointement proposées, incluant un engagement, la remises du passeport, des interdictions de communication et de présence, ainsi qu'une interdiction d'armes, étaient adéquates pour maintenir la confiance du public envers l'administration de la justice.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Enquête caution",
+    "Appel",
+    "Agression sexuelle",
+    "Peine (principes)",
+    "Sentence – agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -7478,7 +8331,12 @@
    "route": false,
    "faits": "L'accusé Kirby a été déclaré coupable de meurtre au premier degré par un jury, après qu'une défense partielle de provocation ait été soumise à ce dernier. La poursuite a interjeté appel de cette décision en contestant le bien-fondé de laisser subsister cette défense.",
    "motifs": "La Cour d'appel a conclu que le juge devait soustraire la défense de provocation au jury faute de preuve suffisante, s'agissant d'une question de droit. En appliquant les arrêts de principe applicables, la Cour a jugé que la preuve d'un choix contrôlé et délibéré, tel que viser avec une arme chargée, était incompatible avec une réaction soudaine et incontrôlée, ne satisfaisant ainsi pas au volet objectif de la provocation.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel",
+    "Jury",
+    "Homicide / meurtre"
+   ]
   },
   {
    "col": "decisions",
@@ -7499,7 +8357,10 @@
    "route": false,
    "faits": "L'appelant a présenté une demande de prolongation du délai d'appel qui n'a pas été contestée par la poursuite.",
    "motifs": "La Cour a conclu que les critères requis pour prolonger le délai d'appel étaient satisfaits malgré le temps écoulé, la demande n'étant par ailleurs pas contestée par l'intimée.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -7520,7 +8381,11 @@
    "route": false,
    "faits": "M. Drapeau a interjeté appel d'une déclaration de culpabilité, lequel a été autorisé sur des questions de droit. Il a déposé une requête pour autoriser l'appel sur d'autres questions, invoquant une assistance inadéquate lors du procès, ainsi qu'une requête pour présenter une preuve nouvelle. Le dossier étant complet mais l'appel n'ayant pas progressé, la question de la gestion du dossier s'est également posée.",
    "motifs": "La Cour d'appel conclut que la requête en autorisation d'appel concernant l'assistance inadéquate ne révèle pas de chance raisonnable de succès. De plus, la demande visant à introduire une nouvelle preuve sous forme d'un rapport d'expert générique sur les suivis thérapeutiques et les faux souvenirs est rejetée au motif qu'elle n'est pas susceptible d'influer sur le résultat de l'appel selon l'article 683(1) du Code criminel. Enfin, la Cour exerce son pouvoir de gestion d'instance afin de fixer des délais pour le dépôt des mémoires sur les questions de droit autorisées.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Expert",
+    "Appel"
+   ]
   },
   {
    "col": "presse",
@@ -8230,7 +9095,12 @@
    "route": false,
    "faits": "M. Bilinski était accusé d'agression sexuelle et a été acquitté par un jury. La Poursuite a contesté cet acquittement en soulevant des erreurs dans l'exposé au jury concernant la mens rea, l'actus reus et le consentement communiqué. La Cour d'appel a ordonné un nouveau procès, et ce jugement fait l'objet du pourvoi de l'accusé.",
    "motifs": "La Cour rappelle que la directive sur le « peu de difficulté » demeure discrétionnaire et n'était pas requise en l'espèce. Toutefois, l'omission de distinguer adéquatement l'actus reus de la mens rea et la directive inappropriée sur le consentement communiqué par paroles ou comportement (art. 273.2 C.cr. et arrêt Ewanchuk) constituent des erreurs de droit. Conformément aux arrêts Graveline et Morin, la Poursuite a démontré avec un degré raisonnable de certitude que cette erreur a eu une incidence significative sur l'acquittement, justifiant ainsi la tenue d'un nouveau procès.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Appel",
+    "Jury",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -8251,7 +9121,12 @@
    "route": false,
    "faits": "M. Degale était accusé d'agression sexuelle et d'agression sexuelle grave. Au procès, l'actus reus a été établi, mais le juge a rejeté la mens rea et acquitté l'accusé. La Couronne a interjeté appel, ce qui a mené à l'annulation de l'acquittement et à la substitution d'un verdict de culpabilité.",
    "motifs": "S'appuyant notamment sur les arrêts Ewanchuk, Barton et Villaroman, la Cour confirme que le juge du procès a commis une erreur de droit en exigeant une preuve de communication du non-consentement et en écartant la preuve circonstancielle de la mens rea, rappelant le principe « seul oui veut dire oui ». Elle écarte également l'interprétation selon laquelle l'alinéa 273.2b) du Code criminel créerait une voie objective modifiée de la faute. Enfin, en application du sous-alinéa 686(4)b)(ii) du Code criminel et des arrêts Cassidy et Graveline, la substitution d'une déclaration de culpabilité par la Cour d'appel était justifiée.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Appel",
+    "Défenses",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "juridique",
@@ -8519,7 +9394,14 @@
    "route": false,
    "faits": "M. Suarez Cabrera a été déclaré coupable d'agression sexuelle au terme d'un procès devant jury, alors que ses coaccusés ont été acquittés. Le ministère public a interjeté appel en contestant les directives relatives au consentement et à la plaidoirie de la défense. De son côté, M. Suarez Cabrera a interjeté appel en invoquant des lacunes dans la directive complémentaire sur le doute raisonnable et l'incompatibilité des verdicts.",
    "motifs": "La Cour d'appel conclut que les directives sur la capacité de consentir en contexte d'intoxication étaient suffisantes dans leur ensemble et que l'absence de directives correctrices sur la plaidoirie n'a pas eu d'incidence déterminante. De plus, la réponse du juge sur le doute raisonnable ne soulevait aucune probabilité raisonnable de mauvaise compréhension par le jury. Enfin, la culpabilité de M. Suarez Cabrera n'est pas inconciliable avec l'acquittement des coaccusés au sens du sous-alinéa 686(1)a)(i) du Code criminel.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Crédibilité (W.(D.))",
+    "Appel",
+    "Jury",
+    "Intoxication / intoxication extrême",
+    "Agression sexuelle"
+   ]
   },
   {
    "col": "decisions",
@@ -8540,7 +9422,13 @@
    "route": false,
    "faits": "Dans le cadre d'une enquête pour trafic de stupéfiants, les policiers ont installé une caméra sur un poteau pour enregistrer les déplacements et les activités de M. Arcoraci sans autorisation judiciaire préalable. Les captations vidéo montraient des allées et venues, la présence de visiteurs et le transport de sacs à partir d'un point de vue accessible au public, sans enregistrement audio ni détails intimes. M. Arcoraci a présenté une requête fondée sur les articles 8 et 24(2) de la Charte canadienne des droits et libertés afin d'exclure cette preuve.",
    "motifs": "La Cour rappelle qu'une surveillance vidéo extérieure sans mandat ne constitue pas une fouille ou perquisition en l'absence d'une attente raisonnable de vie privée objectivement fondée, selon l'analyse au cas par cas préconisée dans les arrêts Tessling et Wong. En l'espèce, les images captées se limitaient à observer des faits visibles depuis le domaine public, sans révéler d'éléments intimes ou relatifs au noyau biographique. Faute d'une attente raisonnable de vie privée quant à ces faits publics, aucune violation de l'article 8 de la Charte n'a été commise.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 24(2) (exclusion de la preuve)",
+    "Preuve vidéo et numérique",
+    "Drogue"
+   ]
   },
   {
    "col": "presse",
@@ -8834,7 +9722,11 @@
    "route": false,
    "faits": "L'accusé a été déclaré coupable d'attouchements à des fins d'ordre sexuel sur une enfant de moins de 16 ans. Lors du procès, son avocat n'a pas utilisé le témoignage antérieur rendu en Chambre de la jeunesse portant sur les mêmes événements pour contre-interroger et soulever des contradictions. L'accusé interjette appel de sa condamnation en invoquant l'assistance inadéquate de son conseil et sollicite l'admission d'une preuve nouvelle.",
    "motifs": "La Cour d'appel autorise le dépôt de la transcription des notes sténographiques de la Chambre de la jeunesse à titre de preuve nouvelle afin de démontrer l'assistance inadéquate. Elle reconnaît que le fait de ne pas avoir utilisé ce témoignage antérieur pour mettre en preuve des contradictions constitue une erreur de l'avocat. L'assistance ayant été inadéquate en première instance, la Cour accueille la requête et ordonne la tenue d'un nouveau procès.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Appel",
+    "Infractions sexuelles envers les enfants"
+   ]
   },
   {
    "col": "decisions",
@@ -8855,7 +9747,10 @@
    "route": false,
    "faits": "M. Ny St-Amand a déposé une requête afin d'obtenir l'autorisation de produire un mémoire d'appel de 90 pages et de prolonger le délai de notification et de dépôt de sa procédure. Le ministère public et la Procureure générale du Québec ont donné un consentement partiel à la hausse du nombre de pages. Aucune opposition n'a été présentée relativement à la prolongation des délais.",
    "motifs": "Prenant en compte l'ampleur et la complexité du dossier, la Cour décide de plafonner l'argumentation écrite à une limite maximale de 60 pages. De plus, aux fins de la gestion de l'échéancier des mémoires en appel et vu l'absence d'opposition, le délai de notification et de dépôt pour l'appelant est prolongé, ce qui entraîne la prolongation corrélative des délais de l'intimé et de la mise en cause.",
-   "ia_libre": "gemini-3.6-flash"
+   "ia_libre": "gemini-3.6-flash",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -8876,7 +9771,10 @@
    "route": false,
    "faits": "M. Kontar a été déclaré coupable par procédure sommaire d'omission de se conformer à une ordonnance de mise en liberté. Il a présenté une requête pour interjeter appel de sa déclaration de culpabilité pour des motifs comportant de simples questions de droit et a demandé l'autorisation de déposer un avis d'appel visant deux dossiers.",
    "motifs": "La Cour a examiné l'encadrement de l'accès à l'appel et a jugé que les critères du paragraphe 675(1.1) du Code criminel étaient remplis pour autoriser l'appel comme en mise en accusation. Elle a également exercé son pouvoir d'encadrement de la procédure d'appel pour permettre le dépôt de l'avis d'appel visant les deux jugements.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -8897,7 +9795,13 @@
    "route": false,
    "faits": "L'appelant a interjeté appel d'une déclaration de culpabilité prononcée à son endroit pour des crimes de nature sexuelle, contestant l'évaluation des témoignages contradictoires, l'utilisation de la preuve par ouï-dire ou de propension ainsi que l'analyse de sa crédibilité.",
    "motifs": "La Cour d'appel a rejeté les griefs formulés à l'encontre du jugement de première instance, concluant que la lecture des motifs comme un tout ne révélait aucune erreur manifeste et déterminante, notamment quant à l'application de la jurisprudence pertinente et à l'appréciation de la preuve.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Ouï-dire / déclarations antérieures (KGB)",
+    "Crédibilité (W.(D.))",
+    "Faits similaires / preuve de caractère",
+    "Appel"
+   ]
   },
   {
    "col": "juridique",
@@ -9292,7 +10196,12 @@
    "route": false,
    "faits": "M. Dragicevic faisait face à des appels concernant la détermination de la peine dans le cadre d'infractions criminelles et réglementaires, impliquant des peines fixées sans tenir compte de la détention présentencielle.",
    "motifs": "La Cour d'appel a procédé à l'analyse des appels selon les observations des parties, constatant que l'annulation des déclarations de culpabilité a une incidence sur les peines infligées dans deux autres dossiers et que la détention présentencielle n'avait pas adéquatement tenu compte des dispositions applicables du Code criminel.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel",
+    "Peine (principes)",
+    "Crédit pour détention présentencielle"
+   ]
   },
   {
    "col": "decisions",
@@ -9313,7 +10222,14 @@
    "route": false,
    "faits": "M. Imbeault était accusé d'infractions criminelles et réglementaires, notamment en vertu des articles 266a) et 267b) du Code criminel. À la suite d'une suggestion commune entérinée sur des informations incomplètes, l'accusé s'est vu imposer une peine tenant compte d'un crédit de détention préventive entaché d'une erreur de principe dans son calcul, ce qui a mené le requérant à contester la décision par le biais d'une requête modifiée en prolongation du délai d'appel.",
    "motifs": "La Cour d'appel a conclu à l'existence d'une erreur de principe dans le calcul de la détention préventive, découlant d'une suggestion commune entérinée sur des informations incomplètes. Par conséquent, la Cour a fait droit à la requête modifiée en prolongation du délai d'appel afin de corriger l'iniquité liée à la peine résiduelle.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Détention",
+    "Appel",
+    "Peine (principes)",
+    "Suggestion commune (Anthony-Cook)",
+    "Crédit pour détention présentencielle"
+   ]
   },
   {
    "col": "decisions",
@@ -9334,7 +10250,11 @@
    "route": false,
    "faits": "M. Pépin est impliqué dans un litige pénal lié au décret numéro 2-2021 adopté en vertu de la Loi sur la santé publique. Il demande une permission d'appeler en matière pénale au deuxième niveau d'appel.",
    "motifs": "La Cour a examiné la question sérieuse, l'opportunité et la chance raisonnable de succès en s'appuyant sur l'article 291 du Code de procédure pénale et la jurisprudence applicable. Elle a conclu que les critères requis pour accorder la permission d'appeler n'étaient pas satisfaits.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Code de procédure pénale",
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -9355,7 +10275,16 @@
    "route": false,
    "faits": "L'accusé Lafleur est confronté à des infractions criminelles et réglementaires, impliquant une arrestation sans mandat fondée sur des motifs raisonnables et une possession conjointe alléguée. Un délai de onze minutes s'est écoulé entre la détention et l'arrestation, la suspension ayant été invoquée pour des raisons de sécurité.",
    "motifs": "La Cour d'appel analyse la question à la lumière de l'alinéa 10a) de la Charte, en s'appuyant notamment sur la jurisprudence des arrêts R. c. Stairs, R. c. Tim et R. c. Beaver. Elle conclut que les motifs de l'arrestation étaient objectivement justifiables malgré l'absence d'accusation subséquente et qu'aucune violation des droits garantis n'a été retenue.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Charte 8 (fouilles, perquisitions, mandats)",
+    "Charte 9 (détention arbitraire, motifs)",
+    "Charte 10a) (information des motifs)",
+    "Appel",
+    "Possession",
+    "Possession conjointe",
+    "Violence conjugale"
+   ]
   },
   {
    "col": "decisions",
@@ -9376,7 +10305,10 @@
    "route": false,
    "faits": "L'accusé a porté en appel un arrêt de la Cour d'appel des Territoires du Nord-Ouest dans le cadre d'une affaire criminelle.",
    "motifs": "La Cour, siégeant à l'unanimité et rendant un jugement oral le jour même de l'audition, a adopté les motifs exposés par les juges majoritaires de la Cour d'appel.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Appel"
+   ]
   },
   {
    "col": "decisions",
@@ -9397,7 +10329,10 @@
    "route": true,
    "faits": "M. Sarfati fait face à une accusation en matière de sécurité routière relative à des distractions au volant pour avoir consulté l'écran d'un chargeur portatif. L'infraction alléguée concerne l'utilisation prohibée d'un appareil portatif ou d'un écran d'affichage selon les dispositions applicables.",
    "motifs": "Le tribunal analyse la portée des interdictions prévues à l'article 443.1 du Code de la sécurité routière et au Règlement sur les distractions au volant, en lien avec la jurisprudence applicable, notamment l'affaire DPCP c. Girard. Il examine l'application de la présomption d'usage par appareil tenu en main et l'absence de respect des conditions d'exception.",
-   "ia_libre": "gemini-3.5-flash-lite"
+   "ia_libre": "gemini-3.5-flash-lite",
+   "sujets": [
+    "Cellulaire au volant"
+   ]
   },
   {
    "col": "juridique",

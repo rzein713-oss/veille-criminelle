@@ -7,8 +7,10 @@ import datetime as dt
 import glob
 import json
 import os
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
 INDEX = os.path.join(DATA_DIR, "index.json")
 LEGACY = os.path.join(DATA_DIR, "items.json")
@@ -33,6 +35,13 @@ def load():
 
 def save(store, changed=True):
     os.makedirs(DATA_DIR, exist_ok=True)
+    # Version Praticien : classement de chaque décision par sujet, et catalogue des sujets
+    import sujets
+    for i in store["items"]:
+        if i.get("col") == "decisions":
+            i["sujets"] = sujets.classer(i)
+    with open(os.path.join(DATA_DIR, "sujets.json"), "w", encoding="utf-8") as f:
+        json.dump(sujets.catalogue([i for i in store["items"] if i.get("col") == "decisions"]), f, ensure_ascii=False, indent=1)
     by_year = {}
     for i in store["items"]:
         by_year.setdefault((i.get("trouve_le") or "0000")[:4], []).append(i)

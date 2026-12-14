@@ -1,0 +1,659 @@
+{
+ "groupes": [
+  {
+   "nom": "Charte",
+   "sujets": [
+    {
+     "nom": "Charte 7 (silence, justice fondamentale)",
+     "slug": "charte-7-silence-justice-fondamentale",
+     "n": 8
+    },
+    {
+     "nom": "Charte 8 (fouilles, perquisitions, mandats)",
+     "slug": "charte-8-fouilles-perquisitions-mandats",
+     "n": 9
+    },
+    {
+     "nom": "Charte 9 (détention arbitraire, motifs)",
+     "slug": "charte-9-detention-arbitraire-motifs",
+     "n": 7
+    },
+    {
+     "nom": "Charte 10a) (information des motifs)",
+     "slug": "charte-10a-information-des-motifs",
+     "n": 4
+    },
+    {
+     "nom": "Charte 10b) (droit à l'avocat)",
+     "slug": "charte-10b-droit-a-l-avocat",
+     "n": 3
+    },
+    {
+     "nom": "Charte 11 (délais)",
+     "slug": "charte-11-delais",
+     "n": 3
+    },
+    {
+     "nom": "Charte 12 (peine cruelle)",
+     "slug": "charte-12-peine-cruelle",
+     "n": 1
+    },
+    {
+     "nom": "Charte 24(2) (exclusion de la preuve)",
+     "slug": "charte-24-2-exclusion-de-la-preuve",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "nom": "Mise en liberté",
+   "sujets": [
+    {
+     "nom": "Enquête caution",
+     "slug": "enquete-caution",
+     "n": 25
+    },
+    {
+     "nom": "Révision de la mise en liberté (520-521)",
+     "slug": "revision-de-la-mise-en-liberte-520-521",
+     "n": 2
+    },
+    {
+     "nom": "Détention",
+     "slug": "detention",
+     "n": 15
+    },
+    {
+     "nom": "Bris de conditions (145)",
+     "slug": "bris-de-conditions-145",
+     "n": 2
+    },
+    {
+     "nom": "Engagement de ne pas troubler la paix (810)",
+     "slug": "engagement-de-ne-pas-troubler-la-paix-810",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "nom": "Interception, fouilles et enquête",
+   "sujets": [
+    {
+     "nom": "Interception (636 C.s.r. et common law)",
+     "slug": "interception-636-c-s-r-et-common-law",
+     "n": 3
+    },
+    {
+     "nom": "Détention pour fins d'enquête",
+     "slug": "detention-pour-fins-d-enquete",
+     "n": 1
+    },
+    {
+     "nom": "Soupçons raisonnables",
+     "slug": "soupcons-raisonnables",
+     "n": 1
+    },
+    {
+     "nom": "Fouille incidente à l'arrestation",
+     "slug": "fouille-incidente-a-l-arrestation",
+     "n": 0
+    },
+    {
+     "nom": "Plain view / plain smell",
+     "slug": "plain-view-plain-smell",
+     "n": 2
+    },
+    {
+     "nom": "Écoute électronique",
+     "slug": "ecoute-electronique",
+     "n": 0
+    },
+    {
+     "nom": "Informateur",
+     "slug": "informateur",
+     "n": 0
+    },
+    {
+     "nom": "Provocation policière",
+     "slug": "provocation-policiere",
+     "n": 0
+    },
+    {
+     "nom": "Identification",
+     "slug": "identification",
+     "n": 8
+    },
+    {
+     "nom": "ADN",
+     "slug": "adn",
+     "n": 8
+    },
+    {
+     "nom": "Biens saisis",
+     "slug": "biens-saisis",
+     "n": 4
+    },
+    {
+     "nom": "Biens infractionnels",
+     "slug": "biens-infractionnels",
+     "n": 2
+    },
+    {
+     "nom": "Chaîne de possession",
+     "slug": "chaine-de-possession",
+     "n": 0
+    },
+    {
+     "nom": "Compétence territoriale",
+     "slug": "competence-territoriale",
+     "n": 0
+    },
+    {
+     "nom": "Délais remorqueuse (saisie du véhicule)",
+     "slug": "delais-remorqueuse-saisie-du-vehicule",
+     "n": 0
+    }
+   ]
+  },
+  {
+   "nom": "Conduite et facultés affaiblies",
+   "sujets": [
+    {
+     "nom": "Facultés affaiblies (symptômes)",
+     "slug": "facultes-affaiblies-symptomes",
+     "n": 9
+    },
+    {
+     "nom": "Garde et contrôle",
+     "slug": "garde-et-controle",
+     "n": 2
+    },
+    {
+     "nom": "ADA (appareil de détection approuvé)",
+     "slug": "ada-appareil-de-detection-approuve",
+     "n": 3
+    },
+    {
+     "nom": "Refus (ADA, échantillons)",
+     "slug": "refus-ada-echantillons",
+     "n": 1
+    },
+    {
+     "nom": "Échantillons d'haleine",
+     "slug": "echantillons-d-haleine",
+     "n": 2
+    },
+    {
+     "nom": "Échantillons sanguins",
+     "slug": "echantillons-sanguins",
+     "n": 1
+    },
+    {
+     "nom": "Dès que matériellement possible",
+     "slug": "des-que-materiellement-possible",
+     "n": 1
+    },
+    {
+     "nom": "Dépistage obligatoire (320.27-320.28)",
+     "slug": "depistage-obligatoire-320-27-320-28",
+     "n": 2
+    },
+    {
+     "nom": "Tests de sobriété normalisés (TSN)",
+     "slug": "tests-de-sobriete-normalises-tsn",
+     "n": 0
+    },
+    {
+     "nom": "Drogue au volant (ERD)",
+     "slug": "drogue-au-volant-erd",
+     "n": 0
+    },
+    {
+     "nom": "Conduite dangereuse",
+     "slug": "conduite-dangereuse",
+     "n": 3
+    },
+    {
+     "nom": "Délit de fuite",
+     "slug": "delit-de-fuite",
+     "n": 4
+    },
+    {
+     "nom": "Négligence criminelle",
+     "slug": "negligence-criminelle",
+     "n": 0
+    },
+    {
+     "nom": "Conduite durant interdiction",
+     "slug": "conduite-durant-interdiction",
+     "n": 0
+    },
+    {
+     "nom": "Lésions",
+     "slug": "lesions",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "nom": "Sécurité routière et procédure pénale",
+   "sujets": [
+    {
+     "nom": "Cinémomètre / photo radar",
+     "slug": "cinemometre-photo-radar",
+     "n": 1
+    },
+    {
+     "nom": "Cellulaire au volant",
+     "slug": "cellulaire-au-volant",
+     "n": 4
+    },
+    {
+     "nom": "Excès de vitesse",
+     "slug": "exces-de-vitesse",
+     "n": 2
+    },
+    {
+     "nom": "Points d'inaptitude et suspension (SAAQ)",
+     "slug": "points-d-inaptitude-et-suspension-saaq",
+     "n": 0
+    },
+    {
+     "nom": "Code de procédure pénale",
+     "slug": "code-de-procedure-penale",
+     "n": 4
+    },
+    {
+     "nom": "TAQ (révision)",
+     "slug": "taq-revision",
+     "n": 1
+    },
+    {
+     "nom": "Régie des alcools",
+     "slug": "regie-des-alcools",
+     "n": 0
+    },
+    {
+     "nom": "CSST",
+     "slug": "csst",
+     "n": 0
+    },
+    {
+     "nom": "Douane",
+     "slug": "douane",
+     "n": 0
+    }
+   ]
+  },
+  {
+   "nom": "Preuve",
+   "sujets": [
+    {
+     "nom": "Confessions",
+     "slug": "confessions",
+     "n": 5
+    },
+    {
+     "nom": "Déclarations",
+     "slug": "declarations",
+     "n": 9
+    },
+    {
+     "nom": "Ouï-dire / déclarations antérieures (KGB)",
+     "slug": "oui-dire-declarations-anterieures-kgb",
+     "n": 15
+    },
+    {
+     "nom": "Crédibilité (W.(D.))",
+     "slug": "credibilite-w-d",
+     "n": 30
+    },
+    {
+     "nom": "Faits similaires / preuve de caractère",
+     "slug": "faits-similaires-preuve-de-caractere",
+     "n": 7
+    },
+    {
+     "nom": "Voir-dire",
+     "slug": "voir-dire",
+     "n": 16
+    },
+    {
+     "nom": "Preuve vidéo et numérique",
+     "slug": "preuve-video-et-numerique",
+     "n": 26
+    },
+    {
+     "nom": "Expert",
+     "slug": "expert",
+     "n": 10
+    },
+    {
+     "nom": "Communication de la preuve (Stinchcombe)",
+     "slug": "communication-de-la-preuve-stinchcombe",
+     "n": 7
+    },
+    {
+     "nom": "Dossiers de tiers (O'Connor/Mills)",
+     "slug": "dossiers-de-tiers-o-connor-mills",
+     "n": 5
+    },
+    {
+     "nom": "Secret professionnel (ambulanciers)",
+     "slug": "secret-professionnel-ambulanciers",
+     "n": 3
+    },
+    {
+     "nom": "Alibi",
+     "slug": "alibi",
+     "n": 0
+    }
+   ]
+  },
+  {
+   "nom": "Procédure et procès",
+   "sujets": [
+    {
+     "nom": "Appel",
+     "slug": "appel",
+     "n": 59
+    },
+    {
+     "nom": "Arrêt des procédures",
+     "slug": "arret-des-procedures",
+     "n": 7
+    },
+    {
+     "nom": "Plaidoyers",
+     "slug": "plaidoyers",
+     "n": 9
+    },
+    {
+     "nom": "Retrait de plaidoyer",
+     "slug": "retrait-de-plaidoyer",
+     "n": 1
+    },
+    {
+     "nom": "Enquête préliminaire",
+     "slug": "enquete-preliminaire",
+     "n": 6
+    },
+    {
+     "nom": "Jury",
+     "slug": "jury",
+     "n": 24
+    },
+    {
+     "nom": "Remise (ajournement)",
+     "slug": "remise-ajournement",
+     "n": 5
+    },
+    {
+     "nom": "Réouverture d'enquête",
+     "slug": "reouverture-d-enquete",
+     "n": 1
+    },
+    {
+     "nom": "Entrave",
+     "slug": "entrave",
+     "n": 1
+    },
+    {
+     "nom": "Récusation",
+     "slug": "recusation",
+     "n": 2
+    },
+    {
+     "nom": "Langue du procès (530)",
+     "slug": "langue-du-proces-530",
+     "n": 0
+    },
+    {
+     "nom": "Extradition",
+     "slug": "extradition",
+     "n": 0
+    },
+    {
+     "nom": "LSJPA (adolescents)",
+     "slug": "lsjpa-adolescents",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "nom": "Défenses",
+   "sujets": [
+    {
+     "nom": "Défenses",
+     "slug": "defenses",
+     "n": 7
+    },
+    {
+     "nom": "Légitime défense",
+     "slug": "legitime-defense",
+     "n": 1
+    },
+    {
+     "nom": "Nécessité / contrainte",
+     "slug": "necessite-contrainte",
+     "n": 1
+    },
+    {
+     "nom": "Intoxication / intoxication extrême",
+     "slug": "intoxication-intoxication-extreme",
+     "n": 6
+    },
+    {
+     "nom": "Amnésie / blackout / GHB",
+     "slug": "amnesie-blackout-ghb",
+     "n": 1
+    },
+    {
+     "nom": "Non-responsabilité criminelle (troubles mentaux)",
+     "slug": "non-responsabilite-criminelle-troubles-mentaux",
+     "n": 2
+    },
+    {
+     "nom": "Inaptitude à subir son procès",
+     "slug": "inaptitude-a-subir-son-proces",
+     "n": 0
+    }
+   ]
+  },
+  {
+   "nom": "Infractions",
+   "sujets": [
+    {
+     "nom": "Armes à feu",
+     "slug": "armes-a-feu",
+     "n": 5
+    },
+    {
+     "nom": "Drogue",
+     "slug": "drogue",
+     "n": 13
+    },
+    {
+     "nom": "Possession",
+     "slug": "possession",
+     "n": 11
+    },
+    {
+     "nom": "Possession conjointe",
+     "slug": "possession-conjointe",
+     "n": 2
+    },
+    {
+     "nom": "Crime organisé",
+     "slug": "crime-organise",
+     "n": 0
+    },
+    {
+     "nom": "Menaces",
+     "slug": "menaces",
+     "n": 2
+    },
+    {
+     "nom": "Voies de fait",
+     "slug": "voies-de-fait",
+     "n": 10
+    },
+    {
+     "nom": "Agression sexuelle",
+     "slug": "agression-sexuelle",
+     "n": 17
+    },
+    {
+     "nom": "Infractions sexuelles envers les enfants",
+     "slug": "infractions-sexuelles-envers-les-enfants",
+     "n": 11
+    },
+    {
+     "nom": "Violence conjugale",
+     "slug": "violence-conjugale",
+     "n": 12
+    },
+    {
+     "nom": "Harcèlement criminel",
+     "slug": "harcelement-criminel",
+     "n": 2
+    },
+    {
+     "nom": "Homicide / meurtre",
+     "slug": "homicide-meurtre",
+     "n": 23
+    },
+    {
+     "nom": "Vol, fraude, introduction par effraction",
+     "slug": "vol-fraude-introduction-par-effraction",
+     "n": 6
+    },
+    {
+     "nom": "Participation, complot, tentative",
+     "slug": "participation-complot-tentative",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "nom": "Peine",
+   "sujets": [
+    {
+     "nom": "Peine (principes)",
+     "slug": "peine-principes",
+     "n": 39
+    },
+    {
+     "nom": "Absolution",
+     "slug": "absolution",
+     "n": 4
+    },
+    {
+     "nom": "Sursis",
+     "slug": "sursis",
+     "n": 9
+    },
+    {
+     "nom": "Suggestion commune (Anthony-Cook)",
+     "slug": "suggestion-commune-anthony-cook",
+     "n": 5
+    },
+    {
+     "nom": "Crédit pour détention présentencielle",
+     "slug": "credit-pour-detention-presentencielle",
+     "n": 6
+    },
+    {
+     "nom": "Peine minimale obligatoire",
+     "slug": "peine-minimale-obligatoire",
+     "n": 2
+    },
+    {
+     "nom": "Délinquants autochtones (Gladue)",
+     "slug": "delinquants-autochtones-gladue",
+     "n": 2
+    },
+    {
+     "nom": "Délinquants dangereux",
+     "slug": "delinquants-dangereux",
+     "n": 0
+    },
+    {
+     "nom": "Ordonnances accessoires",
+     "slug": "ordonnances-accessoires",
+     "n": 8
+    },
+    {
+     "nom": "Sentence – conduite dangereuse",
+     "slug": "sentence-conduite-dangereuse",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – facultés affaiblies",
+     "slug": "sentence-facultes-affaiblies",
+     "n": 1
+    },
+    {
+     "nom": "Sentence – facultés affaiblies causant des lésions",
+     "slug": "sentence-facultes-affaiblies-causant-des-lesions",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – facultés affaiblies causant la mort",
+     "slug": "sentence-facultes-affaiblies-causant-la-mort",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – délit de fuite",
+     "slug": "sentence-delit-de-fuite",
+     "n": 1
+    },
+    {
+     "nom": "Sentence – possession de stupéfiants",
+     "slug": "sentence-possession-de-stupefiants",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – trafic de stupéfiants",
+     "slug": "sentence-trafic-de-stupefiants",
+     "n": 2
+    },
+    {
+     "nom": "Sentence – production de stupéfiants",
+     "slug": "sentence-production-de-stupefiants",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – refus",
+     "slug": "sentence-refus",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – refus causant des lésions",
+     "slug": "sentence-refus-causant-des-lesions",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – causant la mort",
+     "slug": "sentence-causant-la-mort",
+     "n": 0
+    },
+    {
+     "nom": "Sentence – agression sexuelle",
+     "slug": "sentence-agression-sexuelle",
+     "n": 3
+    },
+    {
+     "nom": "Sentence – violence conjugale",
+     "slug": "sentence-violence-conjugale",
+     "n": 5
+    },
+    {
+     "nom": "Sentence – armes",
+     "slug": "sentence-armes",
+     "n": 2
+    }
+   ]
+  }
+ ]
+}
