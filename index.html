@@ -222,6 +222,13 @@ body.menu-open .scrim { opacity: 1; pointer-events: auto; }
 .profile[aria-current="true"] { border-color: var(--gold); background: rgba(180,154,108,.14); color: #fff; }
 .profile .dot { width: 10px; height: 10px; border-radius: 50%; border: 1.5px solid #8a93a6; flex: none; }
 .profile[aria-current="true"] .dot { background: var(--gold); border-color: var(--gold); }
+.langs { display: flex; gap: 8px; }
+.langs .profile { justify-content: center; padding-left: 10px; padding-right: 10px; }
+.lang-quick { position: fixed; z-index: 70; top: calc(14px + env(safe-area-inset-top, 0px)); right: max(14px, env(safe-area-inset-right, 0px)); padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(180,154,108,.55); background: rgba(16,26,48,.55); color: #f1e7d3; font: 600 13px var(--f-body); letter-spacing: .02em; cursor: pointer; backdrop-filter: blur(6px); }
+.lang-quick:hover { border-color: var(--gold); }
+.lang-quick[hidden] { display: none; }
+.lang-note { font-size: 12.5px; opacity: .75; margin: 6px 0 0; font-style: italic; }
+.lang-note[hidden] { display: none; }
 .drawer .foot { margin-top: auto; font-size: 12px; color: #7f889a; }
 @media (prefers-reduced-motion: reduce) { .drawer, .scrim { transition: none; } }
 /* Version praticien */
@@ -264,6 +271,7 @@ body.locked { overflow: hidden; }
 </style>
 </head>
 <body class="locked">
+<button class="lang-quick" type="button" id="lang-quick" lang="en">English</button>
 <div class="gate" id="gate" role="dialog" aria-labelledby="gate-title">
   <div class="gate-inner">
     <img class="medal" src="assets/medaillon.png" width="440" height="440" alt="Logo Sub Rosa Connect : balance de la justice surmontée d'une rose">
@@ -294,6 +302,11 @@ body.locked { overflow: hidden; }
   <div class="sec">Profil</div>
   <button class="profile" type="button" data-profile="praticien"><span class="dot"></span><span>Praticien<small>Avocats en exercice</small></span></button>
   <button class="profile" type="button" data-profile="etudiant"><span class="dot"></span><span>Étudiant<small>Fiches détaillées des décisions</small></span></button>
+  <div class="sec">Langue</div>
+  <div class="langs">
+    <button class="profile" type="button" data-lang="fr" lang="fr"><span class="dot"></span><span>Français</span></button>
+    <button class="profile" type="button" data-lang="en" lang="en"><span class="dot"></span><span>English</span></button>
+  </div>
   <div class="foot">Revue en droit criminel et pénal</div>
 </nav>
 
@@ -326,6 +339,7 @@ body.locked { overflow: hidden; }
     <h1>Revue en droit criminel et pénal</h1>
     <span class="mode-tag">Version praticien</span>
     <p class="lede">Jurisprudence classée par sujet, pour trouver rapidement les décisions utiles à votre mandat.</p>
+    <p class="lede lang-note" hidden>Decision summaries are in French, as published by the original sources.</p>
   </div>
 </header>
 <main class="container pro-main">
@@ -368,6 +382,7 @@ body.locked { overflow: hidden; }
     <h1>Revue en droit criminel et pénal</h1>
     <span class="mode-tag">Version étudiant</span>
     <p class="lede">Décisions, législations, nouvelles de la profession et actualités liées au droit criminel et pénal au Québec.</p>
+    <p class="lede lang-note" hidden>Summaries and articles are in French, as published by the original sources.</p>
     <div class="rule" aria-hidden="true"></div>
     <div class="stamp"><span id="stamp-date">Chargement…</span><span id="stamp-count"></span></div>
   </div>
@@ -432,11 +447,162 @@ body.locked { overflow: hidden; }
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
   const safeUrl = (u) => (typeof u === "string" && /^https?:\/\//i.test(u)) ? u : null;
-  const fmtDay = (iso) => { try { const s = new Date(iso + "T12:00:00").toLocaleDateString("fr-CA", { weekday: "long", day: "numeric", month: "long", year: "numeric" }); return s.charAt(0).toUpperCase() + s.slice(1); } catch (e) { return iso; } };
-  const fmtShort = (iso) => { try { return new Date(iso + "T12:00:00").toLocaleDateString("fr-CA", { day: "numeric", month: "short", year: "numeric" }); } catch (e) { return iso; } };
+  const fmtDay = (iso) => { try { const s = new Date(iso + "T12:00:00").toLocaleDateString(LOC(), { weekday: "long", day: "numeric", month: "long", year: "numeric" }); return s.charAt(0).toUpperCase() + s.slice(1); } catch (e) { return iso; } };
+  const fmtShort = (iso) => { try { return new Date(iso + "T12:00:00").toLocaleDateString(LOC(), { day: "numeric", month: "short", year: "numeric" }); } catch (e) { return iso; } };
   const catOf = (i) => i.col === "decisions" ? i.tribunal : i.categorie;
   const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const openLabel = { decisions: "Lire la décision", juridique: "Consulter la source", presse: "Lire l'article" };
+
+  /* Langue : français par défaut à chaque ouverture, anglais au choix (menu ou bouton de l'accueil) */
+  const EN = {
+    // Interface
+    "Revue en droit criminel et pénal": "Criminal and Penal Law Review",
+    "Décisions, législations, nouvelles de la profession et actualités liées au droit criminel et pénal au Québec.": "Decisions, legislation, professional news and current events in criminal and penal law in Quebec.",
+    "Accès réservé": "Restricted access", "Mot de passe": "Password", "Entrer": "Enter", "Entrer →": "Enter →",
+    "Mot de passe incorrect.": "Incorrect password.",
+    "Ouvrir le menu": "Open menu", "Fermer le menu": "Close menu", "Menu": "Menu",
+    "Profil": "Profile", "Langue": "Language",
+    "Praticien": "Practitioner", "Étudiant": "Student",
+    "Avocats en exercice": "Practising lawyers", "Fiches détaillées des décisions": "Detailed case briefs",
+    "Quelle version souhaitez-vous consulter ?": "Which version would you like to view?",
+    "Pour les avocats en exercice : l’essentiel de la jurisprudence, de la législation et de l’actualité, à lire rapidement.": "For practising lawyers: the essentials of case law, legislation and news, for a quick read.",
+    "Fiches détaillées des décisions : questions en litige, faits, motifs, résultat et dispositions.": "Detailed case briefs: issues, facts, reasons, outcome and provisions.",
+    "Version praticien": "Practitioner version", "Version étudiant": "Student version",
+    "Jurisprudence classée par sujet, pour trouver rapidement les décisions utiles à votre mandat.": "Case law sorted by subject, to quickly find the decisions relevant to your file.",
+    "Trouver un sujet : mise en liberté, 10b), sentence…": "Find a subject: bail, 10(b), sentencing…", "Trouver un sujet": "Find a subject",
+    "Chargement des sujets…": "Loading subjects…", "← Tous les sujets": "← All subjects",
+    "Tribunal": "Court", "Catégorie": "Category", "Période": "Period", "Tous": "All", "Tout afficher": "Show all",
+    "Tout l'historique": "All history", "7 derniers jours": "Last 7 days", "30 derniers jours": "Last 30 days",
+    "Les résumés proviennent des sources citées (notamment les classifications de CanLII et SOQUIJ) et sont rédigés par IA.": "Summaries are based on the sources cited (including CanLII and SOQUIJ classifications) and are written by AI.",
+    "Ce site est une revue d'information : il ne constitue pas un avis juridique.": "This site is an information review: it does not constitute legal advice.",
+    "Consultez toujours la décision ou l'article original.": "Always consult the original decision or article.",
+    "Chargement…": "Loading…", "Sections": "Sections",
+    "Décisions": "Decisions", "Législations et Barreau": "Legislation and the Bar", "Revue de presse": "Press review",
+    "Criminel": "Criminal", "Pénal": "Penal",
+    "Rechercher : Jordan, 10b), LSJPA, cinémomètre…": "Search: Jordan, 10(b), YCJA, radar…", "Rechercher": "Search",
+    "Sécurité routière": "Road safety", "Chargement des éléments…": "Loading items…",
+    "Logo Sub Rosa Connect : balance de la justice surmontée d'une rose": "Sub Rosa Connect logo: scales of justice topped with a rose",
+    "Logo Sub Rosa Connect": "Sub Rosa Connect logo",
+    "Afficher plus": "Show more", "Archives indisponibles": "Archives unavailable", "Mise à jour : ": "Updated: ",
+    "Données indisponibles": "Data unavailable", "Impossible de charger les données pour le moment.": "Unable to load data at this time.",
+    "Impossible de charger les sujets pour le moment.": "Unable to load subjects at this time.",
+    "Aucun élément pour ces filtres.": "No items match these filters.",
+    "Aucun élément pour l'instant. La prochaine collecte en ajoutera.": "No items yet. The next collection will add some.",
+    "Aucun sujet ne correspond à cette recherche.": "No subject matches this search.",
+    "Aucune décision pour ce sujet et ces filtres pour l'instant. Les nouvelles décisions sont classées automatiquement deux fois par jour.": "No decisions for this subject and these filters yet. New decisions are sorted automatically twice a day.",
+    "Sujet introuvable": "Subject not found",
+    "À retenir": "Key decision", "Route": "Road", "Rendue le ": "Rendered ", "Publié le ": "Published ",
+    "(sans titre)": "(untitled)",
+    "Questions en litige": "Issues", "Question": "Issue", "Résumé des faits": "Facts", "Motifs de la décision": "Reasons",
+    "Résultat": "Outcome", "Dispositions": "Provisions",
+    "Non précisé par la source": "Not specified by the source", "Non précisés par la source": "Not specified by the source",
+    "Résumé à venir.": "Summary to come.", "Dernière étape": "Latest stage", "Angle juridique": "Legal angle", "Impact pratique": "Practical impact",
+    "Description d'origine de la source": "Original description from the source",
+    "Lire la décision": "Read the decision", "Consulter la source": "View the source", "Lire l'article": "Read the article",
+    "Fiche complète": "Full brief", "Aucun détail supplémentaire fourni par la source.": "No further details provided by the source.",
+    "Contenu en français (source originale)": "Content in French (original source)",
+    // Tribunaux et catégories
+    "Cour suprême du Canada": "Supreme Court of Canada", "Cour d'appel du Québec": "Quebec Court of Appeal",
+    "Cour supérieure": "Superior Court", "Cour du Québec – chambre criminelle et pénale": "Court of Québec – Criminal and Penal Division",
+    "Chambre de la jeunesse": "Youth Division", "Cour municipale": "Municipal Court",
+    "Barreau et associations": "Bar and associations", "Législation": "Legislation",
+    "Crimes et procès": "Crimes and trials", "Police et enquêtes": "Police and investigations", "Politique et justice": "Politics and justice",
+    "Système carcéral": "Prison system", "Sécurité routière et procédure pénale": "Road safety and penal procedure", "Tendances et société": "Trends and society",
+    // Groupes de sujets
+    "Charte": "Charter", "Mise en liberté": "Release", "Interception, fouilles et enquête": "Stops, searches and investigation",
+    "Conduite et facultés affaiblies": "Driving and impairment", "Preuve": "Evidence", "Procédure et procès": "Procedure and trial",
+    "Défenses": "Defences", "Infractions": "Offences", "Peine": "Sentencing",
+    // Sujets
+    "Charte 7 (silence, justice fondamentale)": "Charter s. 7 (silence, fundamental justice)",
+    "Charte 8 (fouilles, perquisitions, mandats)": "Charter s. 8 (search, seizure, warrants)",
+    "Charte 9 (détention arbitraire, motifs)": "Charter s. 9 (arbitrary detention, grounds)",
+    "Charte 10a) (information des motifs)": "Charter s. 10(a) (informed of reasons)",
+    "Charte 10b) (droit à l'avocat)": "Charter s. 10(b) (right to counsel)",
+    "Charte 11 (délais)": "Charter s. 11(b) (delay)", "Charte 12 (peine cruelle)": "Charter s. 12 (cruel punishment)",
+    "Charte 24(2) (exclusion de la preuve)": "Charter s. 24(2) (exclusion of evidence)",
+    "Enquête caution": "Bail hearing", "Révision de la mise en liberté (520-521)": "Bail review (ss. 520-521)", "Détention": "Detention",
+    "Bris de conditions (145)": "Breach of conditions (s. 145)", "Engagement de ne pas troubler la paix (810)": "Peace bond (s. 810)",
+    "Interception (636 C.s.r. et common law)": "Vehicle stops (s. 636 H.S.C. and common law)", "Détention pour fins d'enquête": "Investigative detention",
+    "Soupçons raisonnables": "Reasonable suspicion", "Fouille incidente à l'arrestation": "Search incident to arrest",
+    "Plain view / plain smell": "Plain view / plain smell", "Écoute électronique": "Wiretap", "Informateur": "Informer",
+    "Provocation policière": "Entrapment", "Identification": "Identification", "ADN": "DNA", "Biens saisis": "Seized property",
+    "Biens infractionnels": "Offence-related property", "Chaîne de possession": "Chain of custody", "Compétence territoriale": "Territorial jurisdiction",
+    "Délais remorqueuse (saisie du véhicule)": "Towing delay (vehicle seizure)", "Facultés affaiblies (symptômes)": "Impairment (symptoms)",
+    "Garde et contrôle": "Care and control", "ADA (appareil de détection approuvé)": "ASD (approved screening device)",
+    "Refus (ADA, échantillons)": "Refusal (ASD, samples)", "Échantillons d'haleine": "Breath samples", "Échantillons sanguins": "Blood samples",
+    "Dépistage obligatoire (320.27-320.28)": "Mandatory alcohol screening (ss. 320.27-320.28)", "Tests de sobriété normalisés (TSN)": "Standardized field sobriety tests (SFST)",
+    "Drogue au volant (ERD)": "Drug-impaired driving (DRE)", "Conduite dangereuse": "Dangerous driving", "Délit de fuite": "Failure to stop (hit and run)",
+    "Négligence criminelle": "Criminal negligence", "Conduite durant interdiction": "Driving while prohibited", "Lésions": "Bodily harm", "Causant la mort": "Causing death",
+    "Cinémomètre / photo radar": "Radar / photo radar", "Cellulaire au volant": "Cellphone while driving", "Excès de vitesse": "Speeding",
+    "Points d'inaptitude et suspension (SAAQ)": "Demerit points and suspension (SAAQ)", "Code de procédure pénale": "Code of Penal Procedure",
+    "Confessions": "Confessions", "Déclarations": "Statements", "Ouï-dire / déclarations antérieures (KGB)": "Hearsay / prior statements (KGB)",
+    "Crédibilité (W.(D.))": "Credibility (W.(D.))", "Faits similaires / preuve de caractère": "Similar fact / character evidence", "Voir-dire": "Voir dire",
+    "Preuve vidéo et numérique": "Video and digital evidence", "Expert": "Expert evidence", "Communication de la preuve (Stinchcombe)": "Disclosure (Stinchcombe)",
+    "Dossiers de tiers (O'Connor/Mills)": "Third-party records (O'Connor/Mills)", "Secret professionnel": "Privilege",
+    "Appel": "Appeal", "Arrêt des procédures": "Stay of proceedings", "Plaidoyers": "Pleas", "Retrait de plaidoyer": "Plea withdrawal",
+    "Enquête préliminaire": "Preliminary inquiry", "Jury": "Jury", "Remise": "Adjournment", "Réouverture d'enquête": "Reopening the case",
+    "Entrave": "Obstruction", "Récusation": "Recusal", "Langue du procès (530)": "Language of trial (s. 530)", "Extradition": "Extradition",
+    "LSJPA (adolescents)": "YCJA (young persons)", "Légitime défense": "Self-defence", "Défense des biens": "Defence of property",
+    "Nécessité": "Necessity", "Contrainte": "Duress", "Automatisme": "Automatism", "Provocation (232)": "Provocation (s. 232)",
+    "Erreur de fait": "Mistake of fact", "Croyance sincère au consentement (273.2)": "Honest but mistaken belief in consent (s. 273.2)",
+    "Consentement": "Consent", "Erreur sur l'âge": "Mistake as to age",
+    "Erreur de droit / erreur provoquée par une personne en autorité": "Mistake of law / officially induced error",
+    "Apparence de droit": "Colour of right", "Diligence raisonnable": "Due diligence", "Impossibilité d'agir": "Impossibility",
+    "Provocation policière (piège)": "Entrapment", "Abandon / renonciation à la participation": "Abandonment / withdrawal",
+    "De minimis": "De minimis", "Autrefois acquit / convict, Kienapple": "Autrefois acquit / convict, Kienapple",
+    "Consommation après la conduite (320.14(5))": "Post-driving consumption (s. 320.14(5))", "Défense d'Evans / bolus drinking": "Evans defence / bolus drinking",
+    "Intoxication / intoxication extrême": "Intoxication / extreme intoxication", "Amnésie / blackout / GHB": "Amnesia / blackout / GHB",
+    "Non-responsabilité criminelle (troubles mentaux)": "Not criminally responsible (mental disorder)", "Alibi": "Alibi",
+    "Inaptitude à subir son procès": "Unfit to stand trial", "Armes à feu": "Firearms", "Drogue": "Drugs", "Possession": "Possession",
+    "Possession conjointe": "Joint possession", "Crime organisé": "Organized crime", "Menaces": "Threats", "Voies de fait": "Assault",
+    "Agression sexuelle": "Sexual assault", "Infractions sexuelles envers les enfants": "Sexual offences against children",
+    "Violence conjugale": "Intimate partner violence", "Harcèlement criminel": "Criminal harassment", "Homicide / meurtre": "Homicide / murder",
+    "Vol": "Theft", "Fraude": "Fraud", "Introduction par effraction": "Break and enter", "Participation, complot, tentative": "Parties, conspiracy, attempt",
+    "Peine (principes)": "Sentencing (principles)", "Absolution": "Discharge", "Sursis": "Conditional sentence",
+    "Suggestion commune (Anthony-Cook)": "Joint submission (Anthony-Cook)", "Crédit pour détention présentencielle": "Pre-sentence custody credit",
+    "Peine minimale obligatoire": "Mandatory minimum sentence", "Délinquants autochtones (Gladue)": "Indigenous offenders (Gladue)",
+    "Délinquants dangereux": "Dangerous offenders", "Ordonnances accessoires": "Ancillary orders",
+    "Sentence – conduite dangereuse": "Sentencing – dangerous driving", "Sentence – facultés affaiblies": "Sentencing – impaired driving",
+    "Sentence – facultés affaiblies causant des lésions": "Sentencing – impaired driving causing bodily harm",
+    "Sentence – facultés affaiblies causant la mort": "Sentencing – impaired driving causing death", "Sentence – délit de fuite": "Sentencing – failure to stop",
+    "Sentence – possession de stupéfiants": "Sentencing – drug possession", "Sentence – trafic de stupéfiants": "Sentencing – drug trafficking",
+    "Sentence – production de stupéfiants": "Sentencing – drug production", "Sentence – refus": "Sentencing – refusal",
+    "Sentence – refus causant des lésions": "Sentencing – refusal causing bodily harm", "Sentence – causant la mort": "Sentencing – causing death",
+    "Sentence – agression sexuelle": "Sentencing – sexual assault", "Sentence – violence conjugale": "Sentencing – intimate partner violence",
+    "Sentence – armes": "Sentencing – weapons",
+  };
+  let LANG = "fr";
+  try { if (sessionStorage.getItem("src-langue") === "en") LANG = "en"; } catch (e) { /* stockage indisponible */ }
+  const t = (s) => (LANG === "en" && EN[s]) || s;
+  const LOC = () => LANG === "en" ? "en-CA" : "fr-CA";
+  const nb = (n, fr, en) => n.toLocaleString(LOC()) + " " + (LANG === "en" ? en : fr) + (n > 1 ? "s" : "");
+  const statics = [];
+  const DYN = "#list, #pro-list, #pro-groups, .multi-btn, .multi-pop, #status, #pro-status, #stamp-date, #stamp-count, #pro-titre, #pro-groupe, #cat-label, #gate-err, script, style, .langs";
+  function collectStatics() {
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      const k = n.nodeValue.replace(/\u00a0/g, " ").trim();
+      if (k && EN[k] && !n.parentElement.closest(DYN)) statics.push({ n, fr: n.nodeValue, en: n.nodeValue.replace(/\S[\s\S]*\S|\S/, EN[k]) });
+    }
+    document.querySelectorAll("[placeholder], [aria-label], [alt]").forEach(e => ["placeholder", "aria-label", "alt"].forEach(a => {
+      const v = e.getAttribute(a);
+      if (v && EN[v]) statics.push({ e, a, fr: v, en: EN[v] });
+    }));
+  }
+  function applyLang() {
+    document.documentElement.lang = LANG;
+    for (const x of statics) { const v = LANG === "en" ? x.en : x.fr; if (x.n) x.n.nodeValue = v; else x.e.setAttribute(x.a, v); }
+    document.querySelectorAll(".lang-note").forEach(e => { e.hidden = LANG !== "en"; });
+    document.querySelectorAll("[data-lang]").forEach(b => b.setAttribute("aria-current", String(b.dataset.lang === LANG)));
+    const q = $("lang-quick"); q.textContent = LANG === "en" ? "Français" : "English"; q.lang = LANG === "en" ? "fr" : "en";
+    document.title = t("Revue en droit criminel et pénal") + " | Sub Rosa Connect";
+  }
+  function setLang(l) {
+    LANG = l === "en" ? "en" : "fr";
+    try { sessionStorage.setItem("src-langue", LANG); } catch (e) { /* stockage indisponible */ }
+    applyLang();
+    if (window.__refreshLang) window.__refreshLang();
+  }
 
   /* Filtre à choix multiples (cases à cocher dans un menu déroulant) */
   /* Période : jours récents (selon la date d'ajout) ou années (selon la date de la décision ou de la publication) */
@@ -456,14 +622,14 @@ body.locked { overflow: hidden; }
   function multi(id, options, selected, onChange, allLabel = "Tous") {
     const box = $(id), btn = box.querySelector(".multi-btn"), pop = box.querySelector(".multi-pop");
     for (const v of [...selected]) if (!options.includes(v)) selected.delete(v);
-    btn.textContent = !selected.size ? allLabel : selected.size === 1 ? [...selected][0] : selected.size + " sélectionnés";
+    btn.textContent = !selected.size ? t(allLabel) : selected.size === 1 ? t([...selected][0]) : selected.size + (LANG === "en" ? " selected" : " sélectionnés");
     pop.replaceChildren();
     for (const o of options) {
       const lab = el("label", "multi-opt"), cb = el("input"); cb.type = "checkbox"; cb.checked = selected.has(o);
       cb.addEventListener("change", () => { cb.checked ? selected.add(o) : selected.delete(o); onChange(); });
-      lab.append(cb, el("span", null, o)); pop.append(lab);
+      lab.append(cb, el("span", null, t(o))); pop.append(lab);
     }
-    const clear = el("button", "multi-clear", allLabel === "Tous" ? "Tout afficher" : allLabel); clear.type = "button";
+    const clear = el("button", "multi-clear", t(allLabel === "Tous" ? "Tout afficher" : allLabel)); clear.type = "button";
     clear.addEventListener("click", () => { selected.clear(); onChange(); });
     pop.append(clear);
     if (!btn.dataset.ready) {
@@ -482,20 +648,20 @@ body.locked { overflow: hidden; }
 
   function card(i) {
     const art = el("article", "card"), meta = el("div", "meta");
-    if (i.important) meta.append(el("span", "chip star", "À retenir"));
-    const chip = catOf(i); if (chip) meta.append(el("span", "chip", chip));
-    if (i.route) meta.append(el("span", "chip route", "Route"));
-    const when = i.date ? (i.col === "decisions" ? "Rendue le " : "Publié le ") + fmtShort(i.date) : "";
+    if (i.important) meta.append(el("span", "chip star", t("À retenir")));
+    const chip = catOf(i); if (chip) meta.append(el("span", "chip", t(chip)));
+    if (i.route) meta.append(el("span", "chip route", t("Route")));
+    const when = i.date ? t(i.col === "decisions" ? "Rendue le " : "Publié le ") + fmtShort(i.date) : "";
     meta.append(el("span", null, [i.reference, i.source, when].filter(Boolean).join(" · ")));
     const h = el("h3"), u = safeUrl(i.url);
-    if (u) { const a = el("a", null, i.titre || "(sans titre)"); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); }
-    else h.textContent = i.titre || "(sans titre)";
+    if (u) { const a = el("a", null, i.titre || t("(sans titre)")); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); }
+    else h.textContent = i.titre || t("(sans titre)");
     art.append(meta, h);
 
     if (i.col === "decisions") {
       const dl = el("dl", "facts");
       const row = (label, txt, cls, fallback) => {
-        const dt = el("dt", cls || null, label), dd = el("dd", cls || null, txt || fallback);
+        const dt = el("dt", cls || null, t(label)), dd = el("dd", cls || null, txt || t(fallback));
         if (!txt) dd.classList.add("na");
         dl.append(dt, dd);
       };
@@ -506,11 +672,11 @@ body.locked { overflow: hidden; }
       if (i.dispositions) row("Dispositions", i.dispositions, "dispo");
       art.append(dl);
     } else {
-      art.append(el("p", null, i.resume || "Résumé à venir."));
+      art.append(el("p", null, i.resume || t("Résumé à venir.")));
       if (i.etape || i.impact) {
         const dl = el("dl", "facts");
-        if (i.etape) dl.append(el("dt", null, "Dernière étape"), el("dd", null, i.etape));
-        if (i.impact) dl.append(el("dt", "impact", i.col === "presse" ? "Angle juridique" : "Impact pratique"), el("dd", "impact", i.impact));
+        if (i.etape) dl.append(el("dt", null, t("Dernière étape")), el("dd", null, i.etape));
+        if (i.impact) dl.append(el("dt", "impact", t(i.col === "presse" ? "Angle juridique" : "Impact pratique")), el("dd", "impact", i.impact));
         art.append(dl);
       }
     }
@@ -518,10 +684,10 @@ body.locked { overflow: hidden; }
     const foot = el("div", "foot");
     if ((i.ia || i.ia_libre) && i.source_resume) {
       const d = el("details", "src");
-      d.append(el("summary", null, "Description d'origine de la source"), el("p", null, i.source_resume));
+      d.append(el("summary", null, t("Description d'origine de la source")), el("p", null, i.source_resume));
       foot.append(d);
     } else foot.append(el("span"));
-    if (u) { const a = el("a", "open", openLabel[i.col] + " ↗"); a.href = u; a.target = "_blank"; a.rel = "noopener"; foot.append(a); }
+    if (u) { const a = el("a", "open", t(openLabel[i.col]) + " ↗"); a.href = u; a.target = "_blank"; a.rel = "noopener"; foot.append(a); }
     art.append(foot);
     return art;
   }
@@ -530,7 +696,7 @@ body.locked { overflow: hidden; }
     for (const c of ["decisions", "juridique", "presse"]) for (const d of ["criminel", "penal"])
       $("n-" + c + "-" + d).textContent = (comptes[c + "-" + (d === "penal" ? "penal" : "criminel")] || 0);
     const items = state.items.filter(i => i.col === state.col && domOf(i) === state.dom);
-    $("cat-label").textContent = state.col === "decisions" ? "Tribunal" : "Catégorie";
+    $("cat-label").textContent = t(state.col === "decisions" ? "Tribunal" : "Catégorie");
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
     multi("cat", cats, state.cat, rerender);
     multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], annees), state.range, rerender, "Tout l'historique");
@@ -539,21 +705,21 @@ body.locked { overflow: hidden; }
       && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source].join(" ")).includes(q)));
     const rest = neededMonths().filter(m => !loaded.has(m));
     if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
-    $("status").textContent = shown.length + (rest.length ? "+" : "") + (shown.length > 1 ? " éléments" : " élément");
+    $("status").textContent = shown.length.toLocaleString(LOC()) + (rest.length ? "+" : "") + (LANG === "en" ? (shown.length > 1 ? " items" : " item") : (shown.length > 1 ? " éléments" : " élément"));
     const list = $("list"); list.replaceChildren();
-    if (!shown.length) { list.append(el("div", "empty", items.length ? "Aucun élément pour ces filtres." : "Aucun élément pour l'instant. La prochaine collecte en ajoutera.")); return; }
+    if (!shown.length) { list.append(el("div", "empty", t(items.length ? "Aucun élément pour ces filtres." : "Aucun élément pour l'instant. La prochaine collecte en ajoutera."))); return; }
     const byDay = new Map();
     for (const i of shown.slice(0, state.limit)) { const k = i.trouve_le || "—"; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(i); }
     for (const [day, arr] of byDay) {
       const sec = el("section", "day"), h = el("h2", null, fmtDay(day));
-      h.append(el("span", "count", arr.length + (arr.length > 1 ? " ajouts" : " ajout")));
+      h.append(el("span", "count", arr.length + (LANG === "en" ? (arr.length > 1 ? " added" : " added") : (arr.length > 1 ? " ajouts" : " ajout"))));
       const cards = el("div", "cards");
       for (const i of arr) cards.append(card(i));
       sec.append(h, cards);
       list.append(sec);
     }
     if (shown.length > state.limit || rest.length) {
-      const b = el("button", "more", "Afficher plus"); b.type = "button";
+      const b = el("button", "more", t("Afficher plus")); b.type = "button";
       b.addEventListener("click", () => { b.disabled = true; state.limit += 100; render(); });
       list.append(b);
     }
@@ -589,17 +755,23 @@ body.locked { overflow: hidden; }
     return mois.filter(m => out.has(m));
   }
   function loadMonths(list) {
-    $("status").textContent = "Chargement…";
-    Promise.all(list.map(fetchMonth)).then(render).catch(() => { $("status").textContent = "Archives indisponibles"; });
+    $("status").textContent = t("Chargement…");
+    Promise.all(list.map(fetchMonth)).then(render).catch(() => { $("status").textContent = t("Archives indisponibles"); });
+  }
+  let lastIndex = null;
+  function stamp() {
+    const ix = lastIndex; if (!ix) return;
+    $("stamp-date").replaceChildren(t("Mise à jour : "), el("b", null, ix.mis_a_jour ? new Date(ix.mis_a_jour).toLocaleString(LOC(), { dateStyle: "long", timeStyle: "short" }) : "—"));
+    const n = ix.total || 0;
+    $("stamp-count").replaceChildren(el("b", null, n.toLocaleString(LOC())), LANG === "en" ? (n > 1 ? " items" : " item") : (n > 1 ? " éléments" : " élément"));
   }
   function load() {
     fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => {
       mois = (ix.mois || []).map(a => a.m); comptes = ix.comptes || {};
       parAnnee = ix.annees || {}; annees = Object.keys(parAnnee);
-      $("stamp-date").replaceChildren("Mise à jour : ", el("b", null, ix.mis_a_jour ? new Date(ix.mis_a_jour).toLocaleString("fr-CA", { dateStyle: "long", timeStyle: "short" }) : "—"));
-      $("stamp-count").replaceChildren(el("b", null, (ix.total || 0).toLocaleString("fr-CA")), (ix.total || 0) > 1 ? " éléments" : " élément");
+      lastIndex = ix; stamp();
       render();
-    }).catch(() => { $("stamp-date").textContent = "Données indisponibles"; $("list").replaceChildren(el("div", "empty", "Impossible de charger les données pour le moment.")); });
+    }).catch(() => { $("stamp-date").textContent = t("Données indisponibles"); $("list").replaceChildren(el("div", "empty", t("Impossible de charger les données pour le moment."))); });
   }
 
   /* Accès par mot de passe (empreinte SHA-256; le mot de passe n'apparaît pas dans le code) */
@@ -631,7 +803,7 @@ body.locked { overflow: hidden; }
     if (proLoaded) return Promise.resolve();
     proLoaded = true;
     return fetch("data/sujets.json", { cache: "no-cache" }).then(r => r.json()).then(c => { cat = c; })
-      .catch(() => { proLoaded = false; $("pro-groups").replaceChildren(el("div", "empty", "Impossible de charger les sujets pour le moment.")); });
+      .catch(() => { proLoaded = false; $("pro-groups").replaceChildren(el("div", "empty", t("Impossible de charger les sujets pour le moment."))); });
   }
   function proYear(y) {
     if (!proYears.has(y)) proYears.set(y, fetch("data/praticien/" + y + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.decisions || []).catch(() => { proYears.delete(y); return []; }));
@@ -647,52 +819,52 @@ body.locked { overflow: hidden; }
     const box = $("pro-groups"); box.replaceChildren();
     let shown = 0;
     for (const g of cat.groupes) {
-      const subs = g.sujets.filter(x => !q || norm(x.nom + " " + g.nom).includes(q));
+      const subs = g.sujets.filter(x => !q || norm([x.nom, g.nom, t(x.nom), t(g.nom)].join(" ")).includes(q));
       if (!subs.length) continue;
-      const sec = el("section", "grp"), h = el("h2", null, g.nom), wrap = el("div", "bubbles");
+      const sec = el("section", "grp"), h = el("h2", null, t(g.nom)), wrap = el("div", "bubbles");
       for (const x of subs) {
         const b = el("button", "bubble" + (x.n ? "" : " vide")); b.type = "button";
-        b.append(el("span", null, x.nom), el("span", "n", String(x.n)));
+        b.append(el("span", null, t(x.nom)), el("span", "n", x.n.toLocaleString(LOC())));
         b.addEventListener("click", () => go("praticien/" + x.slug));
         wrap.append(b); shown++;
       }
       sec.append(h, wrap); box.append(sec);
     }
-    if (!shown) box.append(el("div", "empty", "Aucun sujet ne correspond à cette recherche."));
+    if (!shown) box.append(el("div", "empty", t("Aucun sujet ne correspond à cette recherche.")));
   }
   function pcard(i) {
     const art = el("article", "pcard"), meta = el("div", "meta");
-    if (i.tb) meta.append(el("span", "chip", i.tb));
-    if (i.ro) meta.append(el("span", "chip route", "Route"));
-    meta.append(el("span", null, [i.r, i.d ? "Rendue le " + fmtShort(i.d) : ""].filter(Boolean).join(" · ")));
+    if (i.tb) meta.append(el("span", "chip", t(i.tb)));
+    if (i.ro) meta.append(el("span", "chip route", t("Route")));
+    meta.append(el("span", null, [i.r, i.d ? t("Rendue le ") + fmtShort(i.d) : ""].filter(Boolean).join(" · ")));
     const h = el("h3"), u = safeUrl(i.u);
-    if (u) { const a = el("a", null, i.t || "(sans titre)"); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); } else h.textContent = i.t || "";
+    if (u) { const a = el("a", null, i.t || t("(sans titre)")); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); } else h.textContent = i.t || "";
     art.append(meta, h);
-    const res = el("p", "res"); res.append(el("b", null, "Résultat"), i.res || "Non précisé par la source"); art.append(res);
-    if (i.q) { const q = el("p", "q"); q.append(el("b", null, "Question"), i.q); art.append(q); }
-    const d = el("details"); d.append(el("summary", null, "Fiche complète"));
-    const dl = el("dl", "facts"); dl.append(el("dd", "na", "Chargement…")); d.append(dl);
+    const res = el("p", "res"); res.append(el("b", null, t("Résultat")), i.res || t("Non précisé par la source")); art.append(res);
+    if (i.q) { const q = el("p", "q"); q.append(el("b", null, t("Question")), i.q); art.append(q); }
+    const d = el("details"); d.append(el("summary", null, t("Fiche complète")));
+    const dl = el("dl", "facts"); dl.append(el("dd", "na", t("Chargement…"))); d.append(dl);
     d.addEventListener("toggle", () => {
       if (!d.open || d.dataset.ok) return;
       d.dataset.ok = "1";
       monthFile(i.m).then(items => {
         const f = items.find(x => x.id === i.id) || {};
         dl.replaceChildren();
-        const row = (label, txt) => { if (txt) dl.append(el("dt", null, label), el("dd", null, txt)); };
+        const row = (label, txt) => { if (txt) dl.append(el("dt", null, t(label)), el("dd", null, txt)); };
         row("Résumé des faits", f.faits || f.resume); row("Motifs de la décision", f.motifs); row("Dispositions", f.dispositions);
-        if (!dl.children.length) dl.append(el("dd", "na", "Aucun détail supplémentaire fourni par la source."));
+        if (!dl.children.length) dl.append(el("dd", "na", t("Aucun détail supplémentaire fourni par la source.")));
       });
     });
     art.append(d);
-    if (u) { const f = el("div", "foot"), a = el("a", "open", "Lire la décision ↗"); a.href = u; a.target = "_blank"; a.rel = "noopener"; f.append(a); art.append(f); }
+    if (u) { const f = el("div", "foot"), a = el("a", "open", t("Lire la décision") + " ↗"); a.href = u; a.target = "_blank"; a.rel = "noopener"; f.append(a); art.append(f); }
     return art;
   }
   let proRun = 0;
   function renderProSujet() {
     let sujet = null, groupe = "";
     for (const g of (cat ? cat.groupes : [])) for (const x of g.sujets) if (x.slug === proSlug) { sujet = x; groupe = g.nom; }
-    if (!sujet) { $("pro-titre").textContent = "Sujet introuvable"; $("pro-list").replaceChildren(); return; }
-    $("pro-groupe").textContent = groupe; $("pro-titre").textContent = sujet.nom;
+    if (!sujet) { $("pro-titre").textContent = t("Sujet introuvable"); $("pro-list").replaceChildren(); return; }
+    $("pro-groupe").textContent = t(groupe); $("pro-titre").textContent = t(sujet.nom);
     const ans = Object.keys(sujet.ans || {}).sort().reverse();
     multi("pro-trib", sujet.tb || [], pro.trib, proRerender);
     multi("pro-range", periodOptions(["30 derniers jours"], ans), pro.range, proRerender, "Tout l'historique");
@@ -707,7 +879,7 @@ body.locked { overflow: hidden; }
       years = ans.filter(y => want.has(y));
     }
     const run = ++proRun, box = $("pro-list");
-    $("pro-status").textContent = "Chargement…";
+    $("pro-status").textContent = t("Chargement…");
     const keep = r => r.s.includes(sujet.id) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date);
     (async () => {
       const list = []; let k = 0;
@@ -715,12 +887,13 @@ body.locked { overflow: hidden; }
       if (run !== proRun) return;
       const more = list.length > pro.limit || k < years.length;
       const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size ? (sujet.ans[y] || 0) : 0), 0);
-      $("pro-status").textContent = (total || list.length) + (k < years.length && !total ? "+" : "") + ((total || list.length) > 1 ? " décisions" : " décision");
+      const nn = total || list.length;
+      $("pro-status").textContent = nn.toLocaleString(LOC()) + (k < years.length && !total ? "+" : "") + (LANG === "en" ? (nn > 1 ? " decisions" : " decision") : (nn > 1 ? " décisions" : " décision"));
       box.replaceChildren();
-      if (!list.length) { box.append(el("div", "empty", "Aucune décision pour ce sujet et ces filtres pour l'instant. Les nouvelles décisions sont classées automatiquement deux fois par jour.")); return; }
+      if (!list.length) { box.append(el("div", "empty", t("Aucune décision pour ce sujet et ces filtres pour l'instant. Les nouvelles décisions sont classées automatiquement deux fois par jour."))); return; }
       for (const r of list.slice(0, pro.limit)) box.append(pcard(r));
       if (more) {
-        const b = el("button", "more", "Afficher plus"); b.type = "button";
+        const b = el("button", "more", t("Afficher plus")); b.type = "button";
         b.addEventListener("click", () => { b.disabled = true; pro.limit += 50; renderProSujet(); });
         box.append(b);
       }
@@ -750,6 +923,7 @@ body.locked { overflow: hidden; }
     setMenu(false);
     ["gate", "chooser", "pro", "app"].forEach(id => { $(id).hidden = true; });
     $("menu-btn").hidden = true;
+    $("lang-quick").hidden = !(screen === "acces" || screen === "choix");
     document.body.classList.add("locked");
     if (screen === "acces") {
       $("gate").hidden = false; $("gate-err").textContent = ""; $("pw").value = ""; $("pw").focus();
@@ -796,7 +970,7 @@ body.locked { overflow: hidden; }
       try { sessionStorage.setItem(KEY, ACCESS); } catch (err) { /* stockage indisponible */ }
       go("choix");
     } else {
-      $("gate-err").textContent = "Mot de passe incorrect.";
+      $("gate-err").textContent = t("Mot de passe incorrect.");
       const g = $("gate"); g.classList.remove("shake"); void g.offsetWidth; g.classList.add("shake");
       $("pw").select();
     }
@@ -809,6 +983,15 @@ body.locked { overflow: hidden; }
     try { saved = sessionStorage.getItem(MODE); } catch (e) { /* stockage indisponible */ }
     start = (["choix", "praticien", "etudiant"].includes(h) || /^praticien\/[a-z0-9-]+$/.test(h)) ? h : (saved === "praticien" || saved === "etudiant" ? saved : "choix");
   }
+  /* Langue : bascule depuis le menu ou le bouton de l'accueil, sans perdre l'écran en cours */
+  function refreshLang() {
+    if (!$("app").hidden && loadedOnce) { stamp(); render(); }
+    if (!$("pro").hidden && cat) { if (proSlug) renderProSujet(); else renderProHome(); }
+  }
+  window.__refreshLang = refreshLang;
+  collectStatics(); applyLang();
+  $("lang-quick").addEventListener("click", () => setLang(LANG === "en" ? "fr" : "en"));
+  document.querySelectorAll("[data-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.lang)));
   history.replaceState({ s: start }, "", start === "acces" ? location.pathname : "#" + start);
   show(start);
 })();
