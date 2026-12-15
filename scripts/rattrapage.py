@@ -22,7 +22,7 @@ import store as datastore  # noqa: E402
 ETAT = os.path.join(datastore.DATA_DIR, "rattrapage.json")
 DEBUT = os.environ.get("RATTRAPAGE_DEBUT", "1877-01-01")
 BUDGET = int(os.environ.get("RATTRAPAGE_BUDGET", "3500"))
-DBS = [("csc-scc", "Cour suprême du Canada")] + collect.API_DBS
+DBS = collect.API_DBS
 log = collect.log
 
 

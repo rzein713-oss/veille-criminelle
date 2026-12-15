@@ -236,6 +236,7 @@ def from_canlii():
 
 
 API_DBS = [
+    ("csc-scc", "Cour suprême du Canada"),  # en plus du flux : aucun arrêt de la CSC ne doit échapper à la collecte
     ("qccq", "Cour du Québec – chambre criminelle et pénale"),
     ("qccs", "Cour supérieure"),
     ("qccm", "Cour municipale"),
