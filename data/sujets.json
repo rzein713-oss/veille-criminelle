@@ -21,12 +21,12 @@
     {
      "nom": "Charte 10a) (information des motifs)",
      "slug": "charte-10a-information-des-motifs",
-     "n": 4
+     "n": 5
     },
     {
      "nom": "Charte 10b) (droit à l'avocat)",
      "slug": "charte-10b-droit-a-l-avocat",
-     "n": 3
+     "n": 5
     },
     {
      "nom": "Charte 11 (délais)",
@@ -41,7 +41,7 @@
     {
      "nom": "Charte 24(2) (exclusion de la preuve)",
      "slug": "charte-24-2-exclusion-de-la-preuve",
-     "n": 10
+     "n": 12
     }
    ]
   },
@@ -51,7 +51,7 @@
     {
      "nom": "Enquête caution",
      "slug": "enquete-caution",
-     "n": 25
+     "n": 26
     },
     {
      "nom": "Révision de la mise en liberté (520-521)",
@@ -61,7 +61,7 @@
     {
      "nom": "Détention",
      "slug": "detention",
-     "n": 15
+     "n": 16
     },
     {
      "nom": "Bris de conditions (145)",
@@ -176,17 +176,17 @@
     {
      "nom": "Refus (ADA, échantillons)",
      "slug": "refus-ada-echantillons",
-     "n": 1
+     "n": 3
     },
     {
      "nom": "Échantillons d'haleine",
      "slug": "echantillons-d-haleine",
-     "n": 2
+     "n": 3
     },
     {
      "nom": "Échantillons sanguins",
      "slug": "echantillons-sanguins",
-     "n": 1
+     "n": 2
     },
     {
      "nom": "Dès que matériellement possible",
@@ -291,7 +291,7 @@
     {
      "nom": "Confessions",
      "slug": "confessions",
-     "n": 5
+     "n": 7
     },
     {
      "nom": "Déclarations",
@@ -306,12 +306,12 @@
     {
      "nom": "Crédibilité (W.(D.))",
      "slug": "credibilite-w-d",
-     "n": 30
+     "n": 33
     },
     {
      "nom": "Faits similaires / preuve de caractère",
      "slug": "faits-similaires-preuve-de-caractere",
-     "n": 7
+     "n": 8
     },
     {
      "nom": "Voir-dire",
@@ -321,12 +321,12 @@
     {
      "nom": "Preuve vidéo et numérique",
      "slug": "preuve-video-et-numerique",
-     "n": 26
+     "n": 27
     },
     {
      "nom": "Expert",
      "slug": "expert",
-     "n": 10
+     "n": 11
     },
     {
      "nom": "Communication de la preuve (Stinchcombe)",
@@ -356,7 +356,7 @@
     {
      "nom": "Appel",
      "slug": "appel",
-     "n": 59
+     "n": 60
     },
     {
      "nom": "Arrêt des procédures",
@@ -396,7 +396,7 @@
     {
      "nom": "Entrave",
      "slug": "entrave",
-     "n": 1
+     "n": 2
     },
     {
      "nom": "Récusation",
@@ -471,12 +471,12 @@
     {
      "nom": "Drogue",
      "slug": "drogue",
-     "n": 13
+     "n": 14
     },
     {
      "nom": "Possession",
      "slug": "possession",
-     "n": 11
+     "n": 12
     },
     {
      "nom": "Possession conjointe",
@@ -501,7 +501,7 @@
     {
      "nom": "Agression sexuelle",
      "slug": "agression-sexuelle",
-     "n": 17
+     "n": 19
     },
     {
      "nom": "Infractions sexuelles envers les enfants",
@@ -531,7 +531,7 @@
     {
      "nom": "Participation, complot, tentative",
      "slug": "participation-complot-tentative",
-     "n": 9
+     "n": 13
     }
    ]
   },
@@ -541,7 +541,7 @@
     {
      "nom": "Peine (principes)",
      "slug": "peine-principes",
-     "n": 39
+     "n": 42
     },
     {
      "nom": "Absolution",
@@ -551,7 +551,7 @@
     {
      "nom": "Sursis",
      "slug": "sursis",
-     "n": 9
+     "n": 10
     },
     {
      "nom": "Suggestion commune (Anthony-Cook)",
@@ -621,12 +621,12 @@
     {
      "nom": "Sentence – production de stupéfiants",
      "slug": "sentence-production-de-stupefiants",
-     "n": 0
+     "n": 1
     },
     {
      "nom": "Sentence – refus",
      "slug": "sentence-refus",
-     "n": 0
+     "n": 1
     },
     {
      "nom": "Sentence – refus causant des lésions",
@@ -641,7 +641,7 @@
     {
      "nom": "Sentence – agression sexuelle",
      "slug": "sentence-agression-sexuelle",
-     "n": 3
+     "n": 4
     },
     {
      "nom": "Sentence – violence conjugale",
