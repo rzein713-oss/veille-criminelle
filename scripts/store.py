@@ -1,7 +1,12 @@
-"""Stockage des éléments du site : un fichier par année (data/items-AAAA.json) et un index (data/index.json).
+"""Stockage des éléments du site, conservé à vie.
 
-Rien n'est jamais supprimé : l'historique complet est conservé, réparti par année d'ajout,
-pour que le site ne charge que les années dont il a besoin.
+- data/items/AAAA-MM.json : un fichier par mois d'ajout (date de la décision pour les archives du rattrapage),
+  pour que le site ne télécharge que les mois dont il a besoin, même avec un historique remontant à 1877.
+- data/praticien/AAAA.json : fiches abrégées des décisions, par année de la décision (version Praticien).
+- data/sujets.json : catalogue des sujets (nombre de décisions par sujet, par année et tribunaux présents).
+- data/index.json : date de mise à jour, totaux et liste des mois disponibles.
+
+Seuls les fichiers dont le contenu change sont réécrits.
 """
 import datetime as dt
 import glob
@@ -12,53 +17,100 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(ROOT, "data")
+ITEMS_DIR = os.path.join(DATA_DIR, "items")
+PRO_DIR = os.path.join(DATA_DIR, "praticien")
 INDEX = os.path.join(DATA_DIR, "index.json")
-LEGACY = os.path.join(DATA_DIR, "items.json")
 
 
 def load():
-    items, meta = [], {}
-    for path in sorted(glob.glob(os.path.join(DATA_DIR, "items-*.json"))):
+    items, meta, seen = [], {}, set()
+    paths = sorted(glob.glob(os.path.join(ITEMS_DIR, "*.json")))
+    # anciens formats (un fichier par année, ou un seul fichier) : fusionnés puis retirés à la sauvegarde
+    paths += sorted(glob.glob(os.path.join(DATA_DIR, "items-*.json"))) + glob.glob(os.path.join(DATA_DIR, "items.json"))
+    for path in paths:
         with open(path, encoding="utf-8") as f:
-            items += json.load(f).get("items", [])
+            for i in json.load(f).get("items", []):
+                if i["id"] not in seen:
+                    seen.add(i["id"])
+                    items.append(i)
     if os.path.exists(INDEX):
         with open(INDEX, encoding="utf-8") as f:
             meta = json.load(f)
-    if os.path.exists(LEGACY):  # ancien format (un seul fichier) : fusionné puis retiré à la sauvegarde
-        with open(LEGACY, encoding="utf-8") as f:
-            old = json.load(f)
-        known = {i["id"] for i in items}
-        items += [i for i in old.get("items", []) if i["id"] not in known]
-        meta.setdefault("mis_a_jour", old.get("mis_a_jour"))
     return {"items": items, "mis_a_jour": meta.get("mis_a_jour")}
 
 
+def _write(path, obj, indent=None):
+    """Écrit le fichier seulement si son contenu change (garde l'historique git léger)."""
+    txt = json.dumps(obj, ensure_ascii=False, indent=indent, separators=None if indent is not None else (",", ":"))
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            if f.read() == txt:
+                return
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(txt)
+
+
+def mois(i):
+    m = (i.get("trouve_le") or "")[:7]
+    return m if len(m) == 7 else "0000-00"
+
+
 def save(store, changed=True):
-    os.makedirs(DATA_DIR, exist_ok=True)
-    # Version Praticien : classement de chaque décision par sujet, et catalogue des sujets
     import sujets
+    decisions = [i for i in store["items"] if i.get("col") == "decisions"]
+    for i in decisions:
+        i["sujets"] = sujets.classer(i)
+    _write(os.path.join(DATA_DIR, "sujets.json"), sujets.catalogue(decisions), indent=1)
+
+    # Éléments complets, par mois
+    by_month = {}
     for i in store["items"]:
-        if i.get("col") == "decisions":
-            i["sujets"] = sujets.classer(i)
-    with open(os.path.join(DATA_DIR, "sujets.json"), "w", encoding="utf-8") as f:
-        json.dump(sujets.catalogue([i for i in store["items"] if i.get("col") == "decisions"]), f, ensure_ascii=False, indent=1)
+        by_month.setdefault(mois(i), []).append(i)
+    for m, arr in by_month.items():
+        arr.sort(key=lambda i: (i.get("trouve_le", ""), i.get("date", ""), i["id"]), reverse=True)
+        _write(os.path.join(ITEMS_DIR, f"{m}.json"), {"mois": m, "items": arr}, indent=0)
+    for path in glob.glob(os.path.join(ITEMS_DIR, "*.json")):
+        if os.path.basename(path)[:-5] not in by_month:
+            os.remove(path)
+
+    # Version Praticien : fiches abrégées par année de la décision
+    noms = sujets.noms()
     by_year = {}
-    for i in store["items"]:
-        by_year.setdefault((i.get("trouve_le") or "0000")[:4], []).append(i)
-    for year, arr in by_year.items():
-        arr.sort(key=lambda i: (i.get("trouve_le", ""), i.get("date", "")), reverse=True)
-        with open(os.path.join(DATA_DIR, f"items-{year}.json"), "w", encoding="utf-8") as f:
-            json.dump({"annee": year, "items": arr}, f, ensure_ascii=False, indent=1)
+    for i in decisions:
+        y = (i.get("date") or i.get("trouve_le") or "0000")[:4]
+        by_year.setdefault(y, []).append({
+            "id": i["id"], "m": mois(i), "t": i.get("titre", ""), "r": i.get("reference", ""),
+            "tb": i.get("tribunal", ""), "d": i.get("date", ""), "u": i.get("url", ""),
+            "ro": 1 if i.get("route") else 0, "s": [noms[s] for s in i["sujets"] if s in noms],
+            "res": i.get("resultat", ""), "q": i.get("questions", ""),
+        })
+    for y, arr in by_year.items():
+        arr.sort(key=lambda r: (r["d"], r["id"]), reverse=True)
+        _write(os.path.join(PRO_DIR, f"{y}.json"), {"annee": y, "decisions": arr})
+    for path in glob.glob(os.path.join(PRO_DIR, "*.json")):
+        if os.path.basename(path)[:-5] not in by_year:
+            os.remove(path)
+
     mis_a_jour = store.get("mis_a_jour")
     if changed or not mis_a_jour:
         mis_a_jour = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    comptes = {}
+    for i in store["items"]:
+        k = f"{i['col']}-{i.get('domaine') or ''}"
+        comptes[k] = comptes.get(k, 0) + 1
+    # pour chaque année (date de la décision ou de la publication), les mois de fichier qui en contiennent
+    annees = {}
+    for i in store["items"]:
+        y = (i.get("date") or i.get("trouve_le") or "0000")[:4]
+        annees.setdefault(y, set()).add(mois(i))
     index = {
         "mis_a_jour": mis_a_jour,
         "total": len(store["items"]),
-        "annees": [{"annee": y, "n": len(by_year[y]), "decisions": sum(1 for i in by_year[y] if i["col"] == "decisions")}
-                   for y in sorted(by_year, reverse=True)],
+        "comptes": comptes,
+        "mois": [{"m": m, "n": len(by_month[m])} for m in sorted(by_month, reverse=True)],
+        "annees": {y: sorted(annees[y], reverse=True) for y in sorted(annees, reverse=True)},
     }
-    with open(INDEX, "w", encoding="utf-8") as f:
-        json.dump(index, f, ensure_ascii=False, indent=1)
-    if os.path.exists(LEGACY):
-        os.remove(LEGACY)
+    _write(INDEX, index, indent=1)
+    for path in glob.glob(os.path.join(DATA_DIR, "items-*.json")) + glob.glob(os.path.join(DATA_DIR, "items.json")):
+        os.remove(path)

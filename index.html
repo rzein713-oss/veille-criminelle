@@ -130,6 +130,9 @@ main { padding-bottom: 56px; }
 details.src { font-size: 12.5px; color: var(--faint); }
 details.src summary { cursor: pointer; }
 details.src p { margin: 8px 0 0; }
+.more { display: block; margin: 26px auto 0; padding: 11px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--navy); font: 600 14px var(--f-body); cursor: pointer; box-shadow: var(--shadow); }
+.more:hover { border-color: var(--gold); }
+.more[disabled] { opacity: .6; cursor: progress; }
 .empty { margin-top: 34px; padding: 40px 24px; text-align: center; color: var(--muted); background: var(--card); border: 1px dashed var(--line); border-radius: var(--radius); }
 
 /* Pied de page */
@@ -424,7 +427,7 @@ body.locked { overflow: hidden; }
 
 <script>
 (function () {
-  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: new Set(["30 derniers jours"]), q: "", route: false };
+  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: new Set(["30 derniers jours"]), limit: 100, q: "", route: false };
   const domOf = (i) => i.domaine === "penal" ? "penal" : "criminel";
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
@@ -439,8 +442,8 @@ body.locked { overflow: hidden; }
   /* Période : jours récents (selon la date d'ajout) ou années (selon la date de la décision ou de la publication) */
   const RECENT = { "7 derniers jours": 7, "30 derniers jours": 30 };
   const yearOf = i => (i.date || i.trouve_le || "").slice(0, 4);
-  function periodOptions(items, recents) {
-    return recents.concat([...new Set(items.map(yearOf).filter(y => /^\d{4}$/.test(y)))].sort().reverse());
+  function periodOptions(recents, years) {
+    return recents.concat([...new Set(years)].filter(y => /^\d{4}$/.test(y)).sort().reverse());
   }
   function inPeriod(i, sel, recentKey) {
     if (!sel.size) return true;
@@ -525,20 +528,22 @@ body.locked { overflow: hidden; }
 
   function render() {
     for (const c of ["decisions", "juridique", "presse"]) for (const d of ["criminel", "penal"])
-      $("n-" + c + "-" + d).textContent = state.items.filter(i => i.col === c && domOf(i) === d).length;
+      $("n-" + c + "-" + d).textContent = (comptes[c + "-" + (d === "penal" ? "penal" : "criminel")] || 0);
     const items = state.items.filter(i => i.col === state.col && domOf(i) === state.dom);
     $("cat-label").textContent = state.col === "decisions" ? "Tribunal" : "Catégorie";
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
-    multi("cat", cats, state.cat, render);
-    multi("range", periodOptions(items, ["7 derniers jours", "30 derniers jours"]), state.range, render, "Tout l'historique");
+    multi("cat", cats, state.cat, rerender);
+    multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], annees), state.range, rerender, "Tout l'historique");
     const q = norm(state.q);
     const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
       && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source].join(" ")).includes(q)));
-    $("status").textContent = shown.length + (shown.length > 1 ? " éléments" : " élément");
+    const rest = neededMonths().filter(m => !loaded.has(m));
+    if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
+    $("status").textContent = shown.length + (rest.length ? "+" : "") + (shown.length > 1 ? " éléments" : " élément");
     const list = $("list"); list.replaceChildren();
     if (!shown.length) { list.append(el("div", "empty", items.length ? "Aucun élément pour ces filtres." : "Aucun élément pour l'instant. La prochaine collecte en ajoutera.")); return; }
     const byDay = new Map();
-    for (const i of shown) { const k = i.trouve_le || "—"; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(i); }
+    for (const i of shown.slice(0, state.limit)) { const k = i.trouve_le || "—"; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(i); }
     for (const [day, arr] of byDay) {
       const sec = el("section", "day"), h = el("h2", null, fmtDay(day));
       h.append(el("span", "count", arr.length + (arr.length > 1 ? " ajouts" : " ajout")));
@@ -547,36 +552,53 @@ body.locked { overflow: hidden; }
       sec.append(h, cards);
       list.append(sec);
     }
+    if (shown.length > state.limit || rest.length) {
+      const b = el("button", "more", "Afficher plus"); b.type = "button";
+      b.addEventListener("click", () => { b.disabled = true; state.limit += 100; render(); });
+      list.append(b);
+    }
   }
 
   document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
-    state.col = t.dataset.col; state.dom = t.dataset.dom; state.cat.clear();
+    state.col = t.dataset.col; state.dom = t.dataset.dom; state.cat.clear(); state.limit = 100;
     document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", String(x === t)));
     render();
   }));
-  $("q").addEventListener("input", e => { state.q = e.target.value; render(); });
-  $("route").addEventListener("change", e => { state.route = e.target.checked; render(); });
+  function rerender() { state.limit = 100; render(); }
+  $("q").addEventListener("input", e => { state.q = e.target.value; rerender(); });
+  $("route").addEventListener("change", e => { state.route = e.target.checked; rerender(); });
 
   /* Données : un fichier par année, chargé au besoin (historique conservé à vie) */
-  const loaded = new Set();
-  let years = [];
-  function fetchYear(y) {
-    if (loaded.has(y)) return Promise.resolve();
-    loaded.add(y);
-    return fetch("data/items-" + y + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { state.items = state.items.concat(d.items || []); });
+  const loaded = new Set(), loading = new Set();
+  let mois = [], annees = [], parAnnee = {}, comptes = {};
+  function fetchMonth(m) {
+    if (loaded.has(m) || loading.has(m)) return Promise.resolve();
+    loading.add(m);
+    return fetch("data/items/" + m + ".json", { cache: "no-cache" }).then(r => r.json())
+      .then(d => { state.items = state.items.concat(d.items || []); loaded.add(m); })
+      .finally(() => loading.delete(m));
   }
-  function ensureYears() {
-    const todo = years.filter(y => !loaded.has(y));
-    if (!todo.length) { render(); return; }
-    $("status").textContent = "Chargement des archives…";
-    Promise.all(todo.map(fetchYear)).then(render).catch(() => { $("status").textContent = "Archives indisponibles"; });
+  /* Mois à télécharger pour la période choisie (du plus récent au plus ancien) */
+  function neededMonths() {
+    if (!state.range.size) return mois;
+    const out = new Set();
+    for (const o of state.range) {
+      if (RECENT[o]) { const cut = new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 7); mois.filter(m => m >= cut).forEach(m => out.add(m)); }
+      else (parAnnee[o] || []).forEach(m => out.add(m));
+    }
+    return mois.filter(m => out.has(m));
+  }
+  function loadMonths(list) {
+    $("status").textContent = "Chargement…";
+    Promise.all(list.map(fetchMonth)).then(render).catch(() => { $("status").textContent = "Archives indisponibles"; });
   }
   function load() {
     fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => {
-      years = (ix.annees || []).map(a => a.annee);
+      mois = (ix.mois || []).map(a => a.m); comptes = ix.comptes || {};
+      parAnnee = ix.annees || {}; annees = Object.keys(parAnnee);
       $("stamp-date").replaceChildren("Mise à jour : ", el("b", null, ix.mis_a_jour ? new Date(ix.mis_a_jour).toLocaleString("fr-CA", { dateStyle: "long", timeStyle: "short" }) : "—"));
-      $("stamp-count").replaceChildren(el("b", null, String(ix.total || 0)), (ix.total || 0) > 1 ? " éléments" : " élément");
-      ensureYears();
+      $("stamp-count").replaceChildren(el("b", null, (ix.total || 0).toLocaleString("fr-CA")), (ix.total || 0) > 1 ? " éléments" : " élément");
+      render();
     }).catch(() => { $("stamp-date").textContent = "Données indisponibles"; $("list").replaceChildren(el("div", "empty", "Impossible de charger les données pour le moment.")); });
   }
 
@@ -602,20 +624,22 @@ body.locked { overflow: hidden; }
     return h.map(x => (x >>> 0).toString(16).padStart(8, "0")).join("");
   }
   /* Version praticien : jurisprudence par sujet */
-  let cat = null, proLoaded = false, decisions = [], proSlug = "";
-  const pro = { trib: new Set(), range: new Set() };
+  let cat = null, proLoaded = false, proSlug = "";
+  const pro = { trib: new Set(), range: new Set(), limit: 50 };
+  const proYears = new Map(), monthCache = new Map();
   function loadPro() {
     if (proLoaded) return Promise.resolve();
     proLoaded = true;
-    return Promise.all([
-      fetch("data/sujets.json", { cache: "no-cache" }).then(r => r.json()),
-      fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()),
-    ]).then(([c, ix]) => {
-      cat = c;
-      years = (ix.annees || []).map(a => a.annee);
-      return Promise.all(years.map(fetchYear));
-    }).then(() => { decisions = state.items.filter(i => i.col === "decisions"); })
+    return fetch("data/sujets.json", { cache: "no-cache" }).then(r => r.json()).then(c => { cat = c; })
       .catch(() => { proLoaded = false; $("pro-groups").replaceChildren(el("div", "empty", "Impossible de charger les sujets pour le moment.")); });
+  }
+  function proYear(y) {
+    if (!proYears.has(y)) proYears.set(y, fetch("data/praticien/" + y + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.decisions || []).catch(() => { proYears.delete(y); return []; }));
+    return proYears.get(y);
+  }
+  function monthFile(m) {
+    if (!monthCache.has(m)) monthCache.set(m, fetch("data/items/" + m + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.items || []).catch(() => { monthCache.delete(m); return []; }));
+    return monthCache.get(m);
   }
   function renderProHome() {
     if (!cat) return;
@@ -638,40 +662,73 @@ body.locked { overflow: hidden; }
   }
   function pcard(i) {
     const art = el("article", "pcard"), meta = el("div", "meta");
-    if (i.tribunal) meta.append(el("span", "chip", i.tribunal));
-    if (i.route) meta.append(el("span", "chip route", "Route"));
-    meta.append(el("span", null, [i.reference, i.date ? "Rendue le " + fmtShort(i.date) : ""].filter(Boolean).join(" · ")));
-    const h = el("h3"), u = safeUrl(i.url);
-    if (u) { const a = el("a", null, i.titre || "(sans titre)"); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); } else h.textContent = i.titre || "";
+    if (i.tb) meta.append(el("span", "chip", i.tb));
+    if (i.ro) meta.append(el("span", "chip route", "Route"));
+    meta.append(el("span", null, [i.r, i.d ? "Rendue le " + fmtShort(i.d) : ""].filter(Boolean).join(" · ")));
+    const h = el("h3"), u = safeUrl(i.u);
+    if (u) { const a = el("a", null, i.t || "(sans titre)"); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); } else h.textContent = i.t || "";
     art.append(meta, h);
-    const res = el("p", "res"); res.append(el("b", null, "Résultat"), i.resultat || "Non précisé par la source"); art.append(res);
-    if (i.questions) { const q = el("p", "q"); q.append(el("b", null, "Question"), i.questions); art.append(q); }
+    const res = el("p", "res"); res.append(el("b", null, "Résultat"), i.res || "Non précisé par la source"); art.append(res);
+    if (i.q) { const q = el("p", "q"); q.append(el("b", null, "Question"), i.q); art.append(q); }
     const d = el("details"); d.append(el("summary", null, "Fiche complète"));
-    const dl = el("dl", "facts");
-    const row = (label, txt) => { if (txt) dl.append(el("dt", null, label), el("dd", null, txt)); };
-    row("Résumé des faits", i.faits || i.resume); row("Motifs de la décision", i.motifs); row("Dispositions", i.dispositions);
-    d.append(dl); art.append(d);
+    const dl = el("dl", "facts"); dl.append(el("dd", "na", "Chargement…")); d.append(dl);
+    d.addEventListener("toggle", () => {
+      if (!d.open || d.dataset.ok) return;
+      d.dataset.ok = "1";
+      monthFile(i.m).then(items => {
+        const f = items.find(x => x.id === i.id) || {};
+        dl.replaceChildren();
+        const row = (label, txt) => { if (txt) dl.append(el("dt", null, label), el("dd", null, txt)); };
+        row("Résumé des faits", f.faits || f.resume); row("Motifs de la décision", f.motifs); row("Dispositions", f.dispositions);
+        if (!dl.children.length) dl.append(el("dd", "na", "Aucun détail supplémentaire fourni par la source."));
+      });
+    });
+    art.append(d);
     if (u) { const f = el("div", "foot"), a = el("a", "open", "Lire la décision ↗"); a.href = u; a.target = "_blank"; a.rel = "noopener"; f.append(a); art.append(f); }
     return art;
   }
+  let proRun = 0;
   function renderProSujet() {
     let sujet = null, groupe = "";
     for (const g of (cat ? cat.groupes : [])) for (const x of g.sujets) if (x.slug === proSlug) { sujet = x; groupe = g.nom; }
     if (!sujet) { $("pro-titre").textContent = "Sujet introuvable"; $("pro-list").replaceChildren(); return; }
     $("pro-groupe").textContent = groupe; $("pro-titre").textContent = sujet.nom;
-    let list = decisions.filter(i => (i.sujets || []).includes(sujet.nom));
-    const tribs = [...new Set(list.map(i => i.tribunal).filter(Boolean))].sort();
-    multi("pro-trib", tribs, pro.trib, renderProSujet);
-    multi("pro-range", periodOptions(list, ["30 derniers jours"]), pro.range, renderProSujet, "Tout l'historique");
-    list = list.filter(i => (!pro.trib.size || pro.trib.has(i.tribunal)) && inPeriod(i, pro.range, x => x.date || x.trouve_le))
-      .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-    $("pro-status").textContent = list.length + (list.length > 1 ? " décisions" : " décision");
-    const box = $("pro-list"); box.replaceChildren();
-    if (!list.length) { box.append(el("div", "empty", "Aucune décision pour ce sujet et ces filtres pour l'instant. Les nouvelles décisions sont classées automatiquement deux fois par jour.")); return; }
-    for (const i of list) box.append(pcard(i));
+    const ans = Object.keys(sujet.ans || {}).sort().reverse();
+    multi("pro-trib", sujet.tb || [], pro.trib, proRerender);
+    multi("pro-range", periodOptions(["30 derniers jours"], ans), pro.range, proRerender, "Tout l'historique");
+    // années à parcourir pour la période choisie
+    let years = ans;
+    if (pro.range.size) {
+      const want = new Set();
+      for (const o of pro.range) {
+        if (RECENT[o]) { const cut = new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 4); ans.filter(y => y >= cut).forEach(y => want.add(y)); }
+        else want.add(o);
+      }
+      years = ans.filter(y => want.has(y));
+    }
+    const run = ++proRun, box = $("pro-list");
+    $("pro-status").textContent = "Chargement…";
+    const keep = r => r.s.includes(sujet.id) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date);
+    (async () => {
+      const list = []; let k = 0;
+      while (k < years.length && list.length <= pro.limit) { list.push(...(await proYear(years[k])).filter(keep)); k++; }
+      if (run !== proRun) return;
+      const more = list.length > pro.limit || k < years.length;
+      const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size ? (sujet.ans[y] || 0) : 0), 0);
+      $("pro-status").textContent = (total || list.length) + (k < years.length && !total ? "+" : "") + ((total || list.length) > 1 ? " décisions" : " décision");
+      box.replaceChildren();
+      if (!list.length) { box.append(el("div", "empty", "Aucune décision pour ce sujet et ces filtres pour l'instant. Les nouvelles décisions sont classées automatiquement deux fois par jour.")); return; }
+      for (const r of list.slice(0, pro.limit)) box.append(pcard(r));
+      if (more) {
+        const b = el("button", "more", "Afficher plus"); b.type = "button";
+        b.addEventListener("click", () => { b.disabled = true; pro.limit += 50; renderProSujet(); });
+        box.append(b);
+      }
+    })();
   }
+  function proRerender() { pro.limit = 50; renderProSujet(); }
   function showPro(slugArg) {
-    proSlug = slugArg || "";
+    proSlug = slugArg || ""; pro.limit = 50;
     $("pro-home").hidden = !!proSlug; $("pro-sujet").hidden = !proSlug;
     loadPro().then(() => { if (proSlug) renderProSujet(); else renderProHome(); });
   }

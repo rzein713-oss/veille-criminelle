@@ -738,6 +738,11 @@ def main():
         store["items"].append(item)
         known.add(iid)
         added += 1
+    traiter(store, added)
+
+
+def traiter(store, added):
+    """Mise en forme, filtres et classement de tous les éléments, puis sauvegarde (collecte et rattrapage)."""
     for i in store["items"]:
         if i["col"] == "juridique" and i.get("source") == "Parlement du Canada (LEGISinfo)" and not i.get("doc"):
             m = re.search(r"/(?:projet-de-loi|bill)/(\d+-\d+)/([a-z]-\d+)", i.get("url", ""), re.I)

@@ -202,11 +202,22 @@ def classer(item):
     return out
 
 
+def noms():
+    """Numéro de chaque sujet (fiches abrégées de la version Praticien)."""
+    return {nom: k for k, (_, nom, *_r) in enumerate(SUJETS)}
+
+
 def catalogue(items):
-    """Structure des sujets pour le site, avec le nombre de décisions par sujet."""
-    n = {}
+    """Structure des sujets pour le site : nombre de décisions par sujet, par année, et tribunaux présents."""
+    n, ans, trib = {}, {}, {}
     for i in items:
+        y = (i.get("date") or i.get("trouve_le") or "0000")[:4]
         for s in i.get("sujets", []):
             n[s] = n.get(s, 0) + 1
-    return {"groupes": [{"nom": g, "sujets": [{"nom": nom, "slug": slug(nom), "n": n.get(nom, 0)}
-                                             for gg, nom, *_ in SUJETS if gg == g]} for g in GROUPES]}
+            ans.setdefault(s, {})[y] = ans.setdefault(s, {}).get(y, 0) + 1
+            if i.get("tribunal"):
+                trib.setdefault(s, set()).add(i["tribunal"])
+    return {"groupes": [{"nom": g, "sujets": [{"nom": nom, "id": k, "slug": slug(nom), "n": n.get(nom, 0),
+                                               "ans": dict(sorted(ans.get(nom, {}).items(), reverse=True)),
+                                               "tb": sorted(trib.get(nom, ()))}
+                                              for k, (gg, nom, *_r) in enumerate(SUJETS) if gg == g]} for g in GROUPES]}
