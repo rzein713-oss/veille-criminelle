@@ -4,6 +4,19 @@
 {
 "col": "presse",
 "categorie": "Crimes et procès",
+"titre": "Fusillade mortelle au festival Caribana 2025 : l’accusé plaide non coupable",
+"date": "2026-12-15",
+"resume": "Mitch Rambali est accusé du meurtre non prémédité de Jeshua Buchoon, survenu en 2025 à Toronto.",
+"url": "https://ici.radio-canada.ca/article/info/2307311/mitch-rambali-caribana-jeshua-buchoon",
+"source": "Radio-Canada",
+"id": "presse:fusillade mortelle au festival caribana 2025 l accusé plaide non coupable",
+"trouve_le": "2026-12-14",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
 "titre": "Viol collectif d’une extrême violence | Un agresseur tortionnaire veut purger sa peine à la maison pour éviter l’expulsion",
 "date": "2026-12-14",
 "resume": "Un Montréalais qui a agressé sexuellement une femme pendant des heures avec ses complices tortionnaires espère purger sa peine à la maison afin d’éviter son expulsion du pays. Son rôle « important » dans l’agression nécessite au contraire une peine de pénitencier, selon la Couronne.",
@@ -36,6 +49,19 @@
 "url": "https://ici.radio-canada.ca/article/info/2307213/jayden-cann-accusation-meurtre-gregory-woolley",
 "source": "Radio-Canada",
 "id": "presse:un suspect arrêté en lien avec le meurtre du parrain des gangs de rue gregory woolley",
+"trouve_le": "2026-12-14",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Un policier de Laval accusé de voies de fait graves lors d’une intervention",
+"date": "2026-12-14",
+"resume": "Un policier de Laval fera face à la justice car il aurait grièvement blessé un citoyen lors d’une intervention, en octobre 2025.",
+"url": "https://www.journaldequebec.com/2026/12/14/un-policier-de-laval-accuse-de-voies-de-fait-graves-lors-dune-intervention",
+"source": "Journal de Québec",
+"id": "presse:un policier de laval accusé de voies de fait graves lors d une intervention",
 "trouve_le": "2026-12-14",
 "domaine": "criminel",
 "route": false
@@ -94,6 +120,19 @@
 },
 {
 "col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Policiers du poste 39: un procès de conduite dangereuse en péril à cause d’un agent accusé",
+"date": "2026-12-14",
+"resume": "Un procès pour conduite dangereuse est maintenant en péril, car la Couronne municipale ne veut plus faire témoigner un des policiers impliqués.",
+"url": "https://www.journaldequebec.com/2026/12/14/policiers-du-poste-39-un-proces-de-conduite-dangereuse-en-peril-a-cause-dun-agent-accuse",
+"source": "Journal de Québec",
+"id": "presse:policiers du poste 39 un procès de conduite dangereuse en péril à cause d un agent accusé",
+"trouve_le": "2026-12-14",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
 "categorie": "Police et enquêtes",
 "titre": "Ontario man arrested in killing of Montreal organized crime leader",
 "date": "2026-12-14",
@@ -117,6 +156,19 @@
 "trouve_le": "2026-12-14",
 "domaine": "criminel",
 "route": true
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Meurtre du caïd Gregory Woolley à Saint-Jean-sur-Richelieu: un suspect arrêté en Ontario",
+"date": "2026-12-14",
+"resume": "Le meurtre retentissant du caïd Gregory Woolley commis il y a près de trois ans pourrait avoir été solutionné.",
+"url": "https://www.journaldequebec.com/2026/12/14/meurtre-de-gregory-woolley-a-saint-jean-sur-richelieu-un-suspect-arrete-en-ontario",
+"source": "Journal de Québec",
+"id": "presse:meurtre du caïd gregory woolley à saint jean sur richelieu un suspect arrêté en ontario",
+"trouve_le": "2026-12-14",
+"domaine": "criminel",
+"route": false
 },
 {
 "col": "presse",
@@ -166,6 +218,32 @@
 "url": "https://ici.radio-canada.ca/article/info/2307228/surete-quebec-policier-papineauville-maniwaki",
 "source": "Radio-Canada",
 "id": "presse:des élus de l outaouais dénoncent la désuétude de postes de la sq",
+"trouve_le": "2026-12-14",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "Arrestation à Chibougamau: ivre au guidon de son vélo électrique",
+"date": "2026-12-14",
+"resume": "Un quinquagénaire a été arrêté après avoir commis des infractions au Code de la sécurité routière alors qu’il était ivre sur son vélo électrique.",
+"url": "https://www.journaldequebec.com/2026/12/14/arrestation-a-chibougamau-ivre-au-guidon-de-son-velo-electrique",
+"source": "Journal de Québec",
+"id": "presse:arrestation à chibougamau ivre au guidon de son vélo électrique",
+"trouve_le": "2026-12-14",
+"domaine": "penal",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Système carcéral",
+"titre": "18 mois de prison pour avoir agressé des inconnues dans la rue et dans un autobus du RTC",
+"date": "2026-12-14",
+"resume": "Anthony Dufresne avait pu être identifié grâce à un appel à tous des autorités policières.",
+"url": "https://www.journaldequebec.com/2026/12/15/18-mois-pour-un-agresseur-qui-sen-prenait-a-des-inconnues-dans-la-rue-ou-des-autobus",
+"source": "Journal de Québec",
+"id": "presse:18 mois de prison pour avoir agressé des inconnues dans la rue et dans un autobus du rtc",
 "trouve_le": "2026-12-14",
 "domaine": "criminel",
 "route": false

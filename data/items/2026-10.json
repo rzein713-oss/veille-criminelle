@@ -7,18 +7,18 @@
 "reference": "2026 QCCQ 5641",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-30",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (contacts sexuels). Éléments de contexte : circonstances aggravantes, récidive et abus de confiance; crédit de détention; entente sur la détention présentencielle.",
+"resume": "L'accusé a été déclaré coupable de contacts sexuels en vertu de l'article 151a) du Code criminel. La poursuite et la défense ont débattu de la détermination de la peine en tenant compte des circonstances aggravantes, de la récidive et de l'abus de confiance, ainsi que du crédit de détention provisoire.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5641/2026qccq5641.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5641",
 "trouve_le": "2026-10-30",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Contacts sexuels — Code criminel, art. 151a) — Application des principes des art. 718 à 718.2 et 718.1 — La peine respecte-t-elle la proportionnalité et la parité des peines après R. c. Friesen? — Circonstances aggravantes, récidive et abus de confiance — Peine d’emprisonnement imposée | Procédure — Détention provisoire — Crédit de détention — Entente sur la détention présentencielle — Calcul du reliquat à purger après soustraction de la détention provisoire — Le crédit majoré devait-il être accordé selon les positions conjointes des parties? — Modalités inscrites au mandat de dépôt — Crédit de détention accordé, peine ajustée sans contestation",
-"questions": "La peine respecte-t-elle la proportionnalité et la parité des peines après R. c. Friesen? Le crédit majoré devait-il être accordé selon les positions conjointes des parties?",
-"resultat": "Peine d’emprisonnement imposée; Crédit de détention accordé",
+"questions": "La peine imposée respecte-t-elle la proportionnalité et la parité après R. c. Friesen, et quel est le calcul du reliquat à purger après le crédit de détention provisoire selon l'entente des parties ?",
+"resultat": "Une peine d'emprisonnement a été imposée et le crédit de détention a été accordé avec un ajustement de la peine sans contestation.",
 "dispositions": "Code criminel, art. 151a)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (contacts sexuels). Éléments de contexte : circonstances aggravantes, récidive et abus de confiance; crédit de détention; entente sur la détention présentencielle.",
-"motifs": "Application des principes des art. 718 à 718.2 et 718.1.",
+"faits": "L'accusé a été déclaré coupable de contacts sexuels en vertu de l'article 151a) du Code criminel. La poursuite et la défense ont débattu de la détermination de la peine en tenant compte des circonstances aggravantes, de la récidive et de l'abus de confiance, ainsi que du crédit de détention provisoire.",
+"motifs": "Le tribunal a appliqué les principes de détermination de la peine prévus aux articles 718 à 718.2 et 718.1 du Code criminel, en respectant la proportionnalité et la parité des peines à la lumière de la jurisprudence R. c. Friesen. Il a également entériné l'entente intervenue entre les parties concernant le calcul du crédit pour la détention provisoire et le reliquat à purger.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -28,7 +28,14 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle",
 "Sentence – agression sexuelle"
-]
+],
+"en": {
+"questions": "Does the imposed sentence respect proportionality and parity following R. v. Friesen, and what is the calculation of the remaining sentence to serve after subtracting the presentence custody credit according to the parties' agreement?",
+"faits": "The accused was found guilty of sexual interference under section 151(a) of the Criminal Code. The Crown and the defense made submissions on sentencing, considering aggravating circumstances, recidivism, and breach of trust, as well as credit for presentence custody.",
+"motifs": "The court applied the sentencing principles set out in sections 718 to 718.2 and 718.1 of the Criminal Code, ensuring proportionality and parity in light of R. v. Friesen. It also endorsed the joint submission and agreement reached by the parties regarding the calculation of the credit for presentence custody and the remaining time to serve.",
+"resultat": "A term of imprisonment was imposed and the presentence custody credit was granted with the sentence adjusted without contest."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -36,18 +43,18 @@
 "reference": "2026 QCCA 1469",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-30",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel d’une déclaration de culpabilité (introduction par effraction, harcèlement criminel). Éléments de contexte : voies de fait dans une maison d’habitation; contrôle en appel d’un jugement de culpabilité; thèse du cellulaire subtilisé et conversation créée.",
+"resume": "M. Parent était accusé d'introduction par effraction, de harcèlement criminel et de voies de fait dans une maison d'habitation, notamment en lien avec des messages textes, des cartes d'appel 9-1-1 et l'utilisation d'une clé et d'une puce d'accès. L'appelant contestait la crédibilité de la preuve, l'absence d'invitation implicite d'entrer et cherchait à faire admettre une nouvelle preuve en appel.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1469/2026qcca1469.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1469",
 "trouve_le": "2026-10-30",
 "source_resume": "Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Introduction par effraction, harcèlement criminel — Voies de fait dans une maison d’habitation — Contrôle en appel d’un jugement de culpabilité — Intervention refusée en l’absence d’erreur démontrée — Appréciation globale de la preuve confirmée — Appel rejeté | Preuve — Appréciation de la preuve — Messages textes, crédibilité — Thèse du cellulaire subtilisé et conversation créée — Cartes d’appel 9-1-1 comme preuve préconstituée — La preuve soulève-t-elle un doute raisonnable sur la possession du téléphone ? — Témoignage et valeur probante examinés — Aucune intervention justifiée — Appel rejeté | Procédure — Nouvelle preuve en appel — Intérêt de la justice — Cartes d’appel au 9-1-1 produites sans requête — Pouvoir d’autoriser une nouvelle preuve malgré l’absence de requête — La nouvelle preuve aurait-elle une incidence sur le jugement de culpabilité ? — Preuve déjà couverte par témoignages — Admission jugée non opportune — Appel rejeté | Infractions criminelles et réglementaires — Introduction par effraction — Invitation implicite — Clé et puce d’accès à la propriété — Relation amoureuse alléguée et invitation permanente — Contradiction entre témoignages sur la remise de la clé — Le juge pouvait-il conclure hors de tout doute raisonnable à l’absence d’invitation implicite d’entrer ? — Conclusion maintenue — Appel rejeté",
-"questions": "La preuve soulève-t-elle un doute raisonnable sur la possession du téléphone? La nouvelle preuve aurait-elle une incidence sur le jugement de culpabilité? Le juge pouvait-il conclure hors de tout doute raisonnable à l’absence d’invitation implicite d’entrer?",
-"resultat": "Intervention refusée en l’absence d’erreur démontrée; Appréciation globale de la preuve confirmée; Appel rejeté; Conclusion maintenue",
+"questions": "La Cour d'appel pouvait-elle intervenir à l'égard de la déclaration de culpabilité pour introduction par effraction, harcèlement criminel et voies de fait, quant à l'appréciation de la preuve, la gestion d'une nouvelle preuve et la conclusion relative à l'absence d'invitation implicite d'entrer ?",
+"resultat": "L'appel de M. Parent est rejeté.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel d’une déclaration de culpabilité (introduction par effraction, harcèlement criminel). Éléments de contexte : voies de fait dans une maison d’habitation; contrôle en appel d’un jugement de culpabilité; thèse du cellulaire subtilisé et conversation créée.",
-"motifs": "Appréciation de la preuve. Messages textes, crédibilité. Aucune intervention justifiée. Pouvoir d’autoriser une nouvelle preuve malgré l’absence de requête.",
+"faits": "M. Parent était accusé d'introduction par effraction, de harcèlement criminel et de voies de fait dans une maison d'habitation, notamment en lien avec des messages textes, des cartes d'appel 9-1-1 et l'utilisation d'une clé et d'une puce d'accès. L'appelant contestait la crédibilité de la preuve, l'absence d'invitation implicite d'entrer et cherchait à faire admettre une nouvelle preuve en appel.",
+"motifs": "La Cour d'appel refuse d'intervenir en l'absence d'erreur démontrée, confirmant l'appréciation globale de la preuve et la conclusion du juge de première instance quant à l'absence d'invitation implicite. Elle conclut en outre que l'admission de la nouvelle preuve relative aux cartes d'appel au 9-1-1 n'est pas opportune dans l'intérêt de la justice, cette preuve étant déjà couverte par les témoignages et n'ayant pas d'incidence déterminante sur le jugement.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -60,7 +67,14 @@
 "Voies de fait",
 "Harcèlement criminel",
 "Introduction par effraction"
-]
+],
+"en": {
+"questions": "Could the Court of Appeal intervene regarding the conviction for break and enter, criminal harassment, and assault, with respect to the assessment of the evidence, the management of fresh evidence, and the conclusion concerning the absence of an implied invitation to enter?",
+"faits": "Mr. Parent was charged with break and enter, criminal harassment, and assault in a dwelling-house, notably concerning text messages, 9-1-1 call records, and the use of a key and access fob. The appellant challenged the credibility of the evidence, the absence of an implied invitation to enter, and sought to introduce fresh evidence on appeal.",
+"motifs": "The Court of Appeal declines to intervene in the absence of a demonstrated error, confirming the global assessment of the evidence and the trial judge's conclusion regarding the absence of an implied invitation. Furthermore, it concludes that the admission of the fresh evidence concerning the 9-1-1 call records is not in the interest of justice, as this evidence was already covered by testimony and would not have had a decisive impact on the judgment.",
+"resultat": "The appeal by Mr. Parent is dismissed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -68,25 +82,32 @@
 "reference": "2026 QCCA 1443",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-30",
-"resume": "La Cour d'appel du Québec se prononce en matière de procédure d’appel en matière criminelle (règles de la Cour d’appel du Québec en matière criminelle (R.C.a.Q.m.c.)). Éléments de contexte : appelant détenu, audience à la Cour d’appel; refus de se déplacer depuis le centre de détention; représentation par avocat.",
+"resume": "L'appelant M. Tremblay a refusé de se déplacer depuis le centre de détention et de comparaître par visioconférence, en plus de ne plus collaborer avec son avocate et de rompre le lien de confiance, malgré les tentatives infructueuses de cette dernière pour le joindre.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1443/2026qcca1443.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1443",
 "trouve_le": "2026-10-30",
 "source_resume": "Infractions criminelles et réglementaires — Procédure d’appel en matière criminelle — Règles de la Cour d’appel du Québec en matière criminelle (R.C.a.Q.m.c.) — Appelant détenu, audience à la Cour d’appel — Refus de se déplacer depuis le centre de détention — L’appel a l’apparence d’être abandonné? — Dossier porté sur un rôle spécial, Requête accueillie | Procédure — Représentation par avocat — Cessation d’occuper — Manque de collaboration, lien de confiance rompu — Tentatives infructueuses de joindre l’appelant — L’avocate peut-elle obtenir l’autorisation de cesser d’occuper? — Retour de la divulgation de la preuve au ministère public — Requête accueillie, Autorisation accordée | Communications et technologie — Visioconférence judiciaire — Présence à l’audience — Centre de détention, refus de comparaître par visioconférence — Vérification par appel téléphonique au centre carcéral — Le refus de se présenter par visioconférence empêche-t-il la tenue utile des prochaines étapes? — Assistance d’un avocat de l’aide juridique vaine — Refus constaté, Suite procédurale engagée | Procédure — Désistement implicite — Apparence d’abandon d’appel — R.C.a.Q.m.c., art. 80 — Absence de collaboration, absence à l’audience — L’appel a-t-il l’apparence d’être abandonné au sens de l’art. 80? — Dossier non déféré en gestion — Apparence d’abandon retenue, Dossier porté sur un rôle spécial | Procédure — Administration du dossier d’appel — Rôle spécial — Après cessation d’occuper, appelant sans…",
-"questions": "L’appel a l’apparence d’être abandonné? L’avocate peut-elle obtenir l’autorisation de cesser d’occuper? Le refus de se présenter par visioconférence empêche-t-il la tenue utile des prochaines étapes? L’appel a-t-il l’apparence d’être abandonné au sens de l’art. 80?",
-"resultat": "Requête accueillie; Autorisation accordée",
+"questions": "L'appelant ayant refusé de se déplacer ou de comparaître par visioconférence et ayant rompu le lien de confiance avec son avocate, l'appel a-t-il l'apparence d'être abandonné au sens de l'article 80 des Règles de la Cour d'appel du Québec en matière criminelle, et l'avocate peut-elle obtenir l'autorisation de cesser d'occuper?",
+"resultat": "La requête pour cesser d'occuper est accueillie et l'autorisation est accordée, le dossier étant porté sur un rôle spécial pour apparence d'abandon d'appel.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière de procédure d’appel en matière criminelle (règles de la Cour d’appel du Québec en matière criminelle (R.C.a.Q.m.c.)). Éléments de contexte : appelant détenu, audience à la Cour d’appel; refus de se déplacer depuis le centre de détention; représentation par avocat.",
-"motifs": "Manque de collaboration, lien de confiance rompu. Absence de collaboration, absence à l’audience. Apparence d’abandon retenue, Dossier porté sur un rôle spécial.",
+"faits": "L'appelant M. Tremblay a refusé de se déplacer depuis le centre de détention et de comparaître par visioconférence, en plus de ne plus collaborer avec son avocate et de rompre le lien de confiance, malgré les tentatives infructueuses de cette dernière pour le joindre.",
+"motifs": "La Cour applique les dispositions de la procédure d'appel en matière criminelle, notamment l'article 80 des Règles de la Cour d'appel du Québec, en constatant le refus de l'appelant de participer aux étapes judiciaires et l'absence de collaboration justifiant la cessation d'occuper de l'avocate, ce qui donne à l'appel l'apparence d'être abandonné.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Communication de la preuve (Stinchcombe)",
 "Appel",
 "Participation, complot, tentative"
-]
+],
+"en": {
+"questions": "Given that the appellant refused to travel or appear by videoconference and broke the bond of trust with his counsel, does the appeal appear to be abandoned under rule 80 of the Court of Appeal of Quebec Criminal Appeals Rules, and can counsel be granted permission to cease acting?",
+"faits": "The appellant, M. Tremblay, refused to travel from the detention center and to appear by videoconference, while also failing to cooperate with his counsel and breaking the bond of trust, despite counsel's unsuccessful attempts to reach him.",
+"motifs": "The Court applies the provisions of criminal appeal procedure, notably rule 80 of the Court of Appeal of Quebec Criminal Appeals Rules, noting the appellant's refusal to participate in judicial steps and the lack of cooperation justifying counsel's motion to cease acting, thereby giving the appeal the appearance of being abandoned.",
+"resultat": "The motion to cease acting is granted and the authorization is given, with the file being placed on a special docket due to the appearance of an abandoned appeal."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -94,24 +115,32 @@
 "reference": "2026 QCCA 1438",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-30",
-"resume": "La Cour d'appel du Québec se prononce en matière d’infractions d’ordre sexuel (ordonnance de non-publication). Éléments de contexte : article 486.4 C.cr. et interdiction de publier l’identité; agression sexuelle et avoir rendu accessible à un enfant du matériel sexuellement explicite; mise en liberté pendant l’appel.",
+"resume": "L'accusé a été déclaré coupable d'agression sexuelle et d'avoir rendu accessible à un enfant du matériel sexuellement explicite, puis il conteste son verdict en invoquant un verdict déraisonnable, une erreur judiciaire et une motivation inadéquate du tribunal. Il demande sa mise en liberté en attendant la décision de la Cour d'appel, tout en faisant face à une ordonnance de non-publication et de protection de la victime.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1438/2026qcca1438.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1438",
 "trouve_le": "2026-10-30",
 "source_resume": "Infractions criminelles et réglementaires — Infractions d’ordre sexuel — Ordonnance de non-publication — Article 486.4 C.cr. et interdiction de publier l’identité — Agression sexuelle et avoir rendu accessible à un enfant du matériel sexuellement explicite — Conditions imposées visant la protection de la victime — Ordonnance limitant la publication maintenue, Mise en liberté ordonnée | Procédure — Mise en liberté pendant l’appel — Critère de non-futilité — Par. 679(3) C.cr. appliqué — Moyens d’appel invoqués, verdict déraisonnable et erreur judiciaire — Motivation inadéquate alléguée faisant obstacle à l’examen en appel — L’appel est-il « non futile » au sens de R. c. Oland ? — Critère satisfait, Mise en liberté accordée | Procédure — Mise en liberté pendant l’appel — Risque de fuite — Par. 679(3) C.cr. et comparution — Respect antérieur des conditions de mise en liberté — Domicile imposé et dépôt du passeport — Le risque de fuite fait-il obstacle à la mise en liberté pendant l’appel ? — Risque jugé faible, Mise en liberté ordonnée | Procédure — Mise en liberté pendant l’appel — Intérêt public — Par. 679(3) C.cr. et mise en balance — Sécurité du public et confiance envers l’administration de la justice — Références à Charest c. R. et R. c. Oland — La détention est-elle nécessaire dans l’intérêt public ? — Critère rempli, Requête accueillie | Interprétation législative — Compétence — Suspension d’ordonnances — Absence de compétence alléguée sous le Code criminel — Ordonnance…",
-"questions": "L’appel est-il « non futile » au sens de R. c. Oland? Le risque de fuite fait-il obstacle à la mise en liberté pendant l’appel? La détention est-elle nécessaire dans l’intérêt public?",
-"resultat": "Conditions imposées visant la protection de la victime; Ordonnance limitant la publication maintenue; Mise en liberté ordonnée; Mise en liberté accordée; Domicile imposé et dépôt du passeport; Requête accueillie",
+"questions": "L'appel de l'accusé est-il non futile au sens de l'arrêt Oland, le risque de fuite est-il faible et la détention est-elle injustifiée dans l'intérêt public pour justifier sa mise en liberté pendant l'appel ?",
+"resultat": "La requête pour mise en liberté pendant l'appel est accueillie.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’infractions d’ordre sexuel (ordonnance de non-publication). Éléments de contexte : article 486.4 C.cr. et interdiction de publier l’identité; agression sexuelle et avoir rendu accessible à un enfant du matériel sexuellement explicite; mise en liberté pendant l’appel.",
-"motifs": "Critère de non-futilité. Par. 679(3) C.cr. appliqué. Moyens d’appel invoqués, verdict déraisonnable et erreur judiciaire. Absence de compétence alléguée sous le Code criminel. Jurisprudence appliquée : Charest c. R. et R. c. Oland.",
+"faits": "L'accusé a été déclaré coupable d'agression sexuelle et d'avoir rendu accessible à un enfant du matériel sexuellement explicite, puis il conteste son verdict en invoquant un verdict déraisonnable, une erreur judiciaire et une motivation inadéquate du tribunal. Il demande sa mise en liberté en attendant la décision de la Cour d'appel, tout en faisant face à une ordonnance de non-publication et de protection de la victime.",
+"motifs": "La Cour d'appel applique les critères du paragraphe 679(3) du Code criminel et de la jurisprudence Oland, concluant que l'appel n'est pas futile, que le risque de fuite est faible compte tenu du respect antérieur des conditions, et que la mise en balance de l'intérêt public ne milite pas en faveur de la détention.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Confessions",
 "Appel",
 "Agression sexuelle"
-]
+],
+"en": {
+"questions": "Is the appellant's appeal not frivolous within the meaning of R. v. Oland, is the flight risk low, and is detention unnecessary in the public interest to justify release pending appeal?",
+"faits": "The accused was convicted of sexual assault and making sexually explicit material accessible to a child, and is challenging the verdict on the grounds of an unreasonable verdict, miscarriage of justice, and inadequate reasons. The accused seeks release pending appeal while subject to a non-publication and victim protection order.",
+"motifs": "The Court of Appeal applies the criteria under subsection 679(3) of the Criminal Code and the Oland jurisprudence, concluding that the appeal is not frivolous, the flight risk is low given prior compliance with conditions, and the public interest balancing test does not favor detention.",
+"resultat": "The application for release pending appeal is granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -119,25 +148,32 @@
 "reference": "2026 QCCA 1436",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-30",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (requête en nouvelle preuve). Éléments de contexte : faits postérieurs au prononcé de la peine invoqués; déclaration solennelle, transcriptions et jugement de transfèrement versés; requête déférée à la formation au fond.",
+"resume": "L'accusé a sollicité l'autorisation de présenter une nouvelle preuve en appel invoquant des faits postérieurs au prononcé de la peine, ce que la poursuite a contesté quant à la pertinence et à l'admissibilité.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1436/2026qcca1436.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1436",
 "trouve_le": "2026-10-30",
 "source_resume": "Procédure — Appel — Requête en nouvelle preuve — Art. 687 C.cr., art. 60 R.C.a.Q.m.c. — Autorisation de présenter une nouvelle preuve en appel sollicitée — Faits postérieurs au prononcé de la peine invoqués — Déclaration solennelle, transcriptions et jugement de transfèrement versés — Requête déférée à la formation au fond | Preuve — Appel — Admissibilité de la preuve nouvelle — Pertinence contestée quant à la justesse de la peine — Faits survenus après la peine, accès aux programmes allégué — Lien avec l’analyse de la peine et incidence sur l’issue de l’appel en litige — Désaccord des parties sur l’admissibilité — Admissibilité laissée à trancher au fond | Procédure — Gestion de l’instance — Déféré à la formation au fond — La Cour d’appel peut-elle laisser au banc au fond le soin de statuer sur l’admissibilité ? — Critères juridiques applicables et lien potentiel avec les questions en litige considérés — Requête amendée et annexes versées au dossier d’appel — Requête déférée au fond",
-"questions": "La Cour d’appel peut-elle laisser au banc au fond le soin de statuer sur l’admissibilité?",
-"resultat": "",
+"questions": "La Cour d'appel peut-elle déférer à la formation au fond la requête visant à autoriser la présentation d'une nouvelle preuve en appel relative à des faits postérieurs au prononcé de la peine?",
+"resultat": "La requête a été déférée à la formation au fond.",
 "dispositions": "Art. 687 C.cr., art. 60 R.C.a.Q.m.c",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (requête en nouvelle preuve). Éléments de contexte : faits postérieurs au prononcé de la peine invoqués; déclaration solennelle, transcriptions et jugement de transfèrement versés; requête déférée à la formation au fond.",
-"motifs": "Lien avec l’analyse de la peine et incidence sur l’issue de l’appel en litige. Critères juridiques applicables et lien potentiel avec les questions en litige considérés.",
+"faits": "L'accusé a sollicité l'autorisation de présenter une nouvelle preuve en appel invoquant des faits postérieurs au prononcé de la peine, ce que la poursuite a contesté quant à la pertinence et à l'admissibilité.",
+"motifs": "La Cour a examiné les dispositions applicables, incluant l'article 687 du Code criminel et les règles de procédure, et a conclu qu'il convenait de déférer la requête amendée ainsi que les pièces justificatives à la formation qui entendra l'appel au fond.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Appel",
 "LSJPA (adolescents)",
 "Peine (principes)"
-]
+],
+"en": {
+"questions": "Can the Court of Appeal refer to the hearing panel a motion for leave to adduce fresh evidence on appeal regarding facts that occurred after the sentencing?",
+"faits": "The accused sought leave to present fresh evidence on appeal relying on facts that occurred after sentencing, the admissibility and relevance of which were contested by the Crown.",
+"motifs": "The Court reviewed the applicable provisions, including section 687 of the Criminal Code and procedural rules, and concluded that the amended motion and supporting documents should be referred to the panel hearing the appeal on the merits.",
+"resultat": "The motion was referred to the panel on the merits."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -145,24 +181,32 @@
 "reference": "2026 QCCA 1434",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-30",
-"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté (emprisonnement).",
+"resume": "M. Ratthé était accusé de fraude et a vu une question relative à sa mise en liberté et à son emprisonnement portée en révision.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1434/2026qcca1434.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1434",
 "trouve_le": "2026-10-30",
 "source_resume": "mise en liberté — emprisonnement — révisable — fraude — infligée",
-"questions": "",
-"resultat": "",
+"questions": "La décision relative à la mise en liberté de M. Ratthé pour une infraction de fraude et une peine d'emprisonnement est-elle révisable?",
+"resultat": "La Cour d'appel du Québec a rendu une décision sur la révisabilité de la mise en liberté et de l'emprisonnement.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté (emprisonnement).",
-"motifs": "",
+"faits": "M. Ratthé était accusé de fraude et a vu une question relative à sa mise en liberté et à son emprisonnement portée en révision.",
+"motifs": "Le tribunal a analysé les critères applicables en matière de mise en liberté et d'emprisonnement pour une accusation de fraude afin de déterminer si la décision entreprise était révisable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Appel",
-"Fraude"
-]
+"Fraude",
+"Peine (principes)"
+],
+"en": {
+"questions": "Is the decision regarding Mr. Ratthé's judicial interim release for a fraud charge and a sentence of imprisonment subject to review?",
+"faits": "Mr. Ratthé was accused of fraud, and an issue concerning his judicial interim release and imprisonment was brought up for review.",
+"motifs": "The court analyzed the applicable criteria regarding judicial interim release and imprisonment for a fraud charge to determine whether the contested decision was subject to review.",
+"resultat": "The Court of Appeal of Quebec rendered a decision on the reviewability of the judicial interim release and imprisonment."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -170,18 +214,18 @@
 "reference": "2026 CSC 35",
 "tribunal": "Cour suprême du Canada",
 "date": "2026-10-30",
-"resume": "La Cour suprême du Canada se prononce en matière de conduite dangereuse (conduite dangereuse causant la mort, conduite dangereuse causant des lésions corporelles). Éléments de contexte : actus reus concédé; appels en matière criminelle; limite aux questions de droit.",
+"resume": "M. Moshfeghi Zadeh était accusé de conduite dangereuse causant la mort et de conduite dangereuse causant des lésions corporelles, l'actus reus ayant été concédé. La poursuite lui reprochait sa conduite automobile, tandis que la défense contestait la présence de la mens rea objective requise.",
 "url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc35/2026csc35.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 CSC 35",
 "trouve_le": "2026-10-30",
 "source_resume": "Infractions criminelles et réglementaires — Droit criminel — Conduite dangereuse — Code criminel — Conduite dangereuse causant la mort, conduite dangereuse causant des lésions corporelles — Mens rea objective, écart marqué — Une inattention momentanée peut-elle à elle seule établir la mens rea? — R. c. Roy, R. c. Beatty, R. c. Chung, R. c. Hundal — Pourvoi accueilli, nouveau procès ordonné | Infractions criminelles et réglementaires — Droit criminel — Mens rea — Actus reus concédé — Mauvais critère juridique — La juge du procès a-t-elle exigé « quelque chose de plus » qu’une inattention momentanée? — Analyse axée sur la durée de l’inattention, exclusion des signes visuels — R. c. Beatty, R. c. Chung, R. c. Roy — Acquittements annulés, nouveau procès ordonné | Procédure — Appels en matière criminelle — Appel d’un acquittement — Limite aux questions de droit — Code criminel, al. 676(1)a) — L’erreur de droit a-t-elle eu une incidence significative sur les acquittements? — Seuil « degré raisonnable de certitude » — R. c. Graveline, R. c. George, R. c. J.M.H., R. c. Biniaris — Pourvoi accueilli | Procédure — Réparation en appel — Substitution d’un verdict — Nouveau procès — Code criminel, al. 693(1)a) — La Cour peut-elle inscrire des déclarations de culpabilité malgré l’acquittement? — Condition des conclusions nécessaires déjà tirées — R. c. G.G., R. c. Katigbak, R. c. Keegstra — Nouveau procès ordonné",
-"questions": "Une inattention momentanée peut-elle à elle seule établir la mens rea? La juge du procès a-t-elle exigé « quelque chose de plus » qu’une inattention momentanée? L’erreur de droit a-t-elle eu une incidence significative sur les acquittements? La Cour peut-elle inscrire des déclarations de culpabilité malgré l’acquittement?",
-"resultat": "Pourvoi accueilli; nouveau procès ordonné; exclusion des signes visuels; Acquittements annulés; Appel d’un acquittement; Nouveau procès ordonné",
+"questions": "Une inattention momentanée peut-elle à elle seule établir la mens rea en matière de conduite dangereuse, et la juge du procès a-t-elle erré en appliquant le mauvais critère juridique ?",
+"resultat": "Le pourvoi a été accueilli, les acquittements ont été annulés et un nouveau procès a été ordonné.",
 "dispositions": "Code criminel; Code criminel, al. 676(1)a); Code criminel, al. 693(1)a)",
-"faits": "La Cour suprême du Canada se prononce en matière de conduite dangereuse (conduite dangereuse causant la mort, conduite dangereuse causant des lésions corporelles). Éléments de contexte : actus reus concédé; appels en matière criminelle; limite aux questions de droit.",
-"motifs": "Mens rea objective, écart marqué. Mauvais critère juridique. Seuil « degré raisonnable de certitude ». Condition des conclusions nécessaires déjà tirées. Jurisprudence appliquée : R. c. Roy; R. c. Beatty; R. c. Chung; R. c. Hundal.",
+"faits": "M. Moshfeghi Zadeh était accusé de conduite dangereuse causant la mort et de conduite dangereuse causant des lésions corporelles, l'actus reus ayant été concédé. La poursuite lui reprochait sa conduite automobile, tandis que la défense contestait la présence de la mens rea objective requise.",
+"motifs": "La Cour suprême a analysé la mens rea objective et l'écart marqué, concluant que la juge du procès a commis une erreur de droit en exigeant « quelque chose de plus » qu'une inattention momentanée et en appliquant un mauvais critère juridique fondé sur la durée. S'appuyant sur les arrêts R. c. Roy, R. c. Beatty et R. c. Chung, la Cour a déterminé que cette erreur a eu une incidence significative sur les acquittements, justifiant l'intervention en appel.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -189,7 +233,14 @@
 "Lésions",
 "Causant la mort",
 "Appel"
-]
+],
+"en": {
+"questions": "Can momentary inadvertence alone establish the mens rea for dangerous driving, and did the trial judge err in applying the wrong legal standard?",
+"faits": "M. Moshfeghi Zadeh was charged with dangerous driving causing death and dangerous driving causing bodily harm, with the actus reus having been conceded. The Crown alleged that his driving was dangerous, while the defense disputed the presence of the required objective mens rea.",
+"motifs": "The Supreme Court analyzed objective mens rea and marked departure, concluding that the trial judge committed an error of law by requiring 'something more' than momentary inadvertence and by applying an erroneous legal standard based on duration. Relying on R. c. Roy, R. c. Beatty, and R. c. Chung, the Court determined that this error had a significant impact on the acquittements, warranting appellate intervention.",
+"resultat": "The appeal was allowed, the acquittals were set aside, and a new trial was ordered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -197,28 +248,36 @@
 "reference": "2026 QCCS 4148",
 "tribunal": "Cour supérieure",
 "date": "2026-10-29",
-"resume": "La Cour supérieure se prononce en matière de droits et libertés (détention arbitraire). Éléments de contexte : droit à l’avocat; comportement de la personne arrêtée et circonstances de l’intervention; conduite avec les capacités affaiblies.",
+"resume": "M. Tshibanda était accusé d'infractions en matière de conduite avec les capacités affaiblies et d'échantillons d'haleine. Il invoquait des violations de ses droits à l'encontre de la détention arbitraire et de son droit à l'avocat.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs4148/2026qccs4148.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 4148",
 "trouve_le": "2026-10-29",
 "source_resume": "Droits et libertés — Charte canadienne des droits et libertés — Détention arbitraire — Code criminel, art. 493.1, 498 et 503 — Motifs raisonnables exigés pour maintenir sous garde après les prélèvements — Principe de retenue et obligation de libérer dès que matériellement possible — Analyse encadrée par Myers et Zora — Appel accueilli | Droits et libertés — Charte canadienne des droits et libertés — Droit à l’avocat — Charte canadienne des droits et libertés, al. 10b) — Première occasion raisonnable de joindre un avocat — Comportement de la personne arrêtée et circonstances de l’intervention — Le délai avant l’entretien téléphonique au poste était-il raisonnable? — Freddi c. R., R. c. Taylor appliqués — Moyen rejeté | Infractions criminelles et réglementaires — Conduite avec les capacités affaiblies — Échantillons d’haleine — Code criminel, par. 320.28(1) — Absence de technicien qualifié au poste et déplacement vers un autre poste — Priorité donnée à la consultation d’un avocat et période d’observation — Les prélèvements ont-ils été faits dans les meilleurs délais? — R. v. Vanderbruggen cité — Moyen rejeté | Droits et libertés — Charte canadienne des droits et libertés — Détention arbitraire — Charte canadienne des droits et libertés, art. 9 — Code criminel, par. 498(1.1) — Prudence policière substituée au critère des motifs raisonnables — État d’ébriété seul insuffisant — La détention après le second prélèvement était-elle nécessaire dans l’intérêt public? — Violation…",
-"questions": "Le délai avant l’entretien téléphonique au poste était-il raisonnable? Les prélèvements ont-ils été faits dans les meilleurs délais? La détention après le second prélèvement était-elle nécessaire dans l’intérêt public?",
-"resultat": "Appel accueilli; Moyen rejeté; Prudence policière substituée au critère des motifs raisonnables",
+"questions": "Le maintien sous garde de l'accusé après les prélèvements et le délai avant son entretien téléphonique avec un avocat constituaient-ils des violations de ses droits garantis par la Charte canadienne des droits et libertés?",
+"resultat": "L'appel a été accueilli.",
 "dispositions": "Charte canadienne des droits et libertés; Code criminel, art. 493.1, 498 et 503; Charte canadienne des droits et libertés, al. 10b); Code criminel, par. 320.28(1); Charte canadienne des droits et libertés, art. 9; Code criminel, par. 498(1.1)",
-"faits": "La Cour supérieure se prononce en matière de droits et libertés (détention arbitraire). Éléments de contexte : droit à l’avocat; comportement de la personne arrêtée et circonstances de l’intervention; conduite avec les capacités affaiblies.",
-"motifs": "Motifs raisonnables exigés pour maintenir sous garde après les prélèvements. Principe de retenue et obligation de libérer dès que matériellement possible. Analyse encadrée par Myers et Zora. Première occasion raisonnable de joindre un avocat. Jurisprudence appliquée : Freddi c. R; R. c. Taylor appliqués; R. v. Vanderbruggen.",
+"faits": "M. Tshibanda était accusé d'infractions en matière de conduite avec les capacités affaiblies et d'échantillons d'haleine. Il invoquait des violations de ses droits à l'encontre de la détention arbitraire et de son droit à l'avocat.",
+"motifs": "La Cour supérieure a estimé que la détention après le second prélèvement n'était pas nécessaire dans l'intérêt public et reposait sur une prudence policière plutôt que sur des motifs raisonnables, enfreignant ainsi la Charte selon les enseignements des arrêts Myers et Zora. En revanche, les moyens fondés sur le délai pour joindre un avocat et sur le respect des meilleurs délais pour les prélèvements ont été rejetés.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
 "Charte 9 (détention arbitraire, motifs)",
 "Charte 10b) (droit à l'avocat)",
+"Détention",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
 "Dépistage obligatoire (320.27-320.28)",
 "Appel"
-]
+],
+"en": {
+"questions": "Did the continued detention of the accused after breath samples and the delay prior to consulting counsel constitute violations of rights guaranteed by the Canadian Charter of Rights and Freedoms?",
+"faits": "Mr. Tshibanda was charged with impaired driving and breath sample offenses. He alleged violations of his rights regarding arbitrary detention and the right to counsel.",
+"motifs": "The Superior Court held that the continued detention after the second breath sample was not necessary in the public interest and was based on police caution rather than reasonable grounds, thereby infringing the Charter pursuant to the principles in Myers and Zora. Conversely, the grounds of appeal concerning the delay in reaching a lawyer and the timely taking of samples were dismissed.",
+"resultat": "The appeal was allowed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -226,25 +285,32 @@
 "reference": "2026 QCCQ 5540",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-29",
-"resume": "La Cour du Québec se prononce en matière d’agression sexuelle (procès devant juge seul). Éléments de contexte : témoignage unique de la plaignante; quatre événements allégués en milieu de travail et en voiture; déclaration de culpabilité.",
+"resume": "M. Miranda était accusé d'agression sexuelle à l'égard de la plaignante à la suite de quatre événements allégués en milieu de travail et en voiture, comprenant notamment un baiser et un toucher de la fesse. La plaignante a témoigné comme seule source de preuve, tandis que l'accusé a choisi de garder le silence.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5540/2026qccq5540.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5540",
 "trouve_le": "2026-10-29",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Procès devant juge seul — Témoignage unique de la plaignante — Quatre événements allégués en milieu de travail et en voiture — Appréciation globale de la preuve hors de tout doute raisonnable — Gestes posés s’inscrivent-ils dans un but sexuel? — Déclaration de culpabilité | Infractions criminelles et réglementaires — Fardeau de preuve — Crédibilité de la plaignante — La preuve du ministère public a-t-elle été faite hors de tout doute raisonnable ? — Témoignage de la plaignante comme seule preuve — Contre-interrogatoire exhaustif sans variation sur les éléments pertinents — Récit jugé ni incohérent ni illogique — Culpabilité déclarée | Preuve — Témoignage — Fiabilité — Récit incomplet quant au contexte — Absence de dates, paroles et éléments périphériques — Un récit constant sur les faits constitutifs suffit-il malgré le contexte très mince? — R. c. François, R. c. W.H. cités sur l’appréciation de la crédibilité — Preuve retenue | Procédure — Silence de l’accusé — Fardeau de la poursuite — L’absence de témoignage de l’accusé peut-elle consolider une preuve insuffisante ? — Mise en garde contre l’inversion du fardeau — Usage restreint du silence expliqué — R. c. François, R. c. Noble appliqués — Silence non déterminant — Culpabilité déclarée | Infractions criminelles et réglementaires — Consentement — Contact sexuel — Dans aucun cas y a-t-il eu consentement de la plaignante ? — Toucher de la fesse, baiser sur la…",
-"questions": "Gestes posés s’inscrivent-ils dans un but sexuel? La preuve du ministère public a-t-elle été faite hors de tout doute raisonnable? Un récit constant sur les faits constitutifs suffit-il malgré le contexte très mince? L’absence de témoignage de l’accusé peut-elle consolider une preuve insuffisante? Dans aucun cas y a-t-il eu consentement de la plaignante?",
-"resultat": "",
+"questions": "Les gestes reprochés à M. Miranda s'inscrivent-ils dans un but sexuel? Le témoignage unique de la plaignante permet-il de satisfaire au fardeau de la preuve hors de tout doute raisonnable, malgré un contexte mince et l'absence de témoignage de l'accusé?",
+"resultat": "Le tribunal a rendu un verdict de culpabilité.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière d’agression sexuelle (procès devant juge seul). Éléments de contexte : témoignage unique de la plaignante; quatre événements allégués en milieu de travail et en voiture; déclaration de culpabilité.",
-"motifs": "Appréciation globale de la preuve hors de tout doute raisonnable. Fardeau de preuve. Crédibilité de la plaignante. Absence de dates, paroles et éléments périphériques. Jurisprudence appliquée : R. c. François; R. c. W.H. cités sur l’appréciation de la crédibilité; R. c. Noble appliqués.",
+"faits": "M. Miranda était accusé d'agression sexuelle à l'égard de la plaignante à la suite de quatre événements allégués en milieu de travail et en voiture, comprenant notamment un baiser et un toucher de la fesse. La plaignante a témoigné comme seule source de preuve, tandis que l'accusé a choisi de garder le silence.",
+"motifs": "Le tribunal a procédé à une appréciation globale de la preuve en s'appuyant sur la jurisprudence, notamment R. c. François et R. c. W.H., concluant que le témoignage constant de la plaignante était crédible et suffisant malgré l'absence de détails périphériques. Quant au silence de l'accusé, le juge a rappelé qu'il ne pouvait combler une preuve insuffisante, tout en constatant que la preuve de la poursuite avait déjà été établie hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
 "Consentement",
 "Agression sexuelle"
-]
+],
+"en": {
+"questions": "Did the acts alleged against Mr. Miranda have a sexual purpose? Did the sole testimony of the complainant satisfy the burden of proof beyond a reasonable doubt, despite a sparse context and the accused's silence?",
+"faits": "Mr. Miranda was charged with sexual assault against the complainant following four alleged events in the workplace and in a car, including a kiss and a grope of the buttocks. The complainant testified as the sole source of evidence, while the accused chose to remain silent.",
+"motifs": "The court conducted a global assessment of the evidence relying on case law, notably R. v. François and R. v. W.H., concluding that the complainant's consistent testimony was credible and sufficient despite the lack of peripheral details. Regarding the silence of the accused, the judge reiterated that it could not cure an insufficient case, while noting that the Crown had already met its burden of proof beyond a reasonable doubt.",
+"resultat": "The court entered a finding of guilt."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -252,18 +318,18 @@
 "reference": "2026 QCCQ 5513",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-29",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (invasion de domicile). Éléments de contexte : introduction par effraction pour y commettre un crime, art. 348(1)b) d) C.cr; déguisement dans l’intention de commettre un acte criminel, art. 351(2)a) C.cr; harcèlement criminel, art. 264(1)(3)a) C.cr.",
+"resume": "L'accusé Forget était impliqué dans des infractions d'invasion de domicile, d'introduction par effraction, de déguisement et de harcèlement criminel commises alors qu'il purgeait une peine en collectivité. La poursuite reprochait sa participation notamment comme conducteur dans le cadre d'une aventure et d'une intention commune.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5513/2026qccq5513.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5513",
 "trouve_le": "2026-10-29",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Invasion de domicile — Code criminel, art. 718 — Introduction par effraction pour y commettre un crime, art. 348(1)b) d) C.cr — Déguisement dans l’intention de commettre un acte criminel, art. 351(2)a) C.cr — Harcèlement criminel, art. 264(1)(3)a) C.cr — Emprisonnement et probation ordonnés | Infractions criminelles et réglementaires — Détermination de la peine — Participation — La participation comme conducteur diminue-t-elle la responsabilité pénale au stade de la peine ? — Aventure commune et intention commune retenues, art. 21 C.cr — Distinction acteur principal et aide à l’occasion invoquée — Comparaison avec Andy Virgile c. R. écartée — Responsabilité jugée importante — Peine d’emprisonnement imposée | Infractions criminelles et réglementaires — Détermination de la peine — Peine en collectivité — Une peine à purger dans la collectivité est-elle appropriée vu la gravité ? — Dénonciation et dissuasion prioritaires, Code criminel, art. 718 — Invasion de domicile et atteinte psychologique soulignées — Le Tribunal aurait rejeté cette modalité si peine provinciale — Incarcération jugée nécessaire — Demande de sursis refusée | Infractions criminelles et réglementaires — Détermination de la peine — Facteurs aggravants et atténuants — Application de l’art. 348.1 C.cr comme facteur aggravant codifié — Commission pendant une peine en collectivité, art. 718.2a)(vi) C.cr — Antécédents, préméditation,…",
-"questions": "La participation comme conducteur diminue-t-elle la responsabilité pénale au stade de la peine? Une peine à purger dans la collectivité est-elle appropriée vu la gravité?",
-"resultat": "Emprisonnement et probation ordonnés; Peine d’emprisonnement imposée; Le Tribunal aurait rejeté cette modalité si peine provinciale; Demande de sursis refusée",
+"questions": "La participation comme conducteur à une invasion de domicile et à d'autres infractions diminue-t-elle la responsabilité pénale au stade de la peine ? Une peine à purger dans la collectivité est-elle appropriée vu la gravité des infractions ?",
+"resultat": "Une peine d'emprisonnement et une probation ont été ordonnées.",
 "dispositions": "Code criminel, art. 718",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (invasion de domicile). Éléments de contexte : introduction par effraction pour y commettre un crime, art. 348(1)b) d) C.cr; déguisement dans l’intention de commettre un acte criminel, art. 351(2)a) C.cr; harcèlement criminel, art. 264(1)(3)a) C.cr.",
-"motifs": "Aventure commune et intention commune retenues, art. 21 C.cr. Incarcération jugée nécessaire. Facteurs aggravants et atténuants. Application de l’art. 348.1 C.cr comme facteur aggravant codifié. Jurisprudence appliquée : Virgile c. R. écartée.",
+"faits": "L'accusé Forget était impliqué dans des infractions d'invasion de domicile, d'introduction par effraction, de déguisement et de harcèlement criminel commises alors qu'il purgeait une peine en collectivité. La poursuite reprochait sa participation notamment comme conducteur dans le cadre d'une aventure et d'une intention commune.",
+"motifs": "Le Tribunal a écarté la distinction invoquée entre l'acteur principal et l'aide, retenant l'aventure et l'intention commune ainsi qu'une responsabilité importante. Il a appliqué l'art. 348.1 C.cr comme facteur aggravant codifié, de même que la commission de l'infraction pendant une peine en collectivité (art. 718.2a)(vi) C.cr), en priorisant la dénonciation et la dissuasion (art. 718 C.cr) en raison de la gravité et de l'atteinte psychologique. Le Tribunal a jugé l'incarcération nécessaire et a refusé la demande de sursis.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -272,7 +338,14 @@
 "Participation, complot, tentative",
 "Peine (principes)",
 "Sursis"
-]
+],
+"en": {
+"questions": "Does participation as a driver diminish criminal responsibility at the sentencing stage for a home invasion and related offenses? Is a conditional sentence appropriate given the gravity of the offenses?",
+"faits": "The accused Forget was involved in offenses of home invasion, breaking and entering, disguise with intent, and criminal harassment committed while serving a sentence in the community. The Crown alleged his participation notably as a driver within the scope of a joint venture and common intention.",
+"motifs": "The Court rejected the distinction raised between the principal actor and the party, upholding the joint venture and common intention as well as significant responsibility. It applied s. 348.1 Cr.C. as a codified aggravating factor, along with the commission of an offense while serving a community sentence (s. 718.2(a)(vi) Cr.C.), prioritizing denunciation and deterrence (s. 718 Cr.C.) due to the gravity and psychological impact. The Court deemed incarceration necessary and dismissed the request for a conditional sentence.",
+"resultat": "A term of imprisonment and probation were ordered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -280,18 +353,18 @@
 "reference": "2026 QCCA 1444",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-29",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (dépôt de mémoires). Éléments de contexte : requête en prolongation du dépôt de mémoires; dossier d’appel et déclaration de mise en état; charge de travail du procureur responsable.",
+"resume": "Dans le cadre d'un appel, l'intimé a présenté une requête en prolongation du délai de 60 jours pour le dépôt de son mémoire en raison de la charge de travail de son procureur, et a demandé la permission de verser une nouvelle preuve concernant ses conditions de détention, le tout sans le consentement de l'appelant.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1444/2026qcca1444.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1444",
 "trouve_le": "2026-10-29",
 "source_resume": "Procédure — Appel — Dépôt de mémoires — Requête en prolongation du dépôt de mémoires — Art. 82 R.C.a.Q.m.c. — Dossier d’appel et déclaration de mise en état — La Cour fixe-t-elle un nouveau délai pour le mémoire de l’intimé? — Production au greffe autorisée — Requête accueillie, Délai prorogé | Procédure — Délais — Prorogation — Absence de consentement de l’appelant — Charge de travail du procureur responsable — Impossibilité de respecter le délai de 60 jours — La charge de travail justifie-t-elle une prolongation malgré l’absence de consentement? — Prolongation jusqu’au 20 novembre accordée — Requête accueillie | Preuve — Appel — Nouvelle preuve — Permission de verser une nouvelle preuve — Sept plaintes à la Sécurité publique du Québec — Conditions de détention — Mémoire de l’intimé doit-il aborder la nouvelle preuve en vue d’une décision au fond sur l’admissibilité et la valeur probante? — Yombo c. R., 2026 QCCA 850 cité — Prolongation accordée",
-"questions": "La Cour fixe-t-elle un nouveau délai pour le mémoire de l’intimé? La charge de travail justifie-t-elle une prolongation malgré l’absence de consentement? Mémoire de l’intimé doit-il aborder la nouvelle preuve en vue d’une décision au fond sur l’admissibilité et la valeur probante?",
-"resultat": "Production au greffe autorisée; Requête accueillie; Prolongation jusqu’au 20 novembre accordée; Prolongation accordée",
+"questions": "La charge de travail du procureur justifie-t-elle une prolongation du délai de dépôt du mémoire malgré l'absence de consentement de l'appelant, et la Cour doit-elle fixer un nouveau délai pour ce mémoire tout en autorisant la production d'une nouvelle preuve relative aux conditions de détention ?",
+"resultat": "La requête a été accueillie, le délai de dépôt du mémoire a été prorogé jusqu'au 20 novembre et la production de la nouvelle preuve au greffe a été autorisée.",
 "dispositions": "Art. 82 R.C.a.Q.m.c",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (dépôt de mémoires). Éléments de contexte : requête en prolongation du dépôt de mémoires; dossier d’appel et déclaration de mise en état; charge de travail du procureur responsable.",
-"motifs": "Absence de consentement de l’appelant. Jurisprudence appliquée : Yombo c. R.",
+"faits": "Dans le cadre d'un appel, l'intimé a présenté une requête en prolongation du délai de 60 jours pour le dépôt de son mémoire en raison de la charge de travail de son procureur, et a demandé la permission de verser une nouvelle preuve concernant ses conditions de détention, le tout sans le consentement de l'appelant.",
+"motifs": "La Cour a évalué la requête au regard de l'article 82 des Règles de la Cour d'appel du Québec en matière criminelle, tenant compte de la charge de travail du procureur et de la nécessité d'aborder la nouvelle preuve relative aux plaintes déposées à la Sûreté du Québec pour statuer sur son admissibilité et sa valeur probante, en référence à l'arrêt Yombo c. R.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -299,7 +372,14 @@
 "Consentement",
 "Impossibilité d'agir",
 "Drogue"
-]
+],
+"en": {
+"questions": "Does the counsel's workload justify an extension of time to file the respondent's factum despite the appellant's lack of consent, and should the Court set a new deadline while authorizing the introduction of fresh evidence concerning conditions of detention?",
+"faits": "In an appeal proceeding, the respondent filed a motion for an extension of the 60-day time limit to file its factum due to counsel's workload and sought permission to introduce fresh evidence regarding conditions of detention, all without the appellant's consent.",
+"motifs": "The Court assessed the motion under rule 82 of the Court of Appeal of Quebec Criminal Practice Rules, considering counsel's workload and the need to address the fresh evidence concerning complaints filed with the Sûreté du Québec to determine its admissibility and probative value, citing Yombo c. R.",
+"resultat": "The motion was granted, the time limit for filing the factum was extended until November 20, and the filing of the fresh evidence at the registry was authorized."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -307,18 +387,18 @@
 "reference": "2026 QCCA 1435",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-29",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel de la peine (autorisation d’appel). Éléments de contexte : al. 675(1)b) C.cr; plaidoyer de culpabilité, vol qualifié; moyens d’appel non futiles.",
+"resume": "Cabral-Gervais a présenté des requêtes en autorisation d'appel de la sentence, en mise en liberté provisoire pendant l'appel et pour procéder par la voie accélérée à la suite d'un plaidoyer de culpabilité pour vol qualifié.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1435/2026qcca1435.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1435",
 "trouve_le": "2026-10-29",
 "source_resume": "Infractions criminelles et réglementaires — Appel de la peine — Autorisation d’appel — Al. 675(1)b) C.cr. — La requête en autorisation d’appel de la sentence doit-elle être accueillie ? — Plaidoyer de culpabilité, vol qualifié — Moyens d’appel non futiles — Échéancier d’audition rapprochée — Autorisation d’appel accueillie | Infractions criminelles et réglementaires — Mise en liberté pendant l’appel — Critères — Par. 679(3) C.cr. — Les critères de mise en liberté provisoire pendant l’appel sont-ils satisfaits ? — Balance des probabilités, conformité aux conditions — Déclaration assermentée d’un répondant, engagement sans dépôt — Confiance du public et sécurité publique — Mise en liberté accordée | Infractions criminelles et réglementaires — Intérêt public — Détention — Al. 679(4)a) C.cr. — La détention pendant l’instance d’appel constitue-t-elle une épreuve non nécessaire ? — Risque de récidive allégué, antécédents judiciaires — Conditions strictes et interdictions, remise du passeport — Mise en équilibre force exécutoire et caractère révisable — Détention jugée non nécessaire | Procédure — Cour d’appel — Voie accélérée — Art. 64 R.C.a.Q.m.c. — L’instance d’appel doit-elle se poursuivre sans mémoire selon la voie accélérée ? — Fixation des délais de notification et dépôt des exposés — Art. 13 et 65 R.C.a.Q.m.c., exigences documentaires — Audience inscrite au rôle, temps d’audition déterminé — Voie accélérée ordonnée",
-"questions": "La requête en autorisation d’appel de la sentence doit-elle être accueillie? Les critères de mise en liberté provisoire pendant l’appel sont-ils satisfaits? La détention pendant l’instance d’appel constitue-t-elle une épreuve non nécessaire? L’instance d’appel doit-elle se poursuivre sans mémoire selon la voie accélérée?",
-"resultat": "Autorisation d’appel accueillie; Mise en liberté accordée; Voie accélérée ordonnée",
+"questions": "La requête en autorisation d'appel de la sentence, la demande de mise en liberté provisoire pendant l'appel et l'ordonnance de procéder par la voie accélérée doivent-elles être accueillies dans le cadre d'une poursuite pour vol qualifié suite à un plaidoyer de culpabilité ?",
+"resultat": "La requête en autorisation d'appel, la mise en liberté provisoire et la voie accélérée ont été accueillies.",
 "dispositions": "Art. 64 R.C.a.Q.m.c; Art. 13 et 65 R.C.a.Q.m.c., exigences documentaires",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel de la peine (autorisation d’appel). Éléments de contexte : al. 675(1)b) C.cr; plaidoyer de culpabilité, vol qualifié; moyens d’appel non futiles.",
-"motifs": "Détention jugée non nécessaire.",
+"faits": "Cabral-Gervais a présenté des requêtes en autorisation d'appel de la sentence, en mise en liberté provisoire pendant l'appel et pour procéder par la voie accélérée à la suite d'un plaidoyer de culpabilité pour vol qualifié.",
+"motifs": "La Cour a conclu que les moyens d'appel n'étaient pas futiles, que les critères de mise en liberté provisoire étaient satisfaits selon la prépondérance des probabilités au moyen de la déclaration assermentée d'un répondant, et que la détention constituait une épreuve non nécessaire en raison de conditions strictes. Elle a également ordonné l'audition de l'appel selon la voie accélérée sans mémoire conformément aux règles de pratique.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -328,7 +408,14 @@
 "Remise",
 "Vol",
 "Peine (principes)"
-]
+],
+"en": {
+"questions": "Should the application for leave to appeal the sentence, the motion for judicial interim release pending appeal, and the order to proceed via the expedited track be granted following a guilty plea to robbery?",
+"faits": "Cabral-Gervais filed applications for leave to appeal the sentence, judicial interim release pending appeal, and an expedited hearing following a guilty plea to robbery.",
+"motifs": "The Court concluded that the grounds of appeal were not frivolous, that the criteria for interim release were met on a balance of probabilities supported by a surety's affidavit, and that detention was not an unnecessary hardship given strict conditions. It also ordered the appeal to proceed on the expedited track without a factum in accordance with the practice rules.",
+"resultat": "The application for leave to appeal, judicial interim release, and the expedited track were granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -336,18 +423,18 @@
 "reference": "2026 QCCA 1428",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-29",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (histoire factuelle liée à une carabine non chargée). Éléments de contexte : contestation d’un jugement accueillant l’appel du poursuivant sur l’art. 88 et confirmant une culpabilité à l’art. 264; moyens de défense; distinction entre examen du dessein et examen de la conduite.",
+"resume": "M. Labranche a été déclaré coupable d'infractions aux art. 264 et 88 du Code criminel dans une affaire impliquant une carabine non chargée. Il conteste l'accueil de l'appel du poursuivant quant à l'art. 88 et la confirmation de sa culpabilité sous l'art. 264 en invoquant, entre autres, un verdict déraisonnable et une erreur de type Beaudry.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1428/2026qcca1428.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1428",
 "trouve_le": "2026-10-29",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Droit criminel — Art. 264 et 88 C.cr. — Histoire factuelle liée à une carabine non chargée — Contestation d’un jugement accueillant l’appel du poursuivant sur l’art. 88 et confirmant une culpabilité à l’art. 264 — Portée des conclusions de la Cour d’appel — Appel rejeté | Procédure — Appel — Verdict déraisonnable — Code criminel, sous-al. 686(1)a)(i) — Erreur de type Beaudry alléguée — Analyse d’incompatibilité entre verdicts d’acquittement et de culpabilité — R. c. C.P., R. c. Beaudry, R. c. Sinclair — Le juge du procès a-t-il rendu un verdict illogique ou irrationnel ? — Appel rejeté | Interprétation législative — Interprétation jurisprudentielle — Mens rea — Code criminel, art. 88(1) — R. c. Kerr et approche hybride — Gravel-Villeneuve c. R. — Le critère subjectif du dessein et l’évaluation objective de la dangerosité — L’attaque redoutée devait-elle être inévitable pour exclure le dessein dangereux ? — Appel rejeté | Infractions criminelles et réglementaires — Moyens de défense — Légitime défense — Code criminel, art. 34 et 35 — R. c. Khill — R. c. Hibbert — La légitime défense justifie-t-elle une possession visée par le par. 88(1) C.cr. ? — Distinction entre examen du dessein et examen de la conduite — Possession défensive, nécessité et attaque inévitable discutées — Appel rejeté",
-"questions": "Le juge du procès a-t-il rendu un verdict illogique ou irrationnel? L’attaque redoutée devait-elle être inévitable pour exclure le dessein dangereux? La légitime défense justifie-t-elle une possession visée par le par. 88(1) C.cr.?",
-"resultat": "Appel rejeté; Analyse d’incompatibilité entre verdicts d’acquittement et de culpabilité",
+"questions": "Le juge du procès a-t-il rendu un verdict illogique ou irrationnel ? Le critère subjectif du dessein et l'évaluation objective de la dangerosité s'appliquent-ils à l'art. 88(1) C.cr. ? La légitime défense justifie-t-elle une possession visée par le par. 88(1) C.cr. ?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "Art. 264 et 88 C.cr; Code criminel, sous-al. 686(1)a)(i); Code criminel, art. 88(1); Code criminel, art. 34 et 35",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (histoire factuelle liée à une carabine non chargée). Éléments de contexte : contestation d’un jugement accueillant l’appel du poursuivant sur l’art. 88 et confirmant une culpabilité à l’art. 264; moyens de défense; distinction entre examen du dessein et examen de la conduite.",
-"motifs": "Portée des conclusions de la Cour d’appel. Erreur de type Beaudry alléguée. Le critère subjectif du dessein et l’évaluation objective de la dangerosité. Jurisprudence appliquée : R. c. C.P; R. c. Beaudry; R. c. Sinclair; R. c. Kerr et approche hybride.",
+"faits": "M. Labranche a été déclaré coupable d'infractions aux art. 264 et 88 du Code criminel dans une affaire impliquant une carabine non chargée. Il conteste l'accueil de l'appel du poursuivant quant à l'art. 88 et la confirmation de sa culpabilité sous l'art. 264 en invoquant, entre autres, un verdict déraisonnable et une erreur de type Beaudry.",
+"motifs": "La Cour analyse la mens rea de l'art. 88(1) C.cr. selon l'approche hybride et examine la compatibilité des verdicts à la lumière de la jurisprudence applicable. Elle conclut que le juge du procès n'a pas rendu un verdict déraisonnable et que la légitime défense ne justifie pas la possession illégale reprochée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -356,7 +443,14 @@
 "Armes à feu",
 "Possession",
 "Harcèlement criminel"
-]
+],
+"en": {
+"questions": "Did the trial judge render an illogical or irrational verdict? Do the subjective mens rea criterion and objective assessment of dangerousness apply to s. 88(1) Cr.C.? Does self-defence justify possession under s. 88(1) Cr.C.?",
+"faits": "Mr. Labranche was convicted of offences under sections 264 and 88 of the Criminal Code in a case involving an unloaded rifle. He contests the allowance of the Crown's appeal regarding section 88 and the upholding of his conviction under section 264, alleging, inter alia, an unreasonable verdict and a Beaudry-type error.",
+"motifs": "The Court analyzes the mens rea of s. 88(1) Cr.C. using the hybrid approach and examines the compatibility of verdicts in light of the applicable jurisprudence. It concludes that the trial judge did not render an unreasonable verdict and that self-defence does not justify the unlawful possession at issue.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -364,18 +458,18 @@
 "reference": "2026 QCCQ 5512",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-28",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (recommandation conjointe). Éléments de contexte : incendie criminel dans des logements habités ou occupés; bris de probation par trouble de l’ordre public; recommandation conjointe acceptée.",
+"resume": "L'accusé a plaidé coupable à des accusations d'incendie criminel dans des logements habités ou occupés (art. 433a) C.cr.) et de bris de probation par trouble de l'ordre public (art. 733.1(1)a) C.cr.). La poursuite et la défense ont soumis une recommandation conjointe pour des peines de 3 ans, malgré des dommages matériels importants.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5512/2026qccq5512.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5512",
 "trouve_le": "2026-10-28",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Recommandation conjointe — Code criminel, art. 433a) — Incendie criminel dans des logements habités ou occupés — Code criminel, art. 733.1(1)a) — Bris de probation par trouble de l’ordre public — Peines concurrentes imposées puis déclarées consécutives à toute autre peine — Recommandation conjointe acceptée | Infractions criminelles et réglementaires — Détermination de la peine — Recommandation conjointe — R. c. Anthony-Cook — Le tribunal doit-il accepter la suggestion commune, sauf exception? — Plaidoyer de culpabilité retenu comme facteur atténuant — Gravité objective et antécédents judiciaires considérés — Peines concurrentes imposées selon la recommandation — Recommandation conjointe acceptée | Infractions criminelles et réglementaires — Détermination de la peine — Cumul des peines — L’accusé purge déjà une peine pour un autre crime d’incendie — Les peines concurrentes doivent-elles être consécutives à toute autre peine? — Rapport entre les dossiers et la peine en cours pris en compte — Déclaration explicite de consécutivité rendue — Peines déclarées consécutives à toute autre peine | Infractions criminelles et réglementaires — Détermination de la peine — Facteurs aggravants et atténuants — Le plaidoyer de culpabilité atténue-t-il la peine malgré un procès annoncé? — Gravité objective, perpétuité, antécédents judiciaires — Dommages matériels importants et risque auprès des voisins — Peines de 3 ans…",
-"questions": "Le tribunal doit-il accepter la suggestion commune, sauf exception? Les peines concurrentes doivent-elles être consécutives à toute autre peine? Le plaidoyer de culpabilité atténue-t-il la peine malgré un procès annoncé?",
-"resultat": "Peines concurrentes imposées puis déclarées consécutives à toute autre peine; Peines concurrentes imposées selon la recommandation",
+"questions": "Le tribunal doit-il accepter la recommandation conjointe des parties quant à la peine, malgré la gravité objective de l'infraction d'incendie criminel, les antécédents judiciaires et le risque pour les voisins ? Les nouvelles peines doivent-elles être déclarées consécutives à toute autre peine que l'accusé purge déjà pour un autre crime d'incendie ?",
+"resultat": "La recommandation conjointe est acceptée et des peines de 3 ans, déclarées consécutives à toute autre peine, sont imposées à l'accusé.",
 "dispositions": "Code criminel, art. 433a); Code criminel, art. 733.1(1)a)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (recommandation conjointe). Éléments de contexte : incendie criminel dans des logements habités ou occupés; bris de probation par trouble de l’ordre public; recommandation conjointe acceptée.",
-"motifs": "Plaidoyer de culpabilité retenu comme facteur atténuant. Gravité objective et antécédents judiciaires considérés. Facteurs aggravants et atténuants. Gravité objective, perpétuité, antécédents judiciaires. Jurisprudence appliquée : R. c. Anthony-Cook.",
+"faits": "L'accusé a plaidé coupable à des accusations d'incendie criminel dans des logements habités ou occupés (art. 433a) C.cr.) et de bris de probation par trouble de l'ordre public (art. 733.1(1)a) C.cr.). La poursuite et la défense ont soumis une recommandation conjointe pour des peines de 3 ans, malgré des dommages matériels importants.",
+"motifs": "Le tribunal applique le principe directeur de R. c. Anthony-Cook voulant que la suggestion commune soit acceptée à moins de constituer une source d'édit public ou d'être contraire à l'intérêt public. Il prend en compte la gravité objective, la perpétuité, le plaidoyer de culpabilité comme facteur atténuant, ainsi que les antécédents judiciaires de l'accusé et le lien avec sa peine en cours pour un autre crime d'incendie afin de prononcer des peines concurrentes qui sont déclarées consécutives à toute autre peine.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -385,7 +479,14 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
-]
+],
+"en": {
+"questions": "Should the court accept the joint recommendation on sentence, despite the objective seriousness of the arson offense, the criminal record, and the risk to neighbors? Must the new sentences be ordered consecutive to any other sentence the accused is already serving?",
+"faits": "The accused pleaded guilty to charges of arson in inhabited or occupied dwellings (s. 433(a) Cr.C.) and breach of probation by causing a disturbance (s. 733.1(1)(a) Cr.C.). The Crown and the defense submitted a joint recommendation for 3-year sentences, notwithstanding significant property damage.",
+"motifs": "The court applies the guiding principle from R. v. Anthony-Cook that a joint submission should be accepted unless it brings the administration of justice into disrepute or is contrary to the public interest. It considers the objective gravity, the perpetuation, the guilty plea as a mitigating factor, as well as the criminal record of the accused and the relationship with his ongoing sentence for another arson offense in order to impose concurrent sentences that are declared consecutive to any other sentence.",
+"resultat": "The joint recommendation is accepted and 3-year sentences, ordered consecutive to any other sentence, are imposed upon the accused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
