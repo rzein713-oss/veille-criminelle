@@ -1119,7 +1119,8 @@
    "ia_libre": "gemini-3.8-flash",
    "sujets": [
     "Charte 8 (fouilles, perquisitions, mandats)",
-    "Appel"
+    "Appel",
+    "Remise"
    ]
   },
   {
@@ -1908,7 +1909,7 @@
    "ia_libre": "gemini-3.8-flash",
    "sujets": [
     "Violence conjugale",
-    "Vol, fraude, introduction par effraction",
+    "Fraude",
     "Participation, complot, tentative"
    ]
   },
@@ -2320,7 +2321,7 @@
    "sujets": [
     "Expert",
     "Possession",
-    "Vol, fraude, introduction par effraction"
+    "Fraude"
    ]
   },
   {
@@ -2914,7 +2915,8 @@
     "Charte 11 (délais)",
     "Preuve vidéo et numérique",
     "Communication de la preuve (Stinchcombe)",
-    "Arrêt des procédures"
+    "Arrêt des procédures",
+    "Remise"
    ]
   },
   {
@@ -3143,7 +3145,7 @@
    "route": false,
    "ia_libre": "gemini-3.5-flash-lite",
    "sujets": [
-    "Secret professionnel (ambulanciers)",
+    "Secret professionnel",
     "Jury"
    ]
   },
@@ -3978,7 +3980,6 @@
     "Facultés affaiblies (symptômes)",
     "ADA (appareil de détection approuvé)",
     "Échantillons d'haleine",
-    "Dès que matériellement possible",
     "Dépistage obligatoire (320.27-320.28)",
     "Appel",
     "Défenses"
@@ -4064,7 +4065,7 @@
     "Crédibilité (W.(D.))",
     "Voir-dire",
     "Jury",
-    "Remise (ajournement)",
+    "Remise",
     "Homicide / meurtre"
    ]
   },
@@ -5053,7 +5054,6 @@
    "ia_libre": "gemini-3.5-flash-lite",
    "sujets": [
     "Détention",
-    "TAQ (révision)",
     "Expert",
     "Non-responsabilité criminelle (troubles mentaux)"
    ]
@@ -5080,7 +5080,7 @@
    "ia_libre": "gemini-3.5-flash-lite",
    "sujets": [
     "Voir-dire",
-    "Secret professionnel (ambulanciers)",
+    "Secret professionnel",
     "Jury",
     "Homicide / meurtre"
    ]
@@ -5157,8 +5157,8 @@
    "ia_libre": "gemini-3.5-flash-lite",
    "sujets": [
     "Charte 7 (silence, justice fondamentale)",
-    "Secret professionnel (ambulanciers)",
-    "Remise (ajournement)",
+    "Secret professionnel",
+    "Remise",
     "Drogue"
    ]
   },
@@ -5453,6 +5453,7 @@
     "Crédibilité (W.(D.))",
     "Appel",
     "Jury",
+    "Remise",
     "Homicide / meurtre"
    ]
   },
@@ -5906,6 +5907,7 @@
    "ia_libre": "gemini-3.6-flash",
    "sujets": [
     "Confessions",
+    "Fraude",
     "Peine (principes)",
     "Absolution",
     "Sursis"
@@ -6015,7 +6017,7 @@
     "Bris de conditions (145)",
     "Drogue",
     "Possession",
-    "Vol, fraude, introduction par effraction",
+    "Vol",
     "Peine (principes)",
     "Sentence – trafic de stupéfiants"
    ]
@@ -6075,10 +6077,11 @@
     "Détention",
     "Conduite dangereuse",
     "Délit de fuite",
+    "Causant la mort",
     "Crédibilité (W.(D.))",
-    "Remise (ajournement)",
+    "Remise",
     "Possession",
-    "Vol, fraude, introduction par effraction"
+    "Vol"
    ]
   },
   {
@@ -6106,7 +6109,7 @@
     "Preuve vidéo et numérique",
     "Voies de fait",
     "Homicide / meurtre",
-    "Vol, fraude, introduction par effraction",
+    "Vol",
     "Participation, complot, tentative"
    ]
   },
@@ -6133,6 +6136,7 @@
    "sujets": [
     "Conduite dangereuse",
     "Délit de fuite",
+    "Causant la mort",
     "Preuve vidéo et numérique",
     "Enquête préliminaire"
    ]
@@ -7388,7 +7392,7 @@
     "Appel",
     "Jury",
     "Drogue",
-    "Vol, fraude, introduction par effraction",
+    "Fraude",
     "Peine (principes)",
     "Sursis"
    ]
@@ -7634,7 +7638,7 @@
    "sujets": [
     "Enquête caution",
     "Détention",
-    "Remise (ajournement)",
+    "Remise",
     "Réouverture d'enquête",
     "Armes à feu",
     "Possession"
@@ -8272,7 +8276,7 @@
     "Charte 8 (fouilles, perquisitions, mandats)",
     "Biens infractionnels",
     "Appel",
-    "Remise (ajournement)",
+    "Remise",
     "Récusation"
    ]
   },

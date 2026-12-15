@@ -189,11 +189,6 @@
      "n": 2
     },
     {
-     "nom": "Dès que matériellement possible",
-     "slug": "des-que-materiellement-possible",
-     "n": 1
-    },
-    {
      "nom": "Dépistage obligatoire (320.27-320.28)",
      "slug": "depistage-obligatoire-320-27-320-28",
      "n": 2
@@ -232,6 +227,11 @@
      "nom": "Lésions",
      "slug": "lesions",
      "n": 2
+    },
+    {
+     "nom": "Causant la mort",
+     "slug": "causant-la-mort",
+     "n": 2
     }
    ]
   },
@@ -262,26 +262,6 @@
      "nom": "Code de procédure pénale",
      "slug": "code-de-procedure-penale",
      "n": 4
-    },
-    {
-     "nom": "TAQ (révision)",
-     "slug": "taq-revision",
-     "n": 1
-    },
-    {
-     "nom": "Régie des alcools",
-     "slug": "regie-des-alcools",
-     "n": 0
-    },
-    {
-     "nom": "CSST",
-     "slug": "csst",
-     "n": 0
-    },
-    {
-     "nom": "Douane",
-     "slug": "douane",
-     "n": 0
     }
    ]
   },
@@ -339,14 +319,9 @@
      "n": 5
     },
     {
-     "nom": "Secret professionnel (ambulanciers)",
-     "slug": "secret-professionnel-ambulanciers",
+     "nom": "Secret professionnel",
+     "slug": "secret-professionnel",
      "n": 3
-    },
-    {
-     "nom": "Alibi",
-     "slug": "alibi",
-     "n": 0
     }
    ]
   },
@@ -384,9 +359,9 @@
      "n": 24
     },
     {
-     "nom": "Remise (ajournement)",
-     "slug": "remise-ajournement",
-     "n": 5
+     "nom": "Remise",
+     "slug": "remise",
+     "n": 8
     },
     {
      "nom": "Réouverture d'enquête",
@@ -452,6 +427,11 @@
      "nom": "Non-responsabilité criminelle (troubles mentaux)",
      "slug": "non-responsabilite-criminelle-troubles-mentaux",
      "n": 2
+    },
+    {
+     "nom": "Alibi",
+     "slug": "alibi",
+     "n": 0
     },
     {
      "nom": "Inaptitude à subir son procès",
@@ -524,9 +504,19 @@
      "n": 23
     },
     {
-     "nom": "Vol, fraude, introduction par effraction",
-     "slug": "vol-fraude-introduction-par-effraction",
-     "n": 6
+     "nom": "Vol",
+     "slug": "vol",
+     "n": 3
+    },
+    {
+     "nom": "Fraude",
+     "slug": "fraude",
+     "n": 4
+    },
+    {
+     "nom": "Introduction par effraction",
+     "slug": "introduction-par-effraction",
+     "n": 0
     },
     {
      "nom": "Participation, complot, tentative",

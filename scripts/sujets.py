@@ -10,6 +10,7 @@ PEINE = r"détermination de la peine|\bpeines?\b|sentence|\b718\b|emprisonnement
 FACAF = r"facultés affaiblies|capacités? (de conduite )?affaiblies?|conduite avec les capacités|320\.14|253\(1\)|alcoolémie|alcool au volant"
 LESIONS = r"lésions corporelles|causant des lésions"
 MORT = r"causant la mort|ayant causé la mort|décès"
+CONDUITE = FACAF + r"|conduite dangereuse|délit de fuite|véhicule|volant|320\.1\d|\b24[49]\b|\b25[2-5]\b|collision|accident"
 REFUS = r"refus (de fournir|d.obtempérer|d.obéir)|omis(sion)? de fournir|320\.15|254\(5\)|refus d.échantillon"
 STUP = r"stupéfiant|drogue|cannabis|cocaïne|méthamphétamine|fentanyl|crack|héroïne|lrcdas|loi réglementant certaines drogues"
 
@@ -56,7 +57,6 @@ SUJETS = [
     ("Conduite et facultés affaiblies", "Refus (ADA, échantillons)", REFUS, None, None),
     ("Conduite et facultés affaiblies", "Échantillons d'haleine", r"échantillons? d.haleine|alcootest|technicien qualifié|éthylomètre", None, None),
     ("Conduite et facultés affaiblies", "Échantillons sanguins", r"échantillons? de sang|sanguins?|prélèvement sanguin", None, None),
-    ("Conduite et facultés affaiblies", "Dès que matériellement possible", r"dès que matériellement possible|dans les meilleurs délais|matériellement possible", None, None),
     ("Conduite et facultés affaiblies", "Dépistage obligatoire (320.27-320.28)", r"320\.2[78]|dépistage obligatoire|ordre (de fournir|obligatoire)", None, None),
     ("Conduite et facultés affaiblies", "Tests de sobriété normalisés (TSN)", r"tests? de sobriété|\btsn\b|épreuves? de coordination", None, None),
     ("Conduite et facultés affaiblies", "Drogue au volant (ERD)", r"évaluateur en reconnaissance|\berd\b|drogue au volant|affaiblies par (la|une) drogue|cannabis au volant|\bthc\b", None, None),
@@ -65,6 +65,7 @@ SUJETS = [
     ("Conduite et facultés affaiblies", "Négligence criminelle", r"négligence criminelle|\b2(19|20|21)\b", None, None),
     ("Conduite et facultés affaiblies", "Conduite durant interdiction", r"conduite (durant|pendant) (une |l.)?interdiction|320\.18|malgré (une|l.)interdiction", None, None),
     ("Conduite et facultés affaiblies", "Lésions", LESIONS, None, None),
+    ("Conduite et facultés affaiblies", "Causant la mort", MORT + r"|entraînant la mort|320\.1[3-6]\s?\(3\)", CONDUITE, None),
 
     # --- Code de la sécurité routière et procédure pénale ---
     ("Sécurité routière et procédure pénale", "Cinémomètre / photo radar", r"cinémomètre|radar|photo.?radar|laser", None, None),
@@ -72,10 +73,6 @@ SUJETS = [
     ("Sécurité routière et procédure pénale", "Excès de vitesse", r"excès de vitesse|grand excès|km/h|limite de vitesse", None, None),
     ("Sécurité routière et procédure pénale", "Points d'inaptitude et suspension (SAAQ)", r"points? d.inaptitude|suspension (du|de son) permis|révocation (du|de son) permis|\bsaaq\b|société de l.assurance automobile", None, None),
     ("Sécurité routière et procédure pénale", "Code de procédure pénale", r"code de procédure pénale|\bc\.\s?p\.\s?p\.|constat d.infraction|prescription", None, None),
-    ("Sécurité routière et procédure pénale", "TAQ (révision)", r"tribunal administratif du québec|\btaq\b", None, None),
-    ("Sécurité routière et procédure pénale", "Régie des alcools", r"régie des alcools|\bracj\b|permis d.alcool", None, None),
-    ("Sécurité routière et procédure pénale", "CSST", r"\bcsst\b|\bcnesst\b|santé et (de la )?sécurité du travail", None, None),
-    ("Sécurité routière et procédure pénale", "Douane", r"douan|services frontaliers|\basfc\b", None, None),
 
     # --- Preuve ---
     ("Preuve", "Confessions", r"confessions?|aveux?|caractère libre et volontaire|oickle|règle des confessions", None, None),
@@ -88,8 +85,7 @@ SUJETS = [
     ("Preuve", "Expert", r"\bexperts?\b|expertise", None, None),
     ("Preuve", "Communication de la preuve (Stinchcombe)", r"communication de la preuve|divulgation|stinchcombe|mcneil", None, None),
     ("Preuve", "Dossiers de tiers (O'Connor/Mills)", r"dossiers? de tiers|o.connor|\bmills\b|278\.\d|dossiers? (médicaux|thérapeutiques|privés|personnels)", None, None),
-    ("Preuve", "Secret professionnel (ambulanciers)", r"secret professionnel|ambulanci|paramédic|privilège", None, None),
-    ("Preuve", "Alibi", r"\balibi\b", None, None),
+    ("Preuve", "Secret professionnel", r"secret professionnel|privilège (de l.avocat|avocat.client|du secret|relatif au litige|des communications|médical|du médecin)|communications? (privilégiées|confidentielles)|confidentialité des communications|ambulanci|paramédic|privilège", None, None),
 
     # --- Procédure et procès ---
     ("Procédure et procès", "Appel", r"permission d.appeler|délai d.appel|appel (de la|du|d.une) (verdict|déclaration|peine|sentence|décision|acquittement)|\bappels?\b|pourvoi", None, None),
@@ -98,7 +94,7 @@ SUJETS = [
     ("Procédure et procès", "Retrait de plaidoyer", r"retrait (du|de|d.un) plaidoyer|retirer (son|le|un) plaidoyer", None, None),
     ("Procédure et procès", "Enquête préliminaire", r"enquête préliminaire|renvoi à procès|\b548\b", None, None),
     ("Procédure et procès", "Jury", r"\bjury\b|\bjurés?\b|directives? au jury", None, r"jury (raisonnable|ayant reçu des directives appropriées)"),
-    ("Procédure et procès", "Remise (ajournement)", r"\bremise\b|ajournement|report de (l.audience|l.instruction|la date)", None, r"remise en liberté|remise des biens"),
+    ("Procédure et procès", "Remise", r"\bremises?\b|ajourn|\breport(é|ée|er|s)?\b|reporter (l.audience|le procès|l.instruction)|nouvelle date|demande de remise", None, r"remise en liberté|remise des biens"),
     ("Procédure et procès", "Réouverture d'enquête", r"réouverture (de l.enquête|d.enquête|de la preuve)", None, None),
     ("Procédure et procès", "Entrave", r"entrave|\b129\b|\b139\b", None, None),
     ("Procédure et procès", "Récusation", r"récusation|crainte raisonnable de partialité", None, None),
@@ -113,6 +109,7 @@ SUJETS = [
     ("Défenses", "Intoxication / intoxication extrême", r"intoxication|ivresse|33\.1", None, None),
     ("Défenses", "Amnésie / blackout / GHB", r"amnésie|black.?out|\bghb\b|intoxication involontaire", None, None),
     ("Défenses", "Non-responsabilité criminelle (troubles mentaux)", r"non.responsab|troubles? mentaux|\b16\b[^—|]{0,15}c\.\s?cr", None, None),
+    ("Défenses", "Alibi", r"\balibi\b", None, None),
     ("Défenses", "Inaptitude à subir son procès", r"inaptes? à subir|inaptitude à subir", None, None),
 
     # --- Infractions ---
@@ -128,7 +125,9 @@ SUJETS = [
     ("Infractions", "Violence conjugale", r"violence conjugale|conjointe?\b|ex-conjoint|partenaire intime|violence familiale", None, None),
     ("Infractions", "Harcèlement criminel", r"harcèlement criminel|\b264\b(?!\.)", None, None),
     ("Infractions", "Homicide / meurtre", r"meurtre|homicide|\b2(29|31|35|36)\b", None, None),
-    ("Infractions", "Vol, fraude, introduction par effraction", r"\bvols?\b|fraude|introduction par effraction|\brecel\b|\b3(34|48|54|80)\b", None, None),
+    ("Infractions", "Vol", r"\bvols?\b|\brecel\b|\b3(22|34|54)\b[^—|]{0,15}c\.\s?cr", None, None),
+    ("Infractions", "Fraude", r"fraud|\b380\b[^—|]{0,15}c\.\s?cr", None, None),
+    ("Infractions", "Introduction par effraction", r"introduction par effraction|entr(é|ée|er) par effraction|\b348\b[^—|]{0,15}c\.\s?cr", None, None),
     ("Infractions", "Participation, complot, tentative", r"complicité|participation|complot|tentative|\b21\b[^—|]{0,15}c\.\s?cr|\b465\b", None, None),
 
     # --- Peine ---
