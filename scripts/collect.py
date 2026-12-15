@@ -332,51 +332,94 @@ def url_canlii(db, case_id):
     return f"https://www.canlii.org/fr/{juri}/{d}/doc/{case_id[:4]}/{case_id}/{case_id}.html"
 
 
+HISTORIQUE_V = 2  # version de la méthode : 2 = remonte toute la chaîne jusqu'à la première instance
+
+
 def a_historique(i):
     """Décisions d'appel dont on cherche l'historique : Cour suprême, Cour d'appel, et Cour supérieure siégeant en appel."""
-    if i.get("col") != "decisions" or "historique" in i:
+    if i.get("col") != "decisions" or i.get("historique_v") == HISTORIQUE_V:
         return False
     if i.get("tribunal") in ("Cour suprême du Canada", "Cour d'appel du Québec"):
         return True
-    return i.get("tribunal") == "Cour supérieure" and re.search(r"\bappel|pourvoi", " ".join(str(i.get(k, "")) for k in ("source_resume", "resume")), re.I)
+    return bool(i.get("tribunal") == "Cour supérieure" and re.search(r"\bappel|pourvoi", " ".join(str(i.get(k, "")) for k in ("source_resume", "resume")), re.I))
 
 
 def lier_historique(items, api, limite):
-    """Ajoute à chaque décision d'appel la liste des décisions antérieures du même dossier (mêmes parties, citées par la décision).
+    """Ajoute à chaque décision d'appel toute la chaîne des décisions antérieures du même dossier
+    (ex. CSC → Cour d'appel → Cour du Québec), en interrogeant le citateur CanLII à chaque palier (mêmes parties).
     `api(chemin)` interroge l'API CanLII et respecte ses limites. Retourne le nombre de requêtes faites."""
+    par_ref = {i.get("reference"): i for i in items if i.get("col") == "decisions" and i.get("reference")}
     todo = [i for i in items if a_historique(i)]
     todo.sort(key=lambda i: i.get("date", ""), reverse=True)
     n = 0
-    for i in todo[:limite]:
-        db, cid = ids_canlii(i.get("url"))
-        if not db:
-            i["historique"] = []
-            continue
+
+    cache = {}
+
+    def citees(db, cid, nous):
+        nonlocal n
+        if (db, cid) in cache:
+            return [h for h in cache[(db, cid)] if parties(h["titre"]) & nous]
+        n += 1
         try:
             cited = api(f"caseCitator/fr/{db}/{cid}/citedCases").get("citedCases", [])
         except Exception as e:  # noqa: BLE001
             if type(e).__name__ == "Epuise":
                 raise
             if getattr(e, "code", None) in (400, 404):
-                i["historique"] = []  # aucune donnée de citation pour cette décision : on ne réessaie pas
-            log("citateur", i.get("reference"), "échec:", type(e).__name__, getattr(e, "code", ""))
-            continue
-        finally:
-            n += 1
-        nous = parties(i.get("titre"))
-        hist = []
+                return []  # aucune donnée de citation : palier sans suite
+            raise
+        out, tous = [], []
         for c in cited:
             cdb = c.get("databaseId", "")
             ccid = c.get("caseId", {})
             ccid = (ccid.get("fr") or next(iter(ccid.values()), "")) if isinstance(ccid, dict) else ccid
-            if not nous or not (parties(c.get("title")) & nous) or not ccid:
-                continue
-            if cdb not in ("qccq", "qccs", "qccm", "qcca", "qctp", "csc-scc"):
+            if not ccid or cdb not in ("qccq", "qccs", "qccm", "qcca", "qctp", "csc-scc"):
                 continue
             ref = re.sub(r"\s*\(CanLII\)\s*$", "", c.get("citation", ""))
-            if ref and ref != i.get("reference"):
-                hist.append({"ref": ref, "titre": c.get("title", ""), "url": url_canlii(cdb, ccid)})
-        i["historique"] = hist
+            if ref:
+                h = {"ref": ref, "titre": c.get("title", ""), "url": url_canlii(cdb, ccid), "_db": cdb, "_id": ccid}
+                tous.append(h)
+                if parties(h["titre"]) & nous:
+                    out.append(h)
+        cache[(db, cid)] = tous
+        return out
+
+    for i in todo:
+        if n >= limite:
+            break
+        db, cid = ids_canlii(i.get("url"))
+        nous = parties(i.get("titre"))
+        if not db or not nous:
+            i["historique"], i["historique_v"] = [], HISTORIQUE_V
+            continue
+        hist, vus, palier = [], {i.get("reference")}, [(db, cid)]
+        try:
+            for _ in range(4):  # au plus 4 paliers (CSC → CA → CS → première instance)
+                suivant = []
+                for pdb, pid in palier:
+                    for h in citees(pdb, pid, nous):
+                        if h["ref"] in vus:
+                            continue
+                        vus.add(h["ref"])
+                        hist.append({k: h[k] for k in ("ref", "titre", "url")})
+                        connu = par_ref.get(h["ref"])
+                        if connu is not None and connu.get("historique_v") == HISTORIQUE_V:
+                            # palier déjà relié : on reprend sa chaîne sans nouvelle requête
+                            for x in connu.get("historique", []):
+                                if x["ref"] not in vus:
+                                    vus.add(x["ref"])
+                                    hist.append(x)
+                        else:
+                            suivant.append((h["_db"], h["_id"]))
+                if not suivant:
+                    break
+                palier = suivant
+        except Exception as e:  # noqa: BLE001
+            if type(e).__name__ == "Epuise":
+                raise
+            log("citateur", i.get("reference"), "échec:", type(e).__name__)
+            continue
+        i["historique"], i["historique_v"] = hist, HISTORIQUE_V
     return n
 
 
