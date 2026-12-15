@@ -1796,6 +1796,7 @@
     "Ouï-dire / déclarations antérieures (KGB)",
     "Crédibilité (W.(D.))",
     "Appel",
+    "Consentement",
     "Intoxication / intoxication extrême",
     "Agression sexuelle"
    ]
@@ -2773,7 +2774,7 @@
     "Ouï-dire / déclarations antérieures (KGB)",
     "Crédibilité (W.(D.))",
     "Appel",
-    "Défenses",
+    "Consentement",
     "Agression sexuelle"
    ]
   },
@@ -2859,6 +2860,7 @@
    "sujets": [
     "Crédibilité (W.(D.))",
     "Faits similaires / preuve de caractère",
+    "Consentement",
     "Agression sexuelle"
    ]
   },
@@ -3917,6 +3919,7 @@
    "sujets": [
     "Crédibilité (W.(D.))",
     "Arrêt des procédures",
+    "Autrefois acquit / convict, Kienapple",
     "Agression sexuelle",
     "Infractions sexuelles envers les enfants"
    ]
@@ -3982,7 +3985,7 @@
     "Échantillons d'haleine",
     "Dépistage obligatoire (320.27-320.28)",
     "Appel",
-    "Défenses"
+    "Diligence raisonnable"
    ]
   },
   {
@@ -4066,6 +4069,7 @@
     "Voir-dire",
     "Jury",
     "Remise",
+    "Provocation (232)",
     "Homicide / meurtre"
    ]
   },
@@ -4306,7 +4310,6 @@
    "sujets": [
     "Enquête caution",
     "Détention",
-    "Défenses",
     "Légitime défense",
     "Homicide / meurtre",
     "Peine (principes)"
@@ -4810,7 +4813,6 @@
    "sujets": [
     "Appel",
     "Jury",
-    "Défenses",
     "Homicide / meurtre"
    ]
   },
@@ -5082,6 +5084,7 @@
     "Voir-dire",
     "Secret professionnel",
     "Jury",
+    "Consentement",
     "Homicide / meurtre"
    ]
   },
@@ -7169,7 +7172,7 @@
     "Facultés affaiblies (symptômes)",
     "ADA (appareil de détection approuvé)",
     "Voir-dire",
-    "Nécessité / contrainte"
+    "Contrainte"
    ]
   },
   {
@@ -7249,6 +7252,7 @@
     "Preuve vidéo et numérique",
     "Dossiers de tiers (O'Connor/Mills)",
     "Jury",
+    "Consentement",
     "Intoxication / intoxication extrême",
     "Drogue",
     "Possession"
@@ -7309,7 +7313,7 @@
    "sujets": [
     "Code de procédure pénale",
     "Expert",
-    "Défenses",
+    "Diligence raisonnable",
     "Peine (principes)"
    ]
   },
@@ -7419,6 +7423,8 @@
    "ia_libre": "gemini-3.5-flash-lite",
    "sujets": [
     "Confessions",
+    "Croyance sincère au consentement (273.2)",
+    "Consentement",
     "Agression sexuelle"
    ]
   },
@@ -8194,7 +8200,7 @@
     "Charte 8 (fouilles, perquisitions, mandats)",
     "Charte 24(2) (exclusion de la preuve)",
     "Appel",
-    "Défenses"
+    "Diligence raisonnable"
    ]
   },
   {
@@ -8720,6 +8726,7 @@
    "sujets": [
     "Appel",
     "Jury",
+    "Provocation (232)",
     "Homicide / meurtre"
    ]
   },
@@ -9484,6 +9491,8 @@
    "sujets": [
     "Appel",
     "Jury",
+    "Croyance sincère au consentement (273.2)",
+    "Consentement",
     "Agression sexuelle"
    ]
   },
@@ -9509,7 +9518,8 @@
    "ia_libre": "gemini-3.6-flash",
    "sujets": [
     "Appel",
-    "Défenses",
+    "Croyance sincère au consentement (273.2)",
+    "Consentement",
     "Agression sexuelle"
    ]
   },
@@ -9784,6 +9794,7 @@
     "Crédibilité (W.(D.))",
     "Appel",
     "Jury",
+    "Consentement",
     "Intoxication / intoxication extrême",
     "Agression sexuelle"
    ]
@@ -10134,7 +10145,8 @@
    "motifs": "Prenant en compte l'ampleur et la complexité du dossier, la Cour décide de plafonner l'argumentation écrite à une limite maximale de 60 pages. De plus, aux fins de la gestion de l'échéancier des mémoires en appel et vu l'absence d'opposition, le délai de notification et de dépôt pour l'appelant est prolongé, ce qui entraîne la prolongation corrélative des délais de l'intimé et de la mise en cause.",
    "ia_libre": "gemini-3.6-flash",
    "sujets": [
-    "Appel"
+    "Appel",
+    "Consentement"
    ]
   },
   {

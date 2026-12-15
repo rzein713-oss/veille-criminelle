@@ -399,19 +399,104 @@
    "nom": "Défenses",
    "sujets": [
     {
-     "nom": "Défenses",
-     "slug": "defenses",
-     "n": 7
-    },
-    {
      "nom": "Légitime défense",
      "slug": "legitime-defense",
      "n": 1
     },
     {
-     "nom": "Nécessité / contrainte",
-     "slug": "necessite-contrainte",
+     "nom": "Défense des biens",
+     "slug": "defense-des-biens",
+     "n": 0
+    },
+    {
+     "nom": "Nécessité",
+     "slug": "necessite",
+     "n": 0
+    },
+    {
+     "nom": "Contrainte",
+     "slug": "contrainte",
      "n": 1
+    },
+    {
+     "nom": "Automatisme",
+     "slug": "automatisme",
+     "n": 0
+    },
+    {
+     "nom": "Provocation (232)",
+     "slug": "provocation-232",
+     "n": 2
+    },
+    {
+     "nom": "Erreur de fait",
+     "slug": "erreur-de-fait",
+     "n": 0
+    },
+    {
+     "nom": "Croyance sincère au consentement (273.2)",
+     "slug": "croyance-sincere-au-consentement-273-2",
+     "n": 3
+    },
+    {
+     "nom": "Consentement",
+     "slug": "consentement",
+     "n": 10
+    },
+    {
+     "nom": "Erreur sur l'âge",
+     "slug": "erreur-sur-l-age",
+     "n": 0
+    },
+    {
+     "nom": "Erreur de droit / erreur provoquée par une personne en autorité",
+     "slug": "erreur-de-droit-erreur-provoquee-par-une-personne-en-autorite",
+     "n": 0
+    },
+    {
+     "nom": "Apparence de droit",
+     "slug": "apparence-de-droit",
+     "n": 0
+    },
+    {
+     "nom": "Diligence raisonnable",
+     "slug": "diligence-raisonnable",
+     "n": 3
+    },
+    {
+     "nom": "Impossibilité d'agir",
+     "slug": "impossibilite-d-agir",
+     "n": 0
+    },
+    {
+     "nom": "Provocation policière (piège)",
+     "slug": "provocation-policiere-piege",
+     "n": 0
+    },
+    {
+     "nom": "Abandon / renonciation à la participation",
+     "slug": "abandon-renonciation-a-la-participation",
+     "n": 0
+    },
+    {
+     "nom": "De minimis",
+     "slug": "de-minimis",
+     "n": 0
+    },
+    {
+     "nom": "Autrefois acquit / convict, Kienapple",
+     "slug": "autrefois-acquit-convict-kienapple",
+     "n": 1
+    },
+    {
+     "nom": "Consommation après la conduite (320.14(5))",
+     "slug": "consommation-apres-la-conduite-320-14-5",
+     "n": 0
+    },
+    {
+     "nom": "Défense d'Evans / bolus drinking",
+     "slug": "defense-d-evans-bolus-drinking",
+     "n": 0
     },
     {
      "nom": "Intoxication / intoxication extrême",
