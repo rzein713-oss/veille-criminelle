@@ -130,6 +130,11 @@ main { padding-bottom: 56px; }
 details.src { font-size: 12.5px; color: var(--faint); }
 details.src summary { cursor: pointer; }
 details.src p { margin: 8px 0 0; }
+.pro-res { margin: 30px 0 10px; }
+.pro-res .res-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
+.pro-res h2 { font-family: var(--f-display); font-weight: 600; font-size: 24px; margin: 0; color: var(--navy); }
+#pro-res-list { display: grid; gap: 14px; }
+.sujet-search { margin: 0 0 14px; }
 .more { display: block; margin: 26px auto 0; padding: 11px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--navy); font: 600 14px var(--f-body); cursor: pointer; box-shadow: var(--shadow); }
 .more:hover { border-color: var(--gold); }
 .more[disabled] { opacity: .6; cursor: progress; }
@@ -348,15 +353,23 @@ body.locked { overflow: hidden; }
   <section id="pro-home">
     <div class="search pro-search">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input type="search" id="pro-q" placeholder="Trouver un sujet : mise en liberté, 10b), sentence…" aria-label="Trouver un sujet">
+      <input type="search" id="pro-q" placeholder="Sujet, partie, référence neutre ou mot-clé…" aria-label="Rechercher un sujet ou une décision">
     </div>
     <div id="pro-groups"><div class="empty">Chargement des sujets…</div></div>
+    <section id="pro-res" class="pro-res" hidden>
+      <div class="res-head"><h2>Décisions</h2><span class="status" id="pro-res-status"></span></div>
+      <div id="pro-res-list"></div>
+    </section>
   </section>
   <section id="pro-sujet" hidden>
     <button class="back" type="button" id="pro-back">← Tous les sujets</button>
     <div class="sujet-head">
       <div class="glabel" id="pro-groupe"></div>
       <h2 id="pro-titre"></h2>
+    </div>
+    <div class="search pro-search sujet-search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="pro-sq" placeholder="Chercher dans ce sujet : partie, référence neutre, mot-clé…" aria-label="Chercher dans ce sujet">
     </div>
     <div class="filters">
       <div class="field multi" id="pro-trib"><span>Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
@@ -420,7 +433,7 @@ body.locked { overflow: hidden; }
   <div class="tools">
     <div class="search">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input type="search" id="q" placeholder="Rechercher : Jordan, 10b), LSJPA, cinémomètre…" aria-label="Rechercher">
+      <input type="search" id="q" placeholder="Partie, référence neutre, mot-clé : Jordan, 2026 CSC 43, cinémomètre…" aria-label="Rechercher">
     </div>
     <div class="filters">
       <div class="field multi" id="cat"><span id="cat-label">Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
@@ -501,7 +514,13 @@ body.locked { overflow: hidden; }
     "Résumé à venir.": "Summary to come.", "Dernière étape": "Latest stage", "Angle juridique": "Legal angle", "Impact pratique": "Practical impact",
     "Description d'origine de la source": "Original description from the source",
     "Lire la décision": "Read the decision", "Consulter la source": "View the source", "Lire l'article": "Read the article",
-    "Fiche complète": "Full brief", "Aucun détail supplémentaire fourni par la source.": "No further details provided by the source.",
+    "Fiche complète": "Full brief",
+    "Sujet, partie, référence neutre ou mot-clé…": "Subject, party, neutral citation or keyword…",
+    "Rechercher un sujet ou une décision": "Search a subject or a decision",
+    "Chercher dans ce sujet : partie, référence neutre, mot-clé…": "Search this subject: party, neutral citation, keyword…",
+    "Chercher dans ce sujet": "Search this subject",
+    "Partie, référence neutre, mot-clé : Jordan, 2026 CSC 43, cinémomètre…": "Party, neutral citation, keyword: Jordan, 2026 SCC 43, radar…",
+    "Recherche…": "Searching…", "Aucune décision ne correspond à cette recherche.": "No decision matches this search.", "Aucun détail supplémentaire fourni par la source.": "No further details provided by the source.",
     "Contenu en français (source originale)": "Content in French (original source)",
     // Tribunaux et catégories
     "Cour suprême du Canada": "Supreme Court of Canada", "Cour d'appel du Québec": "Quebec Court of Appeal",
@@ -621,6 +640,16 @@ body.locked { overflow: hidden; }
     }
     return false;
   }
+  /* Recherche : chaque mot doit apparaître (parties, référence neutre, mots-clés, sujets), sans accents ni ponctuation.
+     « CSC » et « SCC » sont équivalents (références neutres françaises et anglaises). */
+  const flat = (s) => " " + norm(s).replace(/[^a-z0-9]+/g, " ").replace(/\bscc\b/g, "csc").trim() + " ";
+  // une référence neutre (« 2026 CSC 43 », « 2025 QCCA 848 ») est cherchée d'un bloc
+  const terms = (q) => flat(q).replace(/\b(1[89]\d\d|20\d\d) ([a-z]{2,8}) (\d+)\b/g, "$1_$2_$3").trim().split(" ").filter(Boolean).map(w => w.replace(/_/g, " "));
+  const matches = (hay, words) => {
+    if (!words.length) return true;
+    const h = flat(hay);
+    return words.every(w => h.includes(/ /.test(w) || /^\d+$/.test(w) || w.length < 3 ? " " + w + " " : w));
+  };
   function multi(id, options, selected, onChange, allLabel = "Tous") {
     const box = $(id), btn = box.querySelector(".multi-btn"), pop = box.querySelector(".multi-pop");
     for (const v of [...selected]) if (!options.includes(v)) selected.delete(v);
@@ -703,9 +732,9 @@ body.locked { overflow: hidden; }
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
     multi("cat", cats, state.cat, rerender);
     multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], annees), state.range, rerender, "Tout l'historique");
-    const q = norm(state.q);
+    const words = terms(state.q);
     const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
-      && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, ...Object.values(i.en || {})].join(" ")).includes(q)));
+      && matches([i.titre, i.reference, i.tribunal, i.categorie, i.resume, i.source_resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, ...(i.sujets || []), ...(i.sujets || []).map(t), ...Object.values(i.en || {})].join(" "), words));
     const rest = neededMonths().filter(m => !loaded.has(m));
     if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
     $("status").textContent = shown.length.toLocaleString(LOC()) + (rest.length ? "+" : "") + (LANG === "en" ? (shown.length > 1 ? " items" : " item") : (shown.length > 1 ? " éléments" : " élément"));
@@ -734,7 +763,8 @@ body.locked { overflow: hidden; }
     render();
   }));
   function rerender() { state.limit = 100; render(); }
-  $("q").addEventListener("input", e => { state.q = e.target.value; rerender(); });
+  let qTimer = 0;
+  $("q").addEventListener("input", e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; rerender(); }, 250); });
   $("route").addEventListener("change", e => { state.route = e.target.checked; rerender(); });
 
   /* Données : un fichier par année, chargé au besoin (historique conservé à vie) */
@@ -804,12 +834,51 @@ body.locked { overflow: hidden; }
   /* Version praticien : jurisprudence par sujet */
   let cat = null, proLoaded = false, proSlug = "";
   const pro = { trib: new Set(), range: new Set(), limit: 50 };
-  const proYears = new Map(), monthCache = new Map();
+  const proYears = new Map(), monthCache = new Map(), SUBJ = {};
+  /* Texte cherchable d'une décision (version Praticien) : parties, référence neutre, tribunal, mots-clés, résultat, sujets */
+  const rowHay = (r) => [r.t, r.r, r.tb, t(r.tb), r.k, r.res, r.q, r.en && r.en.res, r.en && r.en.q, ...(r.s || []).map(id => SUBJ[id] + " " + t(SUBJ[id] || ""))].join(" ");
+  const ps = { limit: 30 };
+  let searchRun = 0;
+  function proSearch() {
+    const words = terms($("pro-q").value), box = $("pro-res"), list = $("pro-res-list");
+    const run = ++searchRun;
+    box.hidden = words.join("").length < 3;
+    if (box.hidden) return;
+    let years = ((lastIndex && lastIndex.annees_decisions) || []).slice();
+    const ys = words.filter(w => /^(1[89]|20)\d\d$/.test(w) && years.includes(w));
+    if (ys.length) years = ys.concat(years.filter(y => !ys.includes(y)));  // l'année d'une référence neutre d'abord
+    $("pro-res-status").textContent = t("Recherche…");
+    (async () => {
+      const found = []; let k = 0;
+      while (k < years.length && found.length <= ps.limit) {
+        const rows = await proYear(years[k]);
+        if (run !== searchRun) return;
+        found.push(...rows.filter(r => matches(rowHay(r), words)));
+        k++;
+      }
+      // les décisions dont l'intitulé ou la référence correspond viennent en premier
+      const direct = (r) => matches(r.t + " " + r.r, words) ? 0 : 1;
+      found.sort((a, b) => direct(a) - direct(b));
+      const n = found.length, more = k < years.length;
+      $("pro-res-status").textContent = n.toLocaleString(LOC()) + (more && n > ps.limit ? "+" : "") + (LANG === "en" ? (n > 1 ? " decisions" : " decision") : (n > 1 ? " décisions" : " décision"));
+      list.replaceChildren();
+      if (!n) { list.append(el("div", "empty", t("Aucune décision ne correspond à cette recherche."))); return; }
+      for (const r of found.slice(0, ps.limit)) list.append(pcard(r));
+      if (n > ps.limit || more) {
+        const b = el("button", "more", t("Afficher plus")); b.type = "button";
+        b.addEventListener("click", () => { b.disabled = true; ps.limit += 30; proSearch(); });
+        list.append(b);
+      }
+    })();
+  }
   function loadPro() {
     if (proLoaded) return Promise.resolve();
     proLoaded = true;
-    if (!lastIndex) fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => { lastIndex = ix; stamp(); }).catch(() => {});
-    return fetch("data/sujets.json", { cache: "no-cache" }).then(r => r.json()).then(c => { cat = c; })
+    const ixp = lastIndex ? Promise.resolve(lastIndex) : fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => { lastIndex = ix; stamp(); return ix; });
+    return Promise.all([fetch("data/sujets.json", { cache: "no-cache" }).then(r => r.json()), ixp]).then(([c]) => {
+      cat = c;
+      for (const g of c.groupes) for (const x of g.sujets) SUBJ[x.id] = x.nom;
+    })
       .catch(() => { proLoaded = false; $("pro-groups").replaceChildren(el("div", "empty", t("Impossible de charger les sujets pour le moment."))); });
   }
   function proYear(y) {
@@ -837,7 +906,7 @@ body.locked { overflow: hidden; }
       }
       sec.append(h, wrap); box.append(sec);
     }
-    if (!shown) box.append(el("div", "empty", t("Aucun sujet ne correspond à cette recherche.")));
+    if (!shown && !q) box.append(el("div", "empty", t("Aucun sujet ne correspond à cette recherche.")));
   }
   function pcard(i) {
     const art = el("article", "pcard"), meta = el("div", "meta");
@@ -889,13 +958,14 @@ body.locked { overflow: hidden; }
     }
     const run = ++proRun, box = $("pro-list");
     $("pro-status").textContent = t("Chargement…");
-    const keep = r => r.s.includes(sujet.id) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date);
+    const words = terms($("pro-sq").value);
+    const keep = r => r.s.includes(sujet.id) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date) && matches(rowHay(r), words);
     (async () => {
       const list = []; let k = 0;
       while (k < years.length && list.length <= pro.limit) { list.push(...(await proYear(years[k])).filter(keep)); k++; }
       if (run !== proRun) return;
       const more = list.length > pro.limit || k < years.length;
-      const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size ? (sujet.ans[y] || 0) : 0), 0);
+      const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size && !words.length ? (sujet.ans[y] || 0) : 0), 0);
       const nn = total || list.length;
       $("pro-status").textContent = nn.toLocaleString(LOC()) + (k < years.length && !total ? "+" : "") + (LANG === "en" ? (nn > 1 ? " decisions" : " decision") : (nn > 1 ? " décisions" : " décision"));
       box.replaceChildren();
@@ -910,11 +980,14 @@ body.locked { overflow: hidden; }
   }
   function proRerender() { pro.limit = 50; renderProSujet(); }
   function showPro(slugArg) {
+    if ((slugArg || "") !== proSlug) $("pro-sq").value = "";
     proSlug = slugArg || ""; pro.limit = 50;
     $("pro-home").hidden = !!proSlug; $("pro-sujet").hidden = !proSlug;
     loadPro().then(() => { if (proSlug) renderProSujet(); else renderProHome(); });
   }
-  $("pro-q").addEventListener("input", renderProHome);
+  let pqTimer = 0, psqTimer = 0;
+  $("pro-q").addEventListener("input", () => { renderProHome(); clearTimeout(pqTimer); pqTimer = setTimeout(() => { ps.limit = 30; proSearch(); }, 300); });
+  $("pro-sq").addEventListener("input", () => { clearTimeout(psqTimer); psqTimer = setTimeout(proRerender, 300); });
   $("pro-back").addEventListener("click", () => history.back());
 
   /* Navigation : mot de passe → choix de la version → Praticien ou Étudiant.
@@ -996,7 +1069,7 @@ body.locked { overflow: hidden; }
   function refreshLang() {
     stamp();
     if (!$("app").hidden && loadedOnce) render();
-    if (!$("pro").hidden && cat) { if (proSlug) renderProSujet(); else renderProHome(); }
+    if (!$("pro").hidden && cat) { if (proSlug) renderProSujet(); else { renderProHome(); proSearch(); } }
   }
   window.__refreshLang = refreshLang;
   collectStatics(); applyLang();

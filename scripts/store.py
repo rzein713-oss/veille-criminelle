@@ -84,6 +84,8 @@ def save(store, changed=True):
             "tb": i.get("tribunal", ""), "d": i.get("date", ""), "u": i.get("url", ""),
             "ro": 1 if i.get("route") else 0, "s": [noms[s] for s in i["sujets"] if s in noms],
             "res": i.get("resultat", ""), "q": i.get("questions", ""),
+            # mots-clés pour la recherche (classification SOQUIJ/CanLII et dispositions citées)
+            "k": " ".join(x for x in (i.get("source_resume") or i.get("resume", ""), i.get("dispositions", "")) if x)[:500],
             **({"en": {"res": i["en"].get("resultat", ""), "q": i["en"].get("questions", "")}} if i.get("en") else {}),
         })
     for y, arr in by_year.items():
@@ -110,6 +112,7 @@ def save(store, changed=True):
         "total": len(store["items"]),
         "comptes": comptes,
         "mois": [{"m": m, "n": len(by_month[m])} for m in sorted(by_month, reverse=True)],
+        "annees_decisions": sorted(by_year, reverse=True),
         "annees": {y: sorted(annees[y], reverse=True) for y in sorted(annees, reverse=True)},
     }
     _write(INDEX, index, indent=1)

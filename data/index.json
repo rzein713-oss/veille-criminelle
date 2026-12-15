@@ -2,11 +2,11 @@
  "mis_a_jour": "2026-12-15T01:20+00:00",
  "total": 3618,
  "comptes": {
-  "presse-criminel": 445,
   "decisions-criminel": 2860,
-  "presse-penal": 19,
-  "juridique-criminel": 31,
   "decisions-penal": 259,
+  "presse-criminel": 445,
+  "juridique-criminel": 31,
+  "presse-penal": 19,
   "juridique-penal": 4
  },
  "mois": [
@@ -110,6 +110,13 @@
    "m": "2024-12",
    "n": 52
   }
+ ],
+ "annees_decisions": [
+  "2026",
+  "2025",
+  "2024",
+  "2023",
+  "2022"
  ],
  "annees": {
   "2026": [
