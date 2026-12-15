@@ -81,6 +81,18 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .field { display: inline-flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px 6px 4px 14px; font-size: 13px; color: var(--muted); }
 .field select { font: 500 13px var(--f-body); color: var(--ink); background: transparent; border: 0; padding: 4px 6px; cursor: pointer; max-width: 46vw; }
+.multi { position: relative; }
+.multi-btn { font: 500 13px var(--f-body); color: var(--ink); background: transparent; border: 0; padding: 4px 22px 4px 6px; cursor: pointer;
+  max-width: 46vw; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+  background-position: calc(100% - 9px) 52%, calc(100% - 5px) 52%; background-size: 4px 4px; background-repeat: no-repeat; }
+.multi-pop { position: absolute; z-index: 20; top: calc(100% + 6px); left: 0; min-width: 260px; max-width: min(340px, 88vw); background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 32px -12px rgba(28,38,59,.35); padding: 6px; display: grid; gap: 2px; }
+.multi-pop[hidden] { display: none; }
+.multi-opt { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; font-size: 13.5px; color: var(--ink); cursor: pointer; }
+.multi-opt:hover { background: var(--tint); }
+.multi-opt input { accent-color: var(--navy); margin: 0; }
+.multi-clear { margin-top: 4px; font: 500 12.5px var(--f-body); color: var(--navy); background: none; border: 0; border-top: 1px solid var(--line); padding: 8px 10px; text-align: left; cursor: pointer; }
 .toggle { display: inline-flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; font-size: 13px; color: var(--ink); cursor: pointer; user-select: none; }
 .toggle input { accent-color: var(--navy); margin: 0; }
 .toggle:has(input:checked) { background: var(--navy); color: #fff; border-color: var(--navy); }
@@ -328,7 +340,7 @@ body.locked { overflow: hidden; }
       <h2 id="pro-titre"></h2>
     </div>
     <div class="filters">
-      <label class="field">Tribunal <select id="pro-trib"><option value="">Tous</option></select></label>
+      <div class="field multi" id="pro-trib"><span>Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
       <label class="field">Période
         <select id="pro-range">
           <option value="30">30 derniers jours</option>
@@ -397,7 +409,7 @@ body.locked { overflow: hidden; }
       <input type="search" id="q" placeholder="Rechercher : Jordan, 10b), LSJPA, cinémomètre…" aria-label="Rechercher">
     </div>
     <div class="filters">
-      <label class="field"><span id="cat-label">Tribunal</span><select id="cat"><option value="">Tous</option></select></label>
+      <div class="field multi" id="cat"><span id="cat-label">Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
       <label class="field">Période
         <select id="range">
           <option value="7">7 derniers jours</option>
@@ -425,7 +437,7 @@ body.locked { overflow: hidden; }
 
 <script>
 (function () {
-  const state = { col: "decisions", dom: "criminel", items: [], cat: "", range: 30, q: "", route: false };
+  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: 30, q: "", route: false };
   const domOf = (i) => i.domaine === "penal" ? "penal" : "criminel";
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
@@ -435,6 +447,34 @@ body.locked { overflow: hidden; }
   const catOf = (i) => i.col === "decisions" ? i.tribunal : i.categorie;
   const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   const openLabel = { decisions: "Lire la décision", juridique: "Consulter la source", presse: "Lire l'article" };
+
+  /* Filtre à choix multiples (cases à cocher dans un menu déroulant) */
+  function multi(id, options, selected, onChange) {
+    const box = $(id), btn = box.querySelector(".multi-btn"), pop = box.querySelector(".multi-pop");
+    for (const v of [...selected]) if (!options.includes(v)) selected.delete(v);
+    btn.textContent = !selected.size ? "Tous" : selected.size === 1 ? [...selected][0] : selected.size + " sélectionnés";
+    pop.replaceChildren();
+    for (const o of options) {
+      const lab = el("label", "multi-opt"), cb = el("input"); cb.type = "checkbox"; cb.checked = selected.has(o);
+      cb.addEventListener("change", () => { cb.checked ? selected.add(o) : selected.delete(o); onChange(); });
+      lab.append(cb, el("span", null, o)); pop.append(lab);
+    }
+    const clear = el("button", "multi-clear", "Tout afficher"); clear.type = "button";
+    clear.addEventListener("click", () => { selected.clear(); onChange(); });
+    pop.append(clear);
+    if (!btn.dataset.ready) {
+      btn.dataset.ready = "1";
+      btn.addEventListener("click", e => {
+        e.stopPropagation();
+        const open = pop.hidden;
+        document.querySelectorAll(".multi-pop").forEach(p => { p.hidden = true; p.previousElementSibling.setAttribute("aria-expanded", "false"); });
+        pop.hidden = !open; btn.setAttribute("aria-expanded", String(open));
+      });
+      pop.addEventListener("click", e => e.stopPropagation());
+    }
+  }
+  document.addEventListener("click", () => document.querySelectorAll(".multi-pop").forEach(p => { p.hidden = true; p.previousElementSibling.setAttribute("aria-expanded", "false"); }));
+  document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".multi-pop").forEach(p => { p.hidden = true; }); });
 
   function card(i) {
     const art = el("article", "card"), meta = el("div", "meta");
@@ -488,12 +528,10 @@ body.locked { overflow: hidden; }
     const items = state.items.filter(i => i.col === state.col && domOf(i) === state.dom);
     $("cat-label").textContent = state.col === "decisions" ? "Tribunal" : "Catégorie";
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
-    const sel = $("cat"), keep = state.cat;
-    sel.replaceChildren(new Option("Tous", ""), ...cats.map(c => new Option(c, c)));
-    sel.value = cats.includes(keep) ? keep : ""; state.cat = sel.value;
+    multi("cat", cats, state.cat, render);
     const cutoff = state.range ? new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10) : "";
     const q = norm(state.q);
-    const shown = items.filter(i => (!state.route || i.route) && (!state.cat || catOf(i) === state.cat) && (!cutoff || (i.trouve_le || "") >= cutoff)
+    const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && (!cutoff || (i.trouve_le || "") >= cutoff)
       && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source].join(" ")).includes(q)));
     $("status").textContent = shown.length + (shown.length > 1 ? " éléments" : " élément");
     const list = $("list"); list.replaceChildren();
@@ -511,11 +549,10 @@ body.locked { overflow: hidden; }
   }
 
   document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
-    state.col = t.dataset.col; state.dom = t.dataset.dom; state.cat = "";
+    state.col = t.dataset.col; state.dom = t.dataset.dom; state.cat.clear();
     document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", String(x === t)));
     render();
   }));
-  $("cat").addEventListener("change", e => { state.cat = e.target.value; render(); });
   $("range").addEventListener("change", e => { state.range = Number(e.target.value); ensureYears(); });
   $("q").addEventListener("input", e => { state.q = e.target.value; render(); });
   $("route").addEventListener("change", e => { state.route = e.target.checked; render(); });
@@ -571,7 +608,7 @@ body.locked { overflow: hidden; }
   }
   /* Version praticien : jurisprudence par sujet */
   let cat = null, proLoaded = false, decisions = [], proSlug = "";
-  const pro = { trib: "", range: 0 };
+  const pro = { trib: new Set(), range: 0 };
   function loadPro() {
     if (proLoaded) return Promise.resolve();
     proLoaded = true;
@@ -629,10 +666,9 @@ body.locked { overflow: hidden; }
     $("pro-groupe").textContent = groupe; $("pro-titre").textContent = sujet.nom;
     let list = decisions.filter(i => (i.sujets || []).includes(sujet.nom));
     const tribs = [...new Set(list.map(i => i.tribunal).filter(Boolean))].sort();
-    const sel = $("pro-trib"); sel.replaceChildren(new Option("Tous", ""), ...tribs.map(t => new Option(t, t)));
-    sel.value = tribs.includes(pro.trib) ? pro.trib : ""; pro.trib = sel.value;
+    multi("pro-trib", tribs, pro.trib, renderProSujet);
     const cutoff = pro.range ? new Date(Date.now() - pro.range * 864e5).toISOString().slice(0, 10) : "";
-    list = list.filter(i => (!pro.trib || i.tribunal === pro.trib) && (!cutoff || (i.date || i.trouve_le || "") >= cutoff))
+    list = list.filter(i => (!pro.trib.size || pro.trib.has(i.tribunal)) && (!cutoff || (i.date || i.trouve_le || "") >= cutoff))
       .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     $("pro-status").textContent = list.length + (list.length > 1 ? " décisions" : " décision");
     const box = $("pro-list"); box.replaceChildren();
@@ -646,7 +682,6 @@ body.locked { overflow: hidden; }
   }
   $("pro-q").addEventListener("input", renderProHome);
   $("pro-back").addEventListener("click", () => history.back());
-  $("pro-trib").addEventListener("change", e => { pro.trib = e.target.value; renderProSujet(); });
   $("pro-range").addEventListener("change", e => { pro.range = Number(e.target.value); renderProSujet(); });
 
   /* Navigation : mot de passe → choix de la version → Praticien ou Étudiant.
