@@ -25,7 +25,8 @@
 "Code de procédure pénale",
 "Appel",
 "Arrêt des procédures"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -156,9 +157,47 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
+"Crédibilité (W.(D.))",
 "Appel",
+"Remise",
 "Consentement"
-]
+],
+"historique": [
+{
+"ref": "2025 QCCA 1425",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1425/2025qcca1425.html"
+},
+{
+"ref": "2025 QCCA 1600",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1600/2025qcca1600.html"
+},
+{
+"ref": "2026 QCCA 667",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca667/2026qcca667.html"
+}
+],
+"chaine": [
+{
+"ref": "2025 QCCA 1425",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1425/2025qcca1425.html"
+},
+{
+"ref": "2025 QCCA 1600",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1600/2025qcca1600.html"
+},
+{
+"ref": "2026 QCCA 667",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca667/2026qcca667.html"
+}
+],
+"contexte": "Procédure — Appels en matière criminelle — Mise en liberté en attendant l’appel — Code criminel, art. 679b) C.cr. — Appel non frivole, sécurité du public et intérêt public évalués — Les critères de l’art. 679b) C.cr. sont-ils satisfaits? — Moyens d’appel fondés sur la crédibilité reconnus non frivoles — Risques de fuite jugés faibles — Requête non contestée par le poursuivant — Mise en liberté acc — Infractions criminelles et réglementaires — Mise en liberté en appel — Modification de conditions — Application de l’art. 679(1)a) C.cr. — Absence de contestation par l’intimé — Résidence de l’appelant ajustée à la suite d’une rupture conjugale — Le juge d’appel peut-il modifier une condition de résidence en vertu de l’art. 679(1)a) C.cr.? — Requête accueillie, condition modifiée | Infractions cri — Procédure — Appel criminel — Mise en liberté pendant l’appel — Art. 679(1) C.cr. — Pouvoir de modifier une condition de résidence en cours d’instance — La Cour d’appel peut-elle modifier les conditions antérieures de mise en liberté? — Historique des ordonnances rappelé — Demande non contestée par l’intimé — Condition 2 reformulée — Engagement à souscrire devant un juge de paix — Requête acc"
 },
 {
 "col": "decisions",
@@ -183,7 +222,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -214,6 +254,30 @@
 "Appel",
 "Drogue",
 "Possession"
+],
+"historique": [
+{
+"ref": "2022 QCCQ 1646",
+"titre": "R. c. Donciu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq1646/2022qccq1646.html"
+},
+{
+"ref": "2023 QCCQ 1156",
+"titre": "R. c. Donciu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq1156/2023qccq1156.html"
+}
+],
+"chaine": [
+{
+"ref": "2022 QCCQ 1646",
+"titre": "R. c. Donciu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq1646/2022qccq1646.html"
+},
+{
+"ref": "2023 QCCQ 1156",
+"titre": "R. c. Donciu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq1156/2023qccq1156.html"
+}
 ]
 },
 {
@@ -266,11 +330,42 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
+"Biens saisis",
 "Appel",
+"Plaidoyers",
+"Remise",
+"Fraude",
 "Peine (principes)",
 "Absolution",
-"Sursis"
-]
+"Sursis",
+"Ordonnances accessoires"
+],
+"historique": [
+{
+"ref": "2025 QCCA 609",
+"titre": "Meftouh c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca609/2025qcca609.html"
+},
+{
+"ref": "2025 QCCQ 1415",
+"titre": "R. c. Meftouh",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq1415/2025qccq1415.html"
+}
+],
+"chaine": [
+{
+"ref": "2025 QCCA 609",
+"titre": "Meftouh c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca609/2025qcca609.html"
+},
+{
+"ref": "2025 QCCQ 1415",
+"titre": "R. c. Meftouh",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq1415/2025qccq1415.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels de la peine — Requête en autorisation non contestée — Critères de l’al. 675(1)b) C.cr. — La Cour d’appel doit-elle autoriser l’appel de la sentence? — Observations des parties prises en compte — Décision rendue sur procès-verbal — Dépôt des exposés et gestion fixés — Autorisation accordée | Infractions criminelles et réglementaires — Appels de la  — Infractions criminelles et réglementaires — Détermination de la peine — Méfait public et escroquerie — Proportionnalité examinée, art. 718.1 C.cr. — Objectifs et principes, art. 718.2 C.cr. — La sanction reflète-t-elle la gravité et la culpabilité morale? — Références à R. c. Lacasse, R. c. Parranto, R. c. Proulx — Principe de totalité, art. 718.2c) — Emprisonnement discontinu 60 jours, Probation "
 },
 {
 "col": "decisions",
@@ -297,7 +392,8 @@
 "Appel",
 "Violence conjugale",
 "Harcèlement criminel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -442,7 +538,8 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Preuve vidéo et numérique",
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -467,7 +564,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -491,7 +589,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -699,6 +798,40 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Appel"
+],
+"historique": [
+{
+"ref": "2024 QCCA 63",
+"titre": "Pierre c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca63/2024qcca63.html"
+},
+{
+"ref": "2023 QCCQ 6731",
+"titre": "R. c. Pierre",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq6731/2023qccq6731.html"
+},
+{
+"ref": "2024 QCCQ 743",
+"titre": "R. c. Pierre",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq743/2024qccq743.html"
+}
+],
+"chaine": [
+{
+"ref": "2023 QCCQ 6731",
+"titre": "R. c. Pierre",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq6731/2023qccq6731.html"
+},
+{
+"ref": "2024 QCCA 63",
+"titre": "Pierre c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca63/2024qcca63.html"
+},
+{
+"ref": "2024 QCCQ 743",
+"titre": "R. c. Pierre",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq743/2024qccq743.html"
+}
 ]
 },
 {
@@ -728,7 +861,8 @@
 "Appel",
 "Voies de fait",
 "Peine (principes)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -757,7 +891,8 @@
 "Appel",
 "Arrêt des procédures",
 "Impossibilité d'agir"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -786,7 +921,8 @@
 "Possession",
 "Possession conjointe",
 "Violence conjugale"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -811,10 +947,29 @@
 "sujets": [
 "Bris de conditions (145)",
 "Appel",
+"Plaidoyers",
 "Voies de fait",
+"Violence conjugale",
 "Peine (principes)",
-"Absolution"
-]
+"Absolution",
+"Sursis",
+"Sentence – violence conjugale"
+],
+"historique": [
+{
+"ref": "2025 QCCQ 767",
+"titre": "R. c. De Luca",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq767/2025qccq767.html"
+}
+],
+"chaine": [
+{
+"ref": "2025 QCCQ 767",
+"titre": "R. c. De Luca",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq767/2025qccq767.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Absolution — Art. 730 C.cr. — Intérêt véritable et intérêt public — Démarches thérapeutiques et bénévolat appréciés — L’absolution conditionnelle devait-elle être accordée? — Gravité des gestes et séquelles de la victime considérées — Preuves documentaires examinées — Absence d’antécédents et plaidoyer de culpabilité reconnus "
 },
 {
 "col": "decisions",
@@ -954,7 +1109,8 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1285,7 +1441,8 @@
 "sujets": [
 "Appel",
 "Consentement"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1309,11 +1466,28 @@
 "route": false,
 "sujets": [
 "Cellulaire au volant",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Appel",
 "Consentement",
 "Agression sexuelle"
-]
+],
+"historique": [
+{
+"ref": "2025 QCCQ 755",
+"titre": "R. c. S.M.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq755/2025qccq755.html"
+}
+],
+"chaine": [
+{
+"ref": "2025 QCCQ 755",
+"titre": "R. c. S.M.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq755/2025qccq755.html"
+}
+],
+"contexte": "Preuve — Ouï-dire — Res gestae — Messages textes et appel 9-1-1 — Spontanéité et contemporanéité établies — Admission à titre de res gestae ou « narratif » circonstanciel — L’appel 9-1-1 survenu peu après l’événement est-il admissible pour son contenu? — Analyse fondée sur R. c. Khan, R. c. K.H. — Utilisation pour crédibilité et contexte — Déclarations admises | Preuve — Crédibilité — W.(D.) — Ver"
 },
 {
 "col": "decisions",
@@ -1339,7 +1513,8 @@
 "Code de procédure pénale",
 "Appel",
 "Diligence raisonnable"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1568,7 +1743,8 @@
 "Appel",
 "Remise",
 "Diligence raisonnable"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1593,7 +1769,8 @@
 "sujets": [
 "Enquête caution",
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1618,7 +1795,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1671,7 +1849,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1699,7 +1878,8 @@
 "Vol",
 "Peine (principes)",
 "Sursis"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",

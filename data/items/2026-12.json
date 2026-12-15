@@ -335,7 +335,8 @@
 "sujets": [
 "Appel"
 ],
-"ia_libre": "gemini-3.6-flash"
+"ia_libre": "gemini-3.6-flash",
+"historique": []
 },
 {
 "col": "decisions",
@@ -362,7 +363,8 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"ia_libre": "gemini-3.6-flash"
+"ia_libre": "gemini-3.6-flash",
+"historique": []
 },
 {
 "col": "decisions",
@@ -1175,7 +1177,8 @@
 "Suggestion commune (Anthony-Cook)",
 "Crédit pour détention présentencielle",
 "Sentence – violence conjugale"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1199,7 +1202,8 @@
 "ia_libre": "gemini-3.8-flash",
 "sujets": [
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1225,7 +1229,8 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Appel",
 "Remise"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1249,7 +1254,8 @@
 "ia_libre": "gemini-3.8-flash",
 "sujets": [
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1273,7 +1279,8 @@
 "ia_libre": "gemini-3.8-flash",
 "sujets": [
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "presse",
@@ -1903,7 +1910,8 @@
 "Consentement",
 "Intoxication / intoxication extrême",
 "Agression sexuelle"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1928,7 +1936,8 @@
 "sujets": [
 "Enquête caution",
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -1959,7 +1968,8 @@
 "Sursis",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2043,7 +2053,8 @@
 "Preuve vidéo et numérique",
 "Appel",
 "Harcèlement criminel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2066,8 +2077,25 @@
 "route": false,
 "ia_libre": "gemini-3.8-flash",
 "sujets": [
-"Appel"
-]
+"Preuve vidéo et numérique",
+"Appel",
+"Entrave"
+],
+"historique": [
+{
+"ref": "2026 QCCQ 198",
+"titre": "R. c. Engler",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq198/2026qccq198.html"
+}
+],
+"chaine": [
+{
+"ref": "2026 QCCQ 198",
+"titre": "R. c. Engler",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq198/2026qccq198.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Administration de la justice — Communications répétées — Application des art. 129 a), 139(2), 372(2) C.cr. — Preuve technologique admise et non contredite — Les publications ont-elles orchestré des envois massifs à l’adresse professionnelle de l’enquêtrice? — Effet perturbateur constaté, intimidation perçue — Absence d’excuse légitime au sens de l’art. 3"
 },
 {
 "col": "decisions",
@@ -2372,7 +2400,8 @@
 "Enquête préliminaire",
 "Jury",
 "LSJPA (adolescents)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2401,7 +2430,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Peine (principes)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2767,7 +2797,8 @@
 "Appel",
 "Peine (principes)",
 "Sentence – facultés affaiblies"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2823,7 +2854,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Violence conjugale"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2852,7 +2884,8 @@
 "Arrêt des procédures",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -2878,9 +2911,25 @@
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
 "Appel",
+"Croyance sincère au consentement (273.2)",
 "Consentement",
 "Agression sexuelle"
-]
+],
+"historique": [
+{
+"ref": "2025 QCCQ 285",
+"titre": "R. c. Cousineau",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq285/2025qccq285.html"
+}
+],
+"chaine": [
+{
+"ref": "2025 QCCQ 285",
+"titre": "R. c. Cousineau",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq285/2025qccq285.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Éléments de l’infraction — Application des art. 273.1 et 273.2 C.cr. — Enseignements de R. c. G.F. sur les éléments essentiels — Les éléments de l’agression sexuelle sont-ils prouvés hors de tout doute raisonnable? — Témoignage de la plaignante jugé crédible — Défense rejetée — Déclaration de culpabilité | Infractions criminelles et "
 },
 {
 "col": "decisions",
@@ -2906,10 +2955,50 @@
 "ADN",
 "Biens saisis",
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Expert",
 "Appel",
-"Agression sexuelle"
-]
+"Agression sexuelle",
+"Peine (principes)",
+"Sursis",
+"Peine minimale obligatoire",
+"Sentence – agression sexuelle"
+],
+"historique": [
+{
+"ref": "2024 QCCA 1446",
+"titre": "M.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1446/2024qcca1446.html"
+},
+{
+"ref": "2024 QCCQ 11855",
+"titre": "R. c. M.B.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq11855/2024qccq11855.html"
+},
+{
+"ref": "2025 QCCQ 3005",
+"titre": "R. c. M.B.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq3005/2025qccq3005.html"
+}
+],
+"chaine": [
+{
+"ref": "2024 QCCA 1446",
+"titre": "M.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1446/2024qcca1446.html"
+},
+{
+"ref": "2024 QCCQ 11855",
+"titre": "R. c. M.B.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq11855/2024qccq11855.html"
+},
+{
+"ref": "2025 QCCQ 3005",
+"titre": "R. c. M.B.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq3005/2025qccq3005.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Agression sexuelle sur mineure — Proportionnalité — Quelle peine juste et proportionnée impose-t-on? — Art. 271a), 718 à 718.2 C. cr. — Dénonciation et dissuasion privilégiées — Abus de confiance et vulnérabilité accentuant la culpabilité morale — R. c. Friesen et R. c. Lacasse appliqués — Peine de 21 mois, Probation de 3 ans | Infractions crimi"
 },
 {
 "col": "decisions",
@@ -2995,7 +3084,8 @@
 "Preuve vidéo et numérique",
 "Expert",
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -4804,8 +4894,27 @@
 "route": false,
 "ia_libre": "gemini-3.5-flash-lite",
 "sujets": [
+"Charte 10b) (droit à l'avocat)",
+"Charte 24(2) (exclusion de la preuve)",
+"Facultés affaiblies (symptômes)",
+"Échantillons d'haleine",
 "Appel"
-]
+],
+"historique": [
+{
+"ref": "2026 QCCA 442",
+"titre": "R. c. Giroux",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca442/2026qcca442.html"
+}
+],
+"chaine": [
+{
+"ref": "2026 QCCA 442",
+"titre": "R. c. Giroux",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca442/2026qcca442.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Éthylomètre — Al. 320.14(1)a) C.cr., al. 320.14(1)b) C.cr. — Droit à l’avocat revendiqué — Première occasion raisonnable examinée — L’exclusion des résultats d’éthylomètre était‑elle justifiée? — Référence au cadre de Grant, articulation avec Taylor et Tremblay — Appel du ministère public en matière d’acquittement — A"
 },
 {
 "col": "presse",
@@ -4842,7 +4951,8 @@
 "ia_libre": "gemini-3.5-flash-lite",
 "sujets": [
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -4867,7 +4977,8 @@
 "sujets": [
 "Violence conjugale",
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -4892,7 +5003,8 @@
 "sujets": [
 "Biens infractionnels",
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -4918,7 +5030,8 @@
 "Appel",
 "Jury",
 "Homicide / meurtre"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -4942,7 +5055,8 @@
 "ia_libre": "gemini-3.5-flash-lite",
 "sujets": [
 "Appel"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -4974,6 +5088,20 @@
 "Appel",
 "Arrêt des procédures",
 "Possession"
+],
+"historique": [
+{
+"ref": "2024 QCCQ 616",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq616/2024qccq616.html"
+}
+],
+"chaine": [
+{
+"ref": "2024 QCCQ 616",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq616/2024qccq616.html"
+}
 ]
 },
 {
@@ -4999,7 +5127,8 @@
 "sujets": [
 "Appel",
 "Jury"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -5028,7 +5157,8 @@
 "Appel",
 "Arrêt des procédures",
 "Possession"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -5533,7 +5663,8 @@
 "Voies de fait",
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",
@@ -5562,7 +5693,8 @@
 "Jury",
 "Remise",
 "Homicide / meurtre"
-]
+],
+"historique": []
 },
 {
 "col": "decisions",

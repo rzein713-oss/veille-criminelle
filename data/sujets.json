@@ -7,9 +7,9 @@
      "nom": "Charte 7 (silence, justice fondamentale)",
      "id": 0,
      "slug": "charte-7-silence-justice-fondamentale",
-     "n": 100,
+     "n": 101,
      "ans": {
-      "2026": 49,
+      "2026": 50,
       "2025": 47,
       "2024": 2,
       "2023": 2
@@ -46,9 +46,9 @@
      "nom": "Charte 9 (détention arbitraire, motifs)",
      "id": 2,
      "slug": "charte-9-detention-arbitraire-motifs",
-     "n": 183,
+     "n": 184,
      "ans": {
-      "2026": 82,
+      "2026": 83,
       "2025": 98,
       "2024": 3
      },
@@ -82,9 +82,9 @@
      "nom": "Charte 10b) (droit à l'avocat)",
      "id": 4,
      "slug": "charte-10b-droit-a-l-avocat",
-     "n": 189,
+     "n": 190,
      "ans": {
-      "2026": 85,
+      "2026": 86,
       "2025": 103,
       "2024": 1
      },
@@ -93,6 +93,7 @@
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -132,9 +133,9 @@
      "nom": "Charte 24(2) (exclusion de la preuve)",
      "id": 7,
      "slug": "charte-24-2-exclusion-de-la-preuve",
-     "n": 296,
+     "n": 297,
      "ans": {
-      "2026": 138,
+      "2026": 139,
       "2025": 154,
       "2024": 4
      },
@@ -156,9 +157,9 @@
      "nom": "Enquête caution",
      "id": 8,
      "slug": "enquete-caution",
-     "n": 236,
+     "n": 239,
      "ans": {
-      "2026": 104,
+      "2026": 107,
       "2025": 118,
       "2024": 7,
       "2023": 6,
@@ -267,9 +268,9 @@
      "nom": "Détention pour fins d'enquête",
      "id": 14,
      "slug": "detention-pour-fins-d-enquete",
-     "n": 29,
+     "n": 30,
      "ans": {
-      "2026": 14,
+      "2026": 15,
       "2025": 15
      },
      "tb": [
@@ -284,9 +285,9 @@
      "nom": "Soupçons raisonnables",
      "id": 15,
      "slug": "soupcons-raisonnables",
-     "n": 25,
+     "n": 26,
      "ans": {
-      "2026": 14,
+      "2026": 15,
       "2025": 10,
       "2024": 1
      },
@@ -301,9 +302,9 @@
      "nom": "Fouille incidente à l'arrestation",
      "id": 16,
      "slug": "fouille-incidente-a-l-arrestation",
-     "n": 26,
+     "n": 27,
      "ans": {
-      "2026": 11,
+      "2026": 12,
       "2025": 15
      },
      "tb": [
@@ -417,9 +418,9 @@
      "nom": "Biens saisis",
      "id": 23,
      "slug": "biens-saisis",
-     "n": 116,
+     "n": 117,
      "ans": {
-      "2026": 50,
+      "2026": 51,
       "2025": 65,
       "2024": 1
      },
@@ -435,9 +436,9 @@
      "nom": "Biens infractionnels",
      "id": 24,
      "slug": "biens-infractionnels",
-     "n": 67,
+     "n": 70,
      "ans": {
-      "2026": 28,
+      "2026": 31,
       "2025": 39
      },
      "tb": [
@@ -501,9 +502,9 @@
      "nom": "Facultés affaiblies (symptômes)",
      "id": 28,
      "slug": "facultes-affaiblies-symptomes",
-     "n": 260,
+     "n": 261,
      "ans": {
-      "2026": 127,
+      "2026": 128,
       "2025": 128,
       "2024": 5
      },
@@ -569,9 +570,9 @@
      "nom": "Échantillons d'haleine",
      "id": 32,
      "slug": "echantillons-d-haleine",
-     "n": 122,
+     "n": 123,
      "ans": {
-      "2026": 61,
+      "2026": 62,
       "2025": 60,
       "2024": 1
      },
@@ -776,9 +777,9 @@
      "nom": "Cellulaire au volant",
      "id": 44,
      "slug": "cellulaire-au-volant",
-     "n": 72,
+     "n": 73,
      "ans": {
-      "2026": 36,
+      "2026": 37,
       "2025": 33,
       "2024": 2,
       "2022": 1
@@ -890,9 +891,9 @@
      "nom": "Ouï-dire / déclarations antérieures (KGB)",
      "id": 50,
      "slug": "oui-dire-declarations-anterieures-kgb",
-     "n": 127,
+     "n": 130,
      "ans": {
-      "2026": 58,
+      "2026": 61,
       "2025": 63,
       "2024": 4,
       "2023": 1,
@@ -911,9 +912,9 @@
      "nom": "Crédibilité (W.(D.))",
      "id": 51,
      "slug": "credibilite-w-d",
-     "n": 690,
+     "n": 696,
      "ans": {
-      "2026": 329,
+      "2026": 335,
       "2025": 345,
       "2024": 15,
       "2022": 1
@@ -967,9 +968,9 @@
      "nom": "Preuve vidéo et numérique",
      "id": 54,
      "slug": "preuve-video-et-numerique",
-     "n": 403,
+     "n": 409,
      "ans": {
-      "2026": 195,
+      "2026": 201,
       "2025": 192,
       "2024": 12,
       "2023": 2,
@@ -1007,9 +1008,9 @@
      "nom": "Communication de la preuve (Stinchcombe)",
      "id": 56,
      "slug": "communication-de-la-preuve-stinchcombe",
-     "n": 96,
+     "n": 97,
      "ans": {
-      "2026": 42,
+      "2026": 43,
       "2025": 51,
       "2024": 2,
       "2023": 1
@@ -1107,9 +1108,9 @@
      "nom": "Plaidoyers",
      "id": 61,
      "slug": "plaidoyers",
-     "n": 157,
+     "n": 160,
      "ans": {
-      "2026": 85,
+      "2026": 88,
       "2025": 70,
       "2024": 2
      },
@@ -1159,9 +1160,9 @@
      "nom": "Jury",
      "id": 64,
      "slug": "jury",
-     "n": 134,
+     "n": 135,
      "ans": {
-      "2026": 58,
+      "2026": 59,
       "2025": 71,
       "2024": 5
      },
@@ -1177,9 +1178,9 @@
      "nom": "Remise",
      "id": 65,
      "slug": "remise",
-     "n": 206,
+     "n": 207,
      "ans": {
-      "2026": 85,
+      "2026": 86,
       "2025": 116,
       "2024": 3,
       "2023": 2
@@ -1215,9 +1216,9 @@
      "nom": "Entrave",
      "id": 67,
      "slug": "entrave",
-     "n": 75,
+     "n": 78,
      "ans": {
-      "2026": 39,
+      "2026": 42,
       "2025": 34,
       "2024": 1,
       "2023": 1
@@ -1406,9 +1407,9 @@
      "nom": "Croyance sincère au consentement (273.2)",
      "id": 79,
      "slug": "croyance-sincere-au-consentement-273-2",
-     "n": 37,
+     "n": 39,
      "ans": {
-      "2026": 18,
+      "2026": 20,
       "2025": 19
      },
      "tb": [
@@ -1423,9 +1424,9 @@
      "nom": "Consentement",
      "id": 80,
      "slug": "consentement",
-     "n": 287,
+     "n": 289,
      "ans": {
-      "2026": 119,
+      "2026": 121,
       "2025": 166,
       "2024": 2
      },
@@ -1485,9 +1486,9 @@
      "nom": "Diligence raisonnable",
      "id": 84,
      "slug": "diligence-raisonnable",
-     "n": 111,
+     "n": 114,
      "ans": {
-      "2026": 53,
+      "2026": 56,
       "2025": 56,
       "2024": 2
      },
@@ -1685,9 +1686,9 @@
      "nom": "Armes à feu",
      "id": 97,
      "slug": "armes-a-feu",
-     "n": 143,
+     "n": 144,
      "ans": {
-      "2026": 57,
+      "2026": 58,
       "2025": 82,
       "2024": 3,
       "2023": 1
@@ -1704,9 +1705,9 @@
      "nom": "Drogue",
      "id": 98,
      "slug": "drogue",
-     "n": 217,
+     "n": 218,
      "ans": {
-      "2026": 93,
+      "2026": 94,
       "2025": 116,
       "2024": 6,
       "2023": 2
@@ -1724,9 +1725,9 @@
      "nom": "Possession",
      "id": 99,
      "slug": "possession",
-     "n": 192,
+     "n": 193,
      "ans": {
-      "2026": 91,
+      "2026": 92,
       "2025": 97,
       "2024": 3,
       "2023": 1
@@ -1758,9 +1759,9 @@
      "nom": "Crime organisé",
      "id": 101,
      "slug": "crime-organise",
-     "n": 24,
+     "n": 26,
      "ans": {
-      "2026": 8,
+      "2026": 10,
       "2025": 16
      },
      "tb": [
@@ -1774,9 +1775,9 @@
      "nom": "Menaces",
      "id": 102,
      "slug": "menaces",
-     "n": 151,
+     "n": 155,
      "ans": {
-      "2026": 64,
+      "2026": 68,
       "2025": 87
      },
      "tb": [
@@ -1791,9 +1792,9 @@
      "nom": "Voies de fait",
      "id": 103,
      "slug": "voies-de-fait",
-     "n": 300,
+     "n": 303,
      "ans": {
-      "2026": 156,
+      "2026": 159,
       "2025": 140,
       "2024": 4
      },
@@ -1810,9 +1811,9 @@
      "nom": "Agression sexuelle",
      "id": 104,
      "slug": "agression-sexuelle",
-     "n": 340,
+     "n": 341,
      "ans": {
-      "2026": 157,
+      "2026": 158,
       "2025": 175,
       "2024": 7,
       "2022": 1
@@ -1865,9 +1866,9 @@
      "nom": "Violence conjugale",
      "id": 107,
      "slug": "violence-conjugale",
-     "n": 234,
+     "n": 237,
      "ans": {
-      "2026": 114,
+      "2026": 117,
       "2025": 120
      },
      "tb": [
@@ -1883,9 +1884,9 @@
      "nom": "Harcèlement criminel",
      "id": 108,
      "slug": "harcelement-criminel",
-     "n": 96,
+     "n": 98,
      "ans": {
-      "2026": 45,
+      "2026": 47,
       "2025": 50,
       "2024": 1
      },
@@ -1938,9 +1939,9 @@
      "nom": "Fraude",
      "id": 111,
      "slug": "fraude",
-     "n": 69,
+     "n": 70,
      "ans": {
-      "2026": 34,
+      "2026": 35,
       "2025": 35
      },
      "tb": [
@@ -1993,9 +1994,9 @@
      "nom": "Peine (principes)",
      "id": 114,
      "slug": "peine-principes",
-     "n": 1145,
+     "n": 1147,
      "ans": {
-      "2026": 527,
+      "2026": 529,
       "2025": 597,
       "2024": 17,
       "2023": 3,
@@ -2014,9 +2015,9 @@
      "nom": "Absolution",
      "id": 115,
      "slug": "absolution",
-     "n": 136,
+     "n": 137,
      "ans": {
-      "2026": 72,
+      "2026": 73,
       "2025": 62,
       "2024": 2
      },
@@ -2032,9 +2033,9 @@
      "nom": "Sursis",
      "id": 116,
      "slug": "sursis",
-     "n": 384,
+     "n": 387,
      "ans": {
-      "2026": 180,
+      "2026": 183,
       "2025": 203,
       "2024": 1
      },
@@ -2083,9 +2084,9 @@
      "nom": "Peine minimale obligatoire",
      "id": 119,
      "slug": "peine-minimale-obligatoire",
-     "n": 57,
+     "n": 58,
      "ans": {
-      "2026": 23,
+      "2026": 24,
       "2025": 34
      },
      "tb": [
@@ -2132,9 +2133,9 @@
      "nom": "Ordonnances accessoires",
      "id": 122,
      "slug": "ordonnances-accessoires",
-     "n": 241,
+     "n": 242,
      "ans": {
-      "2026": 110,
+      "2026": 111,
       "2025": 129,
       "2024": 2
      },
@@ -2306,9 +2307,9 @@
      "nom": "Sentence – agression sexuelle",
      "id": 134,
      "slug": "sentence-agression-sexuelle",
-     "n": 140,
+     "n": 142,
      "ans": {
-      "2026": 69,
+      "2026": 71,
       "2025": 69,
       "2024": 2
      },
@@ -2324,9 +2325,9 @@
      "nom": "Sentence – violence conjugale",
      "id": 135,
      "slug": "sentence-violence-conjugale",
-     "n": 143,
+     "n": 145,
      "ans": {
-      "2026": 68,
+      "2026": 70,
       "2025": 75
      },
      "tb": [
