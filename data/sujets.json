@@ -7,16 +7,19 @@
      "nom": "Charte 7 (silence, justice fondamentale)",
      "id": 0,
      "slug": "charte-7-silence-justice-fondamentale",
-     "n": 8,
+     "n": 100,
      "ans": {
-      "2026": 4,
-      "2025": 2,
+      "2026": 49,
+      "2025": 47,
+      "2024": 2,
       "2023": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -24,15 +27,18 @@
      "nom": "Charte 8 (fouilles, perquisitions, mandats)",
      "id": 1,
      "slug": "charte-8-fouilles-perquisitions-mandats",
-     "n": 9,
+     "n": 237,
      "ans": {
-      "2026": 8,
-      "2024": 1
+      "2026": 107,
+      "2025": 126,
+      "2024": 4
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -40,9 +46,46 @@
      "nom": "Charte 9 (détention arbitraire, motifs)",
      "id": 2,
      "slug": "charte-9-detention-arbitraire-motifs",
-     "n": 7,
+     "n": 183,
      "ans": {
-      "2026": 6,
+      "2026": 82,
+      "2025": 98,
+      "2024": 3
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Charte 10a) (information des motifs)",
+     "id": 3,
+     "slug": "charte-10a-information-des-motifs",
+     "n": 48,
+     "ans": {
+      "2026": 23,
+      "2025": 25
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Charte 10b) (droit à l'avocat)",
+     "id": 4,
+     "slug": "charte-10b-droit-a-l-avocat",
+     "n": 189,
+     "ans": {
+      "2026": 85,
+      "2025": 103,
       "2024": 1
      },
      "tb": [
@@ -54,46 +97,20 @@
      ]
     },
     {
-     "nom": "Charte 10a) (information des motifs)",
-     "id": 3,
-     "slug": "charte-10a-information-des-motifs",
-     "n": 5,
-     "ans": {
-      "2026": 5
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale",
-      "Cour supérieure"
-     ]
-    },
-    {
-     "nom": "Charte 10b) (droit à l'avocat)",
-     "id": 4,
-     "slug": "charte-10b-droit-a-l-avocat",
-     "n": 5,
-     "ans": {
-      "2026": 5
-     },
-     "tb": [
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale",
-      "Cour supérieure"
-     ]
-    },
-    {
      "nom": "Charte 11 (délais)",
      "id": 5,
      "slug": "charte-11-delais",
-     "n": 3,
+     "n": 87,
      "ans": {
-      "2026": 2,
-      "2025": 1
+      "2026": 39,
+      "2025": 48
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -101,11 +118,13 @@
      "nom": "Charte 12 (peine cruelle)",
      "id": 6,
      "slug": "charte-12-peine-cruelle",
-     "n": 1,
+     "n": 17,
      "ans": {
-      "2026": 1
+      "2026": 8,
+      "2025": 9
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale"
      ]
     },
@@ -113,15 +132,18 @@
      "nom": "Charte 24(2) (exclusion de la preuve)",
      "id": 7,
      "slug": "charte-24-2-exclusion-de-la-preuve",
-     "n": 12,
+     "n": 296,
      "ans": {
-      "2026": 11,
-      "2024": 1
+      "2026": 138,
+      "2025": 154,
+      "2024": 4
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     }
@@ -134,15 +156,16 @@
      "nom": "Enquête caution",
      "id": 8,
      "slug": "enquete-caution",
-     "n": 26,
+     "n": 236,
      "ans": {
-      "2026": 10,
-      "2025": 5,
-      "2024": 4,
+      "2026": 104,
+      "2025": 118,
+      "2024": 7,
       "2023": 6,
       "2022": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -153,11 +176,14 @@
      "nom": "Révision de la mise en liberté (520-521)",
      "id": 9,
      "slug": "revision-de-la-mise-en-liberte-520-521",
-     "n": 2,
+     "n": 16,
      "ans": {
-      "2025": 2
+      "2026": 5,
+      "2025": 10,
+      "2024": 1
      },
      "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour supérieure"
      ]
     },
@@ -165,11 +191,11 @@
      "nom": "Détention",
      "id": 10,
      "slug": "detention",
-     "n": 16,
+     "n": 60,
      "ans": {
-      "2026": 7,
-      "2025": 4,
-      "2024": 1,
+      "2026": 31,
+      "2025": 23,
+      "2024": 2,
       "2023": 3,
       "2022": 1
      },
@@ -184,25 +210,34 @@
      "nom": "Bris de conditions (145)",
      "id": 11,
      "slug": "bris-de-conditions-145",
-     "n": 2,
+     "n": 54,
      "ans": {
-      "2026": 1,
-      "2025": 1
+      "2026": 22,
+      "2025": 30,
+      "2024": 2
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Engagement de ne pas troubler la paix (810)",
      "id": 12,
      "slug": "engagement-de-ne-pas-troubler-la-paix-810",
-     "n": 1,
+     "n": 7,
      "ans": {
-      "2026": 1
+      "2026": 3,
+      "2025": 4
      },
      "tb": [
-      "Cour d'appel du Québec"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
      ]
     }
    ]
@@ -214,12 +249,17 @@
      "nom": "Interception (636 C.s.r. et common law)",
      "id": 13,
      "slug": "interception-636-c-s-r-et-common-law",
-     "n": 3,
+     "n": 73,
      "ans": {
-      "2026": 3
+      "2026": 40,
+      "2025": 32,
+      "2024": 1
      },
      "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -227,44 +267,65 @@
      "nom": "Détention pour fins d'enquête",
      "id": 14,
      "slug": "detention-pour-fins-d-enquete",
-     "n": 1,
+     "n": 29,
      "ans": {
-      "2026": 1
+      "2026": 14,
+      "2025": 15
      },
      "tb": [
-      "Cour municipale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Soupçons raisonnables",
      "id": 15,
      "slug": "soupcons-raisonnables",
-     "n": 1,
+     "n": 25,
      "ans": {
-      "2026": 1
+      "2026": 14,
+      "2025": 10,
+      "2024": 1
      },
      "tb": [
-      "Cour municipale"
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Fouille incidente à l'arrestation",
      "id": 16,
      "slug": "fouille-incidente-a-l-arrestation",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 26,
+     "ans": {
+      "2026": 11,
+      "2025": 15
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Plain view / plain smell",
      "id": 17,
      "slug": "plain-view-plain-smell",
-     "n": 2,
+     "n": 50,
      "ans": {
-      "2026": 1,
+      "2026": 23,
+      "2025": 26,
       "2024": 1
      },
      "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
       "Cour supérieure"
      ]
@@ -273,36 +334,62 @@
      "nom": "Écoute électronique",
      "id": 18,
      "slug": "ecoute-electronique",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 14,
+     "ans": {
+      "2026": 5,
+      "2025": 9
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Informateur",
      "id": 19,
      "slug": "informateur",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 8,
+     "ans": {
+      "2026": 3,
+      "2025": 5
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Provocation policière",
      "id": 20,
      "slug": "provocation-policiere",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 11,
+     "ans": {
+      "2026": 4,
+      "2025": 7
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Identification",
      "id": 21,
      "slug": "identification",
-     "n": 8,
+     "n": 177,
      "ans": {
-      "2026": 7,
-      "2024": 1
+      "2026": 79,
+      "2025": 90,
+      "2024": 8
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -313,12 +400,14 @@
      "nom": "ADN",
      "id": 22,
      "slug": "adn",
-     "n": 8,
+     "n": 168,
      "ans": {
-      "2026": 7,
-      "2025": 1
+      "2026": 82,
+      "2025": 85,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour supérieure"
@@ -328,50 +417,80 @@
      "nom": "Biens saisis",
      "id": 23,
      "slug": "biens-saisis",
-     "n": 4,
+     "n": 116,
      "ans": {
-      "2026": 4
+      "2026": 50,
+      "2025": 65,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Biens infractionnels",
      "id": 24,
      "slug": "biens-infractionnels",
-     "n": 2,
+     "n": 67,
      "ans": {
-      "2026": 2
+      "2026": 28,
+      "2025": 39
      },
      "tb": [
-      "Cour d'appel du Québec"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Chaîne de possession",
      "id": 25,
      "slug": "chaine-de-possession",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 7,
+     "ans": {
+      "2026": 5,
+      "2025": 2
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Compétence territoriale",
      "id": 26,
      "slug": "competence-territoriale",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 3,
+     "ans": {
+      "2026": 3
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Délais remorqueuse (saisie du véhicule)",
      "id": 27,
      "slug": "delais-remorqueuse-saisie-du-vehicule",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 13,
+     "ans": {
+      "2026": 7,
+      "2025": 6
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale"
+     ]
     }
    ]
   },
@@ -382,76 +501,102 @@
      "nom": "Facultés affaiblies (symptômes)",
      "id": 28,
      "slug": "facultes-affaiblies-symptomes",
-     "n": 9,
+     "n": 260,
      "ans": {
-      "2026": 9
+      "2026": 127,
+      "2025": 128,
+      "2024": 5
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale"
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Garde et contrôle",
      "id": 29,
      "slug": "garde-et-controle",
-     "n": 2,
+     "n": 18,
      "ans": {
-      "2026": 2
+      "2026": 11,
+      "2025": 7
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "ADA (appareil de détection approuvé)",
      "id": 30,
      "slug": "ada-appareil-de-detection-approuve",
-     "n": 3,
+     "n": 79,
      "ans": {
-      "2026": 3
+      "2026": 44,
+      "2025": 35
      },
      "tb": [
-      "Cour municipale"
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Refus (ADA, échantillons)",
      "id": 31,
      "slug": "refus-ada-echantillons",
-     "n": 3,
+     "n": 35,
      "ans": {
-      "2026": 3
+      "2026": 15,
+      "2025": 19,
+      "2024": 1
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale"
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Échantillons d'haleine",
      "id": 32,
      "slug": "echantillons-d-haleine",
-     "n": 3,
+     "n": 122,
      "ans": {
-      "2026": 3
+      "2026": 61,
+      "2025": 60,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale"
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Échantillons sanguins",
      "id": 33,
      "slug": "echantillons-sanguins",
-     "n": 2,
+     "n": 23,
      "ans": {
-      "2026": 2
+      "2026": 13,
+      "2025": 10
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour supérieure"
      ]
     },
@@ -459,84 +604,131 @@
      "nom": "Dépistage obligatoire (320.27-320.28)",
      "id": 34,
      "slug": "depistage-obligatoire-320-27-320-28",
-     "n": 2,
+     "n": 106,
      "ans": {
-      "2026": 2
+      "2026": 57,
+      "2025": 48,
+      "2024": 1
      },
      "tb": [
-      "Cour municipale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Tests de sobriété normalisés (TSN)",
      "id": 35,
      "slug": "tests-de-sobriete-normalises-tsn",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 2,
+     "ans": {
+      "2026": 1,
+      "2025": 1
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale"
+     ]
     },
     {
      "nom": "Drogue au volant (ERD)",
      "id": 36,
      "slug": "drogue-au-volant-erd",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 12,
+     "ans": {
+      "2026": 6,
+      "2025": 5,
+      "2024": 1
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Conduite dangereuse",
      "id": 37,
      "slug": "conduite-dangereuse",
-     "n": 3,
+     "n": 44,
      "ans": {
-      "2024": 2,
+      "2026": 20,
+      "2025": 20,
+      "2024": 3,
       "2023": 1
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Délit de fuite",
      "id": 38,
      "slug": "delit-de-fuite",
-     "n": 4,
+     "n": 16,
      "ans": {
-      "2026": 1,
+      "2026": 4,
+      "2025": 9,
       "2024": 2,
       "2023": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Négligence criminelle",
      "id": 39,
      "slug": "negligence-criminelle",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 16,
+     "ans": {
+      "2026": 4,
+      "2025": 12
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Conduite durant interdiction",
      "id": 40,
      "slug": "conduite-durant-interdiction",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 9,
+     "ans": {
+      "2026": 8,
+      "2025": 1
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Lésions",
      "id": 41,
      "slug": "lesions",
-     "n": 2,
+     "n": 97,
      "ans": {
-      "2026": 2
+      "2026": 49,
+      "2025": 47,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -544,12 +736,18 @@
      "nom": "Causant la mort",
      "id": 42,
      "slug": "causant-la-mort",
-     "n": 2,
+     "n": 24,
      "ans": {
-      "2024": 2
+      "2026": 8,
+      "2025": 13,
+      "2024": 3
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     }
    ]
@@ -561,11 +759,16 @@
      "nom": "Cinémomètre / photo radar",
      "id": 43,
      "slug": "cinemometre-photo-radar",
-     "n": 1,
+     "n": 56,
      "ans": {
-      "2026": 1
+      "2026": 36,
+      "2025": 17,
+      "2024": 3
      },
      "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour supérieure"
      ]
     },
@@ -573,13 +776,16 @@
      "nom": "Cellulaire au volant",
      "id": 44,
      "slug": "cellulaire-au-volant",
-     "n": 4,
+     "n": 72,
      "ans": {
-      "2026": 2,
-      "2025": 1,
+      "2026": 36,
+      "2025": 33,
+      "2024": 2,
       "2022": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
       "Cour supérieure"
@@ -589,12 +795,17 @@
      "nom": "Excès de vitesse",
      "id": 45,
      "slug": "exces-de-vitesse",
-     "n": 2,
+     "n": 69,
      "ans": {
-      "2026": 2
+      "2026": 37,
+      "2025": 29,
+      "2024": 3
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour supérieure"
      ]
     },
@@ -602,20 +813,31 @@
      "nom": "Points d'inaptitude et suspension (SAAQ)",
      "id": 46,
      "slug": "points-d-inaptitude-et-suspension-saaq",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 28,
+     "ans": {
+      "2026": 6,
+      "2025": 22
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Code de procédure pénale",
      "id": 47,
      "slug": "code-de-procedure-penale",
-     "n": 4,
+     "n": 148,
      "ans": {
-      "2026": 4
+      "2026": 60,
+      "2025": 85,
+      "2024": 3
      },
      "tb": [
       "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
       "Cour supérieure"
      ]
@@ -629,14 +851,18 @@
      "nom": "Confessions",
      "id": 48,
      "slug": "confessions",
-     "n": 7,
+     "n": 146,
      "ans": {
-      "2026": 5,
-      "2025": 1,
+      "2026": 58,
+      "2025": 85,
+      "2024": 2,
       "2023": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour supérieure"
      ]
     },
@@ -644,14 +870,19 @@
      "nom": "Déclarations",
      "id": 49,
      "slug": "declarations",
-     "n": 9,
+     "n": 81,
      "ans": {
-      "2026": 6,
-      "2025": 2,
+      "2026": 38,
+      "2025": 40,
+      "2024": 2,
       "2022": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -659,16 +890,20 @@
      "nom": "Ouï-dire / déclarations antérieures (KGB)",
      "id": 50,
      "slug": "oui-dire-declarations-anterieures-kgb",
-     "n": 15,
+     "n": 127,
      "ans": {
-      "2026": 11,
-      "2025": 2,
+      "2026": 58,
+      "2025": 63,
+      "2024": 4,
       "2023": 1,
       "2022": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -676,16 +911,19 @@
      "nom": "Crédibilité (W.(D.))",
      "id": 51,
      "slug": "credibilite-w-d",
-     "n": 33,
+     "n": 689,
      "ans": {
-      "2026": 28,
-      "2025": 2,
-      "2024": 2,
+      "2026": 328,
+      "2025": 345,
+      "2024": 15,
       "2022": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -693,14 +931,15 @@
      "nom": "Faits similaires / preuve de caractère",
      "id": 52,
      "slug": "faits-similaires-preuve-de-caractere",
-     "n": 8,
+     "n": 74,
      "ans": {
-      "2026": 7,
-      "2025": 1
+      "2026": 36,
+      "2025": 38
      },
      "tb": [
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -708,15 +947,19 @@
      "nom": "Voir-dire",
      "id": 53,
      "slug": "voir-dire",
-     "n": 16,
+     "n": 138,
      "ans": {
-      "2026": 10,
-      "2025": 5,
+      "2026": 60,
+      "2025": 69,
+      "2024": 8,
       "2022": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -724,17 +967,20 @@
      "nom": "Preuve vidéo et numérique",
      "id": 54,
      "slug": "preuve-video-et-numerique",
-     "n": 27,
+     "n": 403,
      "ans": {
-      "2026": 16,
-      "2025": 5,
-      "2024": 2,
+      "2026": 195,
+      "2025": 192,
+      "2024": 12,
       "2023": 2,
       "2022": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -742,15 +988,18 @@
      "nom": "Expert",
      "id": 55,
      "slug": "expert",
-     "n": 11,
+     "n": 144,
      "ans": {
-      "2026": 10,
-      "2025": 1
+      "2026": 67,
+      "2025": 72,
+      "2024": 5
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -758,15 +1007,19 @@
      "nom": "Communication de la preuve (Stinchcombe)",
      "id": 56,
      "slug": "communication-de-la-preuve-stinchcombe",
-     "n": 7,
+     "n": 96,
      "ans": {
-      "2026": 5,
-      "2025": 1,
+      "2026": 42,
+      "2025": 51,
+      "2024": 2,
       "2023": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -774,14 +1027,18 @@
      "nom": "Dossiers de tiers (O'Connor/Mills)",
      "id": 57,
      "slug": "dossiers-de-tiers-o-connor-mills",
-     "n": 5,
+     "n": 72,
      "ans": {
-      "2026": 3,
-      "2025": 1,
+      "2026": 28,
+      "2025": 43,
       "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -789,12 +1046,17 @@
      "nom": "Secret professionnel",
      "id": 58,
      "slug": "secret-professionnel",
-     "n": 3,
+     "n": 35,
      "ans": {
-      "2026": 2,
+      "2026": 18,
+      "2025": 16,
       "2023": 1
      },
      "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     }
@@ -807,11 +1069,14 @@
      "nom": "Appel",
      "id": 59,
      "slug": "appel",
-     "n": 60,
+     "n": 1380,
      "ans": {
-      "2026": 60
+      "2026": 635,
+      "2025": 735,
+      "2024": 10
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -823,14 +1088,18 @@
      "nom": "Arrêt des procédures",
      "id": 60,
      "slug": "arret-des-procedures",
-     "n": 7,
+     "n": 140,
      "ans": {
-      "2026": 6,
-      "2025": 1
+      "2026": 62,
+      "2025": 77,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -838,13 +1107,18 @@
      "nom": "Plaidoyers",
      "id": 61,
      "slug": "plaidoyers",
-     "n": 9,
+     "n": 157,
      "ans": {
-      "2026": 9
+      "2026": 85,
+      "2025": 70,
+      "2024": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -852,23 +1126,11 @@
      "nom": "Retrait de plaidoyer",
      "id": 62,
      "slug": "retrait-de-plaidoyer",
-     "n": 1,
+     "n": 12,
      "ans": {
-      "2026": 1
-     },
-     "tb": [
-      "Cour d'appel du Québec"
-     ]
-    },
-    {
-     "nom": "Enquête préliminaire",
-     "id": 63,
-     "slug": "enquete-preliminaire",
-     "n": 6,
-     "ans": {
-      "2026": 2,
-      "2025": 1,
-      "2024": 3
+      "2026": 6,
+      "2025": 5,
+      "2024": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -877,16 +1139,36 @@
      ]
     },
     {
-     "nom": "Jury",
-     "id": 64,
-     "slug": "jury",
-     "n": 24,
+     "nom": "Enquête préliminaire",
+     "id": 63,
+     "slug": "enquete-preliminaire",
+     "n": 18,
      "ans": {
-      "2026": 20,
-      "2025": 4
+      "2026": 6,
+      "2025": 8,
+      "2024": 4
      },
      "tb": [
       "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Jury",
+     "id": 64,
+     "slug": "jury",
+     "n": 134,
+     "ans": {
+      "2026": 58,
+      "2025": 71,
+      "2024": 5
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour suprême du Canada",
       "Cour supérieure"
      ]
@@ -895,16 +1177,19 @@
      "nom": "Remise",
      "id": 65,
      "slug": "remise",
-     "n": 8,
+     "n": 205,
      "ans": {
-      "2026": 4,
-      "2025": 1,
-      "2024": 1,
+      "2026": 84,
+      "2025": 116,
+      "2024": 3,
       "2023": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -912,47 +1197,67 @@
      "nom": "Réouverture d'enquête",
      "id": 66,
      "slug": "reouverture-d-enquete",
-     "n": 1,
+     "n": 11,
      "ans": {
+      "2026": 3,
+      "2025": 7,
       "2023": 1
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Entrave",
      "id": 67,
      "slug": "entrave",
-     "n": 2,
+     "n": 75,
      "ans": {
-      "2026": 1,
+      "2026": 39,
+      "2025": 34,
+      "2024": 1,
       "2023": 1
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Récusation",
      "id": 68,
      "slug": "recusation",
-     "n": 2,
+     "n": 26,
      "ans": {
-      "2026": 2
+      "2026": 13,
+      "2025": 13
      },
      "tb": [
       "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Langue du procès (530)",
      "id": 69,
      "slug": "langue-du-proces-530",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 1,
+     "ans": {
+      "2025": 1
+     },
+     "tb": [
+      "Cour d'appel du Québec"
+     ]
     },
     {
      "nom": "Extradition",
@@ -966,13 +1271,17 @@
      "nom": "LSJPA (adolescents)",
      "id": 71,
      "slug": "lsjpa-adolescents",
-     "n": 2,
+     "n": 133,
      "ans": {
-      "2026": 2
+      "2026": 57,
+      "2025": 72,
+      "2024": 4
      },
      "tb": [
       "Chambre de la jeunesse",
-      "Cour d'appel du Québec"
+      "Cour d'appel du Québec",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     }
    ]
@@ -984,11 +1293,18 @@
      "nom": "Légitime défense",
      "id": 72,
      "slug": "legitime-defense",
-     "n": 1,
+     "n": 63,
      "ans": {
+      "2026": 36,
+      "2025": 25,
+      "2024": 1,
       "2023": 1
      },
      "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -996,27 +1312,46 @@
      "nom": "Défense des biens",
      "id": 73,
      "slug": "defense-des-biens",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 13,
+     "ans": {
+      "2026": 7,
+      "2025": 6
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Nécessité",
      "id": 74,
      "slug": "necessite",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 16,
+     "ans": {
+      "2026": 7,
+      "2025": 9
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Contrainte",
      "id": 75,
      "slug": "contrainte",
-     "n": 1,
+     "n": 8,
      "ans": {
-      "2026": 1
+      "2026": 4,
+      "2025": 3,
+      "2024": 1
      },
      "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale"
      ]
     },
@@ -1024,21 +1359,30 @@
      "nom": "Automatisme",
      "id": 76,
      "slug": "automatisme",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 12,
+     "ans": {
+      "2026": 5,
+      "2025": 7
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Provocation (232)",
      "id": 77,
      "slug": "provocation-232",
-     "n": 2,
+     "n": 10,
      "ans": {
-      "2026": 1,
-      "2025": 1
+      "2026": 8,
+      "2025": 2
      },
      "tb": [
       "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour supérieure"
      ]
     },
@@ -1046,34 +1390,50 @@
      "nom": "Erreur de fait",
      "id": 78,
      "slug": "erreur-de-fait",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 19,
+     "ans": {
+      "2026": 5,
+      "2025": 14
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Croyance sincère au consentement (273.2)",
      "id": 79,
      "slug": "croyance-sincere-au-consentement-273-2",
-     "n": 3,
+     "n": 37,
      "ans": {
-      "2026": 3
+      "2026": 18,
+      "2025": 19
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
-      "Cour suprême du Canada"
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Consentement",
      "id": 80,
      "slug": "consentement",
-     "n": 10,
+     "n": 287,
      "ans": {
-      "2026": 10
+      "2026": 119,
+      "2025": 166,
+      "2024": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour suprême du Canada",
       "Cour supérieure"
      ]
@@ -1082,54 +1442,92 @@
      "nom": "Erreur sur l'âge",
      "id": 81,
      "slug": "erreur-sur-l-age",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 6,
+     "ans": {
+      "2026": 4,
+      "2025": 2
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale"
+     ]
     },
     {
      "nom": "Erreur de droit / erreur provoquée par une personne en autorité",
      "id": 82,
      "slug": "erreur-de-droit-erreur-provoquee-par-une-personne-en-autorite",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 15,
+     "ans": {
+      "2026": 4,
+      "2025": 11
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Apparence de droit",
      "id": 83,
      "slug": "apparence-de-droit",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 12,
+     "ans": {
+      "2026": 4,
+      "2025": 8
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale"
+     ]
     },
     {
      "nom": "Diligence raisonnable",
      "id": 84,
      "slug": "diligence-raisonnable",
-     "n": 3,
+     "n": 111,
      "ans": {
-      "2026": 3
+      "2026": 53,
+      "2025": 56,
+      "2024": 2
      },
      "tb": [
       "Cour d'appel du Québec",
-      "Cour municipale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Impossibilité d'agir",
      "id": 85,
      "slug": "impossibilite-d-agir",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 11,
+     "ans": {
+      "2026": 4,
+      "2025": 7
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale"
+     ]
     },
     {
      "nom": "Provocation policière (piège)",
      "id": 86,
      "slug": "provocation-policiere-piege",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 10,
+     "ans": {
+      "2026": 4,
+      "2025": 6
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Abandon / renonciation à la participation",
@@ -1143,46 +1541,10 @@
      "nom": "De minimis",
      "id": 88,
      "slug": "de-minimis",
-     "n": 0,
-     "ans": {},
-     "tb": []
-    },
-    {
-     "nom": "Autrefois acquit / convict, Kienapple",
-     "id": 89,
-     "slug": "autrefois-acquit-convict-kienapple",
-     "n": 1,
+     "n": 9,
      "ans": {
-      "2026": 1
-     },
-     "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
-     ]
-    },
-    {
-     "nom": "Consommation après la conduite (320.14(5))",
-     "id": 90,
-     "slug": "consommation-apres-la-conduite-320-14-5",
-     "n": 0,
-     "ans": {},
-     "tb": []
-    },
-    {
-     "nom": "Défense d'Evans / bolus drinking",
-     "id": 91,
-     "slug": "defense-d-evans-bolus-drinking",
-     "n": 0,
-     "ans": {},
-     "tb": []
-    },
-    {
-     "nom": "Intoxication / intoxication extrême",
-     "id": 92,
-     "slug": "intoxication-intoxication-extreme",
-     "n": 6,
-     "ans": {
-      "2026": 4,
-      "2025": 2
+      "2026": 3,
+      "2025": 6
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1191,26 +1553,99 @@
      ]
     },
     {
+     "nom": "Autrefois acquit / convict, Kienapple",
+     "id": 89,
+     "slug": "autrefois-acquit-convict-kienapple",
+     "n": 54,
+     "ans": {
+      "2026": 21,
+      "2025": 33
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Consommation après la conduite (320.14(5))",
+     "id": 90,
+     "slug": "consommation-apres-la-conduite-320-14-5",
+     "n": 1,
+     "ans": {
+      "2025": 1
+     },
+     "tb": [
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Défense d'Evans / bolus drinking",
+     "id": 91,
+     "slug": "defense-d-evans-bolus-drinking",
+     "n": 34,
+     "ans": {
+      "2026": 18,
+      "2025": 16
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Intoxication / intoxication extrême",
+     "id": 92,
+     "slug": "intoxication-intoxication-extreme",
+     "n": 93,
+     "ans": {
+      "2026": 40,
+      "2025": 53
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
+    },
+    {
      "nom": "Amnésie / blackout / GHB",
      "id": 93,
      "slug": "amnesie-blackout-ghb",
-     "n": 1,
+     "n": 12,
      "ans": {
-      "2026": 1
+      "2026": 5,
+      "2025": 7
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada"
      ]
     },
     {
      "nom": "Non-responsabilité criminelle (troubles mentaux)",
      "id": 94,
      "slug": "non-responsabilite-criminelle-troubles-mentaux",
-     "n": 2,
+     "n": 41,
      "ans": {
-      "2026": 2
+      "2026": 19,
+      "2025": 22
      },
      "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1218,17 +1653,28 @@
      "nom": "Alibi",
      "id": 95,
      "slug": "alibi",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 18,
+     "ans": {
+      "2026": 9,
+      "2025": 9
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada"
+     ]
     },
     {
      "nom": "Inaptitude à subir son procès",
      "id": 96,
      "slug": "inaptitude-a-subir-son-proces",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 1,
+     "ans": {
+      "2025": 1
+     },
+     "tb": [
+      "Cour suprême du Canada"
+     ]
     }
    ]
   },
@@ -1239,15 +1685,18 @@
      "nom": "Armes à feu",
      "id": 97,
      "slug": "armes-a-feu",
-     "n": 5,
+     "n": 143,
      "ans": {
-      "2026": 2,
-      "2025": 2,
+      "2026": 57,
+      "2025": 82,
+      "2024": 3,
       "2023": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1255,16 +1704,19 @@
      "nom": "Drogue",
      "id": 98,
      "slug": "drogue",
-     "n": 14,
+     "n": 217,
      "ans": {
-      "2026": 8,
-      "2025": 4,
+      "2026": 93,
+      "2025": 116,
+      "2024": 6,
       "2023": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1272,16 +1724,19 @@
      "nom": "Possession",
      "id": 99,
      "slug": "possession",
-     "n": 12,
+     "n": 192,
      "ans": {
-      "2026": 9,
-      "2025": 1,
-      "2024": 1,
+      "2026": 91,
+      "2025": 97,
+      "2024": 3,
       "2023": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1289,9 +1744,10 @@
      "nom": "Possession conjointe",
      "id": 100,
      "slug": "possession-conjointe",
-     "n": 2,
+     "n": 20,
      "ans": {
-      "2026": 2
+      "2026": 11,
+      "2025": 9
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1302,31 +1758,189 @@
      "nom": "Crime organisé",
      "id": 101,
      "slug": "crime-organise",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 24,
+     "ans": {
+      "2026": 8,
+      "2025": 16
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Menaces",
      "id": 102,
      "slug": "menaces",
-     "n": 2,
+     "n": 151,
      "ans": {
-      "2026": 2
+      "2026": 64,
+      "2025": 87
      },
      "tb": [
       "Chambre de la jeunesse",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Voies de fait",
      "id": 103,
      "slug": "voies-de-fait",
-     "n": 10,
+     "n": 300,
      "ans": {
-      "2026": 9,
+      "2026": 156,
+      "2025": 140,
+      "2024": 4
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Agression sexuelle",
+     "id": 104,
+     "slug": "agression-sexuelle",
+     "n": 339,
+     "ans": {
+      "2026": 156,
+      "2025": 175,
+      "2024": 7,
+      "2022": 1
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Infractions sexuelles envers les enfants",
+     "id": 105,
+     "slug": "infractions-sexuelles-envers-les-enfants",
+     "n": 188,
+     "ans": {
+      "2026": 84,
+      "2025": 103,
       "2024": 1
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Violence conjugale",
+     "id": 106,
+     "slug": "violence-conjugale",
+     "n": 234,
+     "ans": {
+      "2026": 114,
+      "2025": 120
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Harcèlement criminel",
+     "id": 107,
+     "slug": "harcelement-criminel",
+     "n": 96,
+     "ans": {
+      "2026": 45,
+      "2025": 50,
+      "2024": 1
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Homicide / meurtre",
+     "id": 108,
+     "slug": "homicide-meurtre",
+     "n": 157,
+     "ans": {
+      "2026": 61,
+      "2025": 88,
+      "2024": 7,
+      "2023": 1
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Vol",
+     "id": 109,
+     "slug": "vol",
+     "n": 77,
+     "ans": {
+      "2026": 31,
+      "2025": 44,
+      "2024": 2
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Fraude",
+     "id": 110,
+     "slug": "fraude",
+     "n": 69,
+     "ans": {
+      "2026": 34,
+      "2025": 35
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Introduction par effraction",
+     "id": 111,
+     "slug": "introduction-par-effraction",
+     "n": 33,
+     "ans": {
+      "2026": 12,
+      "2025": 21
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1336,126 +1950,21 @@
      ]
     },
     {
-     "nom": "Agression sexuelle",
-     "id": 104,
-     "slug": "agression-sexuelle",
-     "n": 19,
-     "ans": {
-      "2026": 16,
-      "2025": 1,
-      "2024": 1,
-      "2022": 1
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour suprême du Canada"
-     ]
-    },
-    {
-     "nom": "Infractions sexuelles envers les enfants",
-     "id": 105,
-     "slug": "infractions-sexuelles-envers-les-enfants",
-     "n": 11,
-     "ans": {
-      "2026": 11
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale"
-     ]
-    },
-    {
-     "nom": "Violence conjugale",
-     "id": 106,
-     "slug": "violence-conjugale",
-     "n": 12,
-     "ans": {
-      "2026": 12
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour supérieure"
-     ]
-    },
-    {
-     "nom": "Harcèlement criminel",
-     "id": 107,
-     "slug": "harcelement-criminel",
-     "n": 2,
-     "ans": {
-      "2026": 2
-     },
-     "tb": [
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour supérieure"
-     ]
-    },
-    {
-     "nom": "Homicide / meurtre",
-     "id": 108,
-     "slug": "homicide-meurtre",
-     "n": 23,
-     "ans": {
-      "2026": 17,
-      "2025": 2,
-      "2024": 3,
-      "2023": 1
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour supérieure"
-     ]
-    },
-    {
-     "nom": "Vol",
-     "id": 109,
-     "slug": "vol",
-     "n": 3,
-     "ans": {
-      "2025": 1,
-      "2024": 2
-     },
-     "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
-     ]
-    },
-    {
-     "nom": "Fraude",
-     "id": 110,
-     "slug": "fraude",
-     "n": 4,
-     "ans": {
-      "2026": 4
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
-     ]
-    },
-    {
-     "nom": "Introduction par effraction",
-     "id": 111,
-     "slug": "introduction-par-effraction",
-     "n": 0,
-     "ans": {},
-     "tb": []
-    },
-    {
      "nom": "Participation, complot, tentative",
      "id": 112,
      "slug": "participation-complot-tentative",
-     "n": 13,
+     "n": 199,
      "ans": {
-      "2026": 9,
-      "2025": 2,
-      "2024": 2
+      "2026": 74,
+      "2025": 122,
+      "2024": 3
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     }
@@ -1468,13 +1977,32 @@
      "nom": "Peine (principes)",
      "id": 113,
      "slug": "peine-principes",
-     "n": 42,
+     "n": 1143,
      "ans": {
-      "2026": 34,
-      "2025": 3,
-      "2024": 1,
+      "2026": 525,
+      "2025": 597,
+      "2024": 17,
       "2023": 3,
       "2022": 1
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Absolution",
+     "id": 114,
+     "slug": "absolution",
+     "n": 136,
+     "ans": {
+      "2026": 72,
+      "2025": 62,
+      "2024": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1485,42 +2013,36 @@
      ]
     },
     {
-     "nom": "Absolution",
-     "id": 114,
-     "slug": "absolution",
-     "n": 4,
-     "ans": {
-      "2026": 4
-     },
-     "tb": [
-      "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale",
-      "Cour municipale"
-     ]
-    },
-    {
      "nom": "Sursis",
      "id": 115,
      "slug": "sursis",
-     "n": 10,
+     "n": 382,
      "ans": {
-      "2026": 10
+      "2026": 178,
+      "2025": 203,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Suggestion commune (Anthony-Cook)",
      "id": 116,
      "slug": "suggestion-commune-anthony-cook",
-     "n": 5,
+     "n": 46,
      "ans": {
-      "2026": 5
+      "2026": 26,
+      "2025": 20
      },
      "tb": [
       "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
       "Cour supérieure"
      ]
     },
@@ -1528,13 +2050,16 @@
      "nom": "Crédit pour détention présentencielle",
      "id": 117,
      "slug": "credit-pour-detention-presentencielle",
-     "n": 6,
+     "n": 90,
      "ans": {
-      "2026": 5,
-      "2025": 1
+      "2026": 39,
+      "2025": 51
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1542,23 +2067,33 @@
      "nom": "Peine minimale obligatoire",
      "id": 118,
      "slug": "peine-minimale-obligatoire",
-     "n": 2,
+     "n": 57,
      "ans": {
-      "2026": 2
+      "2026": 23,
+      "2025": 34
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Délinquants autochtones (Gladue)",
      "id": 119,
      "slug": "delinquants-autochtones-gladue",
-     "n": 2,
+     "n": 42,
      "ans": {
-      "2026": 2
+      "2026": 14,
+      "2025": 28
      },
      "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1566,17 +2101,10 @@
      "nom": "Délinquants dangereux",
      "id": 120,
      "slug": "delinquants-dangereux",
-     "n": 0,
-     "ans": {},
-     "tb": []
-    },
-    {
-     "nom": "Ordonnances accessoires",
-     "id": 121,
-     "slug": "ordonnances-accessoires",
-     "n": 8,
+     "n": 28,
      "ans": {
-      "2026": 8
+      "2026": 9,
+      "2025": 19
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1585,71 +2113,126 @@
      ]
     },
     {
+     "nom": "Ordonnances accessoires",
+     "id": 121,
+     "slug": "ordonnances-accessoires",
+     "n": 238,
+     "ans": {
+      "2026": 107,
+      "2025": 129,
+      "2024": 2
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
+    },
+    {
      "nom": "Sentence – conduite dangereuse",
      "id": 122,
      "slug": "sentence-conduite-dangereuse",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 21,
+     "ans": {
+      "2026": 12,
+      "2025": 9
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Sentence – facultés affaiblies",
      "id": 123,
      "slug": "sentence-facultes-affaiblies",
-     "n": 1,
+     "n": 9,
      "ans": {
-      "2026": 1
+      "2026": 7,
+      "2025": 2
      },
      "tb": [
-      "Cour d'appel du Québec"
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Sentence – facultés affaiblies causant des lésions",
      "id": 124,
      "slug": "sentence-facultes-affaiblies-causant-des-lesions",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 10,
+     "ans": {
+      "2026": 4,
+      "2025": 5,
+      "2024": 1
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Sentence – facultés affaiblies causant la mort",
      "id": 125,
      "slug": "sentence-facultes-affaiblies-causant-la-mort",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 9,
+     "ans": {
+      "2026": 2,
+      "2025": 6,
+      "2024": 1
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Sentence – délit de fuite",
      "id": 126,
      "slug": "sentence-delit-de-fuite",
-     "n": 1,
+     "n": 5,
      "ans": {
+      "2026": 1,
+      "2025": 3,
       "2023": 1
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Sentence – possession de stupéfiants",
      "id": 127,
      "slug": "sentence-possession-de-stupefiants",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 4,
+     "ans": {
+      "2026": 2,
+      "2025": 2
+     },
+     "tb": [
+      "Cour du Québec – chambre criminelle et pénale"
+     ]
     },
     {
      "nom": "Sentence – trafic de stupéfiants",
      "id": 128,
      "slug": "sentence-trafic-de-stupefiants",
-     "n": 2,
+     "n": 42,
      "ans": {
-      "2025": 2
+      "2026": 16,
+      "2025": 25,
+      "2024": 1
      },
      "tb": [
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
      ]
     },
     {
@@ -1668,11 +2251,13 @@
      "nom": "Sentence – refus",
      "id": 130,
      "slug": "sentence-refus",
-     "n": 1,
+     "n": 4,
      "ans": {
-      "2026": 1
+      "2026": 1,
+      "2025": 3
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale"
      ]
     },
@@ -1688,34 +2273,52 @@
      "nom": "Sentence – causant la mort",
      "id": 132,
      "slug": "sentence-causant-la-mort",
-     "n": 0,
-     "ans": {},
-     "tb": []
+     "n": 19,
+     "ans": {
+      "2026": 7,
+      "2025": 11,
+      "2024": 1
+     },
+     "tb": [
+      "Chambre de la jeunesse",
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
+     ]
     },
     {
      "nom": "Sentence – agression sexuelle",
      "id": 133,
      "slug": "sentence-agression-sexuelle",
-     "n": 4,
+     "n": 139,
      "ans": {
-      "2026": 4
+      "2026": 68,
+      "2025": 69,
+      "2024": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
+      "Cour supérieure"
      ]
     },
     {
      "nom": "Sentence – violence conjugale",
      "id": 134,
      "slug": "sentence-violence-conjugale",
-     "n": 5,
+     "n": 143,
      "ans": {
-      "2026": 5
+      "2026": 68,
+      "2025": 75
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -1723,14 +2326,17 @@
      "nom": "Sentence – armes",
      "id": 135,
      "slug": "sentence-armes",
-     "n": 2,
+     "n": 86,
      "ans": {
-      "2026": 1,
-      "2025": 1
+      "2026": 34,
+      "2025": 51,
+      "2024": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
-      "Cour du Québec – chambre criminelle et pénale"
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour supérieure"
      ]
     }
    ]
