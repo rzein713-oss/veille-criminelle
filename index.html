@@ -341,13 +341,7 @@ body.locked { overflow: hidden; }
     </div>
     <div class="filters">
       <div class="field multi" id="pro-trib"><span>Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
-      <label class="field">Période
-        <select id="pro-range">
-          <option value="30">30 derniers jours</option>
-          <option value="365">12 derniers mois</option>
-          <option value="0" selected>Tout l'historique</option>
-        </select>
-      </label>
+      <div class="field multi" id="pro-range"><span>Période</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tout l'historique</button><div class="multi-pop" hidden></div></div>
       <span class="status" id="pro-status"></span>
     </div>
     <div id="pro-list"></div>
@@ -410,14 +404,7 @@ body.locked { overflow: hidden; }
     </div>
     <div class="filters">
       <div class="field multi" id="cat"><span id="cat-label">Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
-      <label class="field">Période
-        <select id="range">
-          <option value="7">7 derniers jours</option>
-          <option value="30" selected>30 derniers jours</option>
-          <option value="365">12 derniers mois</option>
-          <option value="0">Tout l'historique</option>
-        </select>
-      </label>
+      <div class="field multi" id="range"><span>Période</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">30 derniers jours</button><div class="multi-pop" hidden></div></div>
       <label class="toggle"><input type="checkbox" id="route"> Sécurité routière</label>
       <span class="status" id="status"></span>
     </div>
@@ -437,7 +424,7 @@ body.locked { overflow: hidden; }
 
 <script>
 (function () {
-  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: 30, q: "", route: false };
+  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: new Set(["30 derniers jours"]), q: "", route: false };
   const domOf = (i) => i.domaine === "penal" ? "penal" : "criminel";
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
@@ -449,17 +436,31 @@ body.locked { overflow: hidden; }
   const openLabel = { decisions: "Lire la décision", juridique: "Consulter la source", presse: "Lire l'article" };
 
   /* Filtre à choix multiples (cases à cocher dans un menu déroulant) */
-  function multi(id, options, selected, onChange) {
+  /* Période : jours récents (selon la date d'ajout) ou années (selon la date de la décision ou de la publication) */
+  const RECENT = { "7 derniers jours": 7, "30 derniers jours": 30 };
+  const yearOf = i => (i.date || i.trouve_le || "").slice(0, 4);
+  function periodOptions(items, recents) {
+    return recents.concat([...new Set(items.map(yearOf).filter(y => /^\d{4}$/.test(y)))].sort().reverse());
+  }
+  function inPeriod(i, sel, recentKey) {
+    if (!sel.size) return true;
+    for (const o of sel) {
+      if (RECENT[o]) { if ((recentKey(i) || "") >= new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 10)) return true; }
+      else if (yearOf(i) === o) return true;
+    }
+    return false;
+  }
+  function multi(id, options, selected, onChange, allLabel = "Tous") {
     const box = $(id), btn = box.querySelector(".multi-btn"), pop = box.querySelector(".multi-pop");
     for (const v of [...selected]) if (!options.includes(v)) selected.delete(v);
-    btn.textContent = !selected.size ? "Tous" : selected.size === 1 ? [...selected][0] : selected.size + " sélectionnés";
+    btn.textContent = !selected.size ? allLabel : selected.size === 1 ? [...selected][0] : selected.size + " sélectionnés";
     pop.replaceChildren();
     for (const o of options) {
       const lab = el("label", "multi-opt"), cb = el("input"); cb.type = "checkbox"; cb.checked = selected.has(o);
       cb.addEventListener("change", () => { cb.checked ? selected.add(o) : selected.delete(o); onChange(); });
       lab.append(cb, el("span", null, o)); pop.append(lab);
     }
-    const clear = el("button", "multi-clear", "Tout afficher"); clear.type = "button";
+    const clear = el("button", "multi-clear", allLabel === "Tous" ? "Tout afficher" : allLabel); clear.type = "button";
     clear.addEventListener("click", () => { selected.clear(); onChange(); });
     pop.append(clear);
     if (!btn.dataset.ready) {
@@ -529,9 +530,9 @@ body.locked { overflow: hidden; }
     $("cat-label").textContent = state.col === "decisions" ? "Tribunal" : "Catégorie";
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
     multi("cat", cats, state.cat, render);
-    const cutoff = state.range ? new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 10) : "";
+    multi("range", periodOptions(items, ["7 derniers jours", "30 derniers jours"]), state.range, render, "Tout l'historique");
     const q = norm(state.q);
-    const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && (!cutoff || (i.trouve_le || "") >= cutoff)
+    const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
       && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source].join(" ")).includes(q)));
     $("status").textContent = shown.length + (shown.length > 1 ? " éléments" : " élément");
     const list = $("list"); list.replaceChildren();
@@ -553,7 +554,6 @@ body.locked { overflow: hidden; }
     document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", String(x === t)));
     render();
   }));
-  $("range").addEventListener("change", e => { state.range = Number(e.target.value); ensureYears(); });
   $("q").addEventListener("input", e => { state.q = e.target.value; render(); });
   $("route").addEventListener("change", e => { state.route = e.target.checked; render(); });
 
@@ -565,13 +565,8 @@ body.locked { overflow: hidden; }
     loaded.add(y);
     return fetch("data/items-" + y + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => { state.items = state.items.concat(d.items || []); });
   }
-  function neededYears() {
-    if (!state.range) return years;
-    const cut = new Date(Date.now() - state.range * 864e5).toISOString().slice(0, 4);
-    return years.filter(y => y >= cut);
-  }
   function ensureYears() {
-    const todo = neededYears().filter(y => !loaded.has(y));
+    const todo = years.filter(y => !loaded.has(y));
     if (!todo.length) { render(); return; }
     $("status").textContent = "Chargement des archives…";
     Promise.all(todo.map(fetchYear)).then(render).catch(() => { $("status").textContent = "Archives indisponibles"; });
@@ -608,7 +603,7 @@ body.locked { overflow: hidden; }
   }
   /* Version praticien : jurisprudence par sujet */
   let cat = null, proLoaded = false, decisions = [], proSlug = "";
-  const pro = { trib: new Set(), range: 0 };
+  const pro = { trib: new Set(), range: new Set() };
   function loadPro() {
     if (proLoaded) return Promise.resolve();
     proLoaded = true;
@@ -667,8 +662,8 @@ body.locked { overflow: hidden; }
     let list = decisions.filter(i => (i.sujets || []).includes(sujet.nom));
     const tribs = [...new Set(list.map(i => i.tribunal).filter(Boolean))].sort();
     multi("pro-trib", tribs, pro.trib, renderProSujet);
-    const cutoff = pro.range ? new Date(Date.now() - pro.range * 864e5).toISOString().slice(0, 10) : "";
-    list = list.filter(i => (!pro.trib.size || pro.trib.has(i.tribunal)) && (!cutoff || (i.date || i.trouve_le || "") >= cutoff))
+    multi("pro-range", periodOptions(list, ["30 derniers jours"]), pro.range, renderProSujet, "Tout l'historique");
+    list = list.filter(i => (!pro.trib.size || pro.trib.has(i.tribunal)) && inPeriod(i, pro.range, x => x.date || x.trouve_le))
       .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
     $("pro-status").textContent = list.length + (list.length > 1 ? " décisions" : " décision");
     const box = $("pro-list"); box.replaceChildren();
@@ -682,7 +677,6 @@ body.locked { overflow: hidden; }
   }
   $("pro-q").addEventListener("input", renderProHome);
   $("pro-back").addEventListener("click", () => history.back());
-  $("pro-range").addEventListener("change", e => { pro.range = Number(e.target.value); renderProSujet(); });
 
   /* Navigation : mot de passe → choix de la version → Praticien ou Étudiant.
      Chaque écran est une entrée de l'historique du navigateur : le bouton Retour revient à l'écran précédent. */
