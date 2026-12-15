@@ -139,6 +139,7 @@ SUJETS = [
     ("Infractions", "Voies de fait", r"voies? de fait|\b26[5-8]\b", None, None),
     ("Infractions", "Agression sexuelle", r"agression sexuelle|\b27[1-3]\b", None, None),
     ("Infractions", "Infractions sexuelles envers les enfants", r"leurre|pornographie juvénile|contacts sexuels|incitation à des contacts|exploitation sexuelle|\b15[1-3]\b|163\.1|172\.1", None, None),
+    ("Infractions", "Exhibitionnisme / actions indécentes (173-174)", r"exhibitionn|actions? indécentes?|actes? indécents?|nu dans un endroit public|nudité (en public|dans un endroit public)|exhib(é|ait|er) (ses|son) (organes|parties|sexe)|\b17[34]\b[^—|]{0,15}c\.\s?cr|(code criminel|c\.\s?cr\.)[^—|]{0,40}\b17[34]\b", None, None),
     ("Infractions", "Violence conjugale", r"violence conjugale|conjointe?\b|ex-conjoint|partenaire intime|violence familiale", None, None),
     ("Infractions", "Harcèlement criminel", r"harcèlement criminel|\b264\b(?!\.)", None, None),
     ("Infractions", "Homicide / meurtre", r"meurtre|homicide|\b2(29|31|35|36)\b", None, None),

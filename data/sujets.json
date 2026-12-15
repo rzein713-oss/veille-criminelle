@@ -1846,8 +1846,24 @@
      ]
     },
     {
-     "nom": "Violence conjugale",
+     "nom": "Exhibitionnisme / actions indécentes (173-174)",
      "id": 106,
+     "slug": "exhibitionnisme-actions-indecentes-173-174",
+     "n": 16,
+     "ans": {
+      "2026": 7,
+      "2025": 9
+     },
+     "tb": [
+      "Cour d'appel du Québec",
+      "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
+      "Cour supérieure"
+     ]
+    },
+    {
+     "nom": "Violence conjugale",
+     "id": 107,
      "slug": "violence-conjugale",
      "n": 234,
      "ans": {
@@ -1865,7 +1881,7 @@
     },
     {
      "nom": "Harcèlement criminel",
-     "id": 107,
+     "id": 108,
      "slug": "harcelement-criminel",
      "n": 96,
      "ans": {
@@ -1883,7 +1899,7 @@
     },
     {
      "nom": "Homicide / meurtre",
-     "id": 108,
+     "id": 109,
      "slug": "homicide-meurtre",
      "n": 158,
      "ans": {
@@ -1903,7 +1919,7 @@
     },
     {
      "nom": "Vol",
-     "id": 109,
+     "id": 110,
      "slug": "vol",
      "n": 77,
      "ans": {
@@ -1920,7 +1936,7 @@
     },
     {
      "nom": "Fraude",
-     "id": 110,
+     "id": 111,
      "slug": "fraude",
      "n": 69,
      "ans": {
@@ -1935,7 +1951,7 @@
     },
     {
      "nom": "Introduction par effraction",
-     "id": 111,
+     "id": 112,
      "slug": "introduction-par-effraction",
      "n": 33,
      "ans": {
@@ -1951,7 +1967,7 @@
     },
     {
      "nom": "Participation, complot, tentative",
-     "id": 112,
+     "id": 113,
      "slug": "participation-complot-tentative",
      "n": 199,
      "ans": {
@@ -1975,7 +1991,7 @@
    "sujets": [
     {
      "nom": "Peine (principes)",
-     "id": 113,
+     "id": 114,
      "slug": "peine-principes",
      "n": 1145,
      "ans": {
@@ -1996,7 +2012,7 @@
     },
     {
      "nom": "Absolution",
-     "id": 114,
+     "id": 115,
      "slug": "absolution",
      "n": 136,
      "ans": {
@@ -2014,7 +2030,7 @@
     },
     {
      "nom": "Sursis",
-     "id": 115,
+     "id": 116,
      "slug": "sursis",
      "n": 384,
      "ans": {
@@ -2033,7 +2049,7 @@
     },
     {
      "nom": "Suggestion commune (Anthony-Cook)",
-     "id": 116,
+     "id": 117,
      "slug": "suggestion-commune-anthony-cook",
      "n": 46,
      "ans": {
@@ -2048,7 +2064,7 @@
     },
     {
      "nom": "Crédit pour détention présentencielle",
-     "id": 117,
+     "id": 118,
      "slug": "credit-pour-detention-presentencielle",
      "n": 90,
      "ans": {
@@ -2065,7 +2081,7 @@
     },
     {
      "nom": "Peine minimale obligatoire",
-     "id": 118,
+     "id": 119,
      "slug": "peine-minimale-obligatoire",
      "n": 57,
      "ans": {
@@ -2082,7 +2098,7 @@
     },
     {
      "nom": "Délinquants autochtones (Gladue)",
-     "id": 119,
+     "id": 120,
      "slug": "delinquants-autochtones-gladue",
      "n": 42,
      "ans": {
@@ -2099,7 +2115,7 @@
     },
     {
      "nom": "Délinquants dangereux",
-     "id": 120,
+     "id": 121,
      "slug": "delinquants-dangereux",
      "n": 28,
      "ans": {
@@ -2114,7 +2130,7 @@
     },
     {
      "nom": "Ordonnances accessoires",
-     "id": 121,
+     "id": 122,
      "slug": "ordonnances-accessoires",
      "n": 241,
      "ans": {
@@ -2132,7 +2148,7 @@
     },
     {
      "nom": "Sentence – conduite dangereuse",
-     "id": 122,
+     "id": 123,
      "slug": "sentence-conduite-dangereuse",
      "n": 21,
      "ans": {
@@ -2148,7 +2164,7 @@
     },
     {
      "nom": "Sentence – facultés affaiblies",
-     "id": 123,
+     "id": 124,
      "slug": "sentence-facultes-affaiblies",
      "n": 9,
      "ans": {
@@ -2163,7 +2179,7 @@
     },
     {
      "nom": "Sentence – facultés affaiblies causant des lésions",
-     "id": 124,
+     "id": 125,
      "slug": "sentence-facultes-affaiblies-causant-des-lesions",
      "n": 10,
      "ans": {
@@ -2178,7 +2194,7 @@
     },
     {
      "nom": "Sentence – facultés affaiblies causant la mort",
-     "id": 125,
+     "id": 126,
      "slug": "sentence-facultes-affaiblies-causant-la-mort",
      "n": 9,
      "ans": {
@@ -2193,7 +2209,7 @@
     },
     {
      "nom": "Sentence – délit de fuite",
-     "id": 126,
+     "id": 127,
      "slug": "sentence-delit-de-fuite",
      "n": 5,
      "ans": {
@@ -2208,7 +2224,7 @@
     },
     {
      "nom": "Sentence – possession de stupéfiants",
-     "id": 127,
+     "id": 128,
      "slug": "sentence-possession-de-stupefiants",
      "n": 4,
      "ans": {
@@ -2221,7 +2237,7 @@
     },
     {
      "nom": "Sentence – trafic de stupéfiants",
-     "id": 128,
+     "id": 129,
      "slug": "sentence-trafic-de-stupefiants",
      "n": 42,
      "ans": {
@@ -2237,7 +2253,7 @@
     },
     {
      "nom": "Sentence – production de stupéfiants",
-     "id": 129,
+     "id": 130,
      "slug": "sentence-production-de-stupefiants",
      "n": 1,
      "ans": {
@@ -2249,7 +2265,7 @@
     },
     {
      "nom": "Sentence – refus",
-     "id": 130,
+     "id": 131,
      "slug": "sentence-refus",
      "n": 4,
      "ans": {
@@ -2263,7 +2279,7 @@
     },
     {
      "nom": "Sentence – refus causant des lésions",
-     "id": 131,
+     "id": 132,
      "slug": "sentence-refus-causant-des-lesions",
      "n": 0,
      "ans": {},
@@ -2271,7 +2287,7 @@
     },
     {
      "nom": "Sentence – causant la mort",
-     "id": 132,
+     "id": 133,
      "slug": "sentence-causant-la-mort",
      "n": 19,
      "ans": {
@@ -2288,7 +2304,7 @@
     },
     {
      "nom": "Sentence – agression sexuelle",
-     "id": 133,
+     "id": 134,
      "slug": "sentence-agression-sexuelle",
      "n": 140,
      "ans": {
@@ -2306,7 +2322,7 @@
     },
     {
      "nom": "Sentence – violence conjugale",
-     "id": 134,
+     "id": 135,
      "slug": "sentence-violence-conjugale",
      "n": 143,
      "ans": {
@@ -2324,7 +2340,7 @@
     },
     {
      "nom": "Sentence – armes",
-     "id": 135,
+     "id": 136,
      "slug": "sentence-armes",
      "n": 86,
      "ans": {
