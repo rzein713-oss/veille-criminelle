@@ -59,8 +59,41 @@ def mois(i):
 def save(store, changed=True):
     import sujets
     decisions = [i for i in store["items"] if i.get("col") == "decisions"]
+    # Historique judiciaire : chaîne complète du dossier (ex. CSC → Cour d'appel → première instance) et décisions ultérieures
+    par_ref = {i.get("reference"): i for i in decisions if i.get("reference")}
+
+    def chaine(i, vus=None):
+        vus = vus or {i.get("reference")}
+        out = []
+        for h in i.get("historique") or []:
+            if h["ref"] in vus:
+                continue
+            vus.add(h["ref"])
+            out.append(h)
+            if h["ref"] in par_ref:
+                out += chaine(par_ref[h["ref"]], vus)
+        return out
+    suites = {}
     for i in decisions:
-        i["sujets"] = sujets.classer(i)
+        i["chaine"] = sorted(chaine(i), key=lambda h: h["ref"])
+        for h in i["chaine"]:
+            suites.setdefault(h["ref"], []).append({"ref": i.get("reference", ""), "titre": i.get("titre", ""), "url": i.get("url", "")})
+    for i in decisions:
+        i["suites"] = sorted(suites.get(i.get("reference"), []), key=lambda h: h["ref"])
+        if not i["chaine"]:
+            i.pop("chaine")
+        if not i["suites"]:
+            i.pop("suites")
+        # mots-clés partagés dans le dossier : une recherche « 10b) » trouve aussi l'arrêt de la CSC du même dossier
+        lies = [par_ref[h["ref"]] for h in i.get("chaine", []) + i.get("suites", []) if h["ref"] in par_ref]
+        ctx = " — ".join((x.get("source_resume") or x.get("resume") or "")[:400] for x in lies)
+        if ctx:
+            i["contexte"] = ctx[:1200]
+        else:
+            i.pop("contexte", None)
+        # sujets : ceux de la décision et ceux de la décision portée en appel (chaîne antérieure seulement)
+        anter = " — ".join((par_ref[h["ref"]].get("source_resume") or "") for h in i.get("chaine", []) if h["ref"] in par_ref)
+        i["sujets"] = sujets.classer(i, anter)
     _write(os.path.join(DATA_DIR, "sujets.json"), sujets.catalogue(decisions), indent=1)
 
     # Éléments complets, par mois
@@ -85,7 +118,10 @@ def save(store, changed=True):
             "ro": 1 if i.get("route") else 0, "s": [noms[s] for s in i["sujets"] if s in noms],
             "res": i.get("resultat", ""), "q": i.get("questions", ""),
             # mots-clés pour la recherche (classification SOQUIJ/CanLII et dispositions citées)
-            "k": " ".join(x for x in (i.get("source_resume") or i.get("resume", ""), i.get("dispositions", "")) if x)[:500],
+            "k": " ".join(x for x in (i.get("source_resume") or i.get("resume", ""), i.get("dispositions", "")) if x)[:500]
+                 + (" — " + i["contexte"][:600] if i.get("contexte") else ""),
+            **({"h": [[h["ref"], h["url"]] for h in i["chaine"]]} if i.get("chaine") else {}),
+            **({"su": [[h["ref"], h["url"]] for h in i["suites"]]} if i.get("suites") else {}),
             **({"en": {"res": i["en"].get("resultat", ""), "q": i["en"].get("questions", "")}} if i.get("en") else {}),
         })
     for y, arr in by_year.items():

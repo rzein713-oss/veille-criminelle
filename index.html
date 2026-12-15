@@ -135,6 +135,10 @@ details.src p { margin: 8px 0 0; }
 .pro-res h2 { font-family: var(--f-display); font-weight: 600; font-size: 24px; margin: 0; color: var(--navy); }
 #pro-res-list { display: grid; gap: 14px; }
 .sujet-search { margin: 0 0 14px; }
+.hist { margin: 10px 0 0; font-size: 13.5px; color: var(--muted); }
+.pcard .hist { margin: 0; }
+.hist b { font: 500 10.5px var(--f-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--gold-ink); margin-right: 6px; }
+.hist a { color: var(--navy); }
 .more { display: block; margin: 26px auto 0; padding: 11px 22px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--navy); font: 600 14px var(--f-body); cursor: pointer; box-shadow: var(--shadow); }
 .more:hover { border-color: var(--gold); }
 .more[disabled] { opacity: .6; cursor: progress; }
@@ -514,7 +518,7 @@ body.locked { overflow: hidden; }
     "Résumé à venir.": "Summary to come.", "Dernière étape": "Latest stage", "Angle juridique": "Legal angle", "Impact pratique": "Practical impact",
     "Description d'origine de la source": "Original description from the source",
     "Lire la décision": "Read the decision", "Consulter la source": "View the source", "Lire l'article": "Read the article",
-    "Fiche complète": "Full brief",
+    "Fiche complète": "Full brief", "Décisions antérieures": "Earlier decisions", "Décisions ultérieures": "Later decisions",
     "Sujet, partie, référence neutre ou mot-clé…": "Subject, party, neutral citation or keyword…",
     "Rechercher un sujet ou une décision": "Search a subject or a decision",
     "Chercher dans ce sujet : partie, référence neutre, mot-clé…": "Search this subject: party, neutral citation, keyword…",
@@ -642,7 +646,8 @@ body.locked { overflow: hidden; }
   }
   /* Recherche : chaque mot doit apparaître (parties, référence neutre, mots-clés, sujets), sans accents ni ponctuation.
      « CSC » et « SCC » sont équivalents (références neutres françaises et anglaises). */
-  const flat = (s) => " " + norm(s).replace(/[^a-z0-9]+/g, " ").replace(/\bscc\b/g, "csc").trim() + " ";
+  // « 10b) », « 10 b) » et « 10(b) » s'écrivent tous « 10b »
+  const flat = (s) => " " + norm(s).replace(/[^a-z0-9]+/g, " ").replace(/\b(\d+) ([a-z])\b/g, "$1$2").replace(/\bscc\b/g, "csc").trim() + " ";
   // une référence neutre (« 2026 CSC 43 », « 2025 QCCA 848 ») est cherchée d'un bloc
   const terms = (q) => flat(q).replace(/\b(1[89]\d\d|20\d\d) ([a-z]{2,8}) (\d+)\b/g, "$1_$2_$3").trim().split(" ").filter(Boolean).map(w => w.replace(/_/g, " "));
   const matches = (hay, words) => {
@@ -677,6 +682,16 @@ body.locked { overflow: hidden; }
   document.addEventListener("click", () => document.querySelectorAll(".multi-pop").forEach(p => { p.hidden = true; p.previousElementSibling.setAttribute("aria-expanded", "false"); }));
   document.addEventListener("keydown", e => { if (e.key === "Escape") document.querySelectorAll(".multi-pop").forEach(p => { p.hidden = true; }); });
 
+  /* Historique du dossier : décisions antérieures (portées en appel) et ultérieures, avec liens CanLII */
+  function histLine(label, list) {
+    const p = el("p", "hist"); p.append(el("b", null, t(label)));
+    list.forEach(([ref, url], k) => {
+      if (k) p.append(" · ");
+      const u = safeUrl(url);
+      if (u) { const a = el("a", null, ref); a.href = u; a.target = "_blank"; a.rel = "noopener"; p.append(a); } else p.append(ref);
+    });
+    return p;
+  }
   function card(i) {
     const art = el("article", "card"), meta = el("div", "meta");
     if (i.important) meta.append(el("span", "chip star", t("À retenir")));
@@ -703,6 +718,8 @@ body.locked { overflow: hidden; }
       row("Résultat", E.resultat || i.resultat, "", "Non précisé par la source");
       if (i.dispositions) row("Dispositions", i.dispositions, "dispo");
       art.append(dl);
+      if (i.chaine) art.append(histLine("Décisions antérieures", i.chaine.map(h => [h.ref, h.url])));
+      if (i.suites) art.append(histLine("Décisions ultérieures", i.suites.map(h => [h.ref, h.url])));
     } else {
       art.append(el("p", null, i.resume || t("Résumé à venir.")));
       if (i.etape || i.impact) {
@@ -734,7 +751,7 @@ body.locked { overflow: hidden; }
     multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], annees), state.range, rerender, "Tout l'historique");
     const words = terms(state.q);
     const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
-      && matches([i.titre, i.reference, i.tribunal, i.categorie, i.resume, i.source_resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, ...(i.sujets || []), ...(i.sujets || []).map(t), ...Object.values(i.en || {})].join(" "), words));
+      && matches([i.titre, i.reference, i.tribunal, i.categorie, i.resume, i.source_resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, i.contexte, ...(i.chaine || []).map(h => h.ref + " " + h.titre), ...(i.suites || []).map(h => h.ref), ...(i.sujets || []), ...(i.sujets || []).map(t), ...Object.values(i.en || {})].join(" "), words));
     const rest = neededMonths().filter(m => !loaded.has(m));
     if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
     $("status").textContent = shown.length.toLocaleString(LOC()) + (rest.length ? "+" : "") + (LANG === "en" ? (shown.length > 1 ? " items" : " item") : (shown.length > 1 ? " éléments" : " élément"));
@@ -836,7 +853,7 @@ body.locked { overflow: hidden; }
   const pro = { trib: new Set(), range: new Set(), limit: 50 };
   const proYears = new Map(), monthCache = new Map(), SUBJ = {};
   /* Texte cherchable d'une décision (version Praticien) : parties, référence neutre, tribunal, mots-clés, résultat, sujets */
-  const rowHay = (r) => [r.t, r.r, r.tb, t(r.tb), r.k, r.res, r.q, r.en && r.en.res, r.en && r.en.q, ...(r.s || []).map(id => SUBJ[id] + " " + t(SUBJ[id] || ""))].join(" ");
+  const rowHay = (r) => [r.t, r.r, r.tb, t(r.tb), r.k, ...(r.h || []).map(h => h[0]), ...(r.su || []).map(h => h[0]), r.res, r.q, r.en && r.en.res, r.en && r.en.q, ...(r.s || []).map(id => SUBJ[id] + " " + t(SUBJ[id] || ""))].join(" ");
   const ps = { limit: 30 };
   let searchRun = 0;
   function proSearch() {
@@ -919,6 +936,8 @@ body.locked { overflow: hidden; }
     const res = el("p", "res"); const E = (LANG === "en" && i.en) || {};
     res.append(el("b", null, t("Résultat")), E.res || i.res || t("Non précisé par la source")); art.append(res);
     if (E.q || i.q) { const q = el("p", "q"); q.append(el("b", null, t("Question")), E.q || i.q); art.append(q); }
+    if (i.h) art.append(histLine("Décisions antérieures", i.h));
+    if (i.su) art.append(histLine("Décisions ultérieures", i.su));
     const d = el("details"); d.append(el("summary", null, t("Fiche complète")));
     const dl = el("dl", "facts"); dl.append(el("dd", "na", t("Chargement…"))); d.append(dl);
     d.addEventListener("toggle", () => {

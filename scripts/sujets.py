@@ -190,9 +190,9 @@ def texte(item):
     return " — ".join(str(item.get(k, "")) for k in champs if item.get(k))
 
 
-def classer(item):
-    """Liste des sujets d'une décision."""
-    t = texte(item)
+def classer(item, extra=""):
+    """Liste des sujets d'une décision (extra : classification des décisions antérieures du même dossier)."""
+    t = texte(item) + (" — " + extra if extra else "")
     out = []
     for groupe, nom, rx, avec, sauf in _COMPILED:
         if rx.search(t) and (avec is None or avec.search(t)) and not (sauf and sauf.search(t)):

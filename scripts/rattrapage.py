@@ -22,6 +22,7 @@ import store as datastore  # noqa: E402
 ETAT = os.path.join(datastore.DATA_DIR, "rattrapage.json")
 DEBUT = os.environ.get("RATTRAPAGE_DEBUT", "1877-01-01")
 BUDGET = int(os.environ.get("RATTRAPAGE_BUDGET", "3500"))
+PART_HISTORIQUE = 0.2  # part du budget réservée à l'historique judiciaire des décisions d'appel
 DBS = collect.API_DBS
 log = collect.log
 
@@ -49,7 +50,7 @@ def main():
     store = datastore.load()
     refs = {i.get("reference") for i in store["items"] if i.get("reference")}
     known = {i["id"] for i in store["items"]}
-    budget = {"n": BUDGET}
+    budget = {"n": int(BUDGET * (1 - PART_HISTORIQUE))}
     ajouts = 0
 
     def api(path, **params):
@@ -59,6 +60,13 @@ def main():
         time.sleep(0.6)
         q = urllib.parse.urlencode({**params, "api_key": key})
         return json.loads(collect.fetch(f"https://api.canlii.org/v1/caseBrowse/fr/{path}?{q}"))
+
+    def api_v1(path):
+        if budget["n"] <= 0:
+            raise Epuise()
+        budget["n"] -= 1
+        time.sleep(0.6)
+        return json.loads(collect.fetch(f"https://api.canlii.org/v1/{path}?{urllib.parse.urlencode({'api_key': key})}"))
 
     courts = dict(DBS)
     try:
@@ -120,6 +128,16 @@ def main():
         log("Budget quotidien CanLII atteint : reprise à la prochaine exécution.")
     except Exception as e:  # noqa: BLE001
         log("Rattrapage interrompu :", type(e).__name__, e)
+
+    # historique judiciaire des décisions d'appel, avec ce qui reste du budget de la nuit
+    budget["n"] += int(BUDGET * PART_HISTORIQUE)
+    try:
+        n = collect.lier_historique(store["items"], lambda path: api_v1(path), max(0, budget["n"]))
+        log(f"Historique judiciaire : {n} décisions d'appel reliées")
+    except Epuise:
+        pass
+    except Exception as e:  # noqa: BLE001
+        log("Historique judiciaire interrompu :", type(e).__name__)
 
     etat["derniere_execution"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     etat.setdefault("journal", []).append({"date": collect.TODAY.isoformat(), "requetes": BUDGET - budget["n"], "ajouts": ajouts,

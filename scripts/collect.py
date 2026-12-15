@@ -60,8 +60,9 @@ def fetch(url, tries=3):
         try:
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read()
-        except Exception:  # noqa: BLE001
-            if n == tries - 1:
+        except Exception as e:  # noqa: BLE001
+            # erreur définitive (adresse inexistante, accès refusé) : inutile de réessayer et de consommer des requêtes
+            if n == tries - 1 or (400 <= getattr(e, "code", 0) < 500 and getattr(e, "code", 0) != 429):
                 raise
             time.sleep(5 * (n + 1))
 
@@ -295,6 +296,96 @@ def from_canlii_api(known_refs):
             known_refs.add(ref)
     log(f"API CanLII : {len(out)} décisions criminelles ou pénales ajoutées")
     return out
+
+
+# --- Historique judiciaire : décisions antérieures du même dossier (citateur de l'API CanLII, métadonnées seulement) ---
+COURONNE = re.compile(r"^(R\.?|Sa Majesté.*|La Reine|Le Roi|Directeur des poursuites criminelles et pénales|DPCP|Procureur général.*|"
+                      r"Ville de .*|Municipalité .*|Cité de .*|Village .*|Paroisse .*|Agence du revenu.*|Société de l.assurance automobile.*)$", re.I)
+
+
+def parties(titre):
+    """Parties d'un intitulé autres que la poursuite, normalisées (« R. c. Giroux » → {"giroux"})."""
+    import unicodedata
+    out = set()
+    for p in re.split(r"\s+c\.\s+", re.sub(r"\s*\(.*?\)\s*", " ", titre or "")):
+        p = p.strip(" .,")
+        if not p or COURONNE.match(p):
+            continue
+        n = unicodedata.normalize("NFD", p.lower())
+        n = re.sub(r"[\u0300-\u036f]", "", n)
+        n = re.sub(r"[^a-z0-9]+", " ", n).strip()
+        if n:
+            out.add(n)
+    return out
+
+
+def ids_canlii(url):
+    """(base, identifiant) CanLII d'une décision à partir de son adresse."""
+    m = re.search(r"/(?:fr|en)/(ca|qc)/([a-z]+)/doc/\d{4}/([^/]+)/", url or "")
+    if not m:
+        return None, None
+    return ("csc-scc" if m.group(2) == "csc" else m.group(2)), m.group(3)
+
+
+def url_canlii(db, case_id):
+    juri, d = ("ca", "csc") if db == "csc-scc" else ("qc", db)
+    return f"https://www.canlii.org/fr/{juri}/{d}/doc/{case_id[:4]}/{case_id}/{case_id}.html"
+
+
+def a_historique(i):
+    """Décisions d'appel dont on cherche l'historique : Cour suprême, Cour d'appel, et Cour supérieure siégeant en appel."""
+    if i.get("col") != "decisions" or "historique" in i:
+        return False
+    if i.get("tribunal") in ("Cour suprême du Canada", "Cour d'appel du Québec"):
+        return True
+    return i.get("tribunal") == "Cour supérieure" and re.search(r"\bappel|pourvoi", " ".join(str(i.get(k, "")) for k in ("source_resume", "resume")), re.I)
+
+
+def lier_historique(items, api, limite):
+    """Ajoute à chaque décision d'appel la liste des décisions antérieures du même dossier (mêmes parties, citées par la décision).
+    `api(chemin)` interroge l'API CanLII et respecte ses limites. Retourne le nombre de requêtes faites."""
+    todo = [i for i in items if a_historique(i)]
+    todo.sort(key=lambda i: i.get("date", ""), reverse=True)
+    n = 0
+    for i in todo[:limite]:
+        db, cid = ids_canlii(i.get("url"))
+        if not db:
+            i["historique"] = []
+            continue
+        try:
+            cited = api(f"caseCitator/fr/{db}/{cid}/citedCases").get("citedCases", [])
+        except Exception as e:  # noqa: BLE001
+            if type(e).__name__ == "Epuise":
+                raise
+            if getattr(e, "code", None) in (400, 404):
+                i["historique"] = []  # aucune donnée de citation pour cette décision : on ne réessaie pas
+            log("citateur", i.get("reference"), "échec:", type(e).__name__, getattr(e, "code", ""))
+            continue
+        finally:
+            n += 1
+        nous = parties(i.get("titre"))
+        hist = []
+        for c in cited:
+            cdb = c.get("databaseId", "")
+            ccid = c.get("caseId", {})
+            ccid = (ccid.get("fr") or next(iter(ccid.values()), "")) if isinstance(ccid, dict) else ccid
+            if not nous or not (parties(c.get("title")) & nous) or not ccid:
+                continue
+            if cdb not in ("qccq", "qccs", "qccm", "qcca", "qctp", "csc-scc"):
+                continue
+            ref = re.sub(r"\s*\(CanLII\)\s*$", "", c.get("citation", ""))
+            if ref and ref != i.get("reference"):
+                hist.append({"ref": ref, "titre": c.get("title", ""), "url": url_canlii(cdb, ccid)})
+        i["historique"] = hist
+    return n
+
+
+def historique_api(key):
+    """Client de l'API citateur CanLII (une requête à la fois, 0,6 s d'intervalle)."""
+    def api(path):
+        time.sleep(0.6)
+        return json.loads(fetch(f"https://api.canlii.org/v1/{path}?{urllib.parse.urlencode({'api_key': key})}"))
+    return api
 
 
 def from_scc():
@@ -739,6 +830,13 @@ def main():
         store["items"].append(item)
         known.add(iid)
         added += 1
+    key = os.environ.get("CANLII_API_KEY")
+    if key:
+        try:
+            n = lier_historique(store["items"], historique_api(key), int(os.environ.get("HISTORIQUE_MAX", "150")))
+            log(f"Historique judiciaire : {n} décisions d'appel vérifiées")
+        except Exception as e:  # noqa: BLE001
+            log("Historique judiciaire interrompu :", type(e).__name__)
     traiter(store, added)
 
 
