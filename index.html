@@ -339,7 +339,9 @@ body.locked { overflow: hidden; }
     <h1>Revue en droit criminel et pénal</h1>
     <span class="mode-tag">Version praticien</span>
     <p class="lede">Jurisprudence classée par sujet, pour trouver rapidement les décisions utiles à votre mandat.</p>
-    <p class="lede lang-note" hidden>Decision summaries are in French, as published by the original sources.</p>
+    <p class="lede lang-note" hidden>Decision summaries are in English when available; otherwise in French, as published by the original sources.</p>
+    <div class="rule" aria-hidden="true"></div>
+    <div class="stamp"><span id="pro-stamp-date">Chargement…</span><span id="pro-stamp-count"></span></div>
   </div>
 </header>
 <main class="container pro-main">
@@ -382,7 +384,7 @@ body.locked { overflow: hidden; }
     <h1>Revue en droit criminel et pénal</h1>
     <span class="mode-tag">Version étudiant</span>
     <p class="lede">Décisions, législations, nouvelles de la profession et actualités liées au droit criminel et pénal au Québec.</p>
-    <p class="lede lang-note" hidden>Summaries and articles are in French, as published by the original sources.</p>
+    <p class="lede lang-note" hidden>Decision summaries are in English when available; articles and other summaries are in French, as published by the original sources.</p>
     <div class="rule" aria-hidden="true"></div>
     <div class="stamp"><span id="stamp-date">Chargement…</span><span id="stamp-count"></span></div>
   </div>
@@ -577,7 +579,7 @@ body.locked { overflow: hidden; }
   const LOC = () => LANG === "en" ? "en-CA" : "fr-CA";
   const nb = (n, fr, en) => n.toLocaleString(LOC()) + " " + (LANG === "en" ? en : fr) + (n > 1 ? "s" : "");
   const statics = [];
-  const DYN = "#list, #pro-list, #pro-groups, .multi-btn, .multi-pop, #status, #pro-status, #stamp-date, #stamp-count, #pro-titre, #pro-groupe, #cat-label, #gate-err, script, style, .langs";
+  const DYN = "#list, #pro-list, #pro-groups, .multi-btn, .multi-pop, #status, #pro-status, #stamp-date, #stamp-count, #pro-stamp-date, #pro-stamp-count, #pro-titre, #pro-groupe, #cat-label, #gate-err, script, style, .langs";
   function collectStatics() {
     const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     for (let n = w.nextNode(); n; n = w.nextNode()) {
@@ -665,10 +667,11 @@ body.locked { overflow: hidden; }
         if (!txt) dd.classList.add("na");
         dl.append(dt, dd);
       };
-      row("Questions en litige", i.questions, "", "Non précisé par la source");
-      row("Résumé des faits", i.faits || i.resume, "", "Non précisé par la source");
-      row("Motifs de la décision", i.motifs, "", "Non précisés par la source");
-      row("Résultat", i.resultat, "", "Non précisé par la source");
+      const E = (LANG === "en" && i.en) || {};
+      row("Questions en litige", E.questions || i.questions, "", "Non précisé par la source");
+      row("Résumé des faits", E.faits || i.faits || i.resume, "", "Non précisé par la source");
+      row("Motifs de la décision", E.motifs || i.motifs, "", "Non précisés par la source");
+      row("Résultat", E.resultat || i.resultat, "", "Non précisé par la source");
       if (i.dispositions) row("Dispositions", i.dispositions, "dispo");
       art.append(dl);
     } else {
@@ -702,7 +705,7 @@ body.locked { overflow: hidden; }
     multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], annees), state.range, rerender, "Tout l'historique");
     const q = norm(state.q);
     const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
-      && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source].join(" ")).includes(q)));
+      && (!q || norm([i.titre, i.reference, i.resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, ...Object.values(i.en || {})].join(" ")).includes(q)));
     const rest = neededMonths().filter(m => !loaded.has(m));
     if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
     $("status").textContent = shown.length.toLocaleString(LOC()) + (rest.length ? "+" : "") + (LANG === "en" ? (shown.length > 1 ? " items" : " item") : (shown.length > 1 ? " éléments" : " élément"));
@@ -761,9 +764,12 @@ body.locked { overflow: hidden; }
   let lastIndex = null;
   function stamp() {
     const ix = lastIndex; if (!ix) return;
-    $("stamp-date").replaceChildren(t("Mise à jour : "), el("b", null, ix.mis_a_jour ? new Date(ix.mis_a_jour).toLocaleString(LOC(), { dateStyle: "long", timeStyle: "short" }) : "—"));
-    const n = ix.total || 0;
+    const quand = () => el("b", null, ix.mis_a_jour ? new Date(ix.mis_a_jour).toLocaleString(LOC(), { dateStyle: "long", timeStyle: "short" }) : "—");
+    $("stamp-date").replaceChildren(t("Mise à jour : "), quand());
+    $("pro-stamp-date").replaceChildren(t("Mise à jour : "), quand());
+    const n = ix.total || 0, c = ix.comptes || {}, d = (c["decisions-criminel"] || 0) + (c["decisions-penal"] || 0);
     $("stamp-count").replaceChildren(el("b", null, n.toLocaleString(LOC())), LANG === "en" ? (n > 1 ? " items" : " item") : (n > 1 ? " éléments" : " élément"));
+    $("pro-stamp-count").replaceChildren(el("b", null, d.toLocaleString(LOC())), LANG === "en" ? (d > 1 ? " decisions" : " decision") : (d > 1 ? " décisions" : " décision"));
   }
   function load() {
     fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => {
@@ -802,6 +808,7 @@ body.locked { overflow: hidden; }
   function loadPro() {
     if (proLoaded) return Promise.resolve();
     proLoaded = true;
+    if (!lastIndex) fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => { lastIndex = ix; stamp(); }).catch(() => {});
     return fetch("data/sujets.json", { cache: "no-cache" }).then(r => r.json()).then(c => { cat = c; })
       .catch(() => { proLoaded = false; $("pro-groups").replaceChildren(el("div", "empty", t("Impossible de charger les sujets pour le moment."))); });
   }
@@ -840,8 +847,9 @@ body.locked { overflow: hidden; }
     const h = el("h3"), u = safeUrl(i.u);
     if (u) { const a = el("a", null, i.t || t("(sans titre)")); a.href = u; a.target = "_blank"; a.rel = "noopener"; h.append(a); } else h.textContent = i.t || "";
     art.append(meta, h);
-    const res = el("p", "res"); res.append(el("b", null, t("Résultat")), i.res || t("Non précisé par la source")); art.append(res);
-    if (i.q) { const q = el("p", "q"); q.append(el("b", null, t("Question")), i.q); art.append(q); }
+    const res = el("p", "res"); const E = (LANG === "en" && i.en) || {};
+    res.append(el("b", null, t("Résultat")), E.res || i.res || t("Non précisé par la source")); art.append(res);
+    if (E.q || i.q) { const q = el("p", "q"); q.append(el("b", null, t("Question")), E.q || i.q); art.append(q); }
     const d = el("details"); d.append(el("summary", null, t("Fiche complète")));
     const dl = el("dl", "facts"); dl.append(el("dd", "na", t("Chargement…"))); d.append(dl);
     d.addEventListener("toggle", () => {
@@ -851,7 +859,8 @@ body.locked { overflow: hidden; }
         const f = items.find(x => x.id === i.id) || {};
         dl.replaceChildren();
         const row = (label, txt) => { if (txt) dl.append(el("dt", null, t(label)), el("dd", null, txt)); };
-        row("Résumé des faits", f.faits || f.resume); row("Motifs de la décision", f.motifs); row("Dispositions", f.dispositions);
+        const FE = (LANG === "en" && f.en) || {};
+        row("Résumé des faits", FE.faits || f.faits || f.resume); row("Motifs de la décision", FE.motifs || f.motifs); row("Dispositions", f.dispositions);
         if (!dl.children.length) dl.append(el("dd", "na", t("Aucun détail supplémentaire fourni par la source.")));
       });
     });
@@ -985,7 +994,8 @@ body.locked { overflow: hidden; }
   }
   /* Langue : bascule depuis le menu ou le bouton de l'accueil, sans perdre l'écran en cours */
   function refreshLang() {
-    if (!$("app").hidden && loadedOnce) { stamp(); render(); }
+    stamp();
+    if (!$("app").hidden && loadedOnce) render();
     if (!$("pro").hidden && cat) { if (proSlug) renderProSujet(); else renderProHome(); }
   }
   window.__refreshLang = refreshLang;

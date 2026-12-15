@@ -22,7 +22,8 @@ PAUSE = float(os.environ.get("PAUSE_RESUMES", "7"))  # palier gratuit : quelques
 
 CONSIGNE = """Tu rédiges, en français juridique québécois clair, le résumé d'une décision pour des avocats en droit criminel et pénal.
 On te donne l'intitulé, le tribunal et la classification SOQUIJ/CanLII (mots-clés séparés par « — » ou « | »).
-Réponds UNIQUEMENT en JSON : {"questions": "...", "faits": "...", "motifs": "...", "resultat": "..."}
+Réponds UNIQUEMENT en JSON : {"questions": "...", "faits": "...", "motifs": "...", "resultat": "...",
+ "en": {"questions": "...", "faits": "...", "motifs": "...", "resultat": "..."}}
 - questions : la ou les questions en litige, en phrase(s) interrogative(s) claire(s).
 - faits : le récit des faits en 2 ou 3 phrases, comme on raconte une affaire : qui a fait quoi, à qui, et ce qui est reproché
   (ex. « M. X était accusé d'avoir touché la plaignante à des fins sexuelles; il a nié le caractère sexuel du geste »).
@@ -32,7 +33,26 @@ Réponds UNIQUEMENT en JSON : {"questions": "...", "faits": "...", "motifs": "..
 - motifs : les motifs de la décision en 2 ou 3 phrases (raisonnement, critères appliqués, jurisprudence citée).
 - resultat : l'issue en une phrase courte.
 Règles : n'utilise que l'information fournie; n'invente aucun fait, nom, article ou résultat; si un élément manque, dis-le sobrement.
-Ne nomme jamais un adolescent ou une victime mineure (LSJPA). Si la classification est en anglais, rédige quand même en français."""
+Ne nomme jamais un adolescent ou une victime mineure (LSJPA). Si la classification est en anglais, rédige quand même en français.
+- en : la traduction anglaise fidèle des quatre champs, en anglais juridique canadien (ex. « accused », « complainant », « Crown »,
+  « stay of proceedings », « conditional sentence »); mêmes faits, rien de plus. Garde les noms propres et les références tels quels."""
+
+TRADUCTION = """Translate into clear Canadian legal English the French summary of a Quebec criminal or penal law decision.
+Use Canadian legal terms (accused, complainant, Crown, stay of proceedings, conditional sentence, etc.). Keep names and citations as is.
+Translate faithfully: add nothing, remove nothing. Never name a young person or a minor victim.
+Answer ONLY in JSON: {"questions": "...", "faits": "...", "motifs": "...", "resultat": "..."}"""
+
+CHAMPS = ("questions", "faits", "motifs", "resultat")
+VIDE = re.compile(r"non précisé|n'est pas (indiqué|précisé)|ne (le )?précise pas|not specified|not stated|does not specify", re.I)
+
+
+def anglais(en):
+    """Champs anglais propres (dict), ou None si la réponse est inutilisable."""
+    if not isinstance(en, dict):
+        return None
+    clean = {k: re.sub(r"\*+", "", str(en.get(k, ""))).strip() for k in CHAMPS}
+    clean = {k: v for k, v in clean.items() if v and not VIDE.search(v)}
+    return clean if len(clean.get("faits", "")) >= 40 else None
 
 
 def request(url, key, body=None):
@@ -64,11 +84,16 @@ def candidate_models(key):
 
 
 def summarize(model, item, key):
+    if item.get("ia_libre"):  # déjà résumée en français : seulement la traduction anglaise
+        consigne = TRADUCTION
+        texte = json.dumps({k: item.get(k, "") for k in CHAMPS}, ensure_ascii=False)
+    else:
+        consigne = CONSIGNE
+        texte = (f"Intitulé : {item['titre']}\nRéférence : {item.get('reference', '')}\n"
+                 f"Tribunal : {item.get('tribunal', '')}\nClassification : {item.get('source_resume', '')}")
     body = {
-        "systemInstruction": {"parts": [{"text": CONSIGNE}]},
-        "contents": [{"role": "user", "parts": [{"text":
-            f"Intitulé : {item['titre']}\nRéférence : {item.get('reference', '')}\n"
-            f"Tribunal : {item.get('tribunal', '')}\nClassification : {item.get('source_resume', '')}"}]}],
+        "systemInstruction": {"parts": [{"text": consigne}]},
+        "contents": [{"role": "user", "parts": [{"text": texte}]}],
         "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
     }
     out = request(f"{API}/models/{model}:generateContent", key, body)
@@ -83,8 +108,13 @@ def main():
         print("Pas de clé GEMINI_API_KEY : résumé automatique sans IA conservé.", file=sys.stderr)
         return
     store = datastore.load()
+    # d'abord les décisions sans résumé clair (les plus récentes en premier),
+    # puis les décisions déjà résumées en français à qui il manque la version anglaise
     todo = [i for i in store["items"] if i["col"] == "decisions" and not i.get("ia") and not i.get("ia_libre") and i.get("source_resume")]
     todo.sort(key=lambda i: i.get("trouve_le", ""), reverse=True)
+    sans_en = [i for i in store["items"] if i["col"] == "decisions" and i.get("ia_libre") and not i.get("en")]
+    sans_en.sort(key=lambda i: i.get("trouve_le", ""), reverse=True)
+    todo += sans_en
     if not todo:
         print("Aucune décision à résumer.", file=sys.stderr)
         return
@@ -131,12 +161,22 @@ def main():
         else:
             echecs = 0
             queue.pop(0)
+            if item.get("ia_libre"):
+                en = anglais(out)
+                if en:
+                    item["en"] = en
+                    done += 1
+                time.sleep(PAUSE)
+                continue
             faits = re.sub(r"\*+", "", str(out.get("faits", ""))).strip()
             if len(faits) >= 40:
+                en = anglais(out.get("en"))
+                if en:
+                    item["en"] = en
                 item["faits"] = item["resume"] = faits
                 for k in ("questions", "motifs", "resultat"):
                     v = re.sub(r"\*+", "", str(out.get(k, ""))).strip()
-                    if v and not re.search(r"non précisé|n'est pas (indiqué|précisé)|ne (le )?précise pas", v, re.I):
+                    if v and not VIDE.search(v):
                         item[k] = v
                 item["ia_libre"] = model
                 done += 1
