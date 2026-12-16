@@ -536,7 +536,15 @@
 "Agression sexuelle",
 "Participation, complot, tentative"
 ],
-"ia_libre": "gemini-3.6-flash"
+"ia_libre": "gemini-3.6-flash",
+"suites": [
+{
+"ref": "2026 QCCA 1136",
+"titre": "Testa c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1136/2026qcca1136.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Procès criminel — Déclaration de culpabilité — Traite de personnes, agressions sexuelles — Voies de fait, menaces — Harcèlement criminel — Déclaration de culpabilité en plusieurs chefs contestée en appel — Ordonnance de non-publication, art. 486.4 C.cr. — Requête accueillie en partie | Procédure — Appel — Prorogation de délai — Code criminel, art. 678(2)"
 },
 {
 "col": "decisions",
@@ -2064,7 +2072,8 @@
 "Appel",
 "Harcèlement criminel"
 ],
-"historique": []
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2105,7 +2114,8 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq198/2026qccq198.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Administration de la justice — Communications répétées — Application des art. 129 a), 139(2), 372(2) C.cr. — Preuve technologique admise et non contredite — Les publications ont-elles orchestré des envois massifs à l’adresse professionnelle de l’enquêtrice? — Effet perturbateur constaté, intimidation perçue — Absence d’excuse légitime au sens de l’art. 3"
+"contexte": "Infractions criminelles et réglementaires — Administration de la justice — Communications répétées — Application des art. 129 a), 139(2), 372(2) C.cr. — Preuve technologique admise et non contredite — Les publications ont-elles orchestré des envois massifs à l’adresse professionnelle de l’enquêtrice? — Effet perturbateur constaté, intimidation perçue — Absence d’excuse légitime au sens de l’art. 3",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2978,17 +2988,21 @@
 "route": false,
 "ia_libre": "gemini-3.5-flash",
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "ADN",
 "Biens saisis",
+"Cellulaire au volant",
 "Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Expert",
 "Appel",
 "Agression sexuelle",
+"Violence conjugale",
 "Peine (principes)",
 "Sursis",
 "Peine minimale obligatoire",
-"Sentence – agression sexuelle"
+"Sentence – agression sexuelle",
+"Sentence – violence conjugale"
 ],
 "historique": [
 {
@@ -3034,7 +3048,7 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq3005/2025qccq3005.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Agression sexuelle sur mineure — Proportionnalité — Quelle peine juste et proportionnée impose-t-on? — Art. 271a), 718 à 718.2 C. cr. — Dénonciation et dissuasion privilégiées — Abus de confiance et vulnérabilité accentuant la culpabilité morale — R. c. Friesen et R. c. Lacasse appliqués — Peine de 21 mois, Probation de 3 ans | Infractions crimi",
+"contexte": "Procédure — Appels criminels — Gestion de l’instance — La Cour d’appel peut-elle déférer la requête en autorisation d’appel sur des questions de fait à la formation saisie de l’appel de plein droit sur des questions de droit? — Code criminel, art. 675(1)a)(ii) — Coordination du traitement des volets de l’appel — Pouvoir discrétionnaire exercé en audience — Requête déférée à la formation saisie de  — accusé — enquêtrice — mandats — perquisition — policiers — accusé — jeune — cellulaire — masturbé — enquêteure — Infractions criminelles et réglementaires — Peines — Agression sexuelle sur mineure — Proportionnalité — Quelle peine juste et proportionnée impose-t-on? — Art. 271a), 718 à 718.2 C. cr. — Dénonciation et dissuasion privilégiées — Abus de confiance et vulnérabilité accentuant la culpabilité morale — R. c. Friesen et R. c. Lacasse appliqués — Peine de 21 mois, Probation de 3 ans | Infractions crimi",
 "historique_v": 2
 },
 {
@@ -4962,7 +4976,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca442/2026qcca442.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Éthylomètre — Al. 320.14(1)a) C.cr., al. 320.14(1)b) C.cr. — Droit à l’avocat revendiqué — Première occasion raisonnable examinée — L’exclusion des résultats d’éthylomètre était‑elle justifiée? — Référence au cadre de Grant, articulation avec Taylor et Tremblay — Appel du ministère public en matière d’acquittement — A",
+"contexte": "Droits et libertés — Charte canadienne, art. 10b) — Droit à l’avocat — Devoir de facilitation policière à la première occasion raisonnable — Les policiers ont-ils offert un accès téléphonique disponible sur les lieux? — Application de R. c. Taylor, Drolet c. R. — Absence d’urgence ou d’obstacle prouvé — Délai avant l’appel jugé indu — Violation constatée | Droits et libertés — Charte canadienne, a — Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Éthylomètre — Al. 320.14(1)a) C.cr., al. 320.14(1)b) C.cr. — Droit à l’avocat revendiqué — Première occasion raisonnable examinée — L’exclusion des résultats d’éthylomètre était‑elle justifiée? — Référence au cadre de Grant, articulation avec Taylor et Tremblay — Appel du ministère public en matière d’acquittement — A",
 "historique_v": 2
 },
 {
@@ -5136,6 +5150,8 @@
 "Charte 7 (silence, justice fondamentale)",
 "Identification",
 "Facultés affaiblies (symptômes)",
+"Échantillons d'haleine",
+"Déclarations",
 "Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Communication de la preuve (Stinchcombe)",
@@ -5157,7 +5173,8 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq616/2024qccq616.html"
 }
 ],
-"historique_v": 2
+"historique_v": 2,
+"contexte": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Identification du conducteur — Preuve circonstancielle solide — Sortie par la porte du conducteur — Déclarations incohérentes de l’accusé — La preuve établit-elle que l’accusé conduisait? — Témoignage du voisin jugé crédible — Déclaration post-accident corroborante — Culpabilité établie pour conduite avec facultés aff"
 },
 {
 "col": "decisions",

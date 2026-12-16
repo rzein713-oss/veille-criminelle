@@ -83,7 +83,9 @@
 "Appel",
 "Peine (principes)",
 "Sursis"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -109,7 +111,9 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Drogue"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -308,7 +312,9 @@
 "Peine (principes)",
 "Absolution",
 "Sentence – violence conjugale"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -391,7 +397,9 @@
 "Peine (principes)",
 "Sursis",
 "Ordonnances accessoires"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -417,9 +425,26 @@
 "Appel",
 "LSJPA (adolescents)",
 "Armes à feu",
+"Voies de fait",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"historique": [
+{
+"ref": "2026 QCCS 2155",
+"titre": "R. c. Béland",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs2155/2026qccs2155.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2026 QCCS 2155",
+"titre": "R. c. Béland",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs2155/2026qccs2155.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peine — Appel de la peine — Ordonnance de protection de la victime — Condition de probation et objectifs de réinsertion — Application des principes de proportionnalité et individualisation — La preuve objective justifiait-elle une ordonnance restrictive? — C. cr., art. 718.2 a) ii), 718.201 — R. c. J.W. cité — R. c. Shoker cité — Appel incident accueilli"
 },
 {
 "col": "decisions",
@@ -448,7 +473,9 @@
 "Crédibilité (W.(D.))",
 "Voir-dire",
 "Appel"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -690,6 +717,31 @@
 "Armes à feu",
 "Possession",
 "Possession conjointe"
+],
+"historique": [
+{
+"ref": "2023 QCCA 671",
+"titre": "Fleurilien c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca671/2023qcca671.html"
+},
+{
+"ref": "2023 QCCA 890",
+"titre": "Fleurilien c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca890/2023qcca890.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2023 QCCA 671",
+"titre": "Fleurilien c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca671/2023qcca671.html"
+},
+{
+"ref": "2023 QCCA 890",
+"titre": "Fleurilien c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca890/2023qcca890.html"
+}
 ]
 },
 {
@@ -714,10 +766,56 @@
 "route": false,
 "sujets": [
 "Enquête caution",
+"ADN",
+"Causant la mort",
+"Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel",
 "Légitime défense",
-"Homicide / meurtre"
-]
+"Menaces",
+"Homicide / meurtre",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Ordonnances accessoires",
+"Sentence – causant la mort"
+],
+"historique": [
+{
+"ref": "2026 QCCA 1040",
+"titre": "Khirat c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1040/2026qcca1040.html"
+},
+{
+"ref": "2026 QCCQ 2644",
+"titre": "R. c. Khirat",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq2644/2026qccq2644.html"
+},
+{
+"ref": "2026 QCCQ 3482",
+"titre": "R. c. Khirat",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3482/2026qccq3482.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2026 QCCA 1040",
+"titre": "Khirat c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1040/2026qcca1040.html"
+},
+{
+"ref": "2026 QCCQ 2644",
+"titre": "R. c. Khirat",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq2644/2026qccq2644.html"
+},
+{
+"ref": "2026 QCCQ 3482",
+"titre": "R. c. Khirat",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3482/2026qccq3482.html"
+}
+],
+"contexte": "culpabilité comportant une question — dispensées — criminel — déférer — saisie — Infractions criminelles et réglementaires — Légitime défense — Art. 34 C.cr. — Rejet de la défense — Évaluation du caractère raisonnable selon les facteurs de l’art. 34(2) — R. c. Khill appliqué — La riposte visait-elle réellement la protection contre une menace imminente? — Conduite post-délictuelle incompatible avec la crainte — Vidéo objective contredit la version — Légitime défense écartée | I — Infractions criminelles et réglementaires — Détermination de la peine — Homicide involontaire coupable — Arts. 718, 236 C.cr. — Gravité objective et subjective — Parité subordonnée à la proportionnalité — La peine de 8 ans est‑elle proportionnelle? — R. c. M.(C.A.), R. c. Friesen, R. c. Vallée cités — Catégorisation entre quasi‑accident et quasi‑meurtre — Culpabilité morale élevée retenue — Peine "
 },
 {
 "col": "decisions",
@@ -745,7 +843,9 @@
 "Appel",
 "Peine (principes)",
 "Sursis"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -772,9 +872,58 @@
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
+"Dossiers de tiers (O'Connor/Mills)",
 "Appel",
-"Arrêt des procédures"
-]
+"Arrêt des procédures",
+"Participation, complot, tentative"
+],
+"historique": [
+{
+"ref": "2026 QCCS 2756",
+"titre": "Mucunguzi c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs2756/2026qccs2756.html"
+},
+{
+"ref": "2024 QCCM 53",
+"titre": "R. c. Mucunguzi",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2024/2024qccm53/2024qccm53.html"
+},
+{
+"ref": "2022 QCCS 2872",
+"titre": "Mucunguzi c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2022/2022qccs2872/2022qccs2872.html"
+},
+{
+"ref": "2019 QCCM 191",
+"titre": "R. c. Mucunguzi",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2019/2019qccm191/2019qccm191.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCM 191",
+"titre": "R. c. Mucunguzi",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2019/2019qccm191/2019qccm191.html"
+},
+{
+"ref": "2022 QCCS 2872",
+"titre": "Mucunguzi c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2022/2022qccs2872/2022qccs2872.html"
+},
+{
+"ref": "2024 QCCM 53",
+"titre": "R. c. Mucunguzi",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2024/2024qccm53/2024qccm53.html"
+},
+{
+"ref": "2026 QCCS 2756",
+"titre": "Mucunguzi c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs2756/2026qccs2756.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies, Refus à l’ADA — Conduite erratique, symptômes d’ébriété, pertes d’équilibre — Standard de preuve hors de tout doute raisonnable — Le cumul des signes établit-il l’infraction? — Belle‑Isle c. R. confirmée, R. c. Stellato appliqué — Appréciation globale des faits matériels et des témoignages — Deux chefs reprochés, respo — Infractions criminelles et réglementaires — Appels sommaires — Norme d’intervention — Code criminel, art. 813, 822, 686 — Décision déraisonnable ou erreur de droit? — Déférence envers l’évaluation factuelle — Housen c. Nikolaisen appliqué — R. c. Beaudry, R. c. Chung et R. c. Burke rappelés — Preuve vidéo et témoignages appréciés globalement — Appel rejeté | Preuve — Crédibilité — Arrêt R. c. W.(D"
 },
 {
 "col": "decisions",
@@ -881,13 +1030,35 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Confessions",
+"Crédibilité (W.(D.))",
+"Faits similaires / preuve de caractère",
+"Preuve vidéo et numérique",
 "Appel",
 "Consentement",
 "Diligence raisonnable",
 "Menaces",
 "Voies de fait",
-"Harcèlement criminel"
-]
+"Agression sexuelle",
+"Harcèlement criminel",
+"Participation, complot, tentative"
+],
+"historique": [
+{
+"ref": "2025 QCCQ 13475",
+"titre": "R. c. Testa",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq13475/2025qccq13475.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2025 QCCQ 13475",
+"titre": "R. c. Testa",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq13475/2025qccq13475.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Verdict — Procès criminel — Ordonnance de non-publication, Code criminel, art. 486.4 — Présomption d’innocence — Fardeau hors de tout doute raisonnable — R. c. Lifchus — R. c. W. (D.) — Appréciation de la crédibilité et de la fiabilité — Déclarations de culpabilité prononcées en partie, acquittements prononcés en partie | Infractions criminelles et régle"
 },
 {
 "col": "decisions",
@@ -993,8 +1164,27 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Appel"
-]
+"Crédibilité (W.(D.))",
+"Appel",
+"Agression sexuelle",
+"Infractions sexuelles envers les enfants"
+],
+"historique": [
+{
+"ref": "2024 QCCQ 13995",
+"titre": "R. c. Laliberté",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq13995/2024qccq13995.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2024 QCCQ 13995",
+"titre": "R. c. Laliberté",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq13995/2024qccq13995.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agressions sexuelles contre une personne mineure — Art. 151, 162(1), 271 C.cr. — Éléments matériels et intentionnels établis — Conflit de crédibilité résolu selon la norme W.(D.) — Les gestes et les périodes allégués sont-ils prouvés hors de tout doute raisonnable? — Témoignage jugé crédible et fiable — Verdicts différenciés par chef — Déclarations de cu"
 },
 {
 "col": "decisions",
@@ -1024,7 +1214,9 @@
 "Voir-dire",
 "Appel",
 "Drogue"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1054,7 +1246,9 @@
 "Code de procédure pénale",
 "Crédibilité (W.(D.))",
 "Appel"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1166,7 +1360,9 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1195,7 +1391,9 @@
 "Récusation",
 "Consentement",
 "Violence conjugale"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1223,7 +1421,9 @@
 "Drogue",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1249,7 +1449,9 @@
 "Preuve vidéo et numérique",
 "Appel",
 "Consentement"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1275,7 +1477,9 @@
 "Enquête caution",
 "Appel",
 "Remise"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1423,6 +1627,41 @@
 "Dossiers de tiers (O'Connor/Mills)",
 "Appel",
 "Jury"
+],
+"historique": [
+{
+"ref": "2023 QCCS 5374",
+"titre": "R. c. Theus",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs5374/2023qccs5374.html"
+},
+{
+"ref": "2022 QCCA 290",
+"titre": "Theus c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca290/2022qcca290.html"
+},
+{
+"ref": "2019 QCCS 443",
+"titre": "R. c. Theus",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs443/2019qccs443.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCS 443",
+"titre": "R. c. Theus",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs443/2019qccs443.html"
+},
+{
+"ref": "2022 QCCA 290",
+"titre": "Theus c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca290/2022qcca290.html"
+},
+{
+"ref": "2023 QCCS 5374",
+"titre": "R. c. Theus",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs5374/2023qccs5374.html"
+}
 ]
 },
 {
@@ -1453,7 +1692,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)",
 "Crédit pour détention présentencielle"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1561,7 +1802,9 @@
 "Appel",
 "Drogue",
 "Possession"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1694,7 +1937,9 @@
 "Diligence raisonnable",
 "Peine (principes)",
 "Ordonnances accessoires"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1722,7 +1967,9 @@
 "Peine (principes)",
 "Absolution",
 "Sursis"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1753,6 +2000,31 @@
 "Peine (principes)",
 "Sursis",
 "Sentence – agression sexuelle"
+],
+"historique": [
+{
+"ref": "2023 QCCS 806",
+"titre": "Camara c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs806/2023qccs806.html"
+},
+{
+"ref": "2022 QCCQ 3217",
+"titre": "R. c. Camara",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq3217/2022qccq3217.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCQ 3217",
+"titre": "R. c. Camara",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq3217/2022qccq3217.html"
+},
+{
+"ref": "2023 QCCS 806",
+"titre": "Camara c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs806/2023qccs806.html"
+}
 ]
 },
 {
@@ -1869,7 +2141,9 @@
 "Automatisme",
 "Homicide / meurtre",
 "Peine (principes)"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1893,11 +2167,40 @@
 "route": false,
 "sujets": [
 "Appel",
+"Plaidoyers",
 "Violence conjugale",
+"Harcèlement criminel",
 "Peine (principes)",
 "Sursis",
+"Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"historique": [
+{
+"ref": "2026 QCCA 188",
+"titre": "R. c. Cabana",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca188/2026qcca188.html"
+},
+{
+"ref": "2025 QCCQ 8518",
+"titre": "R. c. Cabana",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq8518/2025qccq8518.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2025 QCCQ 8518",
+"titre": "R. c. Cabana",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2025/2025qccq8518/2025qccq8518.html"
+},
+{
+"ref": "2026 QCCA 188",
+"titre": "R. c. Cabana",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca188/2026qcca188.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Emprisonnement avec sursis — Code criminel, art. 718 et suivants — Sécurité de la collectivité évaluée — La mesure met-elle en danger la collectivité? — R. c. Proulx cité pour le critère — Barchichat c. R. et Casavant c. R. sur la sévérité et l’élargissement — Proportionnalité confirmée — Peine individualisée retenue — Emprisonnement avec sursis — Infractions criminelles et réglementaires — Peines et mesures pendant l’appel — Suspension de l’exécution — Ordonnance de sursis et probation — La suspension de l’exécution de la sentence devait‑elle être accordée pour éviter un fait accompli? — Référence à R. c. Tremblay, finalité de l’art. 683(5) C.cr. — Prise en compte du par. 683(7) C.cr. — Intérêt de la justice retenu — Suspension ordonnée, C"
 },
 {
 "col": "decisions",
@@ -1924,7 +2227,9 @@
 "LSJPA (adolescents)",
 "Diligence raisonnable",
 "Peine (principes)"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2008,7 +2313,9 @@
 "Appel",
 "LSJPA (adolescents)",
 "Peine (principes)"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2114,6 +2421,41 @@
 "route": false,
 "sujets": [
 "Appel"
+],
+"historique": [
+{
+"ref": "2026 QCCS 462",
+"titre": "Langlois c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs462/2026qccs462.html"
+},
+{
+"ref": "2024 QCCS 2044",
+"titre": "Procureur général du Québec c. Langlois",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs2044/2024qccs2044.html"
+},
+{
+"ref": "2023 QCCM 7",
+"titre": "Ville de St-Jean-sur-Richelieu c. Langlois",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm7/2023qccm7.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2023 QCCM 7",
+"titre": "Ville de St-Jean-sur-Richelieu c. Langlois",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm7/2023qccm7.html"
+},
+{
+"ref": "2024 QCCS 2044",
+"titre": "Procureur général du Québec c. Langlois",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs2044/2024qccs2044.html"
+},
+{
+"ref": "2026 QCCS 462",
+"titre": "Langlois c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs462/2026qccs462.html"
+}
 ]
 },
 {
@@ -2140,7 +2482,9 @@
 "Appel",
 "Remise",
 "Consentement"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2167,7 +2511,9 @@
 "Appel",
 "Peine (principes)",
 "Sursis"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2194,7 +2540,9 @@
 "Armes à feu",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2220,7 +2568,9 @@
 "Enquête caution",
 "Appel",
 "Violence conjugale"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2246,7 +2596,9 @@
 "Appel",
 "Retrait de plaidoyer",
 "Suggestion commune (Anthony-Cook)"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2275,7 +2627,23 @@
 "Appel",
 "Légitime défense",
 "Voies de fait"
-]
+],
+"historique": [
+{
+"ref": "2024 QCCQ 2518",
+"titre": "R. c. Borgia",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq2518/2024qccq2518.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2024 QCCQ 2518",
+"titre": "R. c. Borgia",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq2518/2024qccq2518.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Voies de fait — Étranglement — Code criminel, art. 267 c) — L’accusé a-t-il commis des voies de fait en étranglant la plaignante? — Textos incriminants corroborant l’étranglement — Photographies des blessures compatibles — Contexte relationnel et contrôle relevés — Art. 34 C.cr. évoqué pour la défense — R. c. Khill appliqué au cadre analytique — Culpabil"
 },
 {
 "col": "decisions",
@@ -2359,7 +2727,9 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"historique": [],
+"historique_v": 2
 }
 ]
 }

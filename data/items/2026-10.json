@@ -367,7 +367,8 @@
 "resultat": "The appeal was allowed."
 },
 "ia_libre": "gemini-3.5-flash-lite",
-"historique": []
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -458,11 +459,16 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Ouï-dire / déclarations antérieures (KGB)",
 "Preuve vidéo et numérique",
+"Expert",
 "Appel",
+"Arrêt des procédures",
 "Consentement",
 "Impossibilité d'agir",
-"Drogue"
+"Drogue",
+"Peine (principes)",
+"Délinquants dangereux"
 ],
 "en": {
 "questions": "Does the counsel's workload justify an extension of time to file the respondent's factum despite the appellant's lack of consent, and should the Court set a new deadline while authorizing the introduction of fresh evidence concerning conditions of detention?",
@@ -476,16 +482,162 @@
 "ref": "2026 QCCA 850",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
+},
+{
+"ref": "2024 QCCA 464",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca464/2024qcca464.html"
+},
+{
+"ref": "2026 QCCA 11",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca11/2026qcca11.html"
+},
+{
+"ref": "2022 QCCQ 3785",
+"titre": "R. c. Yombo",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq3785/2022qccq3785.html"
+},
+{
+"ref": "2020 QCCA 1738",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1738/2020qcca1738.html"
+},
+{
+"ref": "2020 QCCA 915",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca915/2020qcca915.html"
+},
+{
+"ref": "2022 QCCA 667",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca667/2022qcca667.html"
+},
+{
+"ref": "2023 QCCA 12",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca12/2023qcca12.html"
+},
+{
+"ref": "2021 QCCQ 3733",
+"titre": "R. c. Yombo",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq3733/2021qccq3733.html"
+},
+{
+"ref": "2019 QCCA 163",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca163/2019qcca163.html"
+},
+{
+"ref": "2019 QCCA 1748",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1748/2019qcca1748.html"
+},
+{
+"ref": "2019 QCCA 2229",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2229/2019qcca2229.html"
+},
+{
+"ref": "2019 QCCA 2243",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2243/2019qcca2243.html"
+},
+{
+"ref": "2022 QCCA 336",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca336/2022qcca336.html"
+},
+{
+"ref": "2020 QCCA 1464",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1464/2020qcca1464.html"
 }
 ],
 "chaine": [
+{
+"ref": "2019 QCCA 163",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca163/2019qcca163.html"
+},
+{
+"ref": "2019 QCCA 1748",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1748/2019qcca1748.html"
+},
+{
+"ref": "2019 QCCA 1934",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1934/2019qcca1934.html"
+},
+{
+"ref": "2019 QCCA 2229",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2229/2019qcca2229.html"
+},
+{
+"ref": "2019 QCCA 2243",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2243/2019qcca2243.html"
+},
+{
+"ref": "2020 QCCA 1464",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1464/2020qcca1464.html"
+},
+{
+"ref": "2020 QCCA 1738",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1738/2020qcca1738.html"
+},
+{
+"ref": "2020 QCCA 915",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca915/2020qcca915.html"
+},
+{
+"ref": "2021 QCCQ 3733",
+"titre": "R. c. Yombo",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq3733/2021qccq3733.html"
+},
+{
+"ref": "2022 QCCA 336",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca336/2022qcca336.html"
+},
+{
+"ref": "2022 QCCA 667",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca667/2022qcca667.html"
+},
+{
+"ref": "2022 QCCQ 3785",
+"titre": "R. c. Yombo",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq3785/2022qccq3785.html"
+},
+{
+"ref": "2023 QCCA 12",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca12/2023qcca12.html"
+},
+{
+"ref": "2024 QCCA 464",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca464/2024qcca464.html"
+},
+{
+"ref": "2026 QCCA 11",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca11/2026qcca11.html"
+},
 {
 "ref": "2026 QCCA 850",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Procédure — Pouvoirs de la Cour d’appel — Requête pour accès à un ordinateur — Cour d’appel statutaire, compétence définie législativement — La Cour peut-elle ordonner à un établissement fédéral de modifier ses pratiques d’accès informatique? — Administration carcérale et sécurité invoquées — Voies appropriées évoquées : Cour supérieure ou Cour fédérale — Transfert imminent rendant la demande sans"
+"contexte": "Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Applicabilité du régime aux omissions de se conformer à l’OSLD? — Code criminel, art. 752, 753, 753.1, 753(4.1) — R. v. Pascal appliqué — Portée des « sévices graves à la personne » précisée — Substitution de peines déterminées aux chefs non admissibles — Déclaration et peine indéterminée annulées pour ces chefs — Peines c — Procédure — Appel criminel — Gestion des mémoires — Dépassement de la limite de 30 pages — Quelles conditions ouvrent droit à une autorisation d’outrepasser l’art. 40 R.C.a.Q.m.c.? — Référence à Poirier c. R., Simard c. R., R. c. Paul, R. c. Cliche — Critère des circonstances exceptionnelles rappelé — Contrôle exercé par un juge unique — Requête rejetée | Procédure — Appel criminel — Autorisation  — Procédure — Pouvoirs de la Cour d’appel — Requête pour accès à un ordinateur — Cour d’appel statutaire, compétence définie législativement — La Cour peut-elle ordonner à un établissement fédéral de modifier ses pratiques d’accès informatique? — Administration carcérale et sécurité invoquées — Voies appropriées évoquées : Cour supérieure ou Cour fédérale — Transfert imminent rendant la demand",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -522,7 +674,8 @@
 "resultat": "The application for leave to appeal, judicial interim release, and the expedited track were granted."
 },
 "ia_libre": "gemini-3.5-flash-lite",
-"historique": []
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -583,7 +736,8 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca244/2025qcca244.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Armes à feu — Possession dans un dessein dangereux — Art. 88 C.cr. — La juge a-t‑elle mal appliqué l’art. 88 C.cr. quant à la mens rea et au « dessein dangereux pour la paix publique »? — Approches Kerr analysées, subjective et hybride — Port défensif et inéluctabilité de l’attaque — Référence à Kerr, Sakebow, Cassidy — Appel accueilli, Nouveau procès or"
+"contexte": "Infractions criminelles et réglementaires — Armes à feu — Possession dans un dessein dangereux — Art. 88 C.cr. — La juge a-t‑elle mal appliqué l’art. 88 C.cr. quant à la mens rea et au « dessein dangereux pour la paix publique »? — Approches Kerr analysées, subjective et hybride — Port défensif et inéluctabilité de l’attaque — Référence à Kerr, Sakebow, Cassidy — Appel accueilli, Nouveau procès or — Infractions criminelles et réglementaires — Appels criminels — Autorisation d’appeler — Art. 839 C.cr. — Critère de l’importance des questions et circonstances particulières — Référence à Brassard c. R. et Gauthier c. R. — Les moyens soulevés justifient-ils un second pourvoi? — Questions sur l’art. 88 C.cr. et Beaudry jugées sérieuses — Autorisation d’appel accordée | Procédure — Autorisation d’ap",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -655,7 +809,8 @@
 "motifs": "The Court of Appeal concludes that the threshold for appellate intervention has not been met, as no error was made in weighing the evidence presented at trial. Regarding the complaint concerning the absence of consecutive sentences, the Court dismisses it in light of the Crown's position at trial, where it did not insist on consecutive sentences. In the absence of any identified error, variation of the sentence is not justified.",
 "resultat": "The Crown's application for leave to appeal the sentence is dismissed."
 },
-"ia_libre": "gemini-3.5-flash"
+"ia_libre": "gemini-3.5-flash",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -686,7 +841,8 @@
 "Sentence – agression sexuelle"
 ],
 "historique": [],
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -999,7 +1155,8 @@
 "motifs": "The Court of Appeal concluded that no peremptory rule was violated in assessing credibility despite prior lies under oath, that no error was shown in accepting the explanations and divergent versions of the witnesses, and that no serious ground for leave to appeal the sentence was established given the different evidence at the second trial.",
 "resultat": "The appeal against conviction and the application for leave to appeal the sentence are dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1076,7 +1233,8 @@
 "motifs": "The Superior Court reiterated the principle of deference to the trial judge and the standard of review based on manifest and dominant error. It concluded that the judge did not commit a determinative error in assessing credibility under R. v. W.(D.), in rejecting the defence of property, or in weighing the aggravating and mitigating factors regarding sentencing.",
 "resultat": "The appeals against conviction and sentence are dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1146,7 +1304,8 @@
 "motifs": "The Court of Appeal held that a Vetrovec warning was not required under the circumstances and that the appellant could not raise certain questions of fact without leave pursuant to the Criminal Code. Furthermore, the trial judge did not draw a negative inference from the appellant's silence, thereby respecting the principles set out in Kruk and Noble.",
 "resultat": "The appeal is dismissed and the convictions are upheld."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1179,7 +1338,8 @@
 "motifs": "The Court of Appeal concluded that the requirements under subsections 679(1) and (3) of the Criminal Code were met, thereby ordering release subject to appropriate risk-management conditions, including bail, no-contact orders, surrender of passport, and a prohibition on leaving the province.",
 "resultat": "The application is granted and release is ordered with conditions."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1213,7 +1373,8 @@
 "motifs": "The Court of Appeal granted considerable deference to the trial judge in exercising discretionary authority to inquire into and discharge a juror. The Court found no error of law or principle, no misapprehension of material evidence, and concluded that the decision was not plainly unreasonable or prejudicial to trial fairness.",
 "resultat": "Mr. Renaud's appeal was dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1426,7 +1587,8 @@
 "motifs": "The Court granted the uncontested application and modified conditions 3 and 11 of the judicial interim release. The modifications included updating the address, adapting the house arrest condition to the new employer's schedule, and adjusting the employment requirements while maintaining the obligation to provide proof to the registry.",
 "resultat": "The application to modify the conditions of judicial interim release was granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1593,7 +1755,8 @@
 "motifs": "The Court of Appeal conducted a detailed review of the stenographic notes to evaluate the questions of fact raised in support of the leave to appeal. It concluded that the grounds based on the assessment of evidence and witness credibility were not frivolous on their face. Furthermore, the motion for a stay of the suspended sentence and probation order was not contested by the Crown once leave to appeal was granted.",
 "resultat": "The motion for leave to appeal and the application for a stay of execution of the sentence until the final determination of the appeal were granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1627,7 +1790,8 @@
 "motifs": "Given the circumstances and the lack of opposition from the respondent, the court granted the motion pursuant to section 25 of the Court of Appeal of Quebec Criminal Practice Rules and took note of the filing of the proof of service.",
 "resultat": "The motion for a special method of service and authorization to serve by email is granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1766,7 +1930,8 @@
 "motifs": "The Court of Appeal analyzes the respective roles of the court clerk and the applicable rules regarding authorization and exemptions concerning the composition of the hearing panel, applying criminal procedure principles.",
 "resultat": "The appeal by Mr. Leclerc is dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1801,7 +1966,8 @@
 "motifs": "The Court of Appeal concluded that the trial judge validly accepted the credibility and reliability of the complainant, thereby establishing guilt beyond a reasonable doubt. Prior inconsistent statements reported by a third party could only be used to challenge credibility and not to establish the truth of their contents in the absence of an exception, in accordance with the case law. Finally, the analytical framework of R. v. W. (D.) was distinguished since the accused did not testify and no evidence established his version, rendering its strict application unnecessary under these circumstances.",
 "resultat": "Sarazin's appeal is dismissed and the finding of guilt is confirmed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1837,7 +2003,8 @@
 "motifs": "The Court of Appeal applied the principle of deference outlined in R. v. Lacasse, recalling that the sentence, although severe, is not demonstrably unfit. The trial judge did not err in applying the standard of proof for aggravating factors under paragraph 724(3)(e) of the Criminal Code nor in rejecting unproven mitigating factors.",
 "resultat": "The appeal is dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1932,7 +2099,8 @@
 "motifs": "The Court of Appeal held that the trial judge was entitled to assess the probative value of the business records and circumstantial evidence globally in accordance with jurisprudence such as R. v. Villaroman. Furthermore, the trial judge's reasons were sufficient to support the factual findings under the principles in R. v. Sheppard and R. v. G.F., and the custodial sentence was warranted.",
 "resultat": "Mr. Ratthé's appeal against conviction and sentence is dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1966,7 +2134,8 @@
 "motifs": "The Supreme Court applies a textual, contextual, and purposive approach to interpret s. 276 of the Criminal Code and the scope of R. v. Barton, confirming the requirement of a nexus to a listed offense. The Court concludes that the trial judge erred in applying s. 276 to limit cross-examination and redact evidence concerning commercial and advertising aspects, and that there is no justification to extend the common law screening framework.",
 "resultat": "The Crown's appeal is dismissed and new trials are ordered for the sexual service offenses."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2275,7 +2444,8 @@
 "motifs": "Applying the jurisprudential criteria governing extensions of time to appeal, the Court concluded that the applicant demonstrated an intention to appeal, acted with due diligence, and presented grounds of appeal that are not doomed to failure and are considered arguable at this stage.",
 "resultat": "The application for an extension of the time to appeal is granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2310,7 +2480,8 @@
 "motifs": "The Court of Appeal concluded that the judgment rendered constitutes a sentence subject to appeal and that the questions of law raised meet the required threshold for granting leave to appeal due to their serious nature.",
 "resultat": "The motion for leave to appeal and the stay were granted in part."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2415,7 +2586,8 @@
 "motifs": "The Court of Appeal held that detention remains necessary in the public interest given the circumstances of the arrest, the quantity of firearms and ammunition seized, the accused's criminal record, and his disregard for regulations, while emphasizing the absence of the presumption of innocence post-guilty plea. Although leave to appeal the sentence was granted from the bench, the criteria for release were not met.",
 "resultat": "The motion for judicial interim release is dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2454,7 +2626,8 @@
 "motifs": "The Court of Appeal concluded that the essential elements of the offenses were proven based on the police officers' testimony and the appellant's own testimony. The burden regarding mental disorder was not met, non-extreme intoxication did not negate conscious control, and the belief of being exempt did not constitute a reasonable excuse.",
 "resultat": "The appeal was dismissed and the conviction was upheld."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2492,7 +2665,8 @@
 "motifs": "The court concludes upon a summary evaluation that the appeal is not frivolous, that his prior compliance shows no risk to public safety, and that public confidence in the administration of justice would not be shaken, subject to specific conditions and the surrender of his passport.",
 "resultat": "The application for judicial interim release pending appeal is granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2525,7 +2699,8 @@
 "motifs": "The court finds that the appeal is not frivolous and examines public safety and public confidence in the administration of justice in ruling on the application.",
 "resultat": "The application is granted and release is ordered with conditions."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2562,7 +2737,8 @@
 "motifs": "The Court of Appeal concludes that the sentencing judge made no error in the exercise of discretion and that the overall sentence remains proportionate pursuant to the totality principle. The imposition of consecutive sentences was justified given the multiplicity of offenses targeting different victims in distinct transactions. Finally, the unconstitutionality of the mandatory minimum is of no consequence since the judge would have imposed a sentence exceeding 12 months in any event.",
 "resultat": "The appeal is dismissed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2586,16 +2762,61 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)",
-"Appel"
+"Facultés affaiblies (symptômes)",
+"Délit de fuite",
+"Crédibilité (W.(D.))",
+"Appel",
+"Arrêt des procédures",
+"Non-responsabilité criminelle (troubles mentaux)"
 ],
 "historique": [
 {
 "ref": "2025 QCCA 40",
 "titre": "Bourbonnais Rougeau c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca40/2025qcca40.html"
+},
+{
+"ref": "2024 QCCS 3502",
+"titre": "Bourbonnais-Rougeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs3502/2024qccs3502.html"
+},
+{
+"ref": "2023 QCCM 2",
+"titre": "R. c. Bourbonnais-Rougeau",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm2/2023qccm2.html"
+},
+{
+"ref": "2023 QCCM 34",
+"titre": "R. c. Bourbonnais-Rougeau",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm34/2023qccm34.html"
+},
+{
+"ref": "2023 QCCM 20",
+"titre": "R. c. Bourbonnais-Rougeau",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm20/2023qccm20.html"
 }
 ],
 "chaine": [
+{
+"ref": "2023 QCCM 2",
+"titre": "R. c. Bourbonnais-Rougeau",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm2/2023qccm2.html"
+},
+{
+"ref": "2023 QCCM 20",
+"titre": "R. c. Bourbonnais-Rougeau",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm20/2023qccm20.html"
+},
+{
+"ref": "2023 QCCM 34",
+"titre": "R. c. Bourbonnais-Rougeau",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm34/2023qccm34.html"
+},
+{
+"ref": "2024 QCCS 3502",
+"titre": "Bourbonnais-Rougeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs3502/2024qccs3502.html"
+},
 {
 "ref": "2025 QCCA 40",
 "titre": "Bourbonnais Rougeau c. R.",
@@ -2608,7 +2829,9 @@
 "motifs": "The Court of Appeal analyzed the concept of reasonable excuse and the criteria for implied waiver regarding the right to be tried within a reasonable time. The analysis focused on the Crown's responsibility and the impact of the circumstances on the calculation of time.",
 "resultat": "The appeal by Mr. Bourbonnais-Rougeau was heard by the Court of Appeal of Quebec."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2,
+"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Délit de fuite — Observations de témoins civils, difficultés de stationnement, départ des lieux — Comportement post‑incident retenu — Les éléments essentiels des deux chefs sont‑ils établis hors de tout doute raisonnable? — Crédibilité des témoins confirmée — Départ sans fournir nom et adresse — Déclarations de culpabi — permission d appeler — rougeau — marie-pier — parcimonie — bourbonnais"
 },
 {
 "col": "decisions",
@@ -2661,7 +2884,8 @@
 "motifs": "The Court reiterated that section 839 of the Criminal Code requires a question of law alone to clearly emerge from the first appellate decision or involve an issue of importance to the administration of justice. Since the arguments were limited to assessing a proportionate and tailored sentence, the threshold was not met. Furthermore, the applicant failed to demonstrate reasonable chances of success or a real risk of injustice warranting correction, leading to the dismissal of the application.",
 "resultat": "The application for leave to appeal was dismissed and the appeal was not authorized."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2695,7 +2919,8 @@
 "motifs": "The court granted the unopposed conclusions by ordering that the proceedings continue under the expedited track and issuing an immediate order for judicial interim release subject to conditions, including a recognizance with deposit, a residence, and a curfew.",
 "resultat": "The application for leave to appeal the sentence and the application for judicial interim release were granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2733,7 +2958,8 @@
 "motifs": "The Supreme Court applied the principles governing appellate deference in sentencing while recognizing that an error in principle justified the Court of Appeal's intervention regarding the impact of mental health and substance abuse on rehabilitation. The court analyzed the interaction between the objectives of denunciation and deterrence provided in the Criminal Code for intimate partner violence, the principles of individualized sentencing, and the application of jurisprudence concerning Indigenous offenders, notably R. v. Gladue, R. v. Ipeelee, and R. v. Friesen.",
 "resultat": "The appeal was dismissed and the Court of Appeal's variation of the sentence was confirmed."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2802,7 +3028,8 @@
 "motifs": "The Court analyzed the applicable criteria regarding case management, docketing, leave to appeal pursuant to section 675(1)(b) of the Criminal Code, and the provisions governing the expedited procedure without a factum under the Court of Appeal of Quebec Criminal Rules. It also assessed the merits of rectifying a clerical error in paragraph [5] of the judgment.",
 "resultat": "The application for leave to appeal the sentence was granted, the expedited procedure without a factum was ordered, and the rectification of paragraph [5] of the judgment was granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2825,10 +3052,13 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Confessions",
 "Crédibilité (W.(D.))",
 "Faits similaires / preuve de caractère",
+"Preuve vidéo et numérique",
 "Appel",
 "Récusation",
+"Croyance sincère au consentement (273.2)",
 "Consentement",
 "Agression sexuelle"
 ],
@@ -2852,7 +3082,9 @@
 "motifs": "The Court of Appeal concluded that the trial judge erred in admitting similar fact evidence, as its prejudicial effect exceeded its probative value and its use regarding credibility, consent, and state of mind was overly broad. However, applying the curative proviso under section 686(1)(b)(iii) of the Criminal Code and the principles in R. v. Tayo Tompouba, the Court determined there was no actual prejudice because credibility and consent were assessed distinctly for each complainant. As for the ground alleging a reasonable apprehension of bias, which was not raised at trial, it was dismissed because bias was not established and the trial judge's inferences were anchored in the evidence.",
 "resultat": "The appeal was dismissed and the convictions were upheld."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2,
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement et actus reus — Accord volontaire à chacun des actes, au moment des faits — Application de R. c. Barton, art. 273.1 C.cr. — La plaignante a-t-elle consenti aux pénétrations et aux attouchements? — Silence, passivité et comportements ambigus exclus — Témoignages des plaignantes jugés crédibles — Déclarations de culpabilit"
 },
 {
 "col": "decisions",
@@ -2892,7 +3124,8 @@
 "motifs": "The Court of Appeal dismissed the constitutional challenge and the appeal by analyzing the principles of fundamental justice, notably regarding mens rea and the prohibition of the defense of consent. Relying on applicable jurisprudence, the Court concluded that the challenged provisions pursue a valid objective of protecting minors and that the alleged infringements of sections 7 and 11(d) of the Charter were not established.",
 "resultat": "The appeal against conviction is dismissed and the constitutionality of the provisions is upheld."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2965,7 +3198,8 @@
 "motifs": "The court applies section 678(2) of the Criminal Code and the conditions from R. v. Lamontagne for the extension of time, exercises its discretion to refer the leave application to the panel pursuant to section 675(1)(a)(ii), and assesses public safety and compliance with conditions in light of the sentence length under sections 679 and 519.1.",
 "resultat": "The application for an extension of time is granted, the application for leave to appeal is referred to the panel, and release is ordered with conditions."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2999,7 +3233,8 @@
 "motifs": "The Superior Court conducted a global review of the judgment and the evidence while affording the required deference to the trial judge's factual assessment. Relying on the analysis of the probative value of the report and video as well as the Larousse dictionary definition, the court concluded that the municipal judge committed no reviewable error in finding a reasonable doubt regarding the essential elements of the offense.",
 "resultat": "The appeal by the City of Sherbrooke is dismissed and the respondent's acquittal is upheld."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3074,7 +3309,8 @@
 "motifs": "The Court of Appeal assessed the application for a stay of execution of the sentence pursuant to sections 683(5)(e) and 731 of the Criminal Code. Noting the Crown's consent and concluding that the interest of justice so justifies, the court held that the contested probation order should be stayed pending the final determination of the appeal.",
 "resultat": "The application for a stay of execution of the probation order is granted until a final decision is rendered on the appeal."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3098,16 +3334,27 @@
 "route": false,
 "sujets": [
 "Appel",
+"Jury",
 "Diligence raisonnable",
 "Menaces",
 "Voies de fait",
-"Harcèlement criminel"
+"Violence conjugale",
+"Harcèlement criminel",
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Délinquants dangereux",
+"Sentence – violence conjugale"
 ],
 "historique": [
 {
 "ref": "2024 QCCA 840",
 "titre": "Bélanger c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca840/2024qcca840.html"
+},
+{
+"ref": "2024 QCCS 1575",
+"titre": "R. c. Bélanger",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs1575/2024qccs1575.html"
 }
 ],
 "chaine": [
@@ -3115,6 +3362,11 @@
 "ref": "2024 QCCA 840",
 "titre": "Bélanger c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca840/2024qcca840.html"
+},
+{
+"ref": "2024 QCCS 1575",
+"titre": "R. c. Bélanger",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs1575/2024qccs1575.html"
 }
 ],
 "suites": [
@@ -3124,8 +3376,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1452/2026qcca1452.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel criminel — Verdict de culpabilité — Demande de prolongation du délai d’appel et autorisation d’appeler — Requête en nullité du procès rejetée en première instance — Moyens d’appel jugés voués à l’échec — Prolongation et autorisation d’appel refusées — Rejet de la demande | Procédure — Appel — Prolongation de délai — Deuxième demande de prolongation",
-"ia_libre": "gemini-3.5-flash-lite"
+"contexte": "Procédure — Appels criminels — Prolongation du délai — Critères de l’art. 678(2) C.cr. — Intention d’en appeler et diligence raisonnable établies — Moyens d’appel soutenables exigés — Les motifs invoqués justifiaient-ils de prolonger le délai d’appel? — R. c. Lamontagne appliqué — Intérêt de la justice évalué défavorablement — Requête en prolongation du délai rejetée | Procédure — Appels criminels — Infractions criminelles et réglementaires — Délinquant dangereux — Déclaration — Application de l’art. 753(1) et de la définition de « sévices graves » à l’art. 752 — La présomption de l’art. 753(1.1) est-elle déclenchée et non réfutée? — Évaluation du risque futur, antécédents primaires, conduite récurrente, rapport psychiatrique et éléments prospectifs — Boutilier, Steele, Currie cités — Déclara — Infractions criminelles et réglementaires — Appel criminel — Verdict de culpabilité — Demande de prolongation du délai d’appel et autorisation d’appeler — Requête en nullité du procès rejetée en première instance — Moyens d’appel jugés voués à l’échec — Prolongation et autorisation d’appel refusées — Rejet de la demande | Procédure — Appel — Prolongation de délai — Deuxième demande de prolon",
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3159,7 +3412,8 @@
 "motifs": "The Court of Appeal, seized of an uncontested motion pursuant to the Criminal Code, ordered a stay of execution of the sentence, the conditional sentence order, and the payment of the victim surcharge until the final decision on appeal, while setting conditions for release.",
 "resultat": "The motion for a stay of execution of sentence and release pending appeal is granted."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3198,7 +3452,8 @@
 "motifs": "The Court of Appeal applies the Palmer criteria for the admission of fresh evidence on appeal and permits the filing of the documents. However, the examination of the final admissibility and probative value of this evidence, as well as the right to cross-examine the psychiatrist, are postponed and referred to the panel hearing the appeal on the merits.",
 "resultat": "The application to introduce fresh evidence is granted for filing purposes, with the question of its admissibility and probative value referred to the panel hearing the appeal on the merits."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3247,7 +3502,8 @@
 "motifs": "The Court of Appeal grants the extension of time to appeal given the intention to appeal and demonstrated diligence. It refers the motion for leave to appeal to a panel to avoid a conflict with the Court's practice. Finally, it dismisses the application for judicial interim release based on judicial comity, in the absence of a change in circumstances and because the grounds were not shown not to be frivolous.",
 "resultat": "The time to appeal against sentence is extended, the motion for leave to appeal is referred to a panel, and judicial interim release is denied."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3280,7 +3536,8 @@
 "motifs": "The Court of Appeal exercised its discretionary power regarding judicial interim release pending appeal, as provided by the applicable provisions of the Criminal Code and the rules of practice. The absence of opposition by the Crown and the fulfillment of relevant criteria led to the granting of the application under appropriate conditions, including non-communication orders and social media restrictions.",
 "resultat": "The application for a stay of execution of sentence and release was granted and the order was issued immediately, subject to specified conditions and the requirement to enter into a recognizance."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3316,7 +3573,8 @@
 "motifs": "The Court of Appeal held that the exceptional circumstances of the case, including the very short timeframe between the cessation of representation and the trial date, as well as the failure to properly advise the unrepresented accused of the disadvantages of his situation, compromised trial fairness. Relying on principles governing case management and the prosecutor's role in preserving a fair trial, the court concluded that a new trial was the appropriate remedy.",
 "resultat": "The appeal is allowed and a new trial is ordered."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3373,9 +3631,12 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Déclarations",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
-"Appel"
+"Preuve vidéo et numérique",
+"Appel",
+"Infractions sexuelles envers les enfants"
 ],
 "historique": [
 {
@@ -3387,6 +3648,11 @@
 "ref": "2024 QCCQ 6771",
 "titre": "R. c. Darcelin",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq6771/2024qccq6771.html"
+},
+{
+"ref": "2025 QCCA 765",
+"titre": "Darcelin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca765/2025qcca765.html"
 }
 ],
 "chaine": [
@@ -3396,19 +3662,25 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq6771/2024qccq6771.html"
 },
 {
+"ref": "2025 QCCA 765",
+"titre": "Darcelin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca765/2025qcca765.html"
+},
+{
 "ref": "2026 QCCA 938",
 "titre": "Darcelin c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca938/2026qcca938.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Infractions sexuelles contre un enfant — Appel d’une déclaration de culpabilité — Code criminel, art. 151a), 152a), 171.1(1)b)(2)a) — Preuve de la plaignante acceptée hors de tout doute raisonnable — Le verdict repose-t-il sur une appréciation raisonnable de la preuve? — Cadre de R. c. W.(D.) appliqué — Déférence aux conclusions factuelles confirmée — Ap",
+"contexte": "Infractions criminelles et réglementaires — Doute raisonnable — Méthode W. (D.) — Principe Lifchus — La preuve laisse-t-elle subsister un doute raisonnable? — Témoignages de la défense jugés invraisemblables — Impossibilité matérielle non retenue — Éléments des infractions non contestés, art. 151, 152, 171.1 — Application de W. (D.) à l’ensemble de la preuve — Culpabilité établie sur trois chefs | — Procédure — Appel criminel — Prolongation du délai — Art. 678(2) C.cr. — Requête en prolongation du délai d’appel déposée après l’avis d’appel — L’absence de contestation par la partie intimée justifie-t-elle de prolonger le délai? — Dépôt de l’avis d’appel pris acte — Pouvoir discrétionnaire du juge d’appel exercé en chambre — Prolongation accordée | Procédure — Appel criminel — Autorisation d’ap — Infractions criminelles et réglementaires — Infractions sexuelles contre un enfant — Appel d’une déclaration de culpabilité — Code criminel, art. 151a), 152a), 171.1(1)b)(2)a) — Preuve de la plaignante acceptée hors de tout doute raisonnable — Le verdict repose-t-il sur une appréciation raisonnable de la preuve? — Cadre de R. c. W.(D.) appliqué — Déférence aux conclusions factuelles confirmé",
 "en": {
 "questions": "Does the application for judicial interim release pending an appeal to the Supreme Court satisfy the conditions under subsection 679(3) of the Criminal Code?",
 "faits": "Mr. Darcelin was convicted of sexual offences involving a person under the age of sixteen and his conviction was upheld on appeal, after which he announced an application for leave to appeal to the Supreme Court and applied for release.",
 "motifs": "The application was uncontested with the consent of the Crown, and the court found that the proposed conditions were reasonable and satisfied the statutory requirements governing release pending appeal.",
 "resultat": "The application for release is granted subject to reasonable conditions."
 },
-"ia_libre": "gemini-3.5-flash-lite"
+"ia_libre": "gemini-3.5-flash-lite",
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3765,8 +4037,11 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"ADN",
 "Crédibilité (W.(D.))",
+"Expert",
 "Appel",
+"Consentement",
 "Agression sexuelle"
 ],
 "historique": [
@@ -3782,7 +4057,9 @@
 "titre": "R. c. A.D.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq895/2024qccq895.html"
 }
-]
+],
+"historique_v": 2,
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Actus reus et mens rea — Code criminel, art. 271 a) — Gestes à caractère sexuel sans consentement — Inconscience et incapacité à consentir établies — L’actus reus et la mens rea sont-ils prouvés hors de tout doute? — R. c. Barton, R. c. Ewanchuk, R. c. J.A. cités — Déclaration de culpabilité | Infractions criminelles et réglementaire"
 }
 ]
 }

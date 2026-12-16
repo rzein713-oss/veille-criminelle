@@ -822,7 +822,15 @@
 "Sursis",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 1081",
+"titre": "R. c. Cabana",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1081/2026qcca1081.html"
+}
+],
+"contexte": "Procédure — Appels en matière criminelle — Norme d’intervention — Erreur de principe et peine manifestement non indiquée — Cadre de R. c. Lacasse appliqué — Définition d’erreur de principe selon R. c. Friesen — R. c. Nasogaluak sur la pondération des facteurs — La peine s’écarte‑t‑elle déraisonnablement de la proportionnalité? — Déférence maintenue envers le juge de la peine — Appel rejeté | Infra"
 },
 {
 "col": "decisions",
@@ -1129,7 +1137,15 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 490",
+"titre": "M.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca490/2026qcca490.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Fardeau de démontrer un motif sérieux — La modification des conditions est‑elle justifiée au regard de l’art. 679(3) C.cr.? — Perte de la présomption d’innocence post‑condamnation — Référence à R. c. Oland, critères d’intérêt public et confiance du public — Charest c. R. appliqué — Requête rejetée "
 },
 {
 "col": "decisions",
@@ -1980,7 +1996,15 @@
 "Ouï-dire / déclarations antérieures (KGB)",
 "Appel",
 "Jury"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCS 768",
+"titre": "Gordon Gray c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs768/2026qccs768.html"
+}
+],
+"contexte": "Procédure — Arrêt des procédures — Abus de procédure — Quatrième procès ordonné après trois procès et trois appels — Portée du contrôle judiciaire de la reprise des poursuites — Conduite répréhensible du poursuivant au troisième procès — Répétition des procès et intégrité du système — Référence à R. c. Babos, R. c. Keyowski, R. c. Barnaby — Arrêt des procédures ordonné | Procédure — Réparations — "
 },
 {
 "col": "decisions",
@@ -2010,9 +2034,14 @@
 "ref": "2026 QCCA 1292",
 "titre": "S.A. c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1292/2026qcca1292.html"
+},
+{
+"ref": "2026 QCCA 667",
+"titre": "S.A. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca667/2026qcca667.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Mise en liberté pendant l’appel — Conditions — Code criminel, art. 679(1)a) — Re-remodification des conditions de mise en liberté pendant l’appel — Condition de demeurer à une adresse à Québec (Québec) — Ordonnance limitant la publication, art. 486.4 C.cr. — Requête accueillie | Procédure — Requête — Modification des conditions — Code criminel, art. 679("
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté pendant l’appel — Conditions — Code criminel, art. 679(1)a) — Re-remodification des conditions de mise en liberté pendant l’appel — Condition de demeurer à une adresse à Québec (Québec) — Ordonnance limitant la publication, art. 486.4 C.cr. — Requête accueillie | Procédure — Requête — Modification des conditions — Code criminel, art. 679( — Procédure — Appel criminel — Mise en liberté pendant l’appel — Art. 679(1) C.cr. — Pouvoir de modifier une condition de résidence en cours d’instance — La Cour d’appel peut-elle modifier les conditions antérieures de mise en liberté? — Historique des ordonnances rappelé — Demande non contestée par l’intimé — Condition 2 reformulée — Engagement à souscrire devant un juge de paix — Requête accueilli"
 },
 {
 "col": "decisions",
@@ -2116,7 +2145,15 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 400",
+"titre": "Gingras c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca400/2026qcca400.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Droit d’appel de l’accusé acquitté — Le Code criminel permet-il à un acquitté d’interjeter appel pour faire modifier les motifs du jugement d’acquittement? — Référence à Gingras c. R., 2025 QCCA 1630 — Pourvoi visant uniquement les motifs, droit inexistant — Appelant non représenté — Appel rejeté | Procédure — Appels criminels — Rejet sommaire — La Cour d’appel peut-"
 },
 {
 "col": "decisions",
@@ -2140,7 +2177,15 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 982",
+"titre": "Valle c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2026/2026qcca982/2026qcca982.html"
+}
+],
+"contexte": "Criminal and statutory offences — Bail pending appeal — Variation of conditions — Whether s. 679(1) Cr.C. and the interest of justice support temporary travel — Release conditions during the appeal considered — Purpose of travel to visit ailing parent — Prior authorisations referenced — Round trip abroad within specified dates — Motion for variation granted | Criminal and statutory offences — Bail"
 },
 {
 "col": "decisions",
@@ -3188,7 +3233,20 @@
 "Détention",
 "Appel",
 "Violence conjugale"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 179",
+"titre": "Niyonsaba c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca179/2026qcca179.html"
+},
+{
+"ref": "2026 QCCA 357",
+"titre": "Niyonsaba c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca357/2026qcca357.html"
+}
+],
+"contexte": "Procédure — Appel criminel — Gestion de l’instance — Rôle spécial fixé en vertu de l’art. 75 des anciennes Règles — Demande de transcription non déposée, R.C.a.Q.m.c., art. 31 — La Cour peut-elle accorder un délai supplémentaire pour permettre à l’appelant de se représenter adéquatement? — Avertissement quant à un éventuel abandon — Report au rôle spécial ordonné | Procédure — Appel criminel — Cal — Procédure — Appel criminel — Déclaration d’abandon — R.C.a.Q.m.c., art. 31 — Défaut de demander la transcription et les pièces — Dossier sans progression depuis le dépôt de l’avis d’appel — La Cour pouvait-elle déclarer l’appel abandonné en l’absence de tout développement? — Nyonsaba c. R., 2026 QCCA 179 cité — Mise en garde publication, Code criminel, art. 486.4 — Appel déclaré abandonné | Procéd"
 },
 {
 "col": "decisions",

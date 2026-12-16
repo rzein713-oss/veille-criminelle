@@ -1959,13 +1959,51 @@
 "motifs": "La Cour a statué que ses pouvoirs sont définis et limités par la loi, en l'absence de disposition législative habilitante permettant de réviser la décision d'un de ses juges ou de suspendre les mesures de renvoi, tout en rappelant qu'il incombe à l'appelant d'obtenir et de produire les transcriptions conformément aux règles applicables.",
 "ia_libre": "gemini-3.5-flash-lite",
 "sujets": [
+"Biens saisis",
+"Confessions",
 "Appel",
 "Jury",
 "Drogue",
 "Fraude",
 "Peine (principes)",
 "Sursis"
-]
+],
+"historique": [
+{
+"ref": "2024 QCCS 1976",
+"titre": "Azubuike c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs1976/2024qccs1976.html"
+},
+{
+"ref": "2024 QCCA 1546",
+"titre": "Azubuike c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1546/2024qcca1546.html"
+},
+{
+"ref": "2026 QCCA 846",
+"titre": "Azubuike c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca846/2026qcca846.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2024 QCCA 1546",
+"titre": "Azubuike c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1546/2024qcca1546.html"
+},
+{
+"ref": "2024 QCCS 1976",
+"titre": "Azubuike c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs1976/2024qccs1976.html"
+},
+{
+"ref": "2026 QCCA 846",
+"titre": "Azubuike c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca846/2026qcca846.html"
+}
+],
+"contexte": "sentence — rejet — accueillie — interlocutoires — entendra — Criminal and statutory offences — Sentencing — Fraud exceeding $5,000 — Jury found the accused guilty — Seriousness, premeditation, identity theft and forged documents assessed — Whether a custodial term or conditional sentence is fit — s. 725(1)(c), s. 725(2)(b) Cr.C. referenced for uttering forged documents — Restitution order refused — Conditional sentence of 2 years less a day with probation — — Procédure — Appel criminel — Suspension de l’exécution — Code criminel, paragr. 683(5) — Intérêt de la justice et compétence du juge unique — La Cour peut‑elle suspendre le verdict et la sentence pendant l’appel? — Demande antérieure de suspension rejetée, Azubuike c. R., 2024 QCCA 1546 — Pouvoir discrétionnaire non exercé en faveur de l’appelant — Requête rejetée | Citoyenneté et immigration — Re"
 },
 {
 "col": "decisions",
@@ -4446,12 +4484,14 @@
 "motifs": "La Cour d'appel conclut que les directives sur la capacité de consentir en contexte d'intoxication étaient suffisantes dans leur ensemble et que l'absence de directives correctrices sur la plaidoirie n'a pas eu d'incidence déterminante. De plus, la réponse du juge sur le doute raisonnable ne soulevait aucune probabilité raisonnable de mauvaise compréhension par le jury. Enfin, la culpabilité de M. Suarez Cabrera n'est pas inconciliable avec l'acquittement des coaccusés au sens du sous-alinéa 686(1)a)(i) du Code criminel.",
 "ia_libre": "gemini-3.6-flash",
 "sujets": [
+"Enquête caution",
 "Crédibilité (W.(D.))",
 "Appel",
 "Jury",
 "Consentement",
 "Intoxication / intoxication extrême",
-"Agression sexuelle"
+"Agression sexuelle",
+"Violence conjugale"
 ],
 "historique": [
 {
@@ -4487,7 +4527,8 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca751/2024qcca751.html"
 }
 ],
-"historique_v": 2
+"historique_v": 2,
+"contexte": "Procédure — Appels — Gestion d’instance — Jonction d’appels fondée sur l’art. 81 R.c.a.Q.m.c. — Coordination des dossiers connexes — Les appels connexes doivent-ils être entendus ensemble? — Application des art. 210, 378 al. 3 C.p.c. — Absence d’opposition — Formation commune pour l’audition — Mesures d’économie judiciaire et cohérence décisionnelle — Requête accueillie | Procédure — Appels — Pouv — Infractions criminelles et réglementaires — Appels — Mise en liberté provisoire — Code criminel, art. 679(1), 679(3) — Motifs d’appel non futiles, présence assurée, sécurité du public et confiance du public — Les critères de l’art. 679 sont-ils satisfaits pour une mise en liberté pendant l’appel? — Ordonnance de non-publication, art. 486.4(1) rappelée — Requête accueillie, Mise en liberté ordonnée — Procédure — Appel criminel — Mise en liberté en appel — Modification des conditions — Art. 679(1)a) C.cr., 31 R.C.a.Q.m.c. — Déménagement de l’appelant, vente de la résidence principale — La Cour peut-elle adapter les conditions de remise en liberté à un changement de situation non contesté? — Conditions réécrites, comparution exigée pour souscrire l’engagement — Requête accueillie, Conditio"
 },
 {
 "col": "decisions",
@@ -4890,10 +4931,13 @@
 "motifs": "La Cour d'appel a rejeté les griefs formulés à l'encontre du jugement de première instance, concluant que la lecture des motifs comme un tout ne révélait aucune erreur manifeste et déterminante, notamment quant à l'application de la jurisprudence pertinente et à l'appréciation de la preuve.",
 "ia_libre": "gemini-3.5-flash-lite",
 "sujets": [
+"ADN",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
 "Faits similaires / preuve de caractère",
-"Appel"
+"Appel",
+"Peine (principes)",
+"Ordonnances accessoires"
 ],
 "historique": [
 {
@@ -4909,7 +4953,8 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq5423/2023qccq5423.html"
 }
 ],
-"historique_v": 2
+"historique_v": 2,
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Infractions sexuelles contre un enfant — Application des art. 718, 718.1 et 718.01 C.cr. — L’arrêt Friesen exige-t-il des peines plus lourdes pour refléter la gravité et la responsabilité? — Nasogaluak et Lacasse rappelés — Proportionnalité, dénonciation et dissuasion prioritaires — Délinquant sans antécédents, responsabilité "
 },
 {
 "col": "presse",
@@ -5706,8 +5751,12 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Crédibilité (W.(D.))",
 "Appel",
+"Consentement",
+"Autrefois acquit / convict, Kienapple",
 "Agression sexuelle",
+"Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
@@ -5732,7 +5781,8 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca699/2024qcca699.html"
 }
 ],
-"historique_v": 2
+"historique_v": 2,
+"contexte": "Infractions criminelles et réglementaires — Éléments de l’infraction — Âge de la victime — Art. 212(4) et art. 151 — L’âge exigé par les infractions était-il prouvé hors de tout doute raisonnable? — Témoins incapables de situer l’âge au moment des gestes — Failles du souvenir reconnues par le premier juge — Absence d’assise factuelle suffisante — Acquittements inscrits | Preuve — Crédibilité et fi"
 },
 {
 "col": "decisions",
@@ -6329,10 +6379,16 @@
 "route": false,
 "sujets": [
 "Appel",
+"Jury",
 "Diligence raisonnable",
 "Menaces",
 "Voies de fait",
-"Harcèlement criminel"
+"Violence conjugale",
+"Harcèlement criminel",
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Délinquants dangereux",
+"Sentence – violence conjugale"
 ],
 "en": {
 "questions": "Could the judge of the Court of Québec acting as a justice of the peace validly sign the information under the Courts of Justice Act? Can the applicant obtain an extension of the time to appeal and leave to appeal despite the fact that his grounds of appeal are doomed to fail?",
@@ -6375,7 +6431,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1338/2026qcca1338.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Recours extraordinaires — Certiorari — Harcèlement criminel, voies de fait armées, menaces de causer la mort — Requête fondée sur l’invalidité de la dénonciation — Compétence de la Cour supérieure contestée après verdicts de culpabilité — Rejet de la requête confirmé en appel — Appel rejeté | Procédure — Délais — Prorogation — Critères de prorogation du ",
+"contexte": "Procédure — Appels criminels — Prolongation du délai — Critères de l’art. 678(2) C.cr. — Intention d’en appeler et diligence raisonnable établies — Moyens d’appel soutenables exigés — Les motifs invoqués justifiaient-ils de prolonger le délai d’appel? — R. c. Lamontagne appliqué — Intérêt de la justice évalué défavorablement — Requête en prolongation du délai rejetée | Procédure — Appels criminels — Infractions criminelles et réglementaires — Délinquant dangereux — Déclaration — Application de l’art. 753(1) et de la définition de « sévices graves » à l’art. 752 — La présomption de l’art. 753(1.1) est-elle déclenchée et non réfutée? — Évaluation du risque futur, antécédents primaires, conduite récurrente, rapport psychiatrique et éléments prospectifs — Boutilier, Steele, Currie cités — Déclara — Infractions criminelles et réglementaires — Recours extraordinaires — Certiorari — Harcèlement criminel, voies de fait armées, menaces de causer la mort — Requête fondée sur l’invalidité de la dénonciation — Compétence de la Cour supérieure contestée après verdicts de culpabilité — Rejet de la requête confirmé en appel — Appel rejeté | Procédure — Délais — Prorogation — Critères de prorogati",
 "historique_v": 2
 },
 {
@@ -6533,7 +6589,9 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Appel",
+"Remise",
 "Croyance sincère au consentement (273.2)",
 "Consentement",
 "Agression sexuelle"
@@ -6599,7 +6657,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca108/2026qcca108.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Croyance sincère mais erronée — Al. 273.2b) C.cr. — Le juge devait-il identifier des mesures raisonnables pour s’assurer du consentement communiqué? — Portée d’Ewanchuk et Barton sur le consentement et l’ambiguïté du comportement — R. v. I.A.D. appliqué — Défaut d’analyse du critère préalable — Acquittement vicié par erreur de droit ",
+"contexte": "Procédure — Appel criminel — Requête pour cesser d’occuper — Avocate de l’intimé sans instructions — L’avocate pouvait-elle être autorisée à se retirer? — Absence de contestation par l’appelant — Diligence démontrée dans la gestion des délais d’appel — Communication infructueuse avec l’intimé — Gestion judiciaire de l’instance — Requête accueillie | Procédure — Dossier d’appel — Mise sous scellés  — Infractions criminelles et réglementaires — Ordonnance de non-publication — Appel criminel — Protection de l’identité des victimes et témoins — Application de l’art. 486.4 C.cr. — La Cour devait-elle rappeler et maintenir la portée de l’ordonnance de non-publication en appel? — Mesures de confidentialité confirmées à l’audience — Mention expresse au dossier — Respect continu imposé — Ordonnance de — Procédure — Appel criminel — Gestion d’instance — Déclaration du dossier en état — Absence de l’intimé malgré convocation, engagement antérieur non respecté — Règle 75 R.C.a.Q.m.c. — La Cour pouvait-elle déclarer le dossier « en état » en raison de l’absence répétée de l’intimé? — Étapes préalables et avis démontrés — R. c. Dubé, 2024 QCCA 746 — Dossier déclaré en état | Procédure — Appel cr",
 "historique_v": 2
 }
 ]

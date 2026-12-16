@@ -1001,7 +1001,15 @@
 "Ordonnances accessoires",
 "Sentence – agression sexuelle",
 "Sentence – armes"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 644",
+"titre": "A.M. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca644/2026qcca644.html"
+}
+],
+"contexte": "Preuve — Évaluation de la crédibilité — Témoignages contradictoires — R. c. W.(D.), R. c. Kruk, R. c. W. (R.) — La juge a‑t‑elle appliqué un double standard dans l’appréciation des témoignages? — Contradictions périphériques appréciées à la lumière d’un récit d’enfance — Déférence à l’instance, absence d’erreur manifeste — Erreur de droit non démontrée — Appel sur la culpabilité rejeté | Procédure"
 },
 {
 "col": "decisions",
@@ -2433,7 +2441,15 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Agression sexuelle"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 428",
+"titre": "Cousineau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca428/2026qcca428.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Mise en liberté provisoire pendant l’appel — Critères de l’art. 679(3) C.cr. — Requête non contestée par le poursuivant — L’octroi de la mise en liberté est-il justifié au regard de l’art. 679(3) C.cr.? — Déclaration de culpabilité pour agression sexuelle, peine de deux ans moins un jour — Conditions imposées, dépôt de l’engagement — Mise en lib"
 },
 {
 "col": "decisions",
@@ -2657,7 +2673,15 @@
 "sujets": [
 "Appel",
 "Remise"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 490",
+"titre": "M.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca490/2026qcca490.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Fardeau de démontrer un motif sérieux — La modification des conditions est‑elle justifiée au regard de l’art. 679(3) C.cr.? — Perte de la présomption d’innocence post‑condamnation — Référence à R. c. Oland, critères d’intérêt public et confiance du public — Charest c. R. appliqué — Requête rejetée "
 },
 {
 "col": "decisions",
@@ -3877,7 +3901,15 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"suites": [
+{
+"ref": "2026 QCCA 486",
+"titre": "S.M. c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2026/2026qcca486/2026qcca486.html"
+}
+],
+"contexte": "Criminal and statutory offences — Appeals — Interim release pending appeal — s. 679(3) Cr.C. — Is the appeal not frivolous? — Grounds include misuse of res gestae hearsay and unreasonable verdict for failing to consider exculpatory evidence — Threshold met that grounds are not frivolous — First criterion satisfied — Application for release from custody granted | Criminal and statutory offences — B"
 },
 {
 "col": "decisions",
@@ -3971,6 +4003,38 @@
 "Délinquants autochtones (Gladue)",
 "Sentence – conduite dangereuse",
 "Sentence – causant la mort"
+]
+},
+{
+"col": "decisions",
+"titre": "Louidhon c. R.",
+"reference": "2025 QCCA 250",
+"tribunal": "Cour d'appel du Québec",
+"date": "2025-03-03",
+"resume": "La Cour d'appel du Québec se prononce en matière de plaidoyer de culpabilité (conséquences d’immigration). Éléments de contexte : vol qualifié, art. 344(1)b) C.cr; interdiction de territoire et expulsion envisagées; parties convenant de nouveaux chefs moins sévères.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca250/2025qcca250.html",
+"source": "CanLII",
+"archive": true,
+"id": "decisions:2025 QCCA 250",
+"trouve_le": "2025-03-03",
+"source_resume": "Infractions criminelles et réglementaires — Plaidoyer de culpabilité — Conséquences d’immigration — Résident permanent — Le plaidoyer a-t-il été offert en toute connaissance de cause? — Vol qualifié, art. 344(1)b) C.cr. — Interdiction de territoire et expulsion envisagées — Parties convenant de nouveaux chefs moins sévères — Déclarations de culpabilité inscrites sous 334b)(i) C.cr. et 266a) C.cr. — Plaidoyer annulé, Peine maintenue | Procédure — Appel criminel — Pouvoirs de la cour d’appel — Annulation du plaidoyer et du jugement de culpabilité — Modification du chef pour ajouter deux chefs, 334b)(i) C.cr. et 266a) C.cr. — Ordonnances accessoires précisées sous 110(1)(2) C.cr. et 487.051(3) C.cr. — La cour peut-elle maintenir la peine concurremment? — Appel accueilli, Peine maintenue | Preuve — Appel — Preuve nouvelle — Requête conjointe, conférence de facilitation pénale — Nécessité liée aux conséquences d’immigration du plaidoyer initial — L’admission de la preuve nouvelle est-elle justifiée pour statuer sur l’appel? — Dépôt permis sans audition, consentement du ministère public — Pertinence et utilité reconnues — Preuve nouvelle admise | Procédure — Appel criminel — Délai et permission — Requête en prolongation du délai d’appel — Demande de permission d’appel non contestée — La prorogation du délai et la permission doivent-elles être accordées? — Consentement du ministère public et circonstances particulières — Dossier décidé sur pièces, sans audition — Délai prorogé,…",
+"questions": "Le plaidoyer a-t-il été offert en toute connaissance de cause? La cour peut-elle maintenir la peine concurremment? L’admission de la preuve nouvelle est-elle justifiée pour statuer sur l’appel? La prorogation du délai et la permission doivent-elles être accordées?",
+"resultat": "Plaidoyer annulé; Peine maintenue; Appel accueilli",
+"dispositions": "",
+"faits": "La Cour d'appel du Québec se prononce en matière de plaidoyer de culpabilité (conséquences d’immigration). Éléments de contexte : vol qualifié, art. 344(1)b) C.cr; interdiction de territoire et expulsion envisagées; parties convenant de nouveaux chefs moins sévères.",
+"motifs": "",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"ADN",
+"Appel",
+"Plaidoyers",
+"Consentement",
+"Violence conjugale",
+"Vol",
+"Peine (principes)",
+"Ordonnances accessoires",
+"Sentence – violence conjugale"
 ]
 }
 ]
