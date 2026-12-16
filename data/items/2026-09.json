@@ -7,18 +7,18 @@
 "reference": "2026 QCCS 3903",
 "tribunal": "Cour supérieure",
 "date": "2026-09-30",
-"resume": "La Cour supérieure se prononce en matière de prescription extinctive (poursuite pénale). Éléments de contexte : délai de prescription; prolongation du délai par la Loi modificative; prescription commencée, délai en cours.",
+"resume": "Le Directeur des poursuites criminelles et pénales a poursuivi M. Curadeau en vertu de la Loi sur la conservation et la mise en valeur de la faune. L'appel porte sur la détermination de la prescription des accusations et la validité de l'arrêt des procédures prononcé en première instance.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs3903/2026qccs3903.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 3903",
 "trouve_le": "2026-09-30",
 "source_resume": "Prescription extinctive — Poursuite pénale — Délai de prescription — Loi sur la conservation et la mise en valeur de la faune, art. 171.6 — Prolongation du délai par la Loi modificative — Prescription commencée, délai en cours — Infractions commises poursuivies sous les dispositions nouvelles, Loi d’interprétation, art. 13 — Accusations prescrites ou non ? — Arrêt des procédures infirmé, Accusations non prescrites | Interprétation législative — Application dans le temps — Absence de droit transitoire — Loi d’interprétation, art. 13 — Loi modificative, art. 93 — Article 171.6 modifié, remplacement de « deux » par « trois » — La juge devait-elle considérer l’art. 13 malgré l’absence de dispositions transitoires ? — Québec (Procureur général) c. Dupont appliqué — R. c. Archambault considéré — Appel accueilli | Prescription extinctive — Droits acquis — Moyen de défense — R. c. Archambault — Germano c. Québec (Sous-ministre du Revenu) — R. c. Dineley discuté — Prescription acquise distinguée du temps partiellement écoulé — La prolongation du délai porte-t-elle atteinte à un droit substantiel acquis du défendeur ? — Loi de pure procédure retenue — Prescription non acquise, Exception rejetée | Procédure — Appel en matière pénale — Erreur de droit — Code de procédure pénale, art. 286 — Norme de la décision correcte — Omission de traiter la Loi d’interprétation, art. 13 — Appréciation des principes de droit transitoire de R. c. Archambault — L’erreur de droit a-t-elle eu un effet…",
-"questions": "Accusations prescrites ou non? La juge devait-elle considérer l’art. 13 malgré l’absence de dispositions transitoires? La prolongation du délai porte-t-elle atteinte à un droit substantiel acquis du défendeur?",
-"resultat": "Arrêt des procédures infirmé; Article 171.6 modifié; Appel accueilli; Exception rejetée",
+"questions": "La prolongation du délai de prescription par une loi modificative s'applique-t-elle à une infraction dont le délai était déjà en cours mais non acquis? Le législateur a-t-il affecté un droit substantiel acquis du défendeur?",
+"resultat": "L'appel du poursuivant a été accueilli, l'arrêt des procédures a été infirmé et les accusations ont été déclarées non prescrites.",
 "dispositions": "Loi sur la conservation et la mise en valeur de la faune, art. 171.6; Loi d’interprétation, art. 13; Loi modificative, art. 93; Loi de pure procédure retenue; Code de procédure pénale, art. 286",
-"faits": "La Cour supérieure se prononce en matière de prescription extinctive (poursuite pénale). Éléments de contexte : délai de prescription; prolongation du délai par la Loi modificative; prescription commencée, délai en cours.",
-"motifs": "Infractions commises poursuivies sous les dispositions nouvelles, Loi d’interprétation, art. 13. Absence de droit transitoire. Erreur de droit. Omission de traiter la Loi d’interprétation, art. 13. Jurisprudence appliquée : R. c. Archambault considéré; R. c. Archambault; Germano c. Québec (Sous-ministre du Revenu); R. c. Dineley discuté.",
+"faits": "Le Directeur des poursuites criminelles et pénales a poursuivi M. Curadeau en vertu de la Loi sur la conservation et la mise en valeur de la faune. L'appel porte sur la détermination de la prescription des accusations et la validité de l'arrêt des procédures prononcé en première instance.",
+"motifs": "La Cour supérieure a estimé que la modification législative prolongeant le délai de prescription constitue une règle de pure procédure et que la prescription n'était pas acquise. S'appuyant sur l'article 13 de la Loi d'interprétation ainsi que sur la jurisprudence applicable, la Cour a conclu que la juge de première instance a commis une erreur de droit en omettant d'appliquer les principes de droit transitoire pertinents.",
 "domaine": "penal",
 "route": false,
 "sujets": [
@@ -27,7 +27,14 @@
 "Arrêt des procédures"
 ],
 "historique": [],
-"historique_v": 2
+"historique_v": 2,
+"en": {
+"questions": "Does the extension of a limitation period by an amending statute apply to an offense for which the limitation period had already begun but not yet expired? Did the legislature infringe upon an acquired substantive right of the defendant?",
+"faits": "The Director of Criminal and Penal Prosecutions prosecuted Mr. Curadeau under the Act respecting the conservation and development of wildlife. The appeal concerns the determination of whether the charges were prescribed and the validity of the stay of proceedings.",
+"motifs": "The Superior Court held that the legislative amendment extending the limitation period is a rule of pure procedure and that the limitation period had not yet expired. Relying on section 13 of the Interpretation Act and applicable jurisprudence, the Court concluded that the trial judge committed an error of law by failing to apply the relevant transitional law principles.",
+"resultat": "The prosecution's appeal was allowed, the stay of proceedings was set aside, and the charges were found not to be prescribed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -35,18 +42,18 @@
 "reference": "2026 QCCQ 5156",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-30",
-"resume": "La Cour du Québec se prononce en matière de droits et libertés (arrestation sans motifs raisonnables et probables). Éléments de contexte : résultats d’éthylomètre obtenus après arrestation illégale; appareil de détection approuvé (ADA); résultat « FAIL » et messages « FLO INS ».",
+"resume": "M. Davi était accusé d'avoir commis une infraction en vertu de l'article 320.14(1)b) du Code criminel. Il conteste la légalité de son arrestation, la fiabilité des résultats de l'appareil de détection approuvé et la valadité de sa renonciation au droit à l'avocat suite à l'omission de l'informer du service d'avocats de garde du Barreau du Québec.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5156/2026qccq5156.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5156",
 "trouve_le": "2026-09-30",
 "source_resume": "Droits et libertés — Charte canadienne des droits et libertés — Requête en exclusion de preuve — Arrestation sans motifs raisonnables et probables — Code criminel, art. 320.14(1)b) — Atteintes aux droits garantis par les art. 8 et 9? — R. c. Tim appliqué — Résultats d’éthylomètre obtenus après arrestation illégale — Requête accueillie, Acquittement prononcé | Preuve — Fiabilité — Appareil de détection approuvé (ADA) — Résultat « FAIL » et messages « FLO INS » — Alco-Sensor FST, Précis de cours SER-0024 — Le résultat de l’ADA est-il fiable pour fonder des motifs raisonnables et probables? — R. c. Tremblay, R. c. Bernshaw — R. c. Shepherd, R. c. Beaver — Fiabilité écartée, Arrestation jugée illégale | Constitution — Charte canadienne des droits et libertés — Droit à l’avocat — Art. 10b) et volet informationnel — Omission d’informer du service d’avocats de garde du Barreau du Québec — La renonciation au droit à l’avocat était-elle éclairée sans cette information? — R. c. Bartle, R. c. Brydges — Clarkson c. La Reine — Violation établie, Manquement retenu | Constitution — Charte canadienne des droits et libertés — Exclusion de la preuve — Art. 24(2) et facteurs de Grant — Gravité de la conduite étatique — Incidence sur les droits garantis par les art. 8, 9 et 10b) — Les violations constatées commandent-elles l’exclusion des résultats d’éthylomètre? — R. c. Grant — Preuve essentielle écartée, Résultats exclus, Acquittement prononcé",
-"questions": "Atteintes aux droits garantis par les art. 8 et 9? Le résultat de l’ADA est-il fiable pour fonder des motifs raisonnables et probables? La renonciation au droit à l’avocat était-elle éclairée sans cette information? Les violations constatées commandent-elles l’exclusion des résultats d’éthylomètre?",
-"resultat": "Requête en exclusion de preuve; Requête accueillie; Acquittement prononcé; Exclusion de la preuve; Résultats exclus",
+"questions": "Les résultats d'éthylomètre obtenus à la suite d'une arrestation pour conduite avec les facultés affaiblies ou avec un taux d'alcool supérieur à la limite permise doivent-ils être exclus en raison de violations des articles 8, 9 et 10b) de la Charte canadienne des droits et libertés?",
+"resultat": "La requête en exclusion de preuve a été accueillie et un acquittement a été prononcé.",
 "dispositions": "Charte canadienne des droits et libertés; Code criminel, art. 320.14(1)b); Art. 10b) et volet informationnel; Art. 24(2) et facteurs de Grant",
-"faits": "La Cour du Québec se prononce en matière de droits et libertés (arrestation sans motifs raisonnables et probables). Éléments de contexte : résultats d’éthylomètre obtenus après arrestation illégale; appareil de détection approuvé (ADA); résultat « FAIL » et messages « FLO INS ».",
-"motifs": "Arrestation sans motifs raisonnables et probables. Fiabilité écartée, Arrestation jugée illégale. Violation établie, Manquement retenu. Gravité de la conduite étatique. Jurisprudence appliquée : R. c. Tim appliqué; R. c. Tremblay; R. c. Bernshaw; R. c. Shepherd.",
+"faits": "M. Davi était accusé d'avoir commis une infraction en vertu de l'article 320.14(1)b) du Code criminel. Il conteste la légalité de son arrestation, la fiabilité des résultats de l'appareil de détection approuvé et la valadité de sa renonciation au droit à l'avocat suite à l'omission de l'informer du service d'avocats de garde du Barreau du Québec.",
+"motifs": "Le tribunal a écarté la fiabilité du résultat de l'appareil de détection approuvé, concluant que l'arrestation était illégale et violait les articles 8 et 9 de la Charte en l'absence de motifs raisonnables et probables. Une violation de l'article 10b) a également été retenue puisque l'omission d'informer l'accusé du service d'avocats de garde viciait sa renonciation. Appliquant les critères de l'arrêt Grant à l'article 24(2) de la Charte, le tribunal a jugé que la gravité de la conduite étatique et l'atteinte aux droits commandaient l'exclusion des résultats d'éthylomètre.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -56,7 +63,14 @@
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
 "Échantillons d'haleine"
-]
+],
+"en": {
+"questions": "Should the breathalyzer results obtained following an arrest for operation while impaired or with a blood alcohol concentration over the legal limit be excluded due to violations of sections 8, 9, and 10(b) of the Canadian Charter of Rights and Freedoms?",
+"faits": "Mr. Davi was charged with an offense under section 320.14(1)(b) of the Criminal Code. He challenged the legality of his arrest, the reliability of the approved screening device results, and the validity of his waiver of the right to counsel following the omission to inform him of the Legal Aid duty counsel service.",
+"motifs": "The court dismissed the reliability of the approved screening device result, concluding that the arrest was unlawful and violated sections 8 and 9 of the Charter due to a lack of reasonable and probable grounds. A violation of section 10(b) was also found since the failure to inform the accused of the duty counsel service rendered his waiver uninformed. Applying the Grant criteria under section 24(2) of the Charter, the court held that the seriousness of the state conduct and the infringement of rights warranted the exclusion of the breathalyzer results.",
+"resultat": "The application for exclusion of evidence was granted and an acquittal was entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -64,18 +78,18 @@
 "reference": "2026 QCCQ 4853",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-30",
-"resume": "La Cour du Québec se prononce en matière de peine (absolution conditionnelle). Éléments de contexte : séquestration et harcèlement envers une conjointe, enregistrement audio produit; risque de récidive jugé faible; accusé absous conditionnellement.",
+"resume": "M. Migneault était accusé de séquestration et de harcèlement envers sa conjointe, incluant un enregistrement audio produit en preuve, ainsi que de propos tenus lors de son arrestation où il a mentionné une plainte croisée. La poursuite lui reprochait des infractions commises dans un contexte de violence conjugale qualifiée de fléau social.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4853/2026qccq4853.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4853",
 "trouve_le": "2026-09-30",
 "source_resume": "Infractions criminelles et réglementaires — Peine — Absolution conditionnelle — Code criminel, art. 718 et ss. — Séquestration et harcèlement envers une conjointe, enregistrement audio produit — L’absolution conditionnelle est-elle dans l’intérêt véritable de l’accusé vu un préjudice professionnel réel ? — M.P. c. R. appliqué, vérification d’antécédents par l’employeur — Risque de récidive jugé faible — Accusé absous conditionnellement | Infractions criminelles et réglementaires — Peine — Intérêt public — Violence conjugale qualifiée de fléau social, partenaire intime visée — L’absolution conditionnelle est-elle contraire à l’intérêt public malgré la séquestration et les propos menaçants ? — R. c. Davidson, R. c. Guerrero Silva, R. c. Moreau, Sadak c. R. cités — Personne raisonnable et renseignée — Confiance du public analysée — Accusé absous conditionnellement | Travail et emploi — Perte d’emploi — Conséquences indirectes — Suspension puis congédiement, diminution de revenus alléguée — La perte d’emploi constitue-t-elle une conséquence indirecte pertinente dans l’imposition de la peine ? — R. c. Suter cité, prise en compte reconnue — Subsistance familiale invoquée, emploi actuel conditionné à une vérification d’antécédents — Absolution conditionnelle ordonnée | Infractions criminelles et réglementaires — Facteurs aggravants — Statut de policier — Propos tenus lors de l’arrestation, mention d’une « plainte croisée » — Doit-on imposer plus en raison du statut de policier ? —…",
-"questions": "L’absolution conditionnelle est-elle dans l’intérêt véritable de l’accusé vu un préjudice professionnel réel? L’absolution conditionnelle est-elle contraire à l’intérêt public malgré la séquestration et les propos menaçants? La perte d’emploi constitue-t-elle une conséquence indirecte pertinente dans l’imposition de la peine?",
-"resultat": "Absolution conditionnelle ordonnée",
+"questions": "L’absolution conditionnelle est-elle dans l’intérêt véritable de l’accusé et non contraire à l’intérêt public en matière de violence conjugale malgré la séquestration, le harcèlement et les conséquences professionnelles réelles ?",
+"resultat": "Une absolution conditionnelle a été ordonnée.",
 "dispositions": "Code criminel, art. 718 et ss",
-"faits": "La Cour du Québec se prononce en matière de peine (absolution conditionnelle). Éléments de contexte : séquestration et harcèlement envers une conjointe, enregistrement audio produit; risque de récidive jugé faible; accusé absous conditionnellement.",
-"motifs": "Personne raisonnable et renseignée. Jurisprudence appliquée : M.P. c. R. appliqué; R. c. Davidson; R. c. Guerrero Silva; R. c. Moreau.",
+"faits": "M. Migneault était accusé de séquestration et de harcèlement envers sa conjointe, incluant un enregistrement audio produit en preuve, ainsi que de propos tenus lors de son arrestation où il a mentionné une plainte croisée. La poursuite lui reprochait des infractions commises dans un contexte de violence conjugale qualifiée de fléau social.",
+"motifs": "Le tribunal a appliqué les principes relatifs à l’absolution conditionnelle, aux facteurs aggravants liés au statut de policier, et à la prise en compte des conséquences indirectes telles que la perte d’emploi et la vérification d’antécédents en s’appuyant sur la jurisprudence pertinente. Il a conclu que le risque de récidive était faible et que l’absolution répondait à l’intérêt véritable de l'accusé tout en respectant l’intérêt public et la confiance du public selon la perspective d'une personne raisonnable et renseignée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -84,7 +98,14 @@
 "Peine (principes)",
 "Absolution",
 "Sentence – violence conjugale"
-]
+],
+"en": {
+"questions": "Is a conditional discharge in the accused's true best interests and not contrary to the public interest in the context of domestic violence, notwithstanding forcible confinement, harassment, and real professional consequences?",
+"faits": "Mr. Migneault was accused of forcible confinement and harassment against his common-law partner, with an audio recording produced into evidence, as well as statements made during his arrest where he mentioned a cross-complaint. The prosecution alleged offenses committed in the context of domestic violence described as a social scourge.",
+"motifs": "The court applied the principles governing conditional discharges, aggravating factors related to a police officer's status, and the consideration of collateral consequences such as job loss and background checks, relying on relevant case law. It concluded that the risk of recidivism was low and that a discharge was in the accused's true best interests while remaining consistent with the public interest and public confidence from the perspective of a reasonable and informed person.",
+"resultat": "A conditional discharge was ordered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -92,25 +113,32 @@
 "reference": "2026 QCCQ 4713",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-30",
-"resume": "La Cour du Québec se prononce en matière de systèmes de détection (photographies, présomption d’exactitude). Éléments de contexte : présomption non repoussée, culpabilité déclarée; référence à des articles abrogés, validité du règlement; arrêté numéro 2025-02.",
+"resume": "Le Directeur des poursuites criminelles et pénales poursuivait le défendeur Van Bael pour une infraction au Code de la sécurité routière constatée par un système de détection photographique. Le défendeur a contesté la preuve documentaire, invoquant une allégation de faux, une irrégularité réglementaire et un manquement aux règles de divulgation.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4713/2026qccq4713.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4713",
 "trouve_le": "2026-09-30",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Systèmes de détection — Photographies, présomption d’exactitude — Le défendeur a-t-il renversé la présomption d’exactitude des éléments visibles ou inscrits ? — DPCP c. Blanchard, preuve contraire — DPCP c. 9280-1356 Québec inc., conjectures et spéculations écartées — Présomption non repoussée, culpabilité déclarée | Interprétation législative — Loi d’interprétation — Règlement R-9 — Référence à des articles abrogés, validité du règlement — Loi d’interprétation, art. 13 — Arrêté numéro 2025-02 — Paul c. La Reine, interprétation favorable au défendeur — Le radar photo respecte-t-il l’art. 2 du Règlement R-9 malgré l’irrégularité? — Irrégularité sans incidence, argument rejeté | Preuve — Authenticité documentaire — Allégation de faux — Complément de rapport d’infraction générale, lieu de l’infraction — Signature postérieure à la vérification, inférence contestée — Le document signé par l’agente Caron a-t-il été forgé ? — Contre-interrogatoire décliné, absence d’élément probant — Allégation non soutenue, argument rejeté | Constitution — Divulgation de la preuve — Obligation continue — Stinchcombe — Moment et modalités de divulgation, latitude du poursuivant — Parent c. R., divulgation dans le temps — R. c. Jordan, divulgation non conçue comme une épée — La divulgation complémentaire permet-elle d’inférer une fabrication de documents? — Inférence jugée hypothétique, abus écarté",
-"questions": "Le défendeur a-t-il renversé la présomption d’exactitude des éléments visibles ou inscrits? Le radar photo respecte-t-il l’art. 2 du Règlement R-9 malgré l’irrégularité? Le document signé par l’agente Caron a-t-il été forgé? La divulgation complémentaire permet-elle d’inférer une fabrication de documents?",
-"resultat": "argument rejeté",
+"questions": "Le défendeur a-t-il réussi à renverser la présomption d'exactitude des systèmes de détection et à démontrer la fabrication de documents, une irrégularité invalidant le règlement ou une violation des obligations de divulgation?",
+"resultat": "La présomption n'ayant pas été repoussée, la culpabilité du défendeur a été déclarée.",
 "dispositions": "Code de la sécurité routière; Loi d’interprétation; Règlement R-9; Loi d’interprétation, art. 13",
-"faits": "La Cour du Québec se prononce en matière de systèmes de détection (photographies, présomption d’exactitude). Éléments de contexte : présomption non repoussée, culpabilité déclarée; référence à des articles abrogés, validité du règlement; arrêté numéro 2025-02.",
-"motifs": "Inférence jugée hypothétique, abus écarté. Jurisprudence appliquée : DPCP c. Blanchard; DPCP c. 9280-1356 Québec inc; Paul c. La Reine; Parent c. R.",
+"faits": "Le Directeur des poursuites criminelles et pénales poursuivait le défendeur Van Bael pour une infraction au Code de la sécurité routière constatée par un système de détection photographique. Le défendeur a contesté la preuve documentaire, invoquant une allégation de faux, une irrégularité réglementaire et un manquement aux règles de divulgation.",
+"motifs": "Le tribunal a écarté les conjectures et spéculations du défendeur en appliquant les principes relatifs à la preuve contraire, au fardeau de renverser la présomption d'exactitude et à l'absence d'élément probant soutenant l'allégation de faux. Il a également conclu que l'irrégularité formelle du règlement était sans incidence et que la divulgation complémentaire respectait les critères de latitude du poursuivant sans constituer un abus.",
 "domaine": "penal",
 "route": true,
 "sujets": [
 "Charte 11 (délais)",
 "Cinémomètre / photo radar",
 "Communication de la preuve (Stinchcombe)"
-]
+],
+"en": {
+"questions": "Did the defendant successfully rebut the presumption of accuracy of the detection systems, demonstrate document fabrication, show regulatory invalidity, or establish a breach of disclosure obligations?",
+"faits": "The Directeur des poursuites criminelles et pénales prosecuted the defendant Van Bael for a Highway Safety Act offense detected by a photo radar system. The defendant challenged the documentary evidence, raising an allegation of forgery, a regulatory irregularity, and a failure to meet disclosure obligations.",
+"motifs": "The court dismissed the defendant's conjectures and speculations by applying the principles governing contrary evidence, the burden to rebut the presumption of accuracy, and the lack of probative evidence supporting the allegation of forgery. It also concluded that the formal regulatory irregularity had no impact and that the supplementary disclosure respected the prosecutor's latitude without constituting an abuse.",
+"resultat": "The presumption not having been rebutted, a finding of guilt was entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -118,24 +146,31 @@
 "reference": "2026 QCCQ 4668",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-30",
-"resume": "La Cour du Québec se prononce en matière de sécurité routière (téléphone cellulaire). Éléments de contexte : branchement à un câble de recharge; déclaration de culpabilité prononcée; conductrice tenant l’appareil en main.",
+"resume": "L'accusé Moshaev a été poursuivi en vertu de l'article 443.1 du Code de la sécurité routière pour avoir utilisé un téléphone cellulaire tenu en main afin de le brancher à un câble de recharge et de rétablir la fonction GPS alors que son véhicule était immobilisé dans la circulation.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4668/2026qccq4668.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4668",
 "trouve_le": "2026-09-30",
 "source_resume": "Infractions criminelles et réglementaires — Sécurité routière — Téléphone cellulaire — Code de la sécurité routière, art. 443.1 — Branchement à un câble de recharge — GPS rétabli après connexion — Brancher un téléphone tenu en main constitue-t-il un usage prohibé ? — Racicot c. Ville de Longueuil distinguée — Rahme c. Ville de Laval appliqué — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Sécurité routière — Présomption d’usage — Code de la sécurité routière, art. 443.1 — Conductrice tenant l’appareil en main — Fardeau de présentation — Preuve contraire suffisante pour créer un doute raisonnable ? — Fonction GPS réactivée immédiatement — Présomption non repoussée — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Sécurité routière — Notion de conduite — Code de la sécurité routière, art. 443.1 — Véhicule immobilisé dans la circulation — Manipulation du téléphone pendant l’arrêt — L’immobilisation momentanée permet-elle l’usage du téléphone ? — Aucune exception prévue — Rahme c. Ville de Laval cité — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Sécurité routière — Application de l’interdiction — Code de la sécurité routière, art. 443.1 — Brièveté de la manipulation — Absence de danger concret alléguée — La preuve d’une distraction effective est-elle requise ? — Robicaud c. Directeur des poursuites criminelles et pénales cité — Objectif de limiter les distractions…",
-"questions": "Brancher un téléphone tenu en main constitue-t-il un usage prohibé? Preuve contraire suffisante pour créer un doute raisonnable? L’immobilisation momentanée permet-elle l’usage du téléphone? La preuve d’une distraction effective est-elle requise?",
-"resultat": "",
+"questions": "Le fait de brancher un téléphone cellulaire tenu en main à un câble de recharge pour rétablir une fonction GPS pendant que le véhicule est immobilisé dans la circulation constitue-t-il un usage prohibé au sens de l'article 443.1 du Code de la sécurité routière, et la preuve contraire présentée était-elle suffisante pour renverser la présomption d'usage ?",
+"resultat": "Une déclaration de culpabilité a été prononcée.",
 "dispositions": "Code de la sécurité routière, art. 443.1",
-"faits": "La Cour du Québec se prononce en matière de sécurité routière (téléphone cellulaire). Éléments de contexte : branchement à un câble de recharge; déclaration de culpabilité prononcée; conductrice tenant l’appareil en main.",
-"motifs": "GPS rétabli après connexion. Fardeau de présentation. Absence de danger concret alléguée. Jurisprudence appliquée : Racicot c. Ville de Longueuil distinguée; Rahme c. Ville de Laval appliqué; Rahme c. Ville de Laval; Robicaud c. Directeur des poursuites criminelles et pénales.",
+"faits": "L'accusé Moshaev a été poursuivi en vertu de l'article 443.1 du Code de la sécurité routière pour avoir utilisé un téléphone cellulaire tenu en main afin de le brancher à un câble de recharge et de rétablir la fonction GPS alors que son véhicule était immobilisé dans la circulation.",
+"motifs": "Le tribunal a appliqué la jurisprudence, notamment l'affaire Rahme c. Ville de Laval, tout en distinguant l'affaire Racicot c. Ville de Longueuil, et a rappelé que l'objectif de la disposition est de limiter les distractions au volant, sans qu'il soit requis de prouver un danger concret ou une distraction effective. Il a conclu que l'immobilisation momentanée du véhicule ne permet pas l'usage du téléphone et que la présomption d'usage n'a pas été repoussée.",
 "domaine": "penal",
 "route": true,
 "sujets": [
 "Cellulaire au volant",
 "Preuve vidéo et numérique"
-]
+],
+"en": {
+"questions": "Does plugging a handheld cell phone into a charging cable to restore the GPS function while the vehicle is stopped in traffic constitute a prohibited use under section 443.1 of the Highway Safety Code, and was the contrary evidence presented sufficient to rebut the presumption of use?",
+"faits": "The defendant Moshaev was prosecuted under section 443.1 of the Highway Safety Code for holding a cell phone in his hand to connect it to a charging cable and reactivate the GPS function while his vehicle was stopped in traffic.",
+"motifs": "The court applied the case law, notably Rahme v. Ville de Laval while distinguishing Racicot v. Ville de Longueuil, and reiterated that the purpose of the provision is to limit driver distractions without requiring proof of actual danger or effective distraction. It concluded that the temporary immobilization of the vehicle does not permit cell phone use and that the presumption of use was not rebutted.",
+"resultat": "A finding of guilt was entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -143,18 +178,18 @@
 "reference": "2026 QCCA 1292",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-30",
-"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté pendant l’appel (conditions). Éléments de contexte : re-remodification des conditions de mise en liberté pendant l’appel; condition de demeurer à une adresse à Québec (Québec); ordonnance limitant la publication, art. 486.4 C.cr.",
+"resume": "L'appelant a présenté une requête pour modifier de nouveau les conditions de sa mise en liberté pendant l'appel, notamment en ce qui concerne son obligation de demeurer à une adresse précise à Québec, en vertu de l'article 679(1)a) du Code criminel. L'intimé n'a pas contesté cette demande et y a consenti lors de l'audience.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1292/2026qcca1292.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1292",
 "trouve_le": "2026-09-30",
 "source_resume": "Infractions criminelles et réglementaires — Mise en liberté pendant l’appel — Conditions — Code criminel, art. 679(1)a) — Re-remodification des conditions de mise en liberté pendant l’appel — Condition de demeurer à une adresse à Québec (Québec) — Ordonnance limitant la publication, art. 486.4 C.cr. — Requête accueillie | Procédure — Requête — Modification des conditions — Code criminel, art. 679(1)a) — Le tribunal doit-il re-remodifier les conditions de mise en liberté pendant l’appel? — Requête pour re-remodification présentée par l’appelant — Intimé ne conteste pas la requête — Condition 2 modifiée quant à l’adresse de résidence — Requête accueillie | Procédure — Pouvoirs de la Cour d’appel — Engagement — La Cour d’appel peut-elle modifier une condition de résidence rattachée à l’engagement? — Modification de la condition 2 prévue au paragraphe 8 d’un jugement antérieur — Conditions déjà modifiées par jugements antérieurs (S.A. c. R., 2025 QCCA 1425, 2025 QCCA 1600, 2026 QCCA 667) — Condition modifiée | Procédure — Consentement — Conduite de l’instance — Le consentement de l’intimé mène-t-il à l’accueil de la requête? — Intimé consent à la requête de l’appelant — Absence de contestation indiquée à l’audience — Décision rendue séance tenante — Modification accordée, engagement à souscrire ordonné devant un juge de paix",
-"questions": "Le tribunal doit-il re-remodifier les conditions de mise en liberté pendant l’appel? La Cour d’appel peut-elle modifier une condition de résidence rattachée à l’engagement? Le consentement de l’intimé mène-t-il à l’accueil de la requête?",
-"resultat": "Requête accueillie; Condition 2 modifiée quant à l’adresse de résidence; Condition modifiée; Modification accordée; engagement à souscrire ordonné devant un juge de paix",
+"questions": "La Cour d'appel doit-elle modifier la condition de résidence rattachée à l'engagement de l'appelant dans le cadre de sa mise en liberté pendant l'appel, alors que l'intimé y consent ?",
+"resultat": "La requête pour la modification des conditions de mise en liberté pendant l'appel est accueillie.",
 "dispositions": "Code criminel, art. 679(1)a)",
-"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté pendant l’appel (conditions). Éléments de contexte : re-remodification des conditions de mise en liberté pendant l’appel; condition de demeurer à une adresse à Québec (Québec); ordonnance limitant la publication, art. 486.4 C.cr.",
-"motifs": "Absence de contestation indiquée à l’audience.",
+"faits": "L'appelant a présenté une requête pour modifier de nouveau les conditions de sa mise en liberté pendant l'appel, notamment en ce qui concerne son obligation de demeurer à une adresse précise à Québec, en vertu de l'article 679(1)a) du Code criminel. L'intimé n'a pas contesté cette demande et y a consenti lors de l'audience.",
+"motifs": "Le tribunal, tenant compte du consentement de l'intimé et de l'absence de contestation, a fait droit à la requête visant à modifier la condition de résidence prévue dans l'engagement de l'appelant.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -199,7 +234,14 @@
 }
 ],
 "contexte": "Procédure — Appels en matière criminelle — Mise en liberté en attendant l’appel — Code criminel, art. 679b) C.cr. — Appel non frivole, sécurité du public et intérêt public évalués — Les critères de l’art. 679b) C.cr. sont-ils satisfaits? — Moyens d’appel fondés sur la crédibilité reconnus non frivoles — Risques de fuite jugés faibles — Requête non contestée par le poursuivant — Mise en liberté acc — Infractions criminelles et réglementaires — Mise en liberté en appel — Modification de conditions — Application de l’art. 679(1)a) C.cr. — Absence de contestation par l’intimé — Résidence de l’appelant ajustée à la suite d’une rupture conjugale — Le juge d’appel peut-il modifier une condition de résidence en vertu de l’art. 679(1)a) C.cr.? — Requête accueillie, condition modifiée | Infractions cri — Procédure — Appel criminel — Mise en liberté pendant l’appel — Art. 679(1) C.cr. — Pouvoir de modifier une condition de résidence en cours d’instance — La Cour d’appel peut-elle modifier les conditions antérieures de mise en liberté? — Historique des ordonnances rappelé — Demande non contestée par l’intimé — Condition 2 reformulée — Engagement à souscrire devant un juge de paix — Requête acc",
-"historique_v": 2
+"historique_v": 2,
+"en": {
+"questions": "Should the Court of Appeal modify the residential condition attached to the appellant's release order pending appeal when the respondent consents to the request?",
+"faits": "The appellant filed an application to further modify his release conditions pending appeal, specifically regarding his obligation to reside at a specific address in Quebec, pursuant to section 679(1)(a) of the Criminal Code. The respondent did not contest the application and consented to it at the hearing.",
+"motifs": "The court, taking into account the respondent's consent and the lack of contestation, granted the application to modify the residency condition set out in the appellant's undertaking.",
+"resultat": "The application for modification of conditions of release pending appeal is granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -207,18 +249,18 @@
 "reference": "2026 QCCA 1290",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-30",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (peine). Éléments de contexte : appel d’une sentence prononcée par la Cour du Québec, chambre criminelle et pénale; argumentation sur la peine déposée au dossier d’appel; dossier comportant quatre dénonciations et plus d’une dizaine de chefs d’accusation.",
+"resume": "Dans le cadre d'un appel d'une sentence prononcée par la Cour du Québec, le requérant demande l'autorisation de déposer un exposé sur la peine de 15 pages en raison de la complexité du dossier comportant quatre dénonciations et plus d'une dizaine de chefs d'accusation, une demande non contestée par l'intimé.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1290/2026qcca1290.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1290",
 "trouve_le": "2026-09-30",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Peine — Appel d’une sentence prononcée par la Cour du Québec, chambre criminelle et pénale — Argumentation sur la peine déposée au dossier d’appel — Dossier comportant quatre dénonciations et plus d’une dizaine de chefs d’accusation — Requête accueillie | Procédure — Actes de procédure — Requête — L’art. 46 R.C.a.Q.m.c. permet-il d’autoriser un exposé de plus de 10 pages ? — Demande du requérant pour déposer un exposé sur la peine de 15 pages — Intimé ne conteste pas la requête — Autorisation accordée | Procédure — Gestion de l’instance — Argumentation — Les trois événements distincts et les quatre dénonciations justifient-ils exceptionnellement 15 pages ? — Description des circonstances nécessitant des pages additionnelles — Motifs fournis par le requérant jugés suffisants — Hausse exceptionnelle du nombre de pages — Requête accueillie",
-"questions": "L’art. 46 R.C.a.Q.m.c. permet-il d’autoriser un exposé de plus de 10 pages? Les trois événements distincts et les quatre dénonciations justifient-ils exceptionnellement 15 pages?",
-"resultat": "Requête accueillie; Autorisation accordée",
+"questions": "L'art. 46 R.C.a.Q.m.c. permet-il d'autoriser un exposé de plus de 10 pages dans le cadre d'un appel de sentence comportant quatre dénonciations et plus d'une dizaine de chefs d'accusation?",
+"resultat": "La requête est accueillie.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (peine). Éléments de contexte : appel d’une sentence prononcée par la Cour du Québec, chambre criminelle et pénale; argumentation sur la peine déposée au dossier d’appel; dossier comportant quatre dénonciations et plus d’une dizaine de chefs d’accusation.",
-"motifs": "Motifs fournis par le requérant jugés suffisants.",
+"faits": "Dans le cadre d'un appel d'une sentence prononcée par la Cour du Québec, le requérant demande l'autorisation de déposer un exposé sur la peine de 15 pages en raison de la complexité du dossier comportant quatre dénonciations et plus d'une dizaine de chefs d'accusation, une demande non contestée par l'intimé.",
+"motifs": "La Cour conclut que les trois événements distincts, les quatre dénonciations et la complexité du dossier justifient exceptionnellement une hausse du nombre de pages, les motifs fournis par le requérant étant jugés suffisants pour autoriser un exposé de 15 pages conformément à l'art. 46 R.C.a.Q.m.c.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -226,7 +268,14 @@
 "Peine (principes)"
 ],
 "historique": [],
-"historique_v": 2
+"historique_v": 2,
+"en": {
+"questions": "Does s. 46 of the C.A.Q.Cr.P.R. allow authorizing a factum exceeding 10 pages in the context of a sentence appeal involving four informations and more than a dozen counts?",
+"faits": "In the context of an appeal from a sentence rendered by the Court of Quebec, the applicant seeks authorization to file a 15-page sentencing factum due to the complexity of the file involving four informations and more than a dozen counts, a request not contested by the respondent.",
+"motifs": "The Court concludes that the three distinct events, the four informations, and the complexity of the file exceptionally justify an increase in the number of pages, as the reasons provided by the applicant are deemed sufficient to authorize a 15-page factum pursuant to s. 46 of the C.A.Q.Cr.P.R.",
+"resultat": "The application is granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -234,18 +283,18 @@
 "reference": "2026 QCCA 1289",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-30",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (importation de cocaïne). Éléments de contexte : possession en vue d’en faire le trafic; déclaration de culpabilité contestée; conduite lors d’une livraison contrôlée et arrestation dans un entrepôt.",
+"resume": "Donciu a été reconnu coupable d'importation de cocaïne et de possession en vue d'en faire le trafic à la suite d'une livraison contrôlée et d'une arrestation dans un entrepôt. Il conteste sa déclaration de culpabilité en appel, invoquant notamment une arrestation illégale, une violation de ses droits constitutionnels protégés par les articles 8, 9 et 10 de la Charte, ainsi qu'une mauvaise interprétation de la notion juridique d'importation.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1289/2026qcca1289.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1289",
 "trouve_le": "2026-09-30",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Importation de cocaïne — Possession en vue d’en faire le trafic — Déclaration de culpabilité contestée — Conduite lors d’une livraison contrôlée et arrestation dans un entrepôt — La déclaration de culpabilité doit-elle être infirmée ? — Pourvoi recherchant un acquittement complet — Appel rejeté | Droits et libertés — Charte canadienne — Arrestation et autorisations judiciaires — Charte, art. 8 et 9 — Motifs raisonnables et probables — Conversations interceptées exclues, reliquat de preuve — Les policiers avaient-ils des motifs suffisants pour arrêter l’appelant ? — Garofoli et déclarations sous serment examinés — Arrestation non arbitraire, autorisations valides — Appel rejeté | Droits et libertés — Charte canadienne — Exclusion de la preuve — Charte, al. 10a) et 10b), par. 24(2) — R. c. Grant — Délai dans la mise en œuvre du droit à l’avocat — L’exclusion de l’ensemble de la preuve était-elle justifiée ? — Absence de lien avec la preuve matérielle retenue — Mise en balance déférente — Exclusion refusée, appel rejeté | Interprétation législative — Interprétation d’infraction — Notion d’« importer » — Bell c. La Reine — McClelland c. R., R. v. Okojie — L’importation se termine-t-elle lorsque la drogue franchit la frontière canadienne ? — Rejet de l’importation « complète en fait » — Stare decisis en interprétation des lois — Définition clarifiée, appel rejeté | Preuve — Preuve circonstancielle — Conduite postérieure au fait…",
-"questions": "La déclaration de culpabilité doit-elle être infirmée? Les policiers avaient-ils des motifs suffisants pour arrêter l’appelant? L’exclusion de l’ensemble de la preuve était-elle justifiée? L’importation se termine-t-elle lorsque la drogue franchit la frontière canadienne?",
-"resultat": "Pourvoi recherchant un acquittement complet; Appel rejeté; Conversations interceptées exclues; Exclusion de la preuve; Exclusion refusée; appel rejeté",
+"questions": "La déclaration de culpabilité de l'appelant pour importation de cocaïne et possession en vue d'en faire le trafic doit-elle être infirmée ? Les policiers disposaient-ils de motifs raisonnables et probables pour procéder à son arrestation dans un entrepôt à la suite d'une livraison contrôlée ? Le délai dans la mise en œuvre du droit à l'avocat justifiait-il l'exclusion de l'ensemble de la preuve en vertu du paragraphe 24(2) de la Charte ? L'infraction d'importation se termine-t-elle lorsque la drogue franchit la frontière canadienne ?",
+"resultat": "L'appel a été rejeté et la déclaration de culpabilité a été confirmée.",
 "dispositions": "Charte canadienne; Charte, art. 8 et 9; Charte, al. 10a) et 10b), par. 24(2)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (importation de cocaïne). Éléments de contexte : possession en vue d’en faire le trafic; déclaration de culpabilité contestée; conduite lors d’une livraison contrôlée et arrestation dans un entrepôt.",
-"motifs": "Motifs raisonnables et probables. Absence de lien avec la preuve matérielle retenue. Stare decisis en interprétation des lois. Jurisprudence appliquée : R. c. Grant; Bell c. La Reine; McClelland c. R; R. v. Okojie.",
+"faits": "Donciu a été reconnu coupable d'importation de cocaïne et de possession en vue d'en faire le trafic à la suite d'une livraison contrôlée et d'une arrestation dans un entrepôt. Il conteste sa déclaration de culpabilité en appel, invoquant notamment une arrestation illégale, une violation de ses droits constitutionnels protégés par les articles 8, 9 et 10 de la Charte, ainsi qu'une mauvaise interprétation de la notion juridique d'importation.",
+"motifs": "La Cour d'appel a rejeté l'argumentation de l'appelant en s'appuyant sur l'examen des autorisations judiciaires et des critères établis en matière de motifs raisonnables et probables, concluant que l'arrestation n'était pas arbitraire malgré l'exclusion de certaines conversations interceptées. Elle a également jugé que le délai dans l'exercice du droit à l'avocat n'avait aucun lien avec la preuve matérielle retenue et que la mise en balance effectuée par le juge de première instance conformément à l'arrêt Grant était déférente. Enfin, analysant la jurisprudence applicable en matière d'interprétation législative, dont l'arrêt Bell c. La Reine, la Cour a rejeté la théorie de l'importation « complète en fait ».",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -282,7 +331,14 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq1156/2023qccq1156.html"
 }
 ],
-"historique_v": 2
+"historique_v": 2,
+"en": {
+"questions": "Should the appellant's conviction for importing cocaine and possession for the purpose of trafficking be set aside? Did the police have reasonable and probable grounds to arrest him in a warehouse following a controlled delivery? Did the delay in implementing his right to counsel justify excluding all the evidence pursuant to subsection 24(2) of the Charter? Does the offence of importation end when the drugs cross the Canadian border?",
+"faits": "Donciu was convicted of importing cocaine and possession for the purpose of trafficking following a controlled delivery and an arrest in a warehouse. He appealed his conviction, arguing notably an unlawful arrest, a violation of his constitutional rights under sections 8, 9, and 10 of the Charter, and an erroneous legal interpretation of the concept of importation.",
+"motifs": "The Court of Appeal dismissed the appellant's arguments based on its review of the judicial authorizations and the criteria governing reasonable and probable grounds, concluding that the arrest was not arbitrary despite the exclusion of certain intercepted communications. It also held that the delay in exercising the right to counsel had no nexus to the retained material evidence and that the balancing exercise conducted by the trial judge pursuant to R. v. Grant was entitled to deference. Finally, analyzing the applicable case law on statutory interpretation, including Bell v. The Queen, the Court rejected the theory of importation being 'complete in fact'.",
+"resultat": "The appeal was dismissed and the conviction was upheld."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -290,18 +346,18 @@
 "reference": "2026 QCCQ 5177",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-29",
-"resume": "La Cour du Québec se prononce en matière de fouille, perquisition ou saisie abusive (détention arbitraire). Éléments de contexte : violations des art. 8 et 9 constatées; inopérabilité invoquée dans une affaire pendante; interception qualifiée de détention arbitraire.",
+"resume": "M. Florian fait face à des accusations criminelles et réglementaires en matière de sécurité routière. L'accusé conteste la légalité de son interception routière et soutient avoir subi un profilage racial, tout en demandant l'exclusion de la preuve obtenue.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5177/2026qccq5177.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5177",
 "trouve_le": "2026-09-29",
 "source_resume": "Constitution — Charte canadienne des droits et libertés — Fouille, perquisition ou saisie abusive — Détention arbitraire — L’ordre d’échantillon d’haleine découle-t-il d’une détention arbitraire? — Code criminel, art. 320.27(1) — Code de la sécurité routière, art. 636 — Procureur général du Québec c. Luamba — R. c. Albashir — Violations des art. 8 et 9 constatées | Infractions criminelles et réglementaires — Sécurité routière — Interception routière — L’interception fondée sur l’art. 636 du Code de la sécurité routière était-elle légale? — Procureur général du Québec c. Luamba — Inopérabilité invoquée dans une affaire pendante — Interception qualifiée de détention arbitraire — Pouvoir d’interception aléatoire écarté — Détention arbitraire retenue | Droits et libertés — Égalité et non-discrimination — Profilage racial — La preuve permet-elle d’inférer un profilage racial, conscient ou inconscient? — Test de l’observateur raisonnable bien renseigné — Peart c. Peel Regional Police Services Board — Notion d’« étincelle de preuve » — Lien de connexité non démontré — Allégation de profilage racial rejetée | Constitution — Réparation constitutionnelle — Exclusion de la preuve — La preuve doit-elle être exclue en vertu de l’art. 24(2) de la Charte? — R. c. Grant — Gravité de la conduite, incidence sur les droits, intérêt de la société — Bonne foi policière retenue — Preuve objective et fiable, essentielle — Requête en exclusion rejetée",
-"questions": "L’ordre d’échantillon d’haleine découle-t-il d’une détention arbitraire? L’interception fondée sur l’art. 636 du Code de la sécurité routière était-elle légale? La preuve permet-elle d’inférer un profilage racial, conscient ou inconscient? La preuve doit-elle être exclue en vertu de l’art. 24(2) de la Charte?",
-"resultat": "Allégation de profilage racial rejetée; Exclusion de la preuve; Requête en exclusion rejetée",
+"questions": "L'ordre d'échantillon d'haleine découle-t-il d'une détention arbitraire? L'interception fondée sur l'article 636 du Code de la sécurité routière était-elle légale? La preuve permet-elle d'inférer un profilage racial, conscient ou inconscient? La preuve doit-elle être exclue en vertu de l'article 24(2) de la Charte?",
+"resultat": "La requête en exclusion de la preuve est rejetée.",
 "dispositions": "Charte canadienne des droits et libertés; Code criminel, art. 320.27(1); Code de la sécurité routière, art. 636",
-"faits": "La Cour du Québec se prononce en matière de fouille, perquisition ou saisie abusive (détention arbitraire). Éléments de contexte : violations des art. 8 et 9 constatées; inopérabilité invoquée dans une affaire pendante; interception qualifiée de détention arbitraire.",
-"motifs": "Pouvoir d’interception aléatoire écarté. Détention arbitraire retenue. Test de l’observateur raisonnable bien renseigné. Lien de connexité non démontré. Jurisprudence appliquée : Québec c. Luamba; R. c. Albashir; Peart c. Peel Regional Police Services Board; R. c. Grant.",
+"faits": "M. Florian fait face à des accusations criminelles et réglementaires en matière de sécurité routière. L'accusé conteste la légalité de son interception routière et soutient avoir subi un profilage racial, tout en demandant l'exclusion de la preuve obtenue.",
+"motifs": "Le tribunal retient la détention arbitraire en raison de l'inopérabilité du pouvoir d'interception aléatoire de l'article 636 du Code de la sécurité routière, mais rejette l'allégation de profilage racial faute d'un lien de connexité suffisant démontrant l'étincelle de preuve requise. Analysant la requête en exclusion de la preuve selon les critères de l'arrêt Grant, il conclut à la bonne foi policière et au caractère essentiel de la preuve objective et fiable, écartant ainsi l'application de l'article 24(2).",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -311,7 +367,14 @@
 "Interception (636 C.s.r. et common law)",
 "Échantillons d'haleine",
 "Dépistage obligatoire (320.27-320.28)"
-]
+],
+"en": {
+"questions": "Does the breath sample demand stem from an arbitrary detention? Was the traffic stop based on section 636 of the Highway Safety Code lawful? Does the evidence allow for an inference of racial profiling, conscious or unconscious? Should the evidence be excluded pursuant to section 24(2) of the Charter?",
+"faits": "Mr. Florian faces criminal and regulatory driving-related charges. The accused challenges the legality of his traffic stop, alleges racial profiling, and seeks the exclusion of the obtained evidence.",
+"motifs": "The court finds an arbitrary detention due to the inoperability of the random stopping power under section 636 of the Highway Safety Code, but dismisses the racial profiling allegation for failing to establish the requisite nexus and spark of evidence. Analyzing the exclusion application under the Grant framework, the court upholds the police officers' good faith and the essential nature of the objective and reliable evidence, thereby refusing to apply section 24(2).",
+"resultat": "The application for exclusion of evidence is dismissed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -319,18 +382,18 @@
 "reference": "2026 QCCA 1294",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-29",
-"resume": "La Cour d'appel du Québec se prononce en matière de détermination de la peine (appel). Éléments de contexte : absolution conditionnelle (art. 730 C.cr.); refus d’absolution conditionnelle pour escroquerie et méfait public; omission d’envisager l’art. 742.1 C.cr.",
+"resume": "Meftouh était accusé d'escroquerie et de méfait public, et se voyait reprocher des infractions menant à une peine d'emprisonnement ainsi qu'à une ordonnance de remboursement au bénéfice de la victime et de l'assureur. La poursuite s'opposait à l'absolution conditionnelle et soumettait la question de la peine appropriée.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1294/2026qcca1294.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1294",
 "trouve_le": "2026-09-29",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Appel — Absolution conditionnelle (art. 730 C.cr.) — Refus d’absolution conditionnelle pour escroquerie et méfait public — Erreur révisable, corridor d’intervention en appel — L’absolution nuirait-elle à l’intérêt public? — Objectifs pénologiques (art. 718, 718.2 C.cr.), proportionnalité individualisée — Appel rejeté sur l’absolution | Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement avec sursis — Omission d’envisager l’art. 742.1 C.cr. — Le juge devait-il envisager sérieusement l’emprisonnement dans la collectivité? — Erreur de principe, modération (art. 718.2d) C.cr.) — Substitution de la peine, conditions de sursis plus restrictives au début — Appel accueilli en partie, peine substituée | Infractions criminelles et réglementaires — Détermination de la peine — Dédommagement — Ordonnance de remboursement (art. 738 C.cr.) — Le montant doit-il refléter les pertes de la victime plutôt que le profit? — Perte subie par l’assureur, preuve non contestée — Référence au Traité général de preuve et de procédure pénales 2025, R. v. Eizenga — Pouvoir discrétionnaire, totalité et réhabilitation — Ordonnance confirmée, remboursement ordonné",
-"questions": "L’absolution nuirait-elle à l’intérêt public? Le juge devait-il envisager sérieusement l’emprisonnement dans la collectivité? Le montant doit-il refléter les pertes de la victime plutôt que le profit?",
-"resultat": "Appel rejeté sur l’absolution; Emprisonnement avec sursis; conditions de sursis plus restrictives au début; Appel accueilli en partie; peine substituée; Ordonnance confirmée; remboursement ordonné",
+"questions": "Le juge de première instance a-t-il commis une erreur révisable en refusant d'accorder une absolution conditionnelle pour escroquerie et méfait public? Le juge a-t-il erré en omettant d'envisager l'emprisonnement avec sursis et le montant d'une ordonnance de dédommagement reflétant les pertes de la victime?",
+"resultat": "L'appel a été rejeté en ce qui concerne l'absolution et accueilli en partie pour substituer la peine d'emprisonnement avec sursis, tout en confirmant l'ordonnance de dédommagement.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière de détermination de la peine (appel). Éléments de contexte : absolution conditionnelle (art. 730 C.cr.); refus d’absolution conditionnelle pour escroquerie et méfait public; omission d’envisager l’art. 742.1 C.cr.",
-"motifs": "Erreur révisable, corridor d’intervention en appel. Objectifs pénologiques (art. 718, 718.2 C.cr.), proportionnalité individualisée. Erreur de principe, modération (art. 718.2d) C.cr.). Jurisprudence appliquée : R. v. Eizenga.",
+"faits": "Meftouh était accusé d'escroquerie et de méfait public, et se voyait reprocher des infractions menant à une peine d'emprisonnement ainsi qu'à une ordonnance de remboursement au bénéfice de la victime et de l'assureur. La poursuite s'opposait à l'absolution conditionnelle et soumettait la question de la peine appropriée.",
+"motifs": "La Cour d'appel a jugé que l'absolution nuirait à l'intérêt public en raison des objectifs pénologiques et de la proportionnalité individualisée, confirmant ainsi le refus d'absolution. Toutefois, elle a conclu à une erreur de principe quant à l'omission d'envisager sérieusement l'emprisonnement dans la collectivité selon l'article 742.1 du Code criminel, ce qui a mené à une substitution de peine avec des conditions de sursis plus restrictives au début. Enfin, l'ordonnance de dédommagement a été confirmée puisque le montant reflète adéquatement les pertes de la victime et de l'assureur sur la base de la preuve non contestée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -370,7 +433,14 @@
 }
 ],
 "contexte": "Infractions criminelles et réglementaires — Appels de la peine — Requête en autorisation non contestée — Critères de l’al. 675(1)b) C.cr. — La Cour d’appel doit-elle autoriser l’appel de la sentence? — Observations des parties prises en compte — Décision rendue sur procès-verbal — Dépôt des exposés et gestion fixés — Autorisation accordée | Infractions criminelles et réglementaires — Appels de la  — Infractions criminelles et réglementaires — Détermination de la peine — Méfait public et escroquerie — Proportionnalité examinée, art. 718.1 C.cr. — Objectifs et principes, art. 718.2 C.cr. — La sanction reflète-t-elle la gravité et la culpabilité morale? — Références à R. c. Lacasse, R. c. Parranto, R. c. Proulx — Principe de totalité, art. 718.2c) — Emprisonnement discontinu 60 jours, Probation ",
-"historique_v": 2
+"historique_v": 2,
+"en": {
+"questions": "Did the trial judge commit a reviewable error in refusing a conditional discharge for fraud and public mischief? Did the judge err by failing to seriously consider a conditional sentence and the appropriate amount for a restitution order reflecting the victim's losses?",
+"faits": "Meftouh was accused of fraud and public mischief, facing allegations leading to a sentence of imprisonment and a restitution order in favor of the victim and the insurer. The Crown opposed the conditional discharge and made submissions regarding the appropriate sentence.",
+"motifs": "The Court of Appeal held that a discharge would be contrary to the public interest considering sentencing objectives and individualized proportionality, thereby upholding the refusal of a discharge. However, it found a principle error in the failure to seriously consider a conditional sentence pursuant to section 742.1 of the Criminal Code, leading to a substitution of sentence with stricter initial conditions. Finally, the restitution order was confirmed as the amount properly reflects the losses of the victim and the insurer based on uncontested evidence.",
+"resultat": "The appeal was dismissed regarding the discharge and allowed in part to substitute a conditional sentence, while confirming the restitution order."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",

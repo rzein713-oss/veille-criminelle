@@ -28,6 +28,21 @@
 "Légitime défense",
 "Défense des biens",
 "Diligence raisonnable"
+],
+"historique": [
+{
+"ref": "2014 QCCA 2232",
+"titre": "Joseph c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2232/2014qcca2232.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 2232",
+"titre": "Joseph c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2232/2014qcca2232.html"
+}
 ]
 },
 {
@@ -81,7 +96,9 @@
 "sujets": [
 "Appel",
 "LSJPA (adolescents)"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -159,10 +176,37 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Engagement de ne pas troubler la paix (810)",
 "Crédibilité (W.(D.))",
 "Appel",
 "Harcèlement criminel"
-]
+],
+"historique": [
+{
+"ref": "2023 QCCQ 9063",
+"titre": "R. c. Latendresse",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq9063/2023qccq9063.html"
+},
+{
+"ref": "2023 QCCQ 2357",
+"titre": "R. c. Latendresse",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq2357/2023qccq2357.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2023 QCCQ 2357",
+"titre": "R. c. Latendresse",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq2357/2023qccq2357.html"
+},
+{
+"ref": "2023 QCCQ 9063",
+"titre": "R. c. Latendresse",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq9063/2023qccq9063.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Harcèlement criminel — Comportement menaçant — Art. 264(2)(d) C.cr. — Un seul incident suffit? — Lettre manuscrite livrée au domicile, recherche préalable du lieu de travail — Contexte d’obsession antérieure déterminant — R. c. J.L., R. v. Province, R. v. Ohenhen cités — Appréciation objective de l’intimidation — Culpabilité établie | Infractions crimine"
 },
 {
 "col": "decisions",
@@ -347,7 +391,9 @@
 "Appel",
 "Peine (principes)",
 "Sursis"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -371,7 +417,9 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -394,9 +442,28 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Appel",
+"Remise",
+"Drogue",
 "Peine (principes)"
-]
+],
+"historique": [
+{
+"ref": "2025 QCCA 1617",
+"titre": "Boulianne c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1617/2025qcca1617.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2025 QCCA 1617",
+"titre": "Boulianne c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1617/2025qcca1617.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels de la peine — Autorisation d’appel d’une sentence — Art. 675(1)b) C.cr. invoqué — La demande d’autorisation, non contestée, doit-elle être tranchée immédiatement ou reportée? — Gestion de l’instance d’appel de la peine — Coordination avec la requête en mise en liberté — Décision ajournée — Requête en autorisation reportée | Infractions criminelles"
 },
 {
 "col": "decisions",
@@ -427,7 +494,9 @@
 "Peine (principes)",
 "Sursis",
 "Sentence – agression sexuelle"
-]
+],
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1692,7 +1761,15 @@
 "Remise",
 "Drogue",
 "Peine (principes)"
-]
+],
+"suites": [
+{
+"ref": "2025 QCCA 1671",
+"titre": "Boulianne c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1671/2025qcca1671.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Mise en liberté en appel — Critères de l’art. 679(4) C.cr. — L’intérêt public impose-t-il la détention pendant l’appel? — Détention jugée non nécessaire — Risque de purger la peine avant l’arrêt — Conditions strictes imposées — Victimes mineures considérées — Rapport présentenciel complémentaire pris en compte — Mise en liberté ordonnée | Procéd"
 },
 {
 "col": "decisions",

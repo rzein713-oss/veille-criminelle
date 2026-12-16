@@ -3825,18 +3825,18 @@
 "reference": "2026 QCCQ 5489",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière de conduite avec capacités affaiblies (refus d’obtempérer). Éléments de contexte : connaissance de l’ordre et omission d’y donner suite; déclaration de culpabilité; problèmes pulmonaires allégués.",
+"resume": "M. Houle était accusé d'avoir commis l'infraction de refus d'obtempérer à un ordre de fournir un échantillon d'haleine à l'appareil de détection approuvé, en violation du Code criminel. L'accusé a invoqué des problèmes pulmonaires ainsi que sa proposition de se rendre à l'hôpital pour un prélèvement sanguin à titre d'excuse raisonnable, tout en contredisant la version de la policière.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5489/2026qccq5489.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5489",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Refus d’obtempérer — Code criminel, art. 320.15(1), art. 320.27 — L’infraction de refus à l’ADA est-elle une infraction d’intention générale? — Connaissance de l’ordre et omission d’y donner suite — Duchesne c. R., R. c. Anderson — Mens rea prouvée hors de tout doute raisonnable — Déclaration de culpabilité | Infractions criminelles et réglementaires — Défenses — Excuse raisonnable — Problèmes pulmonaires allégués — L’accusé a-t-il démontré une excuse raisonnable selon la prépondérance des probabilités? — R. c. Goleski, R. c. Cyr — Absence de preuve probante d’incapacité respiratoire — Capacité démontrée par le souffle d’essai — Déclaration de culpabilité | Infractions criminelles et réglementaires — Défenses — Substitution du prélèvement — Échantillon sanguin proposé — La proposition de se rendre à l’hôpital pour un prélèvement sanguin constitue-t-elle une excuse raisonnable? — R. v. Wall, R. v. Weir, R. v. Taylor — Ordre valable de fournir un échantillon d’haleine à l’ADA — Défense écartée — Déclaration de culpabilité | Preuve — Témoignages — Crédibilité et fiabilité — Appréciation de la preuve contradictoire — Le Tribunal devait-il retenir la version de l’accusé ou celle de la policière? — Foomani c. R., R. c. W.(D.) — Contradictions et exagération relevées — Témoignage policier jugé précis et cohérent — Déclaration de culpabilité",
-"questions": "L’infraction de refus à l’ADA est-elle une infraction d’intention générale? L’accusé a-t-il démontré une excuse raisonnable selon la prépondérance des probabilités? La proposition de se rendre à l’hôpital pour un prélèvement sanguin constitue-t-elle une excuse raisonnable? Le Tribunal devait-il retenir la version de l’accusé ou celle de la policière?",
-"resultat": "",
+"questions": "L'infraction de refus d'obtempérer à un ordre de fournir un échantillon d'haleine est-elle une infraction d'intention générale? L'accusé a-t-il démontré une excuse raisonnable fondée sur des problèmes pulmonaires ou sur sa proposition de subir un prélèvement sanguin? Le Tribunal devait-il retenir la version de l'accusé ou celle de la policière quant à l'appréciation de la crédibilité?",
+"resultat": "Le Tribunal a prononcé une déclaration de culpabilité à l'encontre de M. Houle.",
 "dispositions": "Code criminel, art. 320.15(1), art. 320.27",
-"faits": "La Cour du Québec se prononce en matière de conduite avec capacités affaiblies (refus d’obtempérer). Éléments de contexte : connaissance de l’ordre et omission d’y donner suite; déclaration de culpabilité; problèmes pulmonaires allégués.",
-"motifs": "Mens rea prouvée hors de tout doute raisonnable. Absence de preuve probante d’incapacité respiratoire. Capacité démontrée par le souffle d’essai. Crédibilité et fiabilité. Jurisprudence appliquée : Duchesne c. R; R. c. Anderson; R. c. Goleski; R. c. Cyr.",
+"faits": "M. Houle était accusé d'avoir commis l'infraction de refus d'obtempérer à un ordre de fournir un échantillon d'haleine à l'appareil de détection approuvé, en violation du Code criminel. L'accusé a invoqué des problèmes pulmonaires ainsi que sa proposition de se rendre à l'hôpital pour un prélèvement sanguin à titre d'excuse raisonnable, tout en contredisant la version de la policière.",
+"motifs": "Le Tribunal a rappelé que le refus d'obtempérer est une infraction d'intention générale dont la mens rea a été prouvée hors de tout doute raisonnable par la connaissance de l'ordre et l'omission d'y donner suite, en s'appuyant sur la jurisprudence applicable. L'excuse raisonnable fondée sur des problèmes pulmonaires a été écartée en l'absence de preuve probante d'incapacité respiratoire, la capacité ayant par ailleurs été démontrée par le souffle d'essai, tout comme la proposition de substitution par un prélèvement sanguin face à un ordre valable. Enfin, appliquant les principes relatifs à la crédibilité et à l'appréciation de la preuve contradictoire, le Tribunal a rejeté la version de l'accusé, entachée de contradictions et d'exagération, pour privilégier le témoignage précis et cohérent de la policière.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -3847,7 +3847,14 @@
 "Échantillons sanguins",
 "Dépistage obligatoire (320.27-320.28)",
 "Crédibilité (W.(D.))"
-]
+],
+"en": {
+"questions": "Is the offence of refusal to comply with a demand for a breath sample a general intent offence? Did the accused establish a reasonable excuse based on alleged lung conditions or the proposal to undergo a blood test? Should the Court have accepted the version of the accused or that of the police officer in assessing credibility?",
+"faits": "Mr. Houle was charged with the offence of failing or refusing to comply with a demand to provide a breath sample into an approved screening device under the Criminal Code. The accused raised alleged lung problems and his proposal to go to the hospital for a blood test as a reasonable excuse, while contradicting the testimony of the police officer.",
+"motifs": "The Court reiterated that the offence of refusal is a general intent offence for which the mens rea was proven beyond a reasonable doubt by the knowledge of the demand and the failure to comply, relying on applicable case law. The reasonable excuse based on pulmonary issues was dismissed due to the lack of probative evidence of respiratory incapacity, as capacity was demonstrated by the test breath, and the defense regarding the substitution of a blood sample in the face of a valid demand was also rejected. Finally, applying principles governing credibility and the assessment of contradictory evidence, the Court rejected the version of the accused, which contained contradictions and exaggeration, in favor of the precise and consistent testimony of the police officer.",
+"resultat": "The Court entered a finding of guilt against Mr. Houle."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -3855,24 +3862,31 @@
 "reference": "2026 QCCQ 5486",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (proportionnalité, individualisation). Éléments de contexte : peines concurrentes et consécutives; infractions d’un même événement; intérêts sociaux distincts, pouvoir discrétionnaire.",
+"resume": "L'accusé Leroux-Bergeron a fait face à des infractions criminelles et réglementaires dans le cadre d'un dossier de détermination de la peine, soulevant des questions relatives à l'emprisonnement avec sursis, aux peines concurrentes ou consécutives, aux conditions d'ordonnance et à la suramende compensatoire.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5486/2026qccq5486.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5486",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement avec sursis — Code criminel, art. 742.1 — Code criminel, art. 718 à 718.2 — Le sursis met-il en danger la sécurité de la collectivité et respecte-t-il les objectifs de la peine ? — R. c. Proulx — R. c. Fedele — Proportionnalité, individualisation — Emprisonnement avec sursis accordé | Infractions criminelles et réglementaires — Détermination de la peine — Peines concurrentes et consécutives — Infractions d’un même événement — Les peines doivent-elles être consécutives malgré la proximité temporelle ? — R. c. Bertrand Marchand — R. c. Guerrero Silva — Intérêts sociaux distincts, pouvoir discrétionnaire — Peines consécutives imposées en partie | Infractions criminelles et réglementaires — Détermination de la peine — Conditions d’ordonnance de sursis — Bracelet antirapprochement — Quelles conditions assurer la protection des victimes et la dénonciation ? — Port du bracelet antirapprochement — Assignation à résidence, couvre-feu — Travaux communautaires, suivi par agent de surveillance — Conditions contraignantes ordonnées | Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire et frais — Code criminel, art. 737(2.1)a) — Code criminel, art. 809(1) — Le délinquant doit-il être dispensé du paiement vu un préjudice injustifié ? — Situation financière et professionnelle — Dispense accordée — Suramende et frais non imposés",
-"questions": "Le sursis met-il en danger la sécurité de la collectivité et respecte-t-il les objectifs de la peine? Les peines doivent-elles être consécutives malgré la proximité temporelle? Quelles conditions assurer la protection des victimes et la dénonciation? Le délinquant doit-il être dispensé du paiement vu un préjudice injustifié?",
-"resultat": "Emprisonnement avec sursis; Emprisonnement avec sursis accordé; Peines consécutives imposées en partie; Conditions d’ordonnance de sursis; Conditions contraignantes ordonnées; Dispense accordée; Suramende et frais non imposés",
+"questions": "Est-ce que l'imposition d'un emprisonnement avec sursis respecte les objectifs de la peine et ne met pas en danger la sécurité de la collectivité ? Les peines doivent-elles être consécutives malgré la proximité temporelle des infractions ? Quelles conditions d'ordonnance de sursis assurent la protection des victimes et la dénonciation ? Le délinquant doit-il être dispensé du paiement de la suramende compensatoire et des frais vu un préjudice injustifié ?",
+"resultat": "L'emprisonnement avec sursis a été accordé, des peines consécutives ont été imposées en partie, des conditions contraignantes ont été ordonnées et la dispense de la suramende et des frais a été accordée.",
 "dispositions": "Code criminel, art. 742.1; Code criminel, art. 718 à 718.2; Code criminel, art. 737(2.1)a); Code criminel, art. 809(1)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (proportionnalité, individualisation). Éléments de contexte : peines concurrentes et consécutives; infractions d’un même événement; intérêts sociaux distincts, pouvoir discrétionnaire.",
-"motifs": "Jurisprudence appliquée : R. c. Proulx; R. c. Fedele; R. c. Bertrand Marchand; R. c. Guerrero Silva.",
+"faits": "L'accusé Leroux-Bergeron a fait face à des infractions criminelles et réglementaires dans le cadre d'un dossier de détermination de la peine, soulevant des questions relatives à l'emprisonnement avec sursis, aux peines concurrentes ou consécutives, aux conditions d'ordonnance et à la suramende compensatoire.",
+"motifs": "S'appuyant sur les principes de proportionnalité et d'individualisation ainsi que sur la jurisprudence applicable, notamment les arrêts R. c. Proulx, R. c. Fedele, R. c. Bertrand Marchand et R. c. Guerrero Silva, le tribunal a évalué les critères prévus au Code criminel concernant le sursis, la consécutivité des peines, les conditions contraignantes incluant le port du bracelet antirapprochement et la situation financière pour la dispense de la suramende.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Peine (principes)",
 "Sursis"
-]
+],
+"en": {
+"questions": "Does the imposition of a conditional sentence respect the objectives of sentencing and not endanger the safety of the community? Should the sentences be consecutive despite the temporal proximity of the offenses? What conditions of the conditional sentence order ensure the protection of victims and denunciation? Should the offender be exempted from paying the victim surcharge and fees due to undue hardship?",
+"faits": "The accused Leroux-Bergeron faced criminal and regulatory offenses in a sentencing proceeding raising issues regarding a conditional sentence, consecutive versus concurrent sentences, order conditions, and the victim surcharge.",
+"motifs": "Relying on the principles of proportionality and individualization as well as applicable case law, notably R. c. Proulx, R. c. Fedele, R. c. Bertrand Marchand, and R. c. Guerrero Silva, the court evaluated the Criminal Code criteria regarding the conditional sentence, consecutive sentences, stringent conditions including the anti-approach bracelet, and financial circumstances for the surcharge exemption.",
+"resultat": "A conditional sentence was granted, sentences were imposed partially consecutively, restrictive conditions were ordered, and the exemption from the surcharge and fees was granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -3880,24 +3894,32 @@
 "reference": "2026 QCCQ 5155",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière d’omission ou refus (ADA). Éléments de contexte : FLOW INS, embout buccal non remplacé; difficultés respiratoires alléguées.",
+"resume": "M. Morin était accusé d'avoir omis ou refusé de fournir un échantillon d'haleine conformément à l'article 320.15(1) du Code criminel. La poursuite a invoqué une omission équivoque lors de l'utilisation d'un appareil approuvé (FLOW INS avec embout buccal non remplacé), tandis que l'accusé a invoqué la panique, l'anxiété et des difficultés respiratoires comme excuse raisonnable.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5155/2026qccq5155.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5155",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Omission ou refus — ADA — Code criminel, art. 320.15(1) — Code criminel, art. 320.19(1)b) — Le ministère public a-t-il démontré l’actus reus et la mens rea? — Omission équivoque — FLOW INS, embout buccal non remplacé — R. c. Lewko, R. c. Tremblay, R. v. Tavangari — Acquittement prononcé | Infractions criminelles et réglementaires — Défenses — Excuse raisonnable — Panique, anxiété — Difficultés respiratoires alléguées — La combinaison panique et détresse émotionnelle constitue-t-elle une excuse raisonnable? — Fardeau de présentation, fardeau du ministère public — R. c. Tremblay, R. c. Lewko, R. c. Bolduc — Défense retenue à titre subsidiaire — Acquittement prononcé",
-"questions": "Le ministère public a-t-il démontré l’actus reus et la mens rea? La combinaison panique et détresse émotionnelle constitue-t-elle une excuse raisonnable?",
-"resultat": "Acquittement prononcé",
+"questions": "Le ministère public a-t-il démontré l'actus reus et la mens rea pour l'infraction d'omission ou refus? La combinaison de panique, d'anxiété et de difficultés respiratoires constitue-t-elle une excuse raisonnable?",
+"resultat": "Un acquittement a été prononcé.",
 "dispositions": "Code criminel, art. 320.15(1); Code criminel, art. 320.19(1)b)",
-"faits": "La Cour du Québec se prononce en matière d’omission ou refus (ADA). Éléments de contexte : FLOW INS, embout buccal non remplacé; difficultés respiratoires alléguées.",
-"motifs": "Fardeau de présentation, fardeau du ministère public. Défense retenue à titre subsidiaire. Jurisprudence appliquée : R. c. Lewko; R. c. Tremblay; R. v. Tavangari; R. c. Bolduc.",
+"faits": "M. Morin était accusé d'avoir omis ou refusé de fournir un échantillon d'haleine conformément à l'article 320.15(1) du Code criminel. La poursuite a invoqué une omission équivoque lors de l'utilisation d'un appareil approuvé (FLOW INS avec embout buccal non remplacé), tandis que l'accusé a invoqué la panique, l'anxiété et des difficultés respiratoires comme excuse raisonnable.",
+"motifs": "Le tribunal a analysé la preuve au regard des critères de l'actus reus et de la mens rea, ainsi que de la défense d'excuse raisonnable fondée sur la détresse émotionnelle et les difficultés respiratoires, en s'appuyant sur la jurisprudence pertinente (R. c. Lewko, R. c. Tremblay, R. c. Bolduc, R. v. Tavangari). Le fardeau de présentation et le fardeau du ministère public ont été évalués pour conclure à l'application de la défense à titre subsidiaire.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
 "ADA (appareil de détection approuvé)",
-"Refus (ADA, échantillons)"
-]
+"Refus (ADA, échantillons)",
+"Échantillons d'haleine"
+],
+"en": {
+"questions": "Did the Crown prove the actus reus and mens rea for the offence of failure or refusal? Does the combination of panic, anxiety, and alleged breathing difficulties constitute a reasonable excuse?",
+"faits": "Mr. Morin was charged with failing or refusing to provide a breath sample pursuant to section 320.15(1) of the Criminal Code. The Crown alleged an equivocal omission involving an approved instrument (FLOW INS with unreplaced mouthpiece), while the accused raised panic, anxiety, and breathing difficulties as a reasonable excuse.",
+"motifs": "The court analyzed the evidence regarding the actus reus and mens rea as well as the defense of reasonable excuse based on emotional distress and breathing difficulties, relying on relevant case law (R. c. Lewko, R. c. Tremblay, R. c. Bolduc, R. v. Tavangari). The evidentiary burden and the Crown's burden were assessed, leading to the acceptance of the defense in the alternative.",
+"resultat": "An acquittal was entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -3905,18 +3927,18 @@
 "reference": "2026 QCCQ 4852",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière de peine (agressions sexuelles sur des enfants). Éléments de contexte : durée et fréquence « exceptionnelles », victimes très jeunes; position d’autorité, victimes enfants; absence d’empathie, de remords et de regrets.",
+"resume": "L'accusé a comparu sous de multiples chefs d'agression sexuelle, de contacts sexuels et de défaut de respecter une condition de remise en liberté visant des victimes très jeunes. La poursuite et la défense ont débattu de la détermination de la peine, notamment en raison de la position d'autorité de l'accusé, de la durée et de la fréquence « exceptionnelles » des infractions, ainsi que de son absence d'empathie, de remords et de regrets.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4852/2026qccq4852.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4852",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Peine — Agressions sexuelles sur des enfants — Code criminel, par. 486.4(1) — R. c. Friesen — Une peine globale doit-elle être rajustée à la hausse pour refléter la gravité? — Durée et fréquence « exceptionnelles », victimes très jeunes — Peine totale fixée avec soustraction de la détention préventive — Emprisonnement ordonné | Infractions criminelles et réglementaires — Détermination de la peine — Facteurs aggravants et atténuants — Position d’autorité, victimes enfants — Absence d’empathie, de remords et de regrets — Quels facteurs aggravants et atténuants dominent l’analyse de la peine? — Casier judiciaire presque vierge seul atténuant retenu — Peine située dans le haut de la fourchette — Emprisonnement ordonné | Infractions criminelles et réglementaires — Peines multiples — Concurrence et consécutivité — Multiples chefs d’agression sexuelle, contacts sexuels — Défaut de respecter une condition de remise en liberté — Le Tribunal devait-il imposer des peines consécutives et concurrentes pour une peine globale? — Chefs principaux concurrentiels — Peines consécutives pour certains chefs — Peine globale structurée | Infractions criminelles et réglementaires — Crédit pour détention — Détention préventive — Soustraction du crédit au total d’emprisonnement — Décompte en jours « majorés » — Le crédit pour la détention préventive devait-il être soustrait pour établir la peine à purger? — Crédit appliqué « en date d’aujourd’hui » —…",
-"questions": "Une peine globale doit-elle être rajustée à la hausse pour refléter la gravité? Quels facteurs aggravants et atténuants dominent l’analyse de la peine? Le Tribunal devait-il imposer des peines consécutives et concurrentes pour une peine globale? Le crédit pour la détention préventive devait-il être soustrait pour établir la peine à purger?",
-"resultat": "Peine totale fixée avec soustraction de la détention préventive; Emprisonnement ordonné",
+"questions": "Une peine globale pour des agressions sexuelles sur des enfants doit-elle être rajustée à la hausse pour refléter la gravité? Quels facteurs aggravants et atténuants dominent l'analyse de la peine? Le Tribunal devait-il imposer des peines consécutives et concurrentes pour une peine globale? Le crédit pour la détention préventive devait-il être soustrait pour établir la peine à purger?",
+"resultat": "Une peine d'emprisonnement a été ordonnée après la soustraction de la détention préventive.",
 "dispositions": "Code criminel, par. 486.4(1)",
-"faits": "La Cour du Québec se prononce en matière de peine (agressions sexuelles sur des enfants). Éléments de contexte : durée et fréquence « exceptionnelles », victimes très jeunes; position d’autorité, victimes enfants; absence d’empathie, de remords et de regrets.",
-"motifs": "Facteurs aggravants et atténuants. Casier judiciaire presque vierge seul atténuant retenu. Peine située dans le haut de la fourchette. Jurisprudence appliquée : R. c. Friesen.",
+"faits": "L'accusé a comparu sous de multiples chefs d'agression sexuelle, de contacts sexuels et de défaut de respecter une condition de remise en liberté visant des victimes très jeunes. La poursuite et la défense ont débattu de la détermination de la peine, notamment en raison de la position d'autorité de l'accusé, de la durée et de la fréquence « exceptionnelles » des infractions, ainsi que de son absence d'empathie, de remords et de regrets.",
+"motifs": "S'appuyant sur le principe de la peine globale et la jurisprudence, notamment l'arrêt R. c. Friesen, le Tribunal a évalué la gravité objective et subjective des gestes ainsi que les facteurs aggravants liés à la position d'autorité et au jeune âge des victimes. Le Tribunal a retenu le casier judiciaire presque vierge comme seul facteur atténuant, puis a structuré une peine se situant dans le haut de la fourchette en combinant des peines concurrentes et consécutives, tout en soustrayant le crédit pour la détention préventive calculé en jours majorés.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -3927,7 +3949,14 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle",
 "Sentence – agression sexuelle"
-]
+],
+"en": {
+"questions": "Must an overall sentence for sexual assaults against children be adjusted upward to reflect gravity? Which aggravating and mitigating factors dominate the sentencing analysis? Should the Court have imposed consecutive and concurrent sentences to form an overall sentence? Must credit for presentence custody be deducted to establish the sentence to be served?",
+"faits": "The accused faced multiple counts of sexual assault, sexual touching, and failure to comply with a release condition involving very young victims. The Crown and the defense debated sentencing, notably due to the accused's position of authority, the \"exceptional\" duration and frequency of the offenses, and his lack of empathy, remorse, and regret.",
+"motifs": "Relying on the principle of the totality of the sentence and case law, notably R. v. Friesen, the Court assessed the objective and subjective gravity of the acts as well as aggravating factors related to the position of authority and the young age of the victims. The Court considered the nearly clean criminal record as the sole mitigating factor, structured a sentence in the upper range by combining concurrent and consecutive sentences, and deducted credit for presentence custody calculated on an enhanced basis.",
+"resultat": "A term of imprisonment was ordered following the deduction of presentence custody."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -3935,26 +3964,34 @@
 "reference": "2026 QCCQ 4849",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (violence contre une partenaire intime). Éléments de contexte : voies de fait par étranglement, voies de fait et séquestration; caractère troublant des faits, attaque prolongée; emprisonnement dans la collectivité.",
+"resume": "M. Garcia-Davila a commis des infractions de violence contre une partenaire intime, soit des voies de fait par étranglement, des voies de fait et une séquestration, lors d'une attaque prolongée et troublante. L'accusé n'avait aucun antécédent judiciaire.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4849/2026qccq4849.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4849",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Violence contre une partenaire intime — Voies de fait par étranglement, voies de fait et séquestration — Caractère troublant des faits, attaque prolongée — Rapport présentenciel considéré — Absence d’antécédents judiciaires retenue — Emprisonnements dans la collectivité imposés concurremment — Probation ordonnée | Infractions criminelles et réglementaires — Emprisonnement — Emprisonnement dans la collectivité — Le ministère public réclamait-il une incarcération ferme incompatible avec l’étranglement ? — Comparaison avec R. c. Boyer, R. c. Yektas et R. c. T.L. — Valeur dissuasive et dénonciation de l’étranglement évoquées — Sécurité de la population jugée non compromise — Emprisonnement dans la collectivité ordonné | Infractions criminelles et réglementaires — Principes de détermination de la peine — Peines les moins contraignantes — Code criminel, art. 718.2d) — La cour a-t-elle l’obligation d’envisager une peine moins contraignante avant l’incarcération ? — Gravité des prises d’étouffement appuyée par R. c. Hodgson et R v Prevost — Strangulation reconnue comme forme aggravée dans R. c. Yektas — Peine dans la collectivité retenue | Infractions criminelles et réglementaires — Peine globale — Probation — Les peines concurrentes et la probation reflètent-elles la gravité et le risque évalué à modéré ? — Rôle du rapport présentenciel, suivi proposé sur la gestion des émotions — Nature punitive de…",
-"questions": "Le ministère public réclamait-il une incarcération ferme incompatible avec l’étranglement? La cour a-t-elle l’obligation d’envisager une peine moins contraignante avant l’incarcération? Les peines concurrentes et la probation reflètent-elles la gravité et le risque évalué à modéré?",
-"resultat": "Emprisonnements dans la collectivité imposés concurremment; Probation ordonnée; Emprisonnement dans la collectivité ordonné",
+"questions": "Le ministère public pouvait-il réclamer une incarcération ferme pour des voies de fait par étranglement, voies de fait et séquestration dans un contexte de violence conjugale, ou une peine purgée dans la collectivité était-elle appropriée?",
+"resultat": "Des peines d'emprisonnement dans la collectivité imposées concurremment et une ordonnance de probation ont été prononcées contre l'accusé.",
 "dispositions": "Code criminel, art. 718.2d)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (violence contre une partenaire intime). Éléments de contexte : voies de fait par étranglement, voies de fait et séquestration; caractère troublant des faits, attaque prolongée; emprisonnement dans la collectivité.",
-"motifs": "Rapport présentenciel considéré. Absence d’antécédents judiciaires retenue. Principes de détermination de la peine. Peine dans la collectivité retenue. Jurisprudence appliquée : R. c. Boyer; R. c. Yektas et R. c. T.L; R. c. Hodgson et R v Prevost; R. c. Yektas.",
+"faits": "M. Garcia-Davila a commis des infractions de violence contre une partenaire intime, soit des voies de fait par étranglement, des voies de fait et une séquestration, lors d'une attaque prolongée et troublante. L'accusé n'avait aucun antécédent judiciaire.",
+"motifs": "La cour a analysé la gravité des infractions, notamment la strangulation reconnue comme forme aggravée et la nature punitive de la peine, en s'appuyant sur les principes de détermination de la peine, dont l'obligation d'envisager des sanctions moins contraignantes. Tenant compte du rapport présentenciel, de l'absence d'antécédents et du fait que la sécurité de la population n'était pas compromise, le tribunal a conclu qu'un emprisonnement dans la collectivité assorti d'une probation était adéquat.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Voies de fait",
 "Violence conjugale",
 "Peine (principes)",
+"Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"en": {
+"questions": "Could the Crown seek a custodial sentence for choking, assault, and forcible confinement in the context of intimate partner violence, or was a conditional sentence appropriate?",
+"faits": "Mr. Garcia-Davila committed offenses against an intimate partner, namely assault by choking, assault, and forcible confinement, during a prolonged and disturbing attack. The accused had no criminal record.",
+"motifs": "The court analyzed the gravity of the offenses, notably strangulation recognized as an aggravating form and the punitive nature of the sentence, relying on sentencing principles including the duty to consider less restrictive sanctions. Taking into account the pre-sentence report, the absence of a criminal record, and the fact that public safety was not compromised, the tribunal concluded that a conditional sentence accompanied by probation was appropriate.",
+"resultat": "Concurrent conditional sentences of imprisonment and a probation order were imposed against the accused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -3962,18 +3999,18 @@
 "reference": "2026 QCCQ 4841",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière d’agression sexuelle (contacts sexuels sur un enfant). Éléments de contexte : deux accusations connexes, même plaignant; négation complète des gestes reprochés; témoignage de la victime.",
+"resume": "M. Pena subissait un procès pour des infractions d'agression sexuelle et de contacts sexuels sur un enfant à l'égard du même plaignant. L'accusé a nié complètement les gestes reprochés lors de l'instance criminelle.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4841/2026qccq4841.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4841",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Contacts sexuels sur un enfant — Code criminel, par. 486.4(1) — Deux accusations connexes, même plaignant — Négation complète des gestes reprochés — Culpabilité à l’égard de l’agression sexuelle et des attouchements établie? — Fardeau de preuve rappelé — Acquittement | Preuve — Identification — Témoignage de la victime — Parade d’identification photographique — Identification franche puis « ressemble » — Le témoignage de la victime, même crédible, établit-il l’identité de l’agresseur hors de tout doute raisonnable? — Incertitude sur l’auteur retenue — Doute raisonnable — Acquittement | Procédure — Procès criminel — Appréciation de la crédibilité — R. c. W.(D.) — Analyse en trois étapes — Le juge devait-il acquitter si la version de l’accusé est crue ou soulève un doute raisonnable? — Crédibilité et logique du récit examinées — Doute raisonnable persistant — Acquittement | Preuve — Valeur probante — Identification tardive — Identification plusieurs années après les faits — Mention de ressemblance — Une identification photographique tardive et nuancée suffit-elle pour condamner? — R. c. W.(D.) appliqué à la preuve dans son ensemble — Identité non établie — Doute raisonnable — Acquittement",
-"questions": "Culpabilité à l’égard de l’agression sexuelle et des attouchements établie? Le témoignage de la victime, même crédible, établit-il l’identité de l’agresseur hors de tout doute raisonnable? Le juge devait-il acquitter si la version de l’accusé est crue ou soulève un doute raisonnable? Une identification photographique tardive et nuancée suffit-elle pour condamner?",
-"resultat": "Acquittement",
+"questions": "La culpabilité de l'accusé à l'égard des accusations d'agression sexuelle et de contacts sexuels sur un enfant est-elle établie hors de tout doute raisonnable? Le témoignage de la victime et l'identification photographique tardive suffisent-ils à établir l'identité de l'agresseur malgré les doutes?",
+"resultat": "Un acquittement a été prononcé.",
 "dispositions": "Code criminel, par. 486.4(1)",
-"faits": "La Cour du Québec se prononce en matière d’agression sexuelle (contacts sexuels sur un enfant). Éléments de contexte : deux accusations connexes, même plaignant; négation complète des gestes reprochés; témoignage de la victime.",
-"motifs": "Fardeau de preuve rappelé. Incertitude sur l’auteur retenue. Appréciation de la crédibilité. Analyse en trois étapes. Jurisprudence appliquée : R. c. W.(D.); R. c. W.(D.) appliqué à la preuve dans son ensemble.",
+"faits": "M. Pena subissait un procès pour des infractions d'agression sexuelle et de contacts sexuels sur un enfant à l'égard du même plaignant. L'accusé a nié complètement les gestes reprochés lors de l'instance criminelle.",
+"motifs": "Le tribunal a rappelé le fardeau de preuve et analysé la crédibilité selon la méthode en trois étapes de l'arrêt R. c. W.(D.). Il a souligné que l'identification photographique tardive et nuancée, où la victime a d'abord été franche puis a indiqué que l'accusé « ressemble » à l'agresseur, ne permettait pas d'établir l'identité de l'auteur hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -3981,7 +4018,14 @@
 "Crédibilité (W.(D.))",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"en": {
+"questions": "Is the accused's guilt regarding the charges of sexual assault and sexual touching of a child established beyond a reasonable doubt? Do the victim's testimony and the belated photographic identification establish the identity of the assailant despite doubts?",
+"faits": "Mr. Pena stood trial for sexual assault and sexual touching offenses against the same complainant. The accused completely denied the alleged acts during the criminal proceeding.",
+"motifs": "The court reiterated the burden of proof and analyzed credibility using the three-step framework from R. v. W.(D.). It emphasized that the delayed and nuanced photographic identification, where the victim was initially straightforward and then stated the accused 'resembled' the assailant, failed to establish the identity of the perpetrator beyond a reasonable doubt.",
+"resultat": "An acquittal was entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -3989,18 +4033,18 @@
 "reference": "2026 QCCQ 4671",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-10-01",
-"resume": "La Cour du Québec se prononce en matière d’agression sexuelle, contacts sexuels (consentement et âge de la plaignante en litige). Éléments de contexte : preuve d’ADN, actes sexuels admis; déclarations contemporaines, art. 715.1 C.cr; enregistrements vidéo de l’hôtel.",
+"resume": "M. Simo faisait face à des accusations d'agression sexuelle, de contacts sexuels, d'agression sexuelle armée et de séquestration. Les plaignantes ont allégué des gestes non consentis et une entrave, tandis que des contradictions et des trous de mémoire ont entaché leurs récits.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4671/2026qccq4671.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4671",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle, contacts sexuels — Art. 271(a) C.cr. — art. 151(a) C.cr. — art. 272(1)(d) C.cr. — art. 279(2)(a) C.cr. — Consentement et âge de la plaignante en litige — Preuve d’ADN, actes sexuels admis — Verdict sur l’ensemble des chefs, Acquittement | Preuve — Crédibilité, fiabilité — Déclarations contemporaines, art. 715.1 C.cr. — Enregistrements vidéo de l’hôtel — « Blackout » et trous de mémoire allégués — Contradictions au récit hospitalier et policier — L’absence de consentement est-elle prouvée hors de tout doute raisonnable ? — Réserves sur la transparence des plaignantes — Doute raisonnable retenu, Acquittement | Interprétation législative — Défense d’erreur sur l’âge — Art. 150.1(4) C.cr. — « air de vraisemblance » — R. c. George — R. c. Morrison — Mesures raisonnables pour s’assurer de l’âge — Défense possible sans témoignage de l’accusé — La Couronne a-t-elle réfuté croyance sincère ou mesures raisonnables ? — Défense retenue, Acquittement | Infractions criminelles et réglementaires — Séquestration — Art. 279(2)(a) C.cr. — R. c. Pritchard — Durée « significative » et contexte — Versions évolutives sur l’entrave, corridor et ascenseur — Implication précise de l’accusé demeurée nébuleuse — La preuve établit-elle une séquestration hors de tout doute raisonnable ? — Doute raisonnable sur la contrainte, Acquittement",
-"questions": "L’absence de consentement est-elle prouvée hors de tout doute raisonnable? La Couronne a-t-elle réfuté croyance sincère ou mesures raisonnables? La preuve établit-elle une séquestration hors de tout doute raisonnable?",
-"resultat": "Acquittement",
+"questions": "L'absence de consentement et la séquestration sont-elles prouvées hors de tout doute raisonnable, et la défense d'erreur sur l'âge est-elle établie ?",
+"resultat": "L'accusé est acquitté sur l'ensemble des chefs.",
 "dispositions": "Art. 271(a) C.cr; art. 151(a) C.cr; art. 272(1)(d) C.cr; art. 279(2)(a) C.cr; Art. 150.1(4) C.cr; Art. 279(2)(a) C.cr",
-"faits": "La Cour du Québec se prononce en matière d’agression sexuelle, contacts sexuels (consentement et âge de la plaignante en litige). Éléments de contexte : preuve d’ADN, actes sexuels admis; déclarations contemporaines, art. 715.1 C.cr; enregistrements vidéo de l’hôtel.",
-"motifs": "Défense d’erreur sur l’âge. Mesures raisonnables pour s’assurer de l’âge. Jurisprudence appliquée : R. c. George; R. c. Morrison; R. c. Pritchard.",
+"faits": "M. Simo faisait face à des accusations d'agression sexuelle, de contacts sexuels, d'agression sexuelle armée et de séquestration. Les plaignantes ont allégué des gestes non consentis et une entrave, tandis que des contradictions et des trous de mémoire ont entaché leurs récits.",
+"motifs": "Le tribunal a soulevé des réserves sur la transparence des plaignantes et les contradictions de leurs récits, retenant un doute raisonnable quant à l'absence de consentement et à la séquestration. De plus, la défense d'erreur sur l'âge a été retenue puisque la Couronne n'a pas réfuté l'existence de mesures raisonnables.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -4014,7 +4058,14 @@
 "Amnésie / blackout / GHB",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"en": {
+"questions": "Were the absence of consent and the confinement proven beyond a reasonable doubt, and was the defense of mistake of age established?",
+"faits": "Mr. Simo faced charges of sexual assault, sexual touching, sexual assault with a weapon, and confinement. The complainants alleged non-consensual acts and obstruction, while contradictions and memory lapses tainted their accounts.",
+"motifs": "The court expressed reservations regarding the transparency of the complainants and the contradictions in their accounts, retaining a reasonable doubt as to the absence of consent and the confinement. Furthermore, the defense of mistake of age was accepted as the Crown failed to disprove the taking of reasonable steps.",
+"resultat": "The accused is acquitted on all counts."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -4022,18 +4073,18 @@
 "reference": "2026 QCCA 1299",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-10-01",
-"resume": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (appel de culpabilité). Éléments de contexte : versions contradictoires, plainte d’agression sexuelle; ordonnance de se livrer aux autorités carcérales; prémisses factuelles erronées sur photographies.",
+"resume": "M. A.D. a été déclaré coupable d'agression sexuelle en vertu de l'alinéa 271a) du Code criminel dans le cadre d'un procès impliquant des versions contradictoires de la plaignante et de l'accusé, avec une analyse portant notamment sur la présence de sperme et sur des photographies.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1299/2026qcca1299.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1299",
 "trouve_le": "2026-10-01",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Appel de culpabilité — Code criminel, al. 271a) — Versions contradictoires, plainte d’agression sexuelle — L’appel vise-t-il la culpabilité pour agression sexuelle? — Appréciation de la crédibilité fondée sur preuve matérielle — Ordonnance de se livrer aux autorités carcérales — Appel rejeté | Preuve — Appréciation des témoignages — Erreurs manifestes et dominantes — Prémisses factuelles erronées sur photographies — Présence de sperme, inférences permises — Le juge a-t-il fondé la crédibilité sur des faits non soutenus? — R. c. A.D., éléments matériels objectifs — Erreurs non déterminantes isolées — Appel rejeté | Procédure — Appel en matière criminelle — Verdict déraisonnable — Effet cumulatif allégué des erreurs — Standard d’intervention, raisonnement illogique ou irrationnel — Le cumul des erreurs mène-t-il à un verdict déraisonnable? — R. c. Brunelle, R. c. C.P., interprétation raisonnable de la preuve — Appel rejeté",
-"questions": "L’appel vise-t-il la culpabilité pour agression sexuelle? Le juge a-t-il fondé la crédibilité sur des faits non soutenus? Le cumul des erreurs mène-t-il à un verdict déraisonnable?",
-"resultat": "Appel rejeté",
+"questions": "L'appel de la culpabilité pour agression sexuelle est-il fondé sur l'appréciation de la crédibilité, la présence d'erreurs manifestes et dominantes relatives à la preuve matérielle et photographique, ainsi que sur l'effet cumulatif allégué des erreurs menant à un verdict déraisonnable?",
+"resultat": "L'appel de l'accusé contre sa culpabilité est rejeté et une ordonnance de se livrer aux autorités carcérales est prononcée.",
 "dispositions": "Code criminel, al. 271a)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (appel de culpabilité). Éléments de contexte : versions contradictoires, plainte d’agression sexuelle; ordonnance de se livrer aux autorités carcérales; prémisses factuelles erronées sur photographies.",
-"motifs": "Appréciation de la crédibilité fondée sur preuve matérielle. Appréciation des témoignages. Erreurs manifestes et dominantes. Erreurs non déterminantes isolées. Jurisprudence appliquée : R. c. A.D; R. c. Brunelle; R. c. C.P.",
+"faits": "M. A.D. a été déclaré coupable d'agression sexuelle en vertu de l'alinéa 271a) du Code criminel dans le cadre d'un procès impliquant des versions contradictoires de la plaignante et de l'accusé, avec une analyse portant notamment sur la présence de sperme et sur des photographies.",
+"motifs": "La Cour d'appel a statué sur l'appréciation de la crédibilité fondée sur la preuve matérielle, soulignant que des erreurs non déterminantes isolées ou des prémisses factuelles erronées sur les photographies ne constituaient pas des erreurs manifestes et dominantes. Appliquant le standard d'intervention en matière de verdict déraisonnable et s'appuyant sur la jurisprudence pertinente, le tribunal a conclu que le raisonnement du juge de première instance n'était ni illogique ni irrationnel et que le cumul des erreurs alléguées n'infirmait pas la décision.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -4059,7 +4110,14 @@
 }
 ],
 "historique_v": 2,
-"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Actus reus et mens rea — Code criminel, art. 271 a) — Gestes à caractère sexuel sans consentement — Inconscience et incapacité à consentir établies — L’actus reus et la mens rea sont-ils prouvés hors de tout doute? — R. c. Barton, R. c. Ewanchuk, R. c. J.A. cités — Déclaration de culpabilité | Infractions criminelles et réglementaire"
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Actus reus et mens rea — Code criminel, art. 271 a) — Gestes à caractère sexuel sans consentement — Inconscience et incapacité à consentir établies — L’actus reus et la mens rea sont-ils prouvés hors de tout doute? — R. c. Barton, R. c. Ewanchuk, R. c. J.A. cités — Déclaration de culpabilité | Infractions criminelles et réglementaire",
+"en": {
+"questions": "Is the appeal against the sexual assault conviction founded on the assessment of credibility, alleged palpable and overriding errors concerning material and photographic evidence, and the cumulative effect of errors leading to an unreasonable verdict?",
+"faits": "Mr. A.D. was convicted of sexual assault under paragraph 271(a) of the Criminal Code in a trial involving contradictory versions from the complainant and the accused, with an analysis focusing in particular on the presence of semen and photographs.",
+"motifs": "The Court of Appeal addressed the assessment of credibility based on material evidence, emphasizing that isolated non-determinative errors or erroneous factual premises concerning the photographs did not amount to palpable and overriding errors. Applying the standard of review for an unreasonable verdict and relying on relevant case law, the court concluded that the trial judge's reasoning was neither illogical nor irrational and that the cumulative effect of the alleged errors did not invalidate the decision.",
+"resultat": "The accused's appeal against conviction is dismissed and an order to surrender into custody is issued."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 }
 ]
 }
