@@ -459,6 +459,7 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Déclarations",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Preuve vidéo et numérique",
 "Expert",
@@ -466,7 +467,10 @@
 "Arrêt des procédures",
 "Consentement",
 "Impossibilité d'agir",
+"De minimis",
 "Drogue",
+"Menaces",
+"Voies de fait",
 "Peine (principes)",
 "Délinquants dangereux"
 ],
@@ -636,7 +640,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Applicabilité du régime aux omissions de se conformer à l’OSLD? — Code criminel, art. 752, 753, 753.1, 753(4.1) — R. v. Pascal appliqué — Portée des « sévices graves à la personne » précisée — Substitution de peines déterminées aux chefs non admissibles — Déclaration et peine indéterminée annulées pour ces chefs — Peines c — Procédure — Appel criminel — Gestion des mémoires — Dépassement de la limite de 30 pages — Quelles conditions ouvrent droit à une autorisation d’outrepasser l’art. 40 R.C.a.Q.m.c.? — Référence à Poirier c. R., Simard c. R., R. c. Paul, R. c. Cliche — Critère des circonstances exceptionnelles rappelé — Contrôle exercé par un juge unique — Requête rejetée | Procédure — Appel criminel — Autorisation  — Procédure — Pouvoirs de la Cour d’appel — Requête pour accès à un ordinateur — Cour d’appel statutaire, compétence définie législativement — La Cour peut-elle ordonner à un établissement fédéral de modifier ses pratiques d’accès informatique? — Administration carcérale et sécurité invoquées — Voies appropriées évoquées : Cour supérieure ou Cour fédérale — Transfert imminent rendant la demand",
+"contexte": "Infractions criminelles et réglementaires — Délinquant dangereux — Application de l’art. 753(1)a)(i) et (ii) C.cr. — Schéma d’actes répétitifs agressifs établi — L’accusé démontre-t-il une incapacité de contrôler ses actes et une indifférence marquée aux conséquences? — Référence à Courtemanche c. R., R. c. Boutilier — Agressions sexuelles constituant des sévices graves, art. 752 C.cr. — Déclarati — Infractions criminelles et réglementaires — Appel — Voies de fait — Rencontre fortuite sur un quai de métro — Vidéo de surveillance produite — La déclaration de culpabilité est-elle justifiée malgré l’acquittement sur menaces et harcèlement? — Réaction de la victime et contexte d’hostilité retenus — Déférence aux constatations factuelles de première instance — Permission d’appeler accueillie — App — Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Applicabilité du régime aux omissions de se conformer à l’OSLD? — Code criminel, art. 752, 753, 753.1, 753(4.1) — R. v. Pascal appliqué — Portée des « sévices graves à la personne » précisée — Substitution de peines déterminées aux chefs non admissibles — Déclaration et peine indéterminée annulées pour ces chefs — Pe",
 "historique_v": 2
 },
 {
@@ -2761,12 +2765,19 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
 "Charte 11 (délais)",
+"Charte 24(2) (exclusion de la preuve)",
 "Facultés affaiblies (symptômes)",
+"Refus (ADA, échantillons)",
+"Échantillons d'haleine",
 "Délit de fuite",
 "Crédibilité (W.(D.))",
+"Communication de la preuve (Stinchcombe)",
 "Appel",
 "Arrêt des procédures",
+"Défense d'Evans / bolus drinking",
 "Non-responsabilité criminelle (troubles mentaux)"
 ],
 "historique": [
@@ -2831,7 +2842,7 @@
 },
 "ia_libre": "gemini-3.5-flash-lite",
 "historique_v": 2,
-"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Délit de fuite — Observations de témoins civils, difficultés de stationnement, départ des lieux — Comportement post‑incident retenu — Les éléments essentiels des deux chefs sont‑ils établis hors de tout doute raisonnable? — Crédibilité des témoins confirmée — Départ sans fournir nom et adresse — Déclarations de culpabi — permission d appeler — rougeau — marie-pier — parcimonie — bourbonnais"
+"contexte": "divulgation — plafond — conférence préparatoire — délais — défense — Infractions criminelles et réglementaires — Conduite avec facultés affaiblies et délit de fuite — Code criminel, art. 320.14, 320.16 — Gestion d’une requête en arrêt des procédures et exclusion — Application de R. c. Grant au remède, Charte, art. 24(2) — Les éléments essentiels de la poursuite sont-ils atteints par les violations alléguées? — Arrêt des procédures refusé, Échantillons d’haleine exc — Infractions criminelles et réglementaires — Procès criminel — Conduite avec facultés affaiblies et omission de fournir ses renseignements — Échantillons d’haleine exclus antérieurement — La preuve restante suffit-elle à établir la culpabilité? — Preuve circonstancielle, témoins civils et policiers — Références à Stellato, Graat c. La Reine, R. c. White — Appréciation globale, fardeau hors de tout  — Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Délit de fuite — Observations de témoins civils, difficultés de stationnement, départ des lieux — Comportement post‑incident retenu — Les éléments essentiels des deux chefs sont‑ils établis hors de tout doute raisonnable? — Crédibilité des témoi"
 },
 {
 "col": "decisions",
