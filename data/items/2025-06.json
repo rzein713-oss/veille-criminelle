@@ -3317,7 +3317,9 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Charte 7 (silence, justice fondamentale)",
 "Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
 "Dépistage obligatoire (320.27-320.28)",
@@ -3353,7 +3355,8 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq6985/2021qccq6985.html"
 }
 ],
-"sujets_cle": "b39718103ab6e008d014e6d785"
+"sujets_cle": "b39718103af2ccfdabc356c850",
+"contexte": "Droits et libertés — Charte canadienne — Contestation constitutionnelle en matière criminelle — Conduite avec facultés affaiblies, alcoolémie — Portée des garanties de l’al. 11d) et de l’art. 7 — Les conditions du par. 320.31(1) C.cr. assurent-elles une fiabilité suffisante? — St-Onge Lamoureux appliqué, Gubbins cité — Requête constitutionnelle rejetée | Droits et libertés — Charte, al. 11d) — Pré"
 },
 {
 "col": "decisions",
@@ -4090,9 +4093,14 @@
 "Provocation policière",
 "Confessions",
 "Déclarations",
+"Crédibilité (W.(D.))",
+"Voir-dire",
 "Preuve vidéo et numérique",
+"Expert",
 "Appel",
 "Provocation policière (piège)",
+"Autrefois acquit / convict, Kienapple",
+"Possession",
 "Infractions sexuelles envers les enfants"
 ],
 "historique": [
@@ -4110,7 +4118,8 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq8737/2021qccq8737.html"
 }
 ],
-"sujets_cle": "b39718103ac65fe7fd325a00b1"
+"sujets_cle": "b39718103a6f549cd6d6c0ec23",
+"contexte": "Infractions criminelles et réglementaires — Pornographie juvénile — Actus reus — Téléchargements BitTorrent liés à l’adresse IP du domicile — Fichiers, répertoires et titres évocateurs — L’ordinateur de l’accusé seul point de partage — Le logiciel de vigie télécharge d’un unique utilisateur — L’actus reus de mise à disposition et de distribution est-il établi? — Code criminel, art. 163.1(3), 163.1"
 },
 {
 "col": "decisions",

@@ -609,12 +609,17 @@
 "route": true,
 "suites": [
 {
+"ref": "2025 QCCA 40",
+"titre": "Bourbonnais Rougeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca40/2025qcca40.html"
+},
+{
 "ref": "2026 QCCA 1355",
 "titre": "Bourbonnais-Rougeau c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1355/2026qcca1355.html"
 }
 ],
-"contexte": "excuse raisonnable — renonciation implicite — plafond — ministère public — carte professionnelle",
+"contexte": "permission d appeler — rougeau — marie-pier — parcimonie — bourbonnais — excuse raisonnable — renonciation implicite — plafond — ministère public — carte professionnelle",
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 9 (détention arbitraire, motifs)",
@@ -941,7 +946,15 @@
 "Crédibilité (W.(D.))",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103a4ce726f548104018"
+"sujets_cle": "b39718103a4ce726f548104018",
+"suites": [
+{
+"ref": "2025 QCCS 1710",
+"titre": "Dancause c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2025/2025qccs1710/2025qccs1710.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appel — Déclarations de culpabilité et peine — Braquer une arme à feu, usage négligent, absolution conditionnelle — Les verdicts et la peine doivent-ils être annulés? — Normes d’intervention rappelées, art. 813, 822, 686(1)a) C.cr. — Armes à feu, art. 87(1), interdiction, art. 110 — Règle de Kienapple invoquée — Motifs du juge du procès lus de façon fonc"
 },
 {
 "col": "decisions",
@@ -2225,9 +2238,14 @@
 "ref": "2025 QCCA 1262",
 "titre": "St-Jean c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca1262/2025qcca1262.html"
+},
+{
+"ref": "2025 QCCA 178",
+"titre": "R. c. St-Jean",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca178/2025qcca178.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdicts incompatibles — Test de R. c. Pittiman et R. c. R.V. — Le verdict de culpabilité pour complot est-il déraisonnable en raison de l’acquittement du coaccusé? — Différences de preuve, possibilité d’un troisième coconspirateur — Référence à R. c. Barrow, R. v. Root, R. v. Nguyen, Guimond c. La Reine — Appel rejeté | Procédure — Ap",
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdicts incompatibles — Test de R. c. Pittiman et R. c. R.V. — Le verdict de culpabilité pour complot est-il déraisonnable en raison de l’acquittement du coaccusé? — Différences de preuve, possibilité d’un troisième coconspirateur — Référence à R. c. Barrow, R. v. Root, R. v. Nguyen, Guimond c. La Reine — Appel rejeté | Procédure — Ap — Infractions criminelles et réglementaires — Meurtre — Degrés de culpabilité — Inférence de préméditation et de propos délibéré — L’affaire devait-elle être soumise au jury sur le meurtre au premier degré? — Association continue et embuscade planifiée — Références à R. v. Mendez — Conduite postérieure des coaccusés considérée — Nouveau procès sur meurtre au premier degré pour les deux coaccusés — A",
 "sujets": [
 "Appel",
 "Drogue",

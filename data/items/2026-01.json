@@ -1072,13 +1072,18 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 10b) (droit à l'avocat)",
 "Charte 11 (délais)",
 "Charte 24(2) (exclusion de la preuve)",
+"Soupçons raisonnables",
 "Facultés affaiblies (symptômes)",
 "Garde et contrôle",
 "ADA (appareil de détection approuvé)",
+"Échantillons d'haleine",
 "Échantillons sanguins",
+"Dépistage obligatoire (320.27-320.28)",
+"Secret professionnel",
 "Appel",
 "Défense d'Evans / bolus drinking"
 ],
@@ -1089,7 +1094,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca492/2026qcca492.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Conduite avec capacité affaiblie — Présomptions — Art. 258(1)(a) C.cr. — Intention appréciée au moment où l’occupant s’assoit au volant — L’intention ultérieure de ne plus conduire est-elle pertinente pour réfuter la présomption? — R. v. Sarasin appuyé, R. v. Hatfield et R. v. Shuparski discutés — Lapointe, Allard, Beaudry-Bédard retenus — Présomption no — Infractions criminelles et réglementaires — Appels criminels — Autorisation à un deuxième palier — Garde ou contrôle, alcoolémie dépassant la limite — Enjeux d’application de l’art. 320.27(1)b) C.cr. et de l’art. 320.35 C.cr. — Les questions soulevées présentent-elles une importance générale justifiant l’autorisation? — Absence de faiblesse apparente du jugement — Aucun risque d’injustice démontré",
+"contexte": "Infractions criminelles et réglementaires — Conduite avec les facultés affaiblies — Appareil de détection approuvé — Exigence d’immédiateté — L’ordre de fournir un échantillon d’haleine peut-il être valide si l’ADA n’est pas disponible immédiatement? — Code criminel, art. 254(2) — Breault c. La Reine appliqué — Gestion policière de l’intervention après accident — Droit à l’avocat en contexte routi — Infractions criminelles et réglementaires — Conduite avec capacité affaiblie — Présomptions — Art. 258(1)(a) C.cr. — Intention appréciée au moment où l’occupant s’assoit au volant — L’intention ultérieure de ne plus conduire est-elle pertinente pour réfuter la présomption? — R. v. Sarasin appuyé, R. v. Hatfield et R. v. Shuparski discutés — Lapointe, Allard, Beaudry-Bédard retenus — Présomption no — Infractions criminelles et réglementaires — Appels criminels — Autorisation à un deuxième palier — Garde ou contrôle, alcoolémie dépassant la limite — Enjeux d’application de l’art. 320.27(1)b) C.cr. et de l’art. 320.35 C.cr. — Les questions soulevées présentent-elles une importance générale justifiant l’autorisation? — Absence de faiblesse apparente du jugement — Aucun risque d’injustice dé",
 "historique": [
 {
 "ref": "2022 QCCM 19",
@@ -1115,7 +1120,7 @@
 "url": "https://www.canlii.org/fr/qc/qccm/doc/2023/2023qccm26/2023qccm26.html"
 }
 ],
-"sujets_cle": "b39718103a978d5ded6658206b"
+"sujets_cle": "b39718103adcb4f012793076a1"
 },
 {
 "col": "decisions",
@@ -4418,11 +4423,25 @@
 "route": false,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
+"Charte 10b) (droit à l'avocat)",
+"Charte 12 (peine cruelle)",
 "Charte 24(2) (exclusion de la preuve)",
+"Enquête caution",
 "Fouille incidente à l'arrestation",
+"Confessions",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
+"Faits similaires / preuve de caractère",
 "Voir-dire",
 "Appel",
-"Remise"
+"Autrefois acquit / convict, Kienapple",
+"Menaces",
+"Voies de fait",
+"Infractions sexuelles envers les enfants",
+"Peine (principes)",
+"Peine minimale obligatoire",
+"Sentence – agression sexuelle"
 ],
 "historique": [
 {
@@ -4469,7 +4488,8 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq5226/2021qccq5226.html"
 }
 ],
-"sujets_cle": "b39718103a9028d0317aeb6a8d"
+"sujets_cle": "b39718103a75cb90cfc51e83ac",
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Proportionnalité et individualisation — Application des art. 718, 718.1, 718.2c) du Code criminel — R. c. Friesen, R. c. Parranto cités — Fourchettes pour traite et proxénétisme examinées — La peine proposée respecte-t-elle la gravité et la culpabilité morale? — Facteurs aggravants nombreux, atténuants limités — Peine ajustée  — Preuve — Admissibilité — Faits similaires — Application de R. c. Handy, R. c. Shearing — Valeur probante opposée à l’effet préjudiciable — La preuve est-elle admissible lorsque sa valeur probante surpasse le risque de propension? — Finalité précise établie, non-propension — Questions en litige identifiées, intention, actus reus, crédibilité — Demande accueillie | Preuve — Faits similaires — Improb — Preuve — Déclarations — Volontariat — Règle des confessions — Stimulation par promesse alléguée — Aucune menace ni ruse constatée — La volonté de l’accusé a-t-elle été subjuguée? — R. c. Hodgson, R. c. Oickle cités — Droit à l’avocat respecté, climat non oppressif — Demande d’appel à la mère et remise en liberté non promesses — Déclarations admissibles | Droits et libertés — Charte canadienn"
 },
 {
 "col": "decisions",

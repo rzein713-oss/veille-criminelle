@@ -7,13 +7,15 @@
      "nom": "Charte 7 (silence, justice fondamentale)",
      "id": 0,
      "slug": "charte-7-silence-justice-fondamentale",
-     "n": 204,
+     "n": 262,
      "ans": {
-      "2026": 54,
-      "2025": 51,
-      "2024": 33,
+      "2026": 56,
+      "2025": 53,
+      "2024": 35,
       "2023": 37,
-      "2022": 29
+      "2022": 40,
+      "2021": 37,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -28,14 +30,15 @@
      "nom": "Charte 8 (fouilles, perquisitions, mandats)",
      "id": 1,
      "slug": "charte-8-fouilles-perquisitions-mandats",
-     "n": 571,
+     "n": 739,
      "ans": {
-      "2026": 123,
-      "2025": 135,
-      "2024": 117,
+      "2026": 125,
+      "2025": 141,
+      "2024": 119,
       "2023": 115,
-      "2022": 78,
-      "2021": 3
+      "2022": 118,
+      "2021": 115,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -50,14 +53,15 @@
      "nom": "Charte 9 (détention arbitraire, motifs)",
      "id": 2,
      "slug": "charte-9-detention-arbitraire-motifs",
-     "n": 395,
+     "n": 516,
      "ans": {
-      "2026": 90,
-      "2025": 102,
-      "2024": 76,
+      "2026": 92,
+      "2025": 106,
+      "2024": 79,
       "2023": 63,
-      "2022": 62,
-      "2021": 2
+      "2022": 92,
+      "2021": 81,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -72,14 +76,15 @@
      "nom": "Charte 10a) (information des motifs)",
      "id": 3,
      "slug": "charte-10a-information-des-motifs",
-     "n": 81,
+     "n": 103,
      "ans": {
       "2026": 24,
       "2025": 26,
-      "2024": 12,
+      "2024": 13,
       "2023": 10,
-      "2022": 7,
-      "2021": 2
+      "2022": 9,
+      "2021": 19,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -94,14 +99,15 @@
      "nom": "Charte 10b) (droit à l'avocat)",
      "id": 4,
      "slug": "charte-10b-droit-a-l-avocat",
-     "n": 412,
+     "n": 522,
      "ans": {
-      "2026": 88,
+      "2026": 89,
       "2025": 105,
-      "2024": 81,
+      "2024": 82,
       "2023": 80,
-      "2022": 55,
-      "2021": 3
+      "2022": 76,
+      "2021": 86,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -116,13 +122,15 @@
      "nom": "Charte 11 (délais)",
      "id": 5,
      "slug": "charte-11-delais",
-     "n": 246,
+     "n": 312,
      "ans": {
-      "2026": 42,
-      "2025": 52,
-      "2024": 58,
+      "2026": 43,
+      "2025": 53,
+      "2024": 60,
       "2023": 61,
-      "2022": 33
+      "2022": 52,
+      "2021": 37,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -137,13 +145,15 @@
      "nom": "Charte 12 (peine cruelle)",
      "id": 6,
      "slug": "charte-12-peine-cruelle",
-     "n": 75,
+     "n": 106,
      "ans": {
-      "2026": 9,
+      "2026": 10,
       "2025": 10,
       "2024": 22,
       "2023": 19,
-      "2022": 15
+      "2022": 18,
+      "2021": 26,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -158,14 +168,15 @@
      "nom": "Charte 24(2) (exclusion de la preuve)",
      "id": 7,
      "slug": "charte-24-2-exclusion-de-la-preuve",
-     "n": 693,
+     "n": 897,
      "ans": {
       "2026": 151,
-      "2025": 161,
-      "2024": 138,
+      "2025": 165,
+      "2024": 141,
       "2023": 136,
-      "2022": 103,
-      "2021": 4
+      "2022": 148,
+      "2021": 145,
+      "2020": 11
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -185,14 +196,15 @@
      "nom": "Enquête caution",
      "id": 8,
      "slug": "enquete-caution",
-     "n": 564,
+     "n": 783,
      "ans": {
-      "2026": 118,
-      "2025": 143,
-      "2024": 105,
+      "2026": 120,
+      "2025": 152,
+      "2024": 109,
       "2023": 125,
-      "2022": 71,
-      "2021": 2
+      "2022": 142,
+      "2021": 129,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -207,13 +219,15 @@
      "nom": "Révision de la mise en liberté (520-521)",
      "id": 9,
      "slug": "revision-de-la-mise-en-liberte-520-521",
-     "n": 54,
+     "n": 95,
      "ans": {
       "2026": 6,
-      "2025": 10,
+      "2025": 11,
       "2024": 10,
       "2023": 12,
-      "2022": 16
+      "2022": 22,
+      "2021": 30,
+      "2020": 4
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -225,14 +239,15 @@
      "nom": "Détention",
      "id": 10,
      "slug": "detention",
-     "n": 148,
+     "n": 213,
      "ans": {
       "2026": 35,
-      "2025": 24,
-      "2024": 27,
+      "2025": 27,
+      "2024": 28,
       "2023": 35,
-      "2022": 26,
-      "2021": 1
+      "2022": 32,
+      "2021": 52,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -245,14 +260,15 @@
      "nom": "Bris de conditions (145)",
      "id": 11,
      "slug": "bris-de-conditions-145",
-     "n": 111,
+     "n": 143,
      "ans": {
-      "2026": 25,
+      "2026": 27,
       "2025": 31,
       "2024": 24,
       "2023": 19,
-      "2022": 11,
-      "2021": 1
+      "2022": 18,
+      "2021": 19,
+      "2020": 5
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -266,13 +282,14 @@
      "nom": "Engagement de ne pas troubler la paix (810)",
      "id": 12,
      "slug": "engagement-de-ne-pas-troubler-la-paix-810",
-     "n": 23,
+     "n": 28,
      "ans": {
-      "2026": 3,
+      "2026": 5,
       "2025": 5,
       "2024": 6,
       "2023": 7,
-      "2022": 2
+      "2022": 3,
+      "2021": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -290,14 +307,15 @@
      "nom": "Interception (636 C.s.r. et common law)",
      "id": 13,
      "slug": "interception-636-c-s-r-et-common-law",
-     "n": 193,
+     "n": 274,
      "ans": {
       "2026": 43,
-      "2025": 35,
+      "2025": 36,
       "2024": 33,
       "2023": 40,
-      "2022": 40,
-      "2021": 2
+      "2022": 50,
+      "2021": 67,
+      "2020": 5
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -312,13 +330,15 @@
      "nom": "Détention pour fins d'enquête",
      "id": 14,
      "slug": "detention-pour-fins-d-enquete",
-     "n": 66,
+     "n": 85,
      "ans": {
       "2026": 15,
       "2025": 15,
-      "2024": 16,
+      "2024": 17,
       "2023": 12,
-      "2022": 8
+      "2022": 11,
+      "2021": 13,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -333,13 +353,15 @@
      "nom": "Soupçons raisonnables",
      "id": 15,
      "slug": "soupcons-raisonnables",
-     "n": 63,
+     "n": 86,
      "ans": {
-      "2026": 15,
+      "2026": 17,
       "2025": 12,
       "2024": 12,
       "2023": 13,
-      "2022": 11
+      "2022": 16,
+      "2021": 14,
+      "2020": 2
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -353,13 +375,15 @@
      "nom": "Fouille incidente à l'arrestation",
      "id": 16,
      "slug": "fouille-incidente-a-l-arrestation",
-     "n": 61,
+     "n": 79,
      "ans": {
       "2026": 12,
       "2025": 15,
       "2024": 11,
       "2023": 12,
-      "2022": 11
+      "2022": 15,
+      "2021": 12,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -373,13 +397,14 @@
      "nom": "Plain view / plain smell",
      "id": 17,
      "slug": "plain-view-plain-smell",
-     "n": 102,
+     "n": 137,
      "ans": {
       "2026": 23,
-      "2025": 27,
+      "2025": 28,
       "2024": 18,
       "2023": 14,
-      "2022": 20
+      "2022": 32,
+      "2021": 22
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -394,13 +419,14 @@
      "nom": "Écoute électronique",
      "id": 18,
      "slug": "ecoute-electronique",
-     "n": 55,
+     "n": 72,
      "ans": {
-      "2026": 7,
-      "2025": 10,
+      "2026": 8,
+      "2025": 11,
       "2024": 19,
       "2023": 8,
-      "2022": 11
+      "2022": 13,
+      "2021": 13
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -414,17 +440,20 @@
      "nom": "Informateur",
      "id": 19,
      "slug": "informateur",
-     "n": 22,
+     "n": 39,
      "ans": {
       "2026": 4,
       "2025": 6,
       "2024": 5,
       "2023": 2,
-      "2022": 5
+      "2022": 8,
+      "2021": 13,
+      "2020": 1
      },
      "tb": [
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour suprême du Canada",
       "Cour supérieure"
      ]
@@ -433,13 +462,15 @@
      "nom": "Provocation policière",
      "id": 20,
      "slug": "provocation-policiere",
-     "n": 33,
+     "n": 52,
      "ans": {
       "2026": 4,
-      "2025": 8,
+      "2025": 9,
       "2024": 9,
       "2023": 5,
-      "2022": 7
+      "2022": 11,
+      "2021": 13,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -454,14 +485,15 @@
      "nom": "Identification",
      "id": 21,
      "slug": "identification",
-     "n": 420,
+     "n": 559,
      "ans": {
-      "2026": 85,
-      "2025": 102,
-      "2024": 86,
+      "2026": 86,
+      "2025": 106,
+      "2024": 89,
       "2023": 80,
-      "2022": 63,
-      "2021": 4
+      "2022": 97,
+      "2021": 99,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -476,14 +508,15 @@
      "nom": "ADN",
      "id": 22,
      "slug": "adn",
-     "n": 442,
+     "n": 550,
      "ans": {
       "2026": 89,
-      "2025": 92,
-      "2024": 83,
+      "2025": 93,
+      "2024": 87,
       "2023": 97,
-      "2022": 78,
-      "2021": 3
+      "2022": 91,
+      "2021": 91,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -498,14 +531,15 @@
      "nom": "Biens saisis",
      "id": 23,
      "slug": "biens-saisis",
-     "n": 317,
+     "n": 384,
      "ans": {
       "2026": 55,
-      "2025": 72,
-      "2024": 69,
+      "2025": 74,
+      "2024": 72,
       "2023": 77,
-      "2022": 43,
-      "2021": 1
+      "2022": 47,
+      "2021": 58,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -519,14 +553,15 @@
      "nom": "Biens infractionnels",
      "id": 24,
      "slug": "biens-infractionnels",
-     "n": 150,
+     "n": 192,
      "ans": {
       "2026": 32,
-      "2025": 43,
+      "2025": 44,
       "2024": 22,
       "2023": 32,
-      "2022": 19,
-      "2021": 2
+      "2022": 26,
+      "2021": 32,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -541,13 +576,14 @@
      "nom": "Chaîne de possession",
      "id": 25,
      "slug": "chaine-de-possession",
-     "n": 25,
+     "n": 32,
      "ans": {
-      "2026": 7,
+      "2026": 8,
       "2025": 4,
       "2024": 2,
       "2023": 10,
-      "2022": 2
+      "2022": 4,
+      "2021": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -560,13 +596,14 @@
      "nom": "Compétence territoriale",
      "id": 26,
      "slug": "competence-territoriale",
-     "n": 10,
+     "n": 15,
      "ans": {
       "2026": 3,
       "2025": 1,
       "2024": 2,
       "2023": 1,
-      "2022": 3
+      "2022": 4,
+      "2021": 4
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -579,16 +616,17 @@
      "nom": "Délais remorqueuse (saisie du véhicule)",
      "id": 27,
      "slug": "delais-remorqueuse-saisie-du-vehicule",
-     "n": 41,
+     "n": 54,
      "ans": {
       "2026": 7,
       "2025": 6,
-      "2024": 7,
+      "2024": 8,
       "2023": 11,
-      "2022": 9,
-      "2021": 1
+      "2022": 10,
+      "2021": 12
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
       "Cour supérieure"
@@ -603,14 +641,15 @@
      "nom": "Facultés affaiblies (symptômes)",
      "id": 28,
      "slug": "facultes-affaiblies-symptomes",
-     "n": 548,
+     "n": 702,
      "ans": {
-      "2026": 138,
-      "2025": 132,
-      "2024": 108,
+      "2026": 139,
+      "2025": 133,
+      "2024": 109,
       "2023": 100,
-      "2022": 67,
-      "2021": 3
+      "2022": 102,
+      "2021": 112,
+      "2020": 7
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -625,16 +664,18 @@
      "nom": "Garde et contrôle",
      "id": 29,
      "slug": "garde-et-controle",
-     "n": 39,
+     "n": 56,
      "ans": {
       "2026": 11,
       "2025": 8,
       "2024": 7,
       "2023": 7,
-      "2022": 5,
-      "2021": 1
+      "2022": 9,
+      "2021": 12,
+      "2020": 2
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -645,14 +686,15 @@
      "nom": "ADA (appareil de détection approuvé)",
      "id": 30,
      "slug": "ada-appareil-de-detection-approuve",
-     "n": 139,
+     "n": 185,
      "ans": {
       "2026": 46,
-      "2025": 35,
+      "2025": 36,
       "2024": 20,
       "2023": 21,
-      "2022": 16,
-      "2021": 1
+      "2022": 28,
+      "2021": 33,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -667,13 +709,14 @@
      "nom": "Refus (ADA, échantillons)",
      "id": 31,
      "slug": "refus-ada-echantillons",
-     "n": 62,
+     "n": 89,
      "ans": {
       "2026": 16,
-      "2025": 19,
+      "2025": 20,
       "2024": 9,
       "2023": 12,
-      "2022": 6
+      "2022": 13,
+      "2021": 19
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -688,14 +731,15 @@
      "nom": "Échantillons d'haleine",
      "id": 32,
      "slug": "echantillons-d-haleine",
-     "n": 222,
+     "n": 290,
      "ans": {
-      "2026": 69,
-      "2025": 61,
+      "2026": 72,
+      "2025": 62,
       "2024": 38,
       "2023": 31,
-      "2022": 22,
-      "2021": 1
+      "2022": 35,
+      "2021": 49,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -710,13 +754,14 @@
      "nom": "Échantillons sanguins",
      "id": 33,
      "slug": "echantillons-sanguins",
-     "n": 41,
+     "n": 49,
      "ans": {
       "2026": 15,
       "2025": 11,
       "2024": 5,
       "2023": 5,
-      "2022": 5
+      "2022": 7,
+      "2021": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -730,14 +775,14 @@
      "nom": "Dépistage obligatoire (320.27-320.28)",
      "id": 34,
      "slug": "depistage-obligatoire-320-27-320-28",
-     "n": 193,
+     "n": 235,
      "ans": {
-      "2026": 61,
-      "2025": 49,
+      "2026": 62,
+      "2025": 51,
       "2024": 35,
       "2023": 28,
-      "2022": 19,
-      "2021": 1
+      "2022": 29,
+      "2021": 30
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -751,14 +796,15 @@
      "nom": "Tests de sobriété normalisés (TSN)",
      "id": 35,
      "slug": "tests-de-sobriete-normalises-tsn",
-     "n": 6,
+     "n": 7,
      "ans": {
       "2026": 1,
       "2025": 1,
       "2024": 2,
-      "2022": 2
+      "2022": 3
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale"
      ]
     },
@@ -766,16 +812,17 @@
      "nom": "Drogue au volant (ERD)",
      "id": 36,
      "slug": "drogue-au-volant-erd",
-     "n": 27,
+     "n": 30,
      "ans": {
       "2026": 6,
-      "2025": 5,
+      "2025": 6,
       "2024": 7,
       "2023": 4,
       "2022": 4,
-      "2021": 1
+      "2021": 3
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
       "Cour supérieure"
@@ -785,13 +832,14 @@
      "nom": "Conduite dangereuse",
      "id": 37,
      "slug": "conduite-dangereuse",
-     "n": 110,
+     "n": 132,
      "ans": {
       "2026": 21,
       "2025": 20,
       "2024": 31,
       "2023": 24,
-      "2022": 14
+      "2022": 22,
+      "2021": 14
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -806,13 +854,14 @@
      "nom": "Délit de fuite",
      "id": 38,
      "slug": "delit-de-fuite",
-     "n": 42,
+     "n": 54,
      "ans": {
       "2026": 5,
-      "2025": 9,
-      "2024": 14,
+      "2025": 10,
+      "2024": 16,
       "2023": 12,
-      "2022": 2
+      "2022": 5,
+      "2021": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -826,14 +875,14 @@
      "nom": "Négligence criminelle",
      "id": 39,
      "slug": "negligence-criminelle",
-     "n": 37,
+     "n": 45,
      "ans": {
       "2026": 4,
       "2025": 12,
       "2024": 9,
       "2023": 8,
-      "2022": 3,
-      "2021": 1
+      "2022": 5,
+      "2021": 7
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -847,17 +896,19 @@
      "nom": "Conduite durant interdiction",
      "id": 40,
      "slug": "conduite-durant-interdiction",
-     "n": 19,
+     "n": 23,
      "ans": {
       "2026": 8,
       "2025": 1,
       "2024": 4,
       "2023": 3,
-      "2022": 3
+      "2022": 5,
+      "2021": 2
      },
      "tb": [
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour supérieure"
      ]
     },
@@ -865,14 +916,15 @@
      "nom": "Lésions",
      "id": 41,
      "slug": "lesions",
-     "n": 219,
+     "n": 267,
      "ans": {
       "2026": 53,
-      "2025": 49,
-      "2024": 42,
+      "2025": 51,
+      "2024": 43,
       "2023": 42,
-      "2022": 32,
-      "2021": 1
+      "2022": 39,
+      "2021": 37,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -887,13 +939,15 @@
      "nom": "Causant la mort",
      "id": 42,
      "slug": "causant-la-mort",
-     "n": 55,
+     "n": 60,
      "ans": {
       "2026": 11,
       "2025": 15,
-      "2024": 17,
+      "2024": 18,
       "2023": 6,
-      "2022": 6
+      "2022": 6,
+      "2021": 3,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -912,14 +966,15 @@
      "nom": "Cinémomètre / photo radar",
      "id": 43,
      "slug": "cinemometre-photo-radar",
-     "n": 139,
+     "n": 188,
      "ans": {
       "2026": 36,
       "2025": 17,
       "2024": 33,
       "2023": 22,
-      "2022": 30,
-      "2021": 1
+      "2022": 32,
+      "2021": 44,
+      "2020": 4
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -932,14 +987,14 @@
      "nom": "Cellulaire au volant",
      "id": 44,
      "slug": "cellulaire-au-volant",
-     "n": 188,
+     "n": 263,
      "ans": {
       "2026": 42,
-      "2025": 34,
+      "2025": 36,
       "2024": 40,
       "2023": 37,
-      "2022": 34,
-      "2021": 1
+      "2022": 42,
+      "2021": 66
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -953,14 +1008,15 @@
      "nom": "Excès de vitesse",
      "id": 45,
      "slug": "exces-de-vitesse",
-     "n": 172,
+     "n": 215,
      "ans": {
       "2026": 37,
       "2025": 29,
       "2024": 36,
       "2023": 28,
-      "2022": 40,
-      "2021": 2
+      "2022": 43,
+      "2021": 39,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -974,14 +1030,15 @@
      "nom": "Points d'inaptitude et suspension (SAAQ)",
      "id": 46,
      "slug": "points-d-inaptitude-et-suspension-saaq",
-     "n": 89,
+     "n": 121,
      "ans": {
       "2026": 7,
       "2025": 23,
       "2024": 19,
       "2023": 22,
-      "2022": 17,
-      "2021": 1
+      "2022": 21,
+      "2021": 28,
+      "2020": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -994,14 +1051,15 @@
      "nom": "Code de procédure pénale",
      "id": 47,
      "slug": "code-de-procedure-penale",
-     "n": 472,
+     "n": 651,
      "ans": {
       "2026": 62,
-      "2025": 87,
+      "2025": 88,
       "2024": 114,
       "2023": 114,
-      "2022": 92,
-      "2021": 3
+      "2022": 134,
+      "2021": 133,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1020,14 +1078,15 @@
      "nom": "Confessions",
      "id": 48,
      "slug": "confessions",
-     "n": 408,
+     "n": 535,
      "ans": {
-      "2026": 71,
-      "2025": 95,
-      "2024": 103,
+      "2026": 73,
+      "2025": 97,
+      "2024": 106,
       "2023": 73,
-      "2022": 63,
-      "2021": 3
+      "2022": 92,
+      "2021": 88,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1042,14 +1101,15 @@
      "nom": "Déclarations",
      "id": 49,
      "slug": "declarations",
-     "n": 231,
+     "n": 292,
      "ans": {
       "2026": 47,
-      "2025": 44,
+      "2025": 46,
       "2024": 46,
       "2023": 53,
-      "2022": 39,
-      "2021": 2
+      "2022": 55,
+      "2021": 44,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1064,14 +1124,15 @@
      "nom": "Ouï-dire / déclarations antérieures (KGB)",
      "id": 50,
      "slug": "oui-dire-declarations-anterieures-kgb",
-     "n": 336,
+     "n": 431,
      "ans": {
-      "2026": 73,
-      "2025": 73,
-      "2024": 79,
+      "2026": 75,
+      "2025": 76,
+      "2024": 80,
       "2023": 65,
-      "2022": 45,
-      "2021": 1
+      "2022": 63,
+      "2021": 64,
+      "2020": 8
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1086,14 +1147,15 @@
      "nom": "Crédibilité (W.(D.))",
      "id": 51,
      "slug": "credibilite-w-d",
-     "n": 1794,
+     "n": 2274,
      "ans": {
-      "2026": 367,
-      "2025": 395,
-      "2024": 384,
+      "2026": 372,
+      "2025": 409,
+      "2024": 391,
       "2023": 367,
-      "2022": 266,
-      "2021": 15
+      "2022": 385,
+      "2021": 330,
+      "2020": 20
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1108,13 +1170,15 @@
      "nom": "Faits similaires / preuve de caractère",
      "id": 52,
      "slug": "faits-similaires-preuve-de-caractere",
-     "n": 167,
+     "n": 217,
      "ans": {
-      "2026": 40,
-      "2025": 45,
+      "2026": 42,
+      "2025": 46,
       "2024": 30,
       "2023": 36,
-      "2022": 16
+      "2022": 33,
+      "2021": 29,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1128,13 +1192,15 @@
      "nom": "Voir-dire",
      "id": 53,
      "slug": "voir-dire",
-     "n": 277,
+     "n": 360,
      "ans": {
       "2026": 65,
-      "2025": 70,
+      "2025": 71,
       "2024": 71,
       "2023": 42,
-      "2022": 29
+      "2022": 48,
+      "2021": 60,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1149,14 +1215,15 @@
      "nom": "Preuve vidéo et numérique",
      "id": 54,
      "slug": "preuve-video-et-numerique",
-     "n": 952,
+     "n": 1179,
      "ans": {
-      "2026": 225,
-      "2025": 222,
-      "2024": 211,
+      "2026": 227,
+      "2025": 231,
+      "2024": 216,
       "2023": 179,
-      "2022": 111,
-      "2021": 4
+      "2022": 154,
+      "2021": 168,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1171,14 +1238,15 @@
      "nom": "Expert",
      "id": 55,
      "slug": "expert",
-     "n": 369,
+     "n": 491,
      "ans": {
-      "2026": 79,
-      "2025": 79,
-      "2024": 82,
+      "2026": 80,
+      "2025": 85,
+      "2024": 86,
       "2023": 79,
-      "2022": 48,
-      "2021": 2
+      "2022": 76,
+      "2021": 84,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1193,13 +1261,15 @@
      "nom": "Communication de la preuve (Stinchcombe)",
      "id": 56,
      "slug": "communication-de-la-preuve-stinchcombe",
-     "n": 243,
+     "n": 340,
      "ans": {
       "2026": 49,
-      "2025": 58,
-      "2024": 55,
+      "2025": 61,
+      "2024": 58,
       "2023": 55,
-      "2022": 26
+      "2022": 42,
+      "2021": 71,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1214,13 +1284,15 @@
      "nom": "Dossiers de tiers (O'Connor/Mills)",
      "id": 57,
      "slug": "dossiers-de-tiers-o-connor-mills",
-     "n": 177,
+     "n": 218,
      "ans": {
-      "2026": 30,
-      "2025": 47,
+      "2026": 31,
+      "2025": 48,
       "2024": 42,
       "2023": 35,
-      "2022": 23
+      "2022": 32,
+      "2021": 29,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1235,14 +1307,15 @@
      "nom": "Secret professionnel",
      "id": 58,
      "slug": "secret-professionnel",
-     "n": 85,
+     "n": 115,
      "ans": {
-      "2026": 22,
+      "2026": 24,
       "2025": 17,
       "2024": 20,
       "2023": 16,
-      "2022": 9,
-      "2021": 1
+      "2022": 16,
+      "2021": 21,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1262,13 +1335,15 @@
      "nom": "Appel",
      "id": 59,
      "slug": "appel",
-     "n": 3192,
+     "n": 4347,
      "ans": {
       "2026": 642,
       "2025": 827,
       "2024": 786,
       "2023": 745,
-      "2022": 192
+      "2022": 823,
+      "2021": 519,
+      "2020": 5
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1283,14 +1358,15 @@
      "nom": "Arrêt des procédures",
      "id": 60,
      "slug": "arret-des-procedures",
-     "n": 346,
+     "n": 477,
      "ans": {
       "2026": 71,
-      "2025": 88,
-      "2024": 75,
+      "2025": 90,
+      "2024": 82,
       "2023": 67,
-      "2022": 44,
-      "2021": 1
+      "2022": 79,
+      "2021": 84,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1305,14 +1381,15 @@
      "nom": "Plaidoyers",
      "id": 61,
      "slug": "plaidoyers",
-     "n": 366,
+     "n": 460,
      "ans": {
-      "2026": 93,
-      "2025": 77,
-      "2024": 66,
+      "2026": 94,
+      "2025": 79,
+      "2024": 67,
       "2023": 82,
-      "2022": 47,
-      "2021": 1
+      "2022": 64,
+      "2021": 72,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1327,15 +1404,18 @@
      "nom": "Retrait de plaidoyer",
      "id": 62,
      "slug": "retrait-de-plaidoyer",
-     "n": 28,
+     "n": 47,
      "ans": {
       "2026": 7,
       "2025": 5,
       "2024": 4,
       "2023": 7,
-      "2022": 5
+      "2022": 14,
+      "2021": 9,
+      "2020": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -1347,15 +1427,17 @@
      "nom": "Enquête préliminaire",
      "id": 63,
      "slug": "enquete-preliminaire",
-     "n": 64,
+     "n": 90,
      "ans": {
       "2026": 6,
       "2025": 11,
       "2024": 23,
       "2023": 17,
-      "2022": 7
+      "2022": 15,
+      "2021": 18
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour suprême du Canada",
@@ -1366,13 +1448,15 @@
      "nom": "Jury",
      "id": 64,
      "slug": "jury",
-     "n": 405,
+     "n": 546,
      "ans": {
       "2026": 65,
-      "2025": 77,
-      "2024": 109,
+      "2025": 79,
+      "2024": 111,
       "2023": 100,
-      "2022": 54
+      "2022": 104,
+      "2021": 84,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1386,13 +1470,15 @@
      "nom": "Remise",
      "id": 65,
      "slug": "remise",
-     "n": 574,
+     "n": 753,
      "ans": {
-      "2026": 104,
-      "2025": 144,
-      "2024": 143,
+      "2026": 103,
+      "2025": 151,
+      "2024": 147,
       "2023": 135,
-      "2022": 48
+      "2022": 117,
+      "2021": 94,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1407,13 +1493,14 @@
      "nom": "Réouverture d'enquête",
      "id": 66,
      "slug": "reouverture-d-enquete",
-     "n": 22,
+     "n": 26,
      "ans": {
       "2026": 3,
-      "2025": 10,
+      "2025": 11,
       "2024": 2,
       "2023": 5,
-      "2022": 2
+      "2022": 3,
+      "2021": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1427,14 +1514,15 @@
      "nom": "Entrave",
      "id": 67,
      "slug": "entrave",
-     "n": 198,
+     "n": 253,
      "ans": {
       "2026": 43,
-      "2025": 37,
+      "2025": 40,
       "2024": 37,
       "2023": 42,
-      "2022": 38,
-      "2021": 1
+      "2022": 44,
+      "2021": 43,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1449,13 +1537,14 @@
      "nom": "Récusation",
      "id": 68,
      "slug": "recusation",
-     "n": 61,
+     "n": 84,
      "ans": {
       "2026": 13,
-      "2025": 15,
+      "2025": 16,
       "2024": 8,
       "2023": 12,
-      "2022": 13
+      "2022": 18,
+      "2021": 17
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1469,12 +1558,13 @@
      "nom": "Langue du procès (530)",
      "id": 69,
      "slug": "langue-du-proces-530",
-     "n": 15,
+     "n": 19,
      "ans": {
       "2025": 1,
       "2024": 9,
       "2023": 4,
-      "2022": 1
+      "2022": 1,
+      "2021": 4
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1487,12 +1577,14 @@
      "nom": "Extradition",
      "id": 70,
      "slug": "extradition",
-     "n": 3,
+     "n": 5,
      "ans": {
       "2024": 1,
-      "2023": 2
+      "2023": 2,
+      "2021": 2
      },
      "tb": [
+      "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour supérieure"
      ]
@@ -1501,14 +1593,15 @@
      "nom": "LSJPA (adolescents)",
      "id": 71,
      "slug": "lsjpa-adolescents",
-     "n": 317,
+     "n": 386,
      "ans": {
       "2026": 61,
-      "2025": 78,
-      "2024": 66,
+      "2025": 80,
+      "2024": 67,
       "2023": 67,
-      "2022": 42,
-      "2021": 3
+      "2022": 60,
+      "2021": 48,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1526,14 +1619,14 @@
      "nom": "Légitime défense",
      "id": 72,
      "slug": "legitime-defense",
-     "n": 134,
+     "n": 168,
      "ans": {
       "2026": 36,
-      "2025": 26,
+      "2025": 29,
       "2024": 29,
       "2023": 24,
-      "2022": 18,
-      "2021": 1
+      "2022": 28,
+      "2021": 22
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1548,13 +1641,14 @@
      "nom": "Défense des biens",
      "id": 73,
      "slug": "defense-des-biens",
-     "n": 24,
+     "n": 31,
      "ans": {
       "2026": 7,
       "2025": 6,
       "2024": 6,
       "2023": 4,
-      "2022": 1
+      "2022": 2,
+      "2021": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1568,13 +1662,15 @@
      "nom": "Nécessité",
      "id": 74,
      "slug": "necessite",
-     "n": 48,
+     "n": 67,
      "ans": {
       "2026": 7,
       "2025": 9,
       "2024": 10,
       "2023": 12,
-      "2022": 10
+      "2022": 14,
+      "2021": 13,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1588,13 +1684,15 @@
      "nom": "Contrainte",
      "id": 75,
      "slug": "contrainte",
-     "n": 32,
+     "n": 39,
      "ans": {
       "2026": 4,
       "2025": 3,
       "2024": 9,
       "2023": 12,
-      "2022": 4
+      "2022": 5,
+      "2021": 5,
+      "2020": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1608,13 +1706,15 @@
      "nom": "Automatisme",
      "id": 76,
      "slug": "automatisme",
-     "n": 33,
+     "n": 44,
      "ans": {
       "2026": 5,
-      "2025": 7,
+      "2025": 8,
       "2024": 6,
       "2023": 8,
-      "2022": 7
+      "2022": 8,
+      "2021": 7,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1629,13 +1729,15 @@
      "nom": "Provocation (232)",
      "id": 77,
      "slug": "provocation-232",
-     "n": 18,
+     "n": 27,
      "ans": {
       "2026": 8,
       "2025": 2,
       "2024": 2,
       "2023": 4,
-      "2022": 2
+      "2022": 5,
+      "2021": 5,
+      "2020": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1649,13 +1751,15 @@
      "nom": "Erreur de fait",
      "id": 78,
      "slug": "erreur-de-fait",
-     "n": 54,
+     "n": 86,
      "ans": {
-      "2026": 6,
-      "2025": 14,
-      "2024": 10,
+      "2026": 7,
+      "2025": 16,
+      "2024": 11,
       "2023": 14,
-      "2022": 10
+      "2022": 17,
+      "2021": 20,
+      "2020": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1668,14 +1772,15 @@
      "nom": "Croyance sincère au consentement (273.2)",
      "id": 79,
      "slug": "croyance-sincere-au-consentement-273-2",
-     "n": 100,
+     "n": 121,
      "ans": {
       "2026": 22,
-      "2025": 23,
-      "2024": 23,
+      "2025": 25,
+      "2024": 26,
       "2023": 18,
-      "2022": 12,
-      "2021": 2
+      "2022": 16,
+      "2021": 13,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1689,14 +1794,15 @@
      "nom": "Consentement",
      "id": 80,
      "slug": "consentement",
-     "n": 812,
+     "n": 1038,
      "ans": {
       "2026": 154,
-      "2025": 214,
-      "2024": 190,
+      "2025": 224,
+      "2024": 200,
       "2023": 176,
-      "2022": 75,
-      "2021": 3
+      "2022": 164,
+      "2021": 118,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1711,13 +1817,14 @@
      "nom": "Erreur sur l'âge",
      "id": 81,
      "slug": "erreur-sur-l-age",
-     "n": 23,
+     "n": 28,
      "ans": {
       "2026": 5,
-      "2025": 3,
-      "2024": 5,
+      "2025": 4,
+      "2024": 6,
       "2023": 5,
-      "2022": 5
+      "2022": 5,
+      "2021": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1730,14 +1837,14 @@
      "nom": "Erreur de droit / erreur provoquée par une personne en autorité",
      "id": 82,
      "slug": "erreur-de-droit-erreur-provoquee-par-une-personne-en-autorite",
-     "n": 45,
+     "n": 60,
      "ans": {
       "2026": 5,
-      "2025": 13,
+      "2025": 14,
       "2024": 7,
       "2023": 9,
-      "2022": 10,
-      "2021": 1
+      "2022": 11,
+      "2021": 14
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1750,13 +1857,14 @@
      "nom": "Apparence de droit",
      "id": 83,
      "slug": "apparence-de-droit",
-     "n": 18,
+     "n": 23,
      "ans": {
       "2026": 4,
       "2025": 8,
       "2024": 1,
       "2023": 2,
-      "2022": 3
+      "2022": 5,
+      "2021": 3
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1768,14 +1876,15 @@
      "nom": "Diligence raisonnable",
      "id": 84,
      "slug": "diligence-raisonnable",
-     "n": 304,
+     "n": 427,
      "ans": {
       "2026": 65,
-      "2025": 64,
-      "2024": 61,
+      "2025": 68,
+      "2024": 62,
       "2023": 74,
-      "2022": 39,
-      "2021": 1
+      "2022": 63,
+      "2021": 93,
+      "2020": 2
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1789,13 +1898,15 @@
      "nom": "Impossibilité d'agir",
      "id": 85,
      "slug": "impossibilite-d-agir",
-     "n": 28,
+     "n": 33,
      "ans": {
       "2026": 6,
       "2025": 8,
       "2024": 6,
       "2023": 5,
-      "2022": 3
+      "2022": 5,
+      "2021": 2,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1809,13 +1920,15 @@
      "nom": "Provocation policière (piège)",
      "id": 86,
      "slug": "provocation-policiere-piege",
-     "n": 30,
+     "n": 48,
      "ans": {
       "2026": 4,
-      "2025": 7,
+      "2025": 8,
       "2024": 8,
       "2023": 5,
-      "2022": 6
+      "2022": 10,
+      "2021": 12,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1838,13 +1951,14 @@
      "nom": "De minimis",
      "id": 88,
      "slug": "de-minimis",
-     "n": 27,
+     "n": 31,
      "ans": {
       "2026": 6,
       "2025": 7,
       "2024": 6,
       "2023": 7,
-      "2022": 1
+      "2022": 2,
+      "2021": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1858,14 +1972,15 @@
      "nom": "Autrefois acquit / convict, Kienapple",
      "id": 89,
      "slug": "autrefois-acquit-convict-kienapple",
-     "n": 156,
+     "n": 211,
      "ans": {
-      "2026": 32,
-      "2025": 47,
-      "2024": 30,
+      "2026": 33,
+      "2025": 51,
+      "2024": 34,
       "2023": 29,
-      "2022": 16,
-      "2021": 2
+      "2022": 26,
+      "2021": 35,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1880,11 +1995,12 @@
      "nom": "Consommation après la conduite (320.14(5))",
      "id": 90,
      "slug": "consommation-apres-la-conduite-320-14-5",
-     "n": 7,
+     "n": 10,
      "ans": {
-      "2025": 1,
-      "2024": 5,
-      "2022": 1
+      "2025": 2,
+      "2024": 6,
+      "2022": 1,
+      "2021": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -1897,14 +2013,14 @@
      "nom": "Défense d'Evans / bolus drinking",
      "id": 91,
      "slug": "defense-d-evans-bolus-drinking",
-     "n": 64,
+     "n": 74,
      "ans": {
       "2026": 21,
-      "2025": 16,
+      "2025": 18,
       "2024": 9,
       "2023": 12,
-      "2022": 5,
-      "2021": 1
+      "2022": 6,
+      "2021": 8
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1919,14 +2035,15 @@
      "nom": "Intoxication / intoxication extrême",
      "id": 92,
      "slug": "intoxication-intoxication-extreme",
-     "n": 282,
+     "n": 372,
      "ans": {
       "2026": 45,
-      "2025": 57,
-      "2024": 52,
+      "2025": 60,
+      "2024": 54,
       "2023": 76,
-      "2022": 51,
-      "2021": 1
+      "2022": 65,
+      "2021": 68,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1941,13 +2058,15 @@
      "nom": "Amnésie / blackout / GHB",
      "id": 93,
      "slug": "amnesie-blackout-ghb",
-     "n": 35,
+     "n": 48,
      "ans": {
       "2026": 5,
       "2025": 8,
       "2024": 5,
       "2023": 7,
-      "2022": 10
+      "2022": 13,
+      "2021": 9,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -1962,15 +2081,17 @@
      "nom": "Non-responsabilité criminelle (troubles mentaux)",
      "id": 94,
      "slug": "non-responsabilite-criminelle-troubles-mentaux",
-     "n": 81,
+     "n": 108,
      "ans": {
       "2026": 22,
-      "2025": 22,
+      "2025": 23,
       "2024": 14,
       "2023": 10,
-      "2022": 13
+      "2022": 22,
+      "2021": 17
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -1982,14 +2103,15 @@
      "nom": "Alibi",
      "id": 95,
      "slug": "alibi",
-     "n": 35,
+     "n": 46,
      "ans": {
       "2026": 9,
       "2025": 9,
       "2024": 7,
       "2023": 6,
-      "2022": 3,
-      "2021": 1
+      "2022": 4,
+      "2021": 10,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2023,14 +2145,15 @@
      "nom": "Armes à feu",
      "id": 97,
      "slug": "armes-a-feu",
-     "n": 348,
+     "n": 430,
      "ans": {
-      "2026": 63,
-      "2025": 88,
+      "2026": 64,
+      "2025": 91,
       "2024": 70,
       "2023": 78,
-      "2022": 47,
-      "2021": 2
+      "2022": 64,
+      "2021": 61,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2044,14 +2167,15 @@
      "nom": "Drogue",
      "id": 98,
      "slug": "drogue",
-     "n": 594,
+     "n": 794,
      "ans": {
       "2026": 109,
-      "2025": 127,
-      "2024": 136,
+      "2025": 132,
+      "2024": 141,
       "2023": 131,
-      "2022": 89,
-      "2021": 2
+      "2022": 152,
+      "2021": 125,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2066,14 +2190,15 @@
      "nom": "Possession",
      "id": 99,
      "slug": "possession",
-     "n": 458,
+     "n": 593,
      "ans": {
-      "2026": 103,
-      "2025": 103,
-      "2024": 76,
+      "2026": 104,
+      "2025": 107,
+      "2024": 79,
       "2023": 105,
-      "2022": 64,
-      "2021": 7
+      "2022": 86,
+      "2021": 105,
+      "2020": 7
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2088,15 +2213,18 @@
      "nom": "Possession conjointe",
      "id": 100,
      "slug": "possession-conjointe",
-     "n": 33,
+     "n": 42,
      "ans": {
-      "2026": 11,
+      "2026": 12,
       "2025": 10,
       "2024": 3,
       "2023": 8,
-      "2022": 1
+      "2022": 3,
+      "2021": 5,
+      "2020": 1
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour supérieure"
@@ -2106,13 +2234,14 @@
      "nom": "Crime organisé",
      "id": 101,
      "slug": "crime-organise",
-     "n": 48,
+     "n": 66,
      "ans": {
       "2026": 10,
       "2025": 17,
       "2024": 10,
       "2023": 10,
-      "2022": 1
+      "2022": 6,
+      "2021": 13
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2126,14 +2255,15 @@
      "nom": "Menaces",
      "id": 102,
      "slug": "menaces",
-     "n": 402,
+     "n": 509,
      "ans": {
-      "2026": 75,
-      "2025": 95,
-      "2024": 73,
+      "2026": 77,
+      "2025": 100,
+      "2024": 76,
       "2023": 80,
-      "2022": 75,
-      "2021": 4
+      "2022": 93,
+      "2021": 80,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2148,14 +2278,15 @@
      "nom": "Voies de fait",
      "id": 103,
      "slug": "voies-de-fait",
-     "n": 705,
+     "n": 893,
      "ans": {
-      "2026": 169,
-      "2025": 158,
-      "2024": 134,
+      "2026": 170,
+      "2025": 161,
+      "2024": 136,
       "2023": 138,
-      "2022": 101,
-      "2021": 5
+      "2022": 133,
+      "2021": 149,
+      "2020": 6
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2170,14 +2301,15 @@
      "nom": "Agression sexuelle",
      "id": 104,
      "slug": "agression-sexuelle",
-     "n": 801,
+     "n": 948,
      "ans": {
-      "2026": 174,
-      "2025": 205,
-      "2024": 173,
+      "2026": 176,
+      "2025": 211,
+      "2024": 176,
       "2023": 152,
-      "2022": 93,
-      "2021": 4
+      "2022": 119,
+      "2021": 110,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2192,14 +2324,15 @@
      "nom": "Infractions sexuelles envers les enfants",
      "id": 105,
      "slug": "infractions-sexuelles-envers-les-enfants",
-     "n": 509,
+     "n": 625,
      "ans": {
-      "2026": 96,
-      "2025": 125,
-      "2024": 113,
+      "2026": 98,
+      "2025": 128,
+      "2024": 118,
       "2023": 104,
-      "2022": 68,
-      "2021": 3
+      "2022": 86,
+      "2021": 87,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2214,15 +2347,17 @@
      "nom": "Exhibitionnisme / actions indécentes (173-174)",
      "id": 106,
      "slug": "exhibitionnisme-actions-indecentes-173-174",
-     "n": 33,
+     "n": 39,
      "ans": {
       "2026": 8,
       "2025": 9,
       "2024": 6,
       "2023": 6,
-      "2022": 4
+      "2022": 4,
+      "2021": 6
      },
      "tb": [
+      "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
       "Cour municipale",
@@ -2233,14 +2368,15 @@
      "nom": "Violence conjugale",
      "id": 107,
      "slug": "violence-conjugale",
-     "n": 579,
+     "n": 710,
      "ans": {
       "2026": 131,
-      "2025": 137,
-      "2024": 123,
+      "2025": 139,
+      "2024": 125,
       "2023": 121,
-      "2022": 65,
-      "2021": 2
+      "2022": 102,
+      "2021": 88,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2255,13 +2391,15 @@
      "nom": "Harcèlement criminel",
      "id": 108,
      "slug": "harcelement-criminel",
-     "n": 211,
+     "n": 255,
      "ans": {
-      "2026": 52,
-      "2025": 55,
-      "2024": 38,
+      "2026": 53,
+      "2025": 56,
+      "2024": 39,
       "2023": 46,
-      "2022": 20
+      "2022": 27,
+      "2021": 29,
+      "2020": 5
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2275,14 +2413,15 @@
      "nom": "Homicide / meurtre",
      "id": 109,
      "slug": "homicide-meurtre",
-     "n": 364,
+     "n": 467,
      "ans": {
-      "2026": 63,
-      "2025": 94,
-      "2024": 79,
+      "2026": 64,
+      "2025": 95,
+      "2024": 80,
       "2023": 83,
-      "2022": 44,
-      "2021": 1
+      "2022": 78,
+      "2021": 65,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2297,13 +2436,15 @@
      "nom": "Vol",
      "id": 110,
      "slug": "vol",
-     "n": 159,
+     "n": 210,
      "ans": {
       "2026": 35,
-      "2025": 47,
+      "2025": 51,
       "2024": 26,
       "2023": 28,
-      "2022": 23
+      "2022": 34,
+      "2021": 34,
+      "2020": 2
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2318,14 +2459,15 @@
      "nom": "Fraude",
      "id": 111,
      "slug": "fraude",
-     "n": 174,
+     "n": 220,
      "ans": {
       "2026": 36,
-      "2025": 41,
-      "2024": 39,
+      "2025": 42,
+      "2024": 40,
       "2023": 32,
-      "2022": 25,
-      "2021": 1
+      "2022": 37,
+      "2021": 30,
+      "2020": 3
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -2338,13 +2480,15 @@
      "nom": "Introduction par effraction",
      "id": 112,
      "slug": "introduction-par-effraction",
-     "n": 90,
+     "n": 109,
      "ans": {
       "2026": 13,
-      "2025": 26,
+      "2025": 27,
       "2024": 20,
       "2023": 16,
-      "2022": 15
+      "2022": 21,
+      "2021": 11,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2359,14 +2503,15 @@
      "nom": "Participation, complot, tentative",
      "id": 113,
      "slug": "participation-complot-tentative",
-     "n": 442,
+     "n": 575,
      "ans": {
-      "2026": 84,
-      "2025": 136,
-      "2024": 82,
+      "2026": 85,
+      "2025": 138,
+      "2024": 84,
       "2023": 78,
-      "2022": 61,
-      "2021": 1
+      "2022": 92,
+      "2021": 97,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2386,14 +2531,15 @@
      "nom": "Peine (principes)",
      "id": 114,
      "slug": "peine-principes",
-     "n": 2842,
+     "n": 3631,
      "ans": {
-      "2026": 559,
-      "2025": 647,
-      "2024": 579,
+      "2026": 560,
+      "2025": 654,
+      "2024": 591,
       "2023": 662,
-      "2022": 380,
-      "2021": 15
+      "2022": 570,
+      "2021": 573,
+      "2020": 21
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2408,13 +2554,15 @@
      "nom": "Absolution",
      "id": 115,
      "slug": "absolution",
-     "n": 310,
+     "n": 370,
      "ans": {
       "2026": 76,
-      "2025": 68,
-      "2024": 47,
+      "2025": 70,
+      "2024": 51,
       "2023": 69,
-      "2022": 50
+      "2022": 57,
+      "2021": 42,
+      "2020": 5
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2429,14 +2577,15 @@
      "nom": "Sursis",
      "id": 116,
      "slug": "sursis",
-     "n": 862,
+     "n": 971,
      "ans": {
       "2026": 199,
-      "2025": 220,
-      "2024": 195,
+      "2025": 225,
+      "2024": 198,
       "2023": 197,
-      "2022": 50,
-      "2021": 1
+      "2022": 76,
+      "2021": 73,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2451,13 +2600,14 @@
      "nom": "Suggestion commune (Anthony-Cook)",
      "id": 117,
      "slug": "suggestion-commune-anthony-cook",
-     "n": 136,
+     "n": 171,
      "ans": {
       "2026": 27,
       "2025": 22,
       "2024": 25,
       "2023": 30,
-      "2022": 32
+      "2022": 45,
+      "2021": 22
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2472,19 +2622,21 @@
      "nom": "Crédit pour détention présentencielle",
      "id": 118,
      "slug": "credit-pour-detention-presentencielle",
-     "n": 208,
+     "n": 269,
      "ans": {
-      "2026": 43,
-      "2025": 54,
-      "2024": 30,
+      "2026": 44,
+      "2025": 59,
+      "2024": 33,
       "2023": 41,
-      "2022": 39,
-      "2021": 1
+      "2022": 45,
+      "2021": 44,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour suprême du Canada",
       "Cour supérieure"
      ]
@@ -2493,14 +2645,15 @@
      "nom": "Peine minimale obligatoire",
      "id": 119,
      "slug": "peine-minimale-obligatoire",
-     "n": 177,
+     "n": 234,
      "ans": {
-      "2026": 29,
-      "2025": 42,
-      "2024": 45,
+      "2026": 30,
+      "2025": 45,
+      "2024": 46,
       "2023": 37,
-      "2022": 23,
-      "2021": 1
+      "2022": 29,
+      "2021": 44,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2515,19 +2668,21 @@
      "nom": "Délinquants autochtones (Gladue)",
      "id": 120,
      "slug": "delinquants-autochtones-gladue",
-     "n": 106,
+     "n": 144,
      "ans": {
       "2026": 16,
       "2025": 29,
       "2024": 14,
       "2023": 28,
-      "2022": 18,
-      "2021": 1
+      "2022": 22,
+      "2021": 32,
+      "2020": 3
      },
      "tb": [
       "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour suprême du Canada",
       "Cour supérieure"
      ]
@@ -2536,13 +2691,15 @@
      "nom": "Délinquants dangereux",
      "id": 121,
      "slug": "delinquants-dangereux",
-     "n": 90,
+     "n": 118,
      "ans": {
-      "2026": 15,
-      "2025": 20,
-      "2024": 16,
+      "2026": 16,
+      "2025": 21,
+      "2024": 17,
       "2023": 24,
-      "2022": 15
+      "2022": 23,
+      "2021": 16,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2555,14 +2712,15 @@
      "nom": "Ordonnances accessoires",
      "id": 122,
      "slug": "ordonnances-accessoires",
-     "n": 611,
+     "n": 760,
      "ans": {
       "2026": 123,
-      "2025": 142,
-      "2024": 110,
+      "2025": 145,
+      "2024": 116,
       "2023": 137,
-      "2022": 97,
-      "2021": 2
+      "2022": 119,
+      "2021": 115,
+      "2020": 5
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2577,18 +2735,20 @@
      "nom": "Sentence – conduite dangereuse",
      "id": 123,
      "slug": "sentence-conduite-dangereuse",
-     "n": 59,
+     "n": 69,
      "ans": {
       "2026": 12,
       "2025": 10,
       "2024": 13,
       "2023": 15,
-      "2022": 9
+      "2022": 12,
+      "2021": 7
      },
      "tb": [
       "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour suprême du Canada",
       "Cour supérieure"
      ]
@@ -2597,13 +2757,14 @@
      "nom": "Sentence – facultés affaiblies",
      "id": 124,
      "slug": "sentence-facultes-affaiblies",
-     "n": 33,
+     "n": 49,
      "ans": {
       "2026": 7,
       "2025": 2,
-      "2024": 8,
+      "2024": 9,
       "2023": 10,
-      "2022": 6
+      "2022": 9,
+      "2021": 12
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -2616,13 +2777,14 @@
      "nom": "Sentence – facultés affaiblies causant des lésions",
      "id": 125,
      "slug": "sentence-facultes-affaiblies-causant-des-lesions",
-     "n": 21,
+     "n": 26,
      "ans": {
       "2026": 4,
       "2025": 6,
       "2024": 5,
       "2023": 5,
-      "2022": 1
+      "2022": 1,
+      "2021": 5
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -2634,13 +2796,14 @@
      "nom": "Sentence – facultés affaiblies causant la mort",
      "id": 126,
      "slug": "sentence-facultes-affaiblies-causant-la-mort",
-     "n": 18,
+     "n": 19,
      "ans": {
       "2026": 3,
       "2025": 7,
       "2024": 5,
       "2023": 1,
-      "2022": 2
+      "2022": 2,
+      "2020": 1
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -2652,13 +2815,14 @@
      "nom": "Sentence – délit de fuite",
      "id": 127,
      "slug": "sentence-delit-de-fuite",
-     "n": 15,
+     "n": 17,
      "ans": {
       "2026": 1,
       "2025": 3,
-      "2024": 3,
+      "2024": 4,
       "2023": 7,
-      "2022": 1
+      "2022": 1,
+      "2021": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2688,18 +2852,21 @@
      "nom": "Sentence – trafic de stupéfiants",
      "id": 129,
      "slug": "sentence-trafic-de-stupefiants",
-     "n": 117,
+     "n": 155,
      "ans": {
       "2026": 20,
-      "2025": 28,
+      "2025": 29,
       "2024": 24,
       "2023": 28,
-      "2022": 17
+      "2022": 23,
+      "2021": 30,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour suprême du Canada",
       "Cour supérieure"
      ]
     },
@@ -2707,13 +2874,14 @@
      "nom": "Sentence – production de stupéfiants",
      "id": 130,
      "slug": "sentence-production-de-stupefiants",
-     "n": 7,
+     "n": 11,
      "ans": {
       "2026": 1,
       "2025": 1,
       "2024": 1,
       "2023": 1,
-      "2022": 3
+      "2022": 5,
+      "2021": 2
      },
      "tb": [
       "Cour d'appel du Québec",
@@ -2725,17 +2893,19 @@
      "nom": "Sentence – refus",
      "id": 131,
      "slug": "sentence-refus",
-     "n": 9,
+     "n": 12,
      "ans": {
       "2026": 1,
       "2025": 3,
       "2024": 1,
       "2023": 2,
-      "2022": 2
+      "2022": 3,
+      "2021": 2
      },
      "tb": [
       "Cour d'appel du Québec",
       "Cour du Québec – chambre criminelle et pénale",
+      "Cour municipale",
       "Cour supérieure"
      ]
     },
@@ -2751,13 +2921,14 @@
      "nom": "Sentence – causant la mort",
      "id": 133,
      "slug": "sentence-causant-la-mort",
-     "n": 45,
+     "n": 46,
      "ans": {
       "2026": 10,
       "2025": 12,
       "2024": 15,
       "2023": 4,
-      "2022": 4
+      "2022": 4,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2772,13 +2943,14 @@
      "nom": "Sentence – agression sexuelle",
      "id": 134,
      "slug": "sentence-agression-sexuelle",
-     "n": 336,
+     "n": 407,
      "ans": {
-      "2026": 80,
-      "2025": 85,
-      "2024": 70,
+      "2026": 85,
+      "2025": 89,
+      "2024": 74,
       "2023": 60,
-      "2022": 41
+      "2022": 49,
+      "2021": 50
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2792,13 +2964,15 @@
      "nom": "Sentence – violence conjugale",
      "id": 135,
      "slug": "sentence-violence-conjugale",
-     "n": 368,
+     "n": 449,
      "ans": {
       "2026": 76,
-      "2025": 89,
-      "2024": 73,
+      "2025": 91,
+      "2024": 77,
       "2023": 88,
-      "2022": 42
+      "2022": 62,
+      "2021": 51,
+      "2020": 4
      },
      "tb": [
       "Chambre de la jeunesse",
@@ -2813,13 +2987,15 @@
      "nom": "Sentence – armes",
      "id": 136,
      "slug": "sentence-armes",
-     "n": 206,
+     "n": 251,
      "ans": {
       "2026": 39,
-      "2025": 53,
+      "2025": 56,
       "2024": 36,
       "2023": 52,
-      "2022": 26
+      "2022": 30,
+      "2021": 37,
+      "2020": 1
      },
      "tb": [
       "Chambre de la jeunesse",
