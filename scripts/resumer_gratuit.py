@@ -18,7 +18,8 @@ import store as datastore  # noqa: E402
 
 API = "https://generativelanguage.googleapis.com/v1beta"
 MAX = int(os.environ.get("MAX_RESUMES", "40"))
-PAUSE = float(os.environ.get("PAUSE_RESUMES", "7"))  # palier gratuit : quelques requêtes par minute
+PAUSE = float(os.environ.get("PAUSE_RESUMES", "7"))
+DUREE_MAX = float(os.environ.get("DUREE_MAX", "600"))  # au-delà, on enregistre ce qui est fait et on s'arrête  # palier gratuit : quelques requêtes par minute
 
 CONSIGNE = """Tu rédiges, en français juridique québécois clair, le résumé d'une décision pour des avocats en droit criminel et pénal.
 On te donne l'intitulé, le tribunal et la classification SOQUIJ/CanLII (mots-clés séparés par « — » ou « | »).
@@ -129,7 +130,11 @@ def main():
     print("Gemini : modèles candidats " + ", ".join(models[:6]), file=sys.stderr)
     done, m_idx, echecs = 0, 0, 0
     queue = list(todo[:MAX])
+    debut = time.time()
     while queue and m_idx < len(models):
+        if time.time() - debut > DUREE_MAX:
+            print("Temps alloué écoulé : les résumés restants seront faits à la prochaine collecte.", file=sys.stderr)
+            break
         item, model = queue[0], models[m_idx]
         try:
             out = summarize(model, item, key)

@@ -28,7 +28,8 @@
 "Vol",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a33e3fd827d979b96"
 },
 {
 "col": "decisions",
@@ -56,7 +57,8 @@
 "Voies de fait",
 "Agression sexuelle",
 "Fraude"
-]
+],
+"sujets_cle": "b39718103a5104e41ff0a15d05"
 },
 {
 "col": "decisions",
@@ -85,7 +87,8 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103ac2277dcdfababee9"
 },
 {
 "col": "decisions",
@@ -115,7 +118,8 @@
 "Peine (principes)",
 "Sursis",
 "Crédit pour détention présentencielle"
-]
+],
+"sujets_cle": "b39718103a7467853b6122ae58"
 },
 {
 "col": "decisions",
@@ -142,7 +146,8 @@
 "Drogue",
 "Possession",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a6549fd88b15f1111"
 },
 {
 "col": "decisions",
@@ -173,7 +178,8 @@
 "Peine (principes)",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a57ef6d16472ff7bd"
 },
 {
 "col": "decisions",
@@ -213,7 +219,8 @@
 "Voir-dire",
 "Appel",
 "Consentement"
-]
+],
+"sujets_cle": "b39718103a147e313082ef150f"
 },
 {
 "col": "decisions",
@@ -239,7 +246,8 @@
 "ADN",
 "Peine (principes)",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103a85c8dcff7333cbda"
 },
 {
 "col": "decisions",
@@ -265,7 +273,8 @@
 "Points d'inaptitude et suspension (SAAQ)",
 "Amnésie / blackout / GHB",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103a7de5b62dd8598cd6"
 },
 {
 "col": "decisions",
@@ -289,7 +298,8 @@
 "route": false,
 "sujets": [
 "Charte 24(2) (exclusion de la preuve)"
-]
+],
+"sujets_cle": "b39718103aad0b4fdeed2180eb"
 },
 {
 "col": "decisions",
@@ -319,7 +329,8 @@
 "Absolution",
 "Sursis",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a101a9d783feefcb1"
 },
 {
 "col": "decisions",
@@ -348,7 +359,8 @@
 "Intoxication / intoxication extrême",
 "Homicide / meurtre",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103ac66840f991c68e90"
 },
 {
 "col": "decisions",
@@ -378,7 +390,8 @@
 "Armes à feu",
 "Menaces",
 "Agression sexuelle"
-]
+],
+"sujets_cle": "b39718103aa66960ba75518614"
 },
 {
 "col": "decisions",
@@ -411,7 +424,8 @@
 "Voir-dire",
 "Preuve vidéo et numérique",
 "Menaces"
-]
+],
+"sujets_cle": "b39718103a4f2298dd117c014e"
 },
 {
 "col": "decisions",
@@ -445,7 +459,8 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)"
-]
+],
+"sujets_cle": "b39718103a80d2dfea2ba57931"
 },
 {
 "col": "decisions",
@@ -469,7 +484,8 @@
 "route": false,
 "sujets": [
 "Charte 24(2) (exclusion de la preuve)"
-]
+],
+"sujets_cle": "b39718103abee50c115fb70826"
 },
 {
 "col": "decisions",
@@ -493,7 +509,8 @@
 "route": false,
 "sujets": [
 "Armes à feu"
-]
+],
+"sujets_cle": "b39718103ad8d4d4af982f8c7b"
 },
 {
 "col": "decisions",
@@ -521,7 +538,8 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Confessions",
 "Appel"
-]
+],
+"sujets_cle": "b39718103ac2d908ce1d0e8aa7"
 },
 {
 "col": "decisions",
@@ -546,7 +564,8 @@
 "sujets": [
 "Biens saisis",
 "Secret professionnel"
-]
+],
+"sujets_cle": "b39718103ae22d0628efe6edc4"
 },
 {
 "col": "decisions",
@@ -570,7 +589,8 @@
 "route": false,
 "sujets": [
 "Communication de la preuve (Stinchcombe)"
-]
+],
+"sujets_cle": "b39718103aee77c7ebfb9fbf6d"
 },
 {
 "col": "decisions",
@@ -596,7 +616,8 @@
 "Appel",
 "Contrainte",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103ad6353fba5ea361c7"
 },
 {
 "col": "decisions",
@@ -621,7 +642,8 @@
 "sujets": [
 "Enquête caution",
 "Révision de la mise en liberté (520-521)"
-]
+],
+"sujets_cle": "b39718103a96b4ccd63284bbd3"
 },
 {
 "col": "decisions",
@@ -647,7 +669,8 @@
 "Code de procédure pénale",
 "Appel",
 "Autrefois acquit / convict, Kienapple"
-]
+],
+"sujets_cle": "b39718103a169784c70a29d72c"
 },
 {
 "col": "decisions",
@@ -681,7 +704,8 @@
 "Crédit pour détention présentencielle",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a55e40b2cd5e1eb3d"
 },
 {
 "col": "decisions",
@@ -709,7 +733,8 @@
 "Échantillons d'haleine",
 "Appel",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103a6ab079cf626c3cf8"
 },
 {
 "col": "decisions",
@@ -733,7 +758,8 @@
 "route": false,
 "sujets": [
 "Participation, complot, tentative"
-]
+],
+"sujets_cle": "b39718103ac935dcbfbfa82bbb"
 },
 {
 "col": "decisions",
@@ -759,7 +785,8 @@
 "Communication de la preuve (Stinchcombe)",
 "Arrêt des procédures",
 "Possession"
-]
+],
+"sujets_cle": "b39718103accee3d2840702990"
 },
 {
 "col": "decisions",
@@ -783,7 +810,8 @@
 "route": false,
 "sujets": [
 "Engagement de ne pas troubler la paix (810)"
-]
+],
+"sujets_cle": "b39718103a35e7b5b4f4c5c26b"
 },
 {
 "col": "decisions",
@@ -816,7 +844,8 @@
 "Suggestion commune (Anthony-Cook)",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a97a6991a6dffc2ff"
 },
 {
 "col": "decisions",
@@ -846,7 +875,8 @@
 "Peine (principes)",
 "Absolution",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103a40859badc26142f4"
 },
 {
 "col": "decisions",
@@ -873,7 +903,8 @@
 "Appel",
 "Jury",
 "Récusation"
-]
+],
+"sujets_cle": "b39718103a9b6b76df75160d81"
 },
 {
 "col": "decisions",
@@ -898,7 +929,8 @@
 "sujets": [
 "Confessions",
 "Jury"
-]
+],
+"sujets_cle": "b39718103a27bddeb470a599bb"
 },
 {
 "col": "decisions",
@@ -926,7 +958,8 @@
 "ADA (appareil de détection approuvé)",
 "Appel",
 "Entrave"
-]
+],
+"sujets_cle": "b39718103abcf1027c9bb8c4b7"
 },
 {
 "col": "decisions",
@@ -956,7 +989,8 @@
 "Légitime défense",
 "Consentement",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103a17594fb492927bf0"
 },
 {
 "col": "decisions",
@@ -983,7 +1017,8 @@
 "Excès de vitesse",
 "Crédibilité (W.(D.))",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a6fecd65c1746c5f0"
 },
 {
 "col": "decisions",
@@ -1007,7 +1042,8 @@
 "route": true,
 "sujets": [
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a062c35df34312ad8"
 },
 {
 "col": "decisions",
@@ -1034,7 +1070,8 @@
 "Cinémomètre / photo radar",
 "Excès de vitesse",
 "Code de procédure pénale"
-]
+],
+"sujets_cle": "b39718103ae8530fe48733e499"
 },
 {
 "col": "decisions",
@@ -1064,7 +1101,8 @@
 "Fraude",
 "Peine (principes)",
 "Sentence – possession de stupéfiants"
-]
+],
+"sujets_cle": "b39718103a40fbbd016efee4da"
 },
 {
 "col": "decisions",
@@ -1093,7 +1131,8 @@
 "Appel",
 "Récusation",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103acb22665426498463"
 },
 {
 "col": "decisions",
@@ -1123,7 +1162,8 @@
 "Peine (principes)",
 "Absolution",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103a5cd301a411abc738"
 },
 {
 "col": "decisions",
@@ -1150,7 +1190,8 @@
 "Peine (principes)",
 "Absolution",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a231fd2447551218f"
 },
 {
 "col": "decisions",
@@ -1175,7 +1216,8 @@
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103a96386b05b2458bf2"
 },
 {
 "col": "decisions",
@@ -1203,7 +1245,8 @@
 "Agression sexuelle",
 "Peine (principes)",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103ada1f8b36c137f70f"
 },
 {
 "col": "decisions",
@@ -1235,7 +1278,8 @@
 "Crédibilité (W.(D.))",
 "Voir-dire",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a3ff89d7d49b0980d"
 },
 {
 "col": "decisions",
@@ -1261,7 +1305,8 @@
 "Cinémomètre / photo radar",
 "Excès de vitesse",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103adfbdd0e806648238"
 },
 {
 "col": "decisions",
@@ -1290,7 +1335,8 @@
 "Entrave",
 "Peine (principes)",
 "Sentence – refus"
-]
+],
+"sujets_cle": "b39718103a485f8c51f9d5b955"
 },
 {
 "col": "decisions",
@@ -1314,7 +1360,8 @@
 "route": false,
 "sujets": [
 "Délinquants dangereux"
-]
+],
+"sujets_cle": "b39718103a66b205384e43e13f"
 },
 {
 "col": "decisions",
@@ -1342,7 +1389,8 @@
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
 "Appel"
-]
+],
+"sujets_cle": "b39718103ac9806718a912d061"
 },
 {
 "col": "decisions",
@@ -1369,7 +1417,8 @@
 "Possession",
 "Voies de fait",
 "Participation, complot, tentative"
-]
+],
+"sujets_cle": "b39718103ac63d17f207a69a21"
 },
 {
 "col": "decisions",
@@ -1393,7 +1442,8 @@
 "route": false,
 "sujets": [
 "Déclarations"
-]
+],
+"sujets_cle": "b39718103a1316588a8dc54d51"
 },
 {
 "col": "decisions",
@@ -1420,7 +1470,8 @@
 "Ouï-dire / déclarations antérieures (KGB)",
 "Appel",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a4ae3464fbf320c59"
 },
 {
 "col": "decisions",
@@ -1445,7 +1496,8 @@
 "sujets": [
 "Appel",
 "Récusation"
-]
+],
+"sujets_cle": "b39718103aa6a3d8f3ff5b19c9"
 },
 {
 "col": "decisions",
@@ -1471,7 +1523,8 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Jury",
 "Remise"
-]
+],
+"sujets_cle": "b39718103a994700574b7c3aab"
 },
 {
 "col": "decisions",
@@ -1502,7 +1555,8 @@
 "Consentement",
 "Agression sexuelle",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a656c9b4a5d85dc59"
 }
 ]
 }

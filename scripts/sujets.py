@@ -175,6 +175,9 @@ SUJETS = [
 ]
 
 GROUPES = list(dict.fromkeys(g for g, *_ in SUJETS))
+# empreinte de la liste des sujets : quand on la modifie, toutes les décisions sont reclassées une fois
+import hashlib as _hashlib
+VERSION = _hashlib.sha1(repr(SUJETS).encode()).hexdigest()[:10]
 _COMPILED = [(g, n, re.compile(p, re.I), re.compile("(?:" + a + ")", re.I) if a else None, re.compile(x, re.I) if x else None)
              for g, n, p, a, x in SUJETS]
 

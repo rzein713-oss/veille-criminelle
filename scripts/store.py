@@ -10,6 +10,7 @@ Seuls les fichiers dont le contenu change sont réécrits.
 """
 import datetime as dt
 import glob
+import hashlib
 import json
 import os
 import sys
@@ -93,7 +94,11 @@ def save(store, changed=True):
             i.pop("contexte", None)
         # sujets : ceux de la décision et ceux de la décision portée en appel (chaîne antérieure seulement)
         anter = " — ".join((par_ref[h["ref"]].get("source_resume") or "") for h in i.get("chaine", []) if h["ref"] in par_ref)
-        i["sujets"] = sujets.classer(i, anter)
+        # classement mis en cache : refait seulement si le texte de la décision ou la liste des sujets a changé
+        cle = sujets.VERSION + hashlib.sha1((sujets.texte(i) + "|" + anter).encode()).hexdigest()[:16]
+        if i.get("sujets_cle") != cle or "sujets" not in i:
+            i["sujets"] = sujets.classer(i, anter)
+            i["sujets_cle"] = cle
     _write(os.path.join(DATA_DIR, "sujets.json"), sujets.catalogue(decisions), indent=1)
 
     # Éléments complets, par mois

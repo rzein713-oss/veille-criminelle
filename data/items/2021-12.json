@@ -24,7 +24,8 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Menaces"
-]
+],
+"sujets_cle": "b39718103a0c0f2e28a0e30f7b"
 },
 {
 "col": "decisions",
@@ -51,7 +52,8 @@
 "Consentement",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103aeac1c24e9901cfa1"
 },
 {
 "col": "decisions",
@@ -78,7 +80,8 @@
 "LSJPA (adolescents)",
 "Homicide / meurtre",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a64959d623c8b225e"
 },
 {
 "col": "decisions",
@@ -106,7 +109,8 @@
 "Armes à feu",
 "Peine (principes)",
 "Peine minimale obligatoire"
-]
+],
+"sujets_cle": "b39718103a9517e4ae6a300296"
 },
 {
 "col": "decisions",
@@ -131,7 +135,8 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Fraude"
-]
+],
+"sujets_cle": "b39718103a44090cc3e77c3cc9"
 },
 {
 "col": "decisions",
@@ -157,7 +162,8 @@
 "Biens infractionnels",
 "Confessions",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103ad8d20403b04fdb9e"
 },
 {
 "col": "decisions",
@@ -181,7 +187,8 @@
 "route": true,
 "sujets": [
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a22c5dce38195188d"
 },
 {
 "col": "decisions",
@@ -207,7 +214,8 @@
 "Code de procédure pénale",
 "Crédibilité (W.(D.))",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a3111374d3470d345"
 },
 {
 "col": "decisions",
@@ -232,7 +240,8 @@
 "sujets": [
 "Excès de vitesse",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103a662f364da6198548"
 },
 {
 "col": "decisions",
@@ -257,7 +266,8 @@
 "sujets": [
 "Code de procédure pénale",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a2e3c6c21ecb9a5fb"
 },
 {
 "col": "decisions",
@@ -283,7 +293,8 @@
 "Identification",
 "Menaces",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103aeb7eedb311a31ac9"
 },
 {
 "col": "decisions",
@@ -309,7 +320,8 @@
 "Enquête caution",
 "Identification",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103af16a0bf71adf8a73"
 },
 {
 "col": "decisions",
@@ -331,7 +343,8 @@
 "motifs": "",
 "domaine": "criminel",
 "route": false,
-"sujets": []
+"sujets": [],
+"sujets_cle": "b39718103a5e1141c89d9d261c"
 },
 {
 "col": "decisions",
@@ -358,7 +371,8 @@
 "Secret professionnel",
 "Armes à feu",
 "Violence conjugale"
-]
+],
+"sujets_cle": "b39718103a3282907d16c53339"
 },
 {
 "col": "decisions",
@@ -387,7 +401,8 @@
 "Consentement",
 "Agression sexuelle",
 "Violence conjugale"
-]
+],
+"sujets_cle": "b39718103adbbfe4a740e37784"
 },
 {
 "col": "decisions",
@@ -422,7 +437,8 @@
 "Charte 10a) (information des motifs)",
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)"
-]
+],
+"sujets_cle": "b39718103a289158e4edd5e2e4"
 },
 {
 "col": "decisions",
@@ -456,7 +472,8 @@
 "Voies de fait",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103aa87fbfec584ef626"
 },
 {
 "col": "decisions",
@@ -482,7 +499,8 @@
 "Crédibilité (W.(D.))",
 "Voies de fait",
 "Agression sexuelle"
-]
+],
+"sujets_cle": "b39718103a4578abc5ead8a1e3"
 },
 {
 "col": "decisions",
@@ -507,7 +525,8 @@
 "sujets": [
 "Identification",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103a717b288a54059d3f"
 },
 {
 "col": "decisions",
@@ -535,7 +554,8 @@
 "Preuve vidéo et numérique",
 "Possession",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a618b0dff00553e45"
 },
 {
 "col": "decisions",
@@ -564,7 +584,8 @@
 "Participation, complot, tentative",
 "Peine (principes)",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103a4ffd3f91e1470f9e"
 },
 {
 "col": "decisions",
@@ -598,7 +619,8 @@
 "Dépistage obligatoire (320.27-320.28)",
 "LSJPA (adolescents)",
 "Défense d'Evans / bolus drinking"
-]
+],
+"sujets_cle": "b39718103a735a616cdb31c926"
 },
 {
 "col": "decisions",
@@ -627,7 +649,8 @@
 "Expert",
 "Intoxication / intoxication extrême",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103ab91e1c93583f3a39"
 },
 {
 "col": "decisions",
@@ -654,7 +677,8 @@
 "Croyance sincère au consentement (273.2)",
 "Diligence raisonnable",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a6f1417ac84c62617"
 },
 {
 "col": "decisions",
@@ -681,7 +705,8 @@
 "Crédibilité (W.(D.))",
 "Autrefois acquit / convict, Kienapple",
 "Alibi"
-]
+],
+"sujets_cle": "b39718103aa069ac516d2969ba"
 },
 {
 "col": "decisions",
@@ -709,7 +734,8 @@
 "Excès de vitesse",
 "Code de procédure pénale",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103aaba0158505cde78c"
 },
 {
 "col": "decisions",
@@ -738,7 +764,8 @@
 "Interception (636 C.s.r. et common law)",
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)"
-]
+],
+"sujets_cle": "b39718103a68faf57551ecdd84"
 },
 {
 "col": "decisions",
@@ -760,7 +787,8 @@
 "motifs": "",
 "domaine": "criminel",
 "route": false,
-"sujets": []
+"sujets": [],
+"sujets_cle": "b39718103ac3a2e00fb79f5e6a"
 },
 {
 "col": "decisions",
@@ -791,7 +819,8 @@
 "Possession",
 "Menaces",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103af2da7cdc66bad3c7"
 },
 {
 "col": "decisions",
@@ -819,7 +848,8 @@
 "Biens infractionnels",
 "Peine (principes)",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103ac6e7fbacb024b4db"
 },
 {
 "col": "decisions",
@@ -845,7 +875,8 @@
 "Peine (principes)",
 "Sursis",
 "Crédit pour détention présentencielle"
-]
+],
+"sujets_cle": "b39718103a2b8081495b4dcffd"
 },
 {
 "col": "decisions",
@@ -872,7 +903,8 @@
 "Menaces",
 "Voies de fait",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103ac60d44c6a9a1950f"
 },
 {
 "col": "decisions",
@@ -898,7 +930,8 @@
 "Points d'inaptitude et suspension (SAAQ)",
 "Arrêt des procédures",
 "Erreur de droit / erreur provoquée par une personne en autorité"
-]
+],
+"sujets_cle": "b39718103a99745b1b7ba61c88"
 },
 {
 "col": "decisions",
@@ -925,7 +958,8 @@
 "Possession",
 "Peine (principes)",
 "Délinquants autochtones (Gladue)"
-]
+],
+"sujets_cle": "b39718103ad0311a0fef439b0f"
 },
 {
 "col": "decisions",
@@ -951,7 +985,8 @@
 "Crédibilité (W.(D.))",
 "Drogue",
 "Possession"
-]
+],
+"sujets_cle": "b39718103aec74547c66521337"
 },
 {
 "col": "decisions",
@@ -976,7 +1011,8 @@
 "sujets": [
 "Charte 24(2) (exclusion de la preuve)",
 "Possession"
-]
+],
+"sujets_cle": "b39718103aa8c2cf440f00889f"
 },
 {
 "col": "decisions",
@@ -1003,7 +1039,8 @@
 "Crédibilité (W.(D.))",
 "Possession",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a23bf5a23c3a84ef2"
 },
 {
 "col": "decisions",
@@ -1028,7 +1065,8 @@
 "sujets": [
 "Délais remorqueuse (saisie du véhicule)",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a726b73c45daa0844"
 }
 ]
 }

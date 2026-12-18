@@ -62,7 +62,7 @@ def fetch(url, tries=3):
                 return r.read()
         except Exception as e:  # noqa: BLE001
             # erreur définitive (adresse inexistante, accès refusé) : inutile de réessayer et de consommer des requêtes
-            if n == tries - 1 or (400 <= getattr(e, "code", 0) < 500 and getattr(e, "code", 0) != 429):
+            if n == tries - 1 or 400 <= getattr(e, "code", 0) < 500:
                 raise
             time.sleep(5 * (n + 1))
 
@@ -332,6 +332,10 @@ def url_canlii(db, case_id):
     return f"https://www.canlii.org/fr/{juri}/{d}/doc/{case_id[:4]}/{case_id}/{case_id}.html"
 
 
+class QuotaCanlii(Exception):
+    pass
+
+
 HISTORIQUE_V = 2  # version de la méthode : 2 = remonte toute la chaîne jusqu'à la première instance
 
 
@@ -367,6 +371,8 @@ def lier_historique(items, api, limite):
                 raise
             if getattr(e, "code", None) in (400, 404):
                 return []  # aucune donnée de citation : palier sans suite
+            if getattr(e, "code", None) in (401, 403, 429):
+                raise QuotaCanlii() from e
             raise
         out, tous = [], []
         for c in cited:
@@ -414,6 +420,9 @@ def lier_historique(items, api, limite):
                 if not suivant:
                     break
                 palier = suivant
+        except QuotaCanlii:
+            log("Historique judiciaire : quota CanLII atteint, reprise à la prochaine exécution")
+            break
         except Exception as e:  # noqa: BLE001
             if type(e).__name__ == "Epuise":
                 raise

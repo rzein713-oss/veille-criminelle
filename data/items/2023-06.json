@@ -29,7 +29,8 @@
 "Provocation (232)",
 "Intoxication / intoxication extrême",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103ae56d9091916c9917"
 },
 {
 "col": "decisions",
@@ -58,7 +59,8 @@
 "Peine minimale obligatoire",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a8ce124420d6f7c11"
 },
 {
 "col": "decisions",
@@ -84,7 +86,8 @@
 "Code de procédure pénale",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Appel"
-]
+],
+"sujets_cle": "b39718103ab76165a5521f9761"
 },
 {
 "col": "decisions",
@@ -112,7 +115,8 @@
 "Sursis",
 "Ordonnances accessoires",
 "Sentence – trafic de stupéfiants"
-]
+],
+"sujets_cle": "b39718103af92ebbdce129300a"
 },
 {
 "col": "decisions",
@@ -141,7 +145,8 @@
 "Sursis",
 "Ordonnances accessoires",
 "Sentence – trafic de stupéfiants"
-]
+],
+"sujets_cle": "b39718103afe0d0809f0357b6b"
 },
 {
 "col": "decisions",
@@ -170,7 +175,8 @@
 "Autrefois acquit / convict, Kienapple",
 "Menaces",
 "Participation, complot, tentative"
-]
+],
+"sujets_cle": "b39718103add4276b7a550ca80"
 },
 {
 "col": "decisions",
@@ -203,7 +209,8 @@
 "sujets": [
 "Preuve vidéo et numérique",
 "Possession"
-]
+],
+"sujets_cle": "b39718103a89fd729d0cc755e7"
 },
 {
 "col": "decisions",
@@ -228,7 +235,8 @@
 "sujets": [
 "Appel",
 "Consentement"
-]
+],
+"sujets_cle": "b39718103a42abcca76c212e1a"
 },
 {
 "col": "decisions",
@@ -259,7 +267,8 @@
 "Sentence – conduite dangereuse",
 "Sentence – délit de fuite",
 "Sentence – causant la mort"
-]
+],
+"sujets_cle": "b39718103a727ac66c4923dc8e"
 },
 {
 "col": "decisions",
@@ -286,7 +295,8 @@
 "Peine (principes)",
 "Absolution",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103a586225006a2ab810"
 },
 {
 "col": "decisions",
@@ -313,7 +323,8 @@
 "Peine (principes)",
 "Absolution",
 "Peine minimale obligatoire"
-]
+],
+"sujets_cle": "b39718103a28e04b7816b2b181"
 },
 {
 "col": "decisions",
@@ -340,7 +351,8 @@
 "Peine (principes)",
 "Absolution",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103a81e96f6fe44fbd49"
 },
 {
 "col": "decisions",
@@ -370,7 +382,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Intoxication / intoxication extrême"
-]
+],
+"sujets_cle": "b39718103a366bab62e35b316a"
 },
 {
 "col": "decisions",
@@ -397,7 +410,8 @@
 "Code de procédure pénale",
 "Autrefois acquit / convict, Kienapple",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a7e1775b7172a8680"
 },
 {
 "col": "decisions",
@@ -421,7 +435,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a03c453801debc538"
 },
 {
 "col": "decisions",
@@ -451,7 +466,8 @@
 "Appel",
 "Entrave",
 "Défense d'Evans / bolus drinking"
-]
+],
+"sujets_cle": "b39718103a6384d84626e22dbc"
 },
 {
 "col": "decisions",
@@ -473,7 +489,8 @@
 "motifs": "",
 "domaine": "criminel",
 "route": false,
-"sujets": []
+"sujets": [],
+"sujets_cle": "b39718103a54ef4589c81720ae"
 },
 {
 "col": "decisions",
@@ -502,7 +519,8 @@
 "Peine (principes)",
 "Sentence – agression sexuelle",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a019437b04e27f0a8"
 },
 {
 "col": "decisions",
@@ -526,7 +544,8 @@
 "route": false,
 "sujets": [
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a8d773ea487a776ac"
 },
 {
 "col": "decisions",
@@ -552,7 +571,8 @@
 "Jury",
 "Récusation",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103a5242e141b84935b4"
 },
 {
 "col": "decisions",
@@ -582,7 +602,8 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103af71522fc2f40ae3b"
 },
 {
 "col": "decisions",
@@ -613,7 +634,8 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103af76802200cd096b8"
 },
 {
 "col": "decisions",
@@ -647,7 +669,8 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a7fc1ffd0e2af566d"
 },
 {
 "col": "decisions",
@@ -678,7 +701,8 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a325e8c2eaefa006f"
 },
 {
 "col": "decisions",
@@ -707,7 +731,8 @@
 "Échantillons d'haleine",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a65a575ad130fa6a5"
 },
 {
 "col": "decisions",
@@ -735,7 +760,8 @@
 "Plaidoyers",
 "Consentement",
 "Agression sexuelle"
-]
+],
+"sujets_cle": "b39718103a306af541e7ec4495"
 },
 {
 "col": "decisions",
@@ -766,7 +792,8 @@
 "Ordonnances accessoires",
 "Sentence – facultés affaiblies",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a9322eb7abdf11276"
 },
 {
 "col": "decisions",
@@ -792,7 +819,8 @@
 "Crédibilité (W.(D.))",
 "Dossiers de tiers (O'Connor/Mills)",
 "Plaidoyers"
-]
+],
+"sujets_cle": "b39718103a512f46fc57a50420"
 },
 {
 "col": "decisions",
@@ -817,7 +845,8 @@
 "sujets": [
 "Appel",
 "LSJPA (adolescents)"
-]
+],
+"sujets_cle": "b39718103a5e7444e5cf17ec4a"
 },
 {
 "col": "decisions",
@@ -843,7 +872,8 @@
 "Appel",
 "Possession",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a0a6c2507b9989d45"
 },
 {
 "col": "decisions",
@@ -873,7 +903,8 @@
 "Peine (principes)",
 "Sursis",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103aebe3e43dc3fdccc4"
 },
 {
 "col": "decisions",
@@ -902,7 +933,8 @@
 "Possession",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103ad4d2063581a28123"
 },
 {
 "col": "decisions",
@@ -934,7 +966,8 @@
 "Jury",
 "Menaces",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a2fd5f670d3c3d7ac"
 },
 {
 "col": "decisions",
@@ -963,7 +996,8 @@
 "Échantillons d'haleine",
 "Appel",
 "Intoxication / intoxication extrême"
-]
+],
+"sujets_cle": "b39718103ace67b6c750916355"
 },
 {
 "col": "decisions",
@@ -993,7 +1027,8 @@
 "Peine (principes)",
 "Sursis",
 "Peine minimale obligatoire"
-]
+],
+"sujets_cle": "b39718103a2022b1da9b59ffd9"
 },
 {
 "col": "decisions",
@@ -1030,7 +1065,8 @@
 "Sentence – facultés affaiblies",
 "Sentence – possession de stupéfiants",
 "Sentence – trafic de stupéfiants"
-]
+],
+"sujets_cle": "b39718103a35b1d0f526ce6c4b"
 },
 {
 "col": "decisions",
@@ -1063,7 +1099,8 @@
 "Délinquants dangereux",
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103a10d8e0a1555b1531"
 },
 {
 "col": "decisions",
@@ -1091,7 +1128,8 @@
 "Sursis",
 "Peine minimale obligatoire",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103ade90733ecded9012"
 },
 {
 "col": "decisions",
@@ -1116,7 +1154,8 @@
 "sujets": [
 "Appel",
 "Exhibitionnisme / actions indécentes (173-174)"
-]
+],
+"sujets_cle": "b39718103a1045090534d926ad"
 },
 {
 "col": "decisions",
@@ -1145,7 +1184,8 @@
 "Preuve vidéo et numérique",
 "Jury",
 "Participation, complot, tentative"
-]
+],
+"sujets_cle": "b39718103a1c8dc36b869e87cb"
 },
 {
 "col": "decisions",
@@ -1170,7 +1210,8 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a5c1760e606f09f63"
 },
 {
 "col": "decisions",
@@ -1197,7 +1238,8 @@
 "Peine (principes)",
 "Sursis",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a2b80a2384c81188f"
 },
 {
 "col": "decisions",
@@ -1223,7 +1265,8 @@
 "Bris de conditions (145)",
 "Confessions",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103ad6d37f1383fc4bdd"
 },
 {
 "col": "decisions",
@@ -1247,7 +1290,8 @@
 "route": false,
 "sujets": [
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a196c3b1a114569cd"
 },
 {
 "col": "decisions",
@@ -1273,7 +1317,8 @@
 "Refus (ADA, échantillons)",
 "Dépistage obligatoire (320.27-320.28)",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103a31d2e733719d7d12"
 },
 {
 "col": "decisions",
@@ -1298,7 +1343,8 @@
 "sujets": [
 "Appel",
 "Menaces"
-]
+],
+"sujets_cle": "b39718103afa01b43fe24fcc67"
 },
 {
 "col": "decisions",
@@ -1322,7 +1368,8 @@
 "route": false,
 "sujets": [
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a0ab02e86f8806d40"
 },
 {
 "col": "decisions",
@@ -1349,7 +1396,8 @@
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103a2dc8b7568baf613c"
 },
 {
 "col": "decisions",
@@ -1377,7 +1425,8 @@
 "Homicide / meurtre",
 "Fraude",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a736e063b520480e8"
 },
 {
 "col": "decisions",
@@ -1401,7 +1450,8 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)"
-]
+],
+"sujets_cle": "b39718103a1d1b5d1d17410257"
 },
 {
 "col": "decisions",
@@ -1434,7 +1484,8 @@
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
 "Cellulaire au volant"
-]
+],
+"sujets_cle": "b39718103a546326b16ef1c6ef"
 },
 {
 "col": "decisions",
@@ -1464,7 +1515,8 @@
 "Arrêt des procédures",
 "Remise",
 "Crédit pour détention présentencielle"
-]
+],
+"sujets_cle": "b39718103ae685f0daadfd4cb2"
 },
 {
 "col": "decisions",
@@ -1491,7 +1543,8 @@
 "LSJPA (adolescents)",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103aa33c55341751a135"
 },
 {
 "col": "decisions",
@@ -1517,7 +1570,8 @@
 "Plaidoyers",
 "Peine (principes)",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103afafddf568a005133"
 },
 {
 "col": "decisions",
@@ -1541,7 +1595,8 @@
 "route": false,
 "sujets": [
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a132aac7b6302e021"
 },
 {
 "col": "decisions",
@@ -1574,7 +1629,8 @@
 "Crédit pour détention présentencielle",
 "Ordonnances accessoires",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a9ac92b3ed32fcfc5"
 },
 {
 "col": "decisions",
@@ -1600,7 +1656,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103a5e58dd2a0a07d929"
 },
 {
 "col": "decisions",
@@ -1631,7 +1688,8 @@
 "Peine (principes)",
 "Ordonnances accessoires",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a2eb7ba622ea8f127"
 },
 {
 "col": "decisions",
@@ -1660,7 +1718,8 @@
 "Expert",
 "Remise",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a980720c66b45fec2"
 },
 {
 "col": "decisions",
@@ -1684,7 +1743,8 @@
 "route": false,
 "sujets": [
 "Bris de conditions (145)"
-]
+],
+"sujets_cle": "b39718103a30003ba3a7ec1222"
 },
 {
 "col": "decisions",
@@ -1715,7 +1775,8 @@
 "Agression sexuelle",
 "Peine (principes)",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103a69ce0bbb15e58c77"
 },
 {
 "col": "decisions",
@@ -1740,7 +1801,8 @@
 "sujets": [
 "Appel",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103ada4f56b2b9bbf8e8"
 },
 {
 "col": "decisions",
@@ -1767,7 +1829,8 @@
 "Appel",
 "Remise",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103a54690ea87bbb22f5"
 },
 {
 "col": "decisions",
@@ -1793,7 +1856,8 @@
 "Enquête caution",
 "Preuve vidéo et numérique",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a387d67dcc19cba6d"
 },
 {
 "col": "decisions",
@@ -1819,7 +1883,8 @@
 "Crédibilité (W.(D.))",
 "LSJPA (adolescents)",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103af3b6f586df9d33e7"
 },
 {
 "col": "decisions",
@@ -1850,7 +1915,8 @@
 "Participation, complot, tentative",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a59340038be76f350"
 },
 {
 "col": "decisions",
@@ -1878,7 +1944,8 @@
 "Drogue",
 "Peine (principes)",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a174ce43ba860701d"
 },
 {
 "col": "decisions",
@@ -1903,7 +1970,8 @@
 "sujets": [
 "Enquête caution",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a9b071e7ad5188998"
 },
 {
 "col": "decisions",
@@ -1936,7 +2004,8 @@
 "ADA (appareil de détection approuvé)",
 "Dépistage obligatoire (320.27-320.28)",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a6f42c5be024c3660"
 },
 {
 "col": "decisions",
@@ -1973,7 +2042,8 @@
 "contexte": "mise en liberté — dossiers — détention — avère — argumentaire — Procédure — Appels criminels — Mise en liberté pendant l’appel — Critères de réexamen d’une demande répétée — Changement important dans les circonstances exigé — Les représentations réitérées sans élément nouveau suffisent-elles? — Arguments déjà tranchés lors des refus antérieurs rappelés — Appel entendu et en délibéré — Mise en liberté non justifiée à ce stade — Requête pour mise en liberté reje",
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a132247810ed3d28b"
 },
 {
 "col": "decisions",
@@ -1997,7 +2067,8 @@
 "route": false,
 "sujets": [
 "Jury"
-]
+],
+"sujets_cle": "b39718103aa26d4a7c399cc0e6"
 },
 {
 "col": "decisions",
@@ -2026,7 +2097,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Diligence raisonnable"
-]
+],
+"sujets_cle": "b39718103ae255491813d6e297"
 },
 {
 "col": "decisions",
@@ -2054,7 +2126,8 @@
 "Consentement",
 "De minimis",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103a997c9afcf7827f9d"
 },
 {
 "col": "decisions",
@@ -2081,7 +2154,8 @@
 "Voir-dire",
 "Appel",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103a294aea7f61ce9b17"
 },
 {
 "col": "decisions",
@@ -2110,7 +2184,8 @@
 "Peine (principes)",
 "Sursis",
 "Délinquants autochtones (Gladue)"
-]
+],
+"sujets_cle": "b39718103a3af534cf919009ba"
 },
 {
 "col": "decisions",
@@ -2138,7 +2213,8 @@
 "Autrefois acquit / convict, Kienapple",
 "Menaces",
 "Harcèlement criminel"
-]
+],
+"sujets_cle": "b39718103a140e846485e4dad7"
 },
 {
 "col": "decisions",
@@ -2164,7 +2240,8 @@
 "Appel",
 "Remise",
 "Récusation"
-]
+],
+"sujets_cle": "b39718103a801700e7b87aab16"
 },
 {
 "col": "decisions",
@@ -2190,7 +2267,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Jury"
-]
+],
+"sujets_cle": "b39718103abe0345bcdd00ec0d"
 },
 {
 "col": "decisions",
@@ -2217,7 +2295,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "LSJPA (adolescents)"
-]
+],
+"sujets_cle": "b39718103aab66f99ed091c9b8"
 },
 {
 "col": "decisions",
@@ -2249,7 +2328,8 @@
 "Sursis",
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103a191823280436de2c"
 },
 {
 "col": "decisions",
@@ -2279,7 +2359,8 @@
 "Jury",
 "Remise",
 "LSJPA (adolescents)"
-]
+],
+"sujets_cle": "b39718103a65b8c426a1c2dc39"
 },
 {
 "col": "decisions",
@@ -2306,7 +2387,8 @@
 "Confessions",
 "Voir-dire",
 "Expert"
-]
+],
+"sujets_cle": "b39718103abc88a8b361b03150"
 },
 {
 "col": "decisions",
@@ -2334,7 +2416,8 @@
 "Peine (principes)",
 "Délinquants autochtones (Gladue)",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103a2f28156d83cafcf0"
 },
 {
 "col": "decisions",
@@ -2363,7 +2446,8 @@
 "Remise",
 "Drogue",
 "Violence conjugale"
-]
+],
+"sujets_cle": "b39718103a5e704c73b698884a"
 },
 {
 "col": "decisions",
@@ -2389,7 +2473,8 @@
 "Preuve vidéo et numérique",
 "Appel",
 "Remise"
-]
+],
+"sujets_cle": "b39718103ae28401f1dad788a1"
 },
 {
 "col": "decisions",
@@ -2413,7 +2498,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103ac0937bbf26397fbb"
 },
 {
 "col": "decisions",
@@ -2440,7 +2526,8 @@
 "Violence conjugale",
 "Peine (principes)",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a81fa36a014725257"
 },
 {
 "col": "decisions",
@@ -2465,7 +2552,8 @@
 "sujets": [
 "Appel",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103ab52b13d0f1013c5c"
 },
 {
 "col": "decisions",
@@ -2490,7 +2578,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a9c5367991aa8f4d3"
 },
 {
 "col": "decisions",
@@ -2518,7 +2607,8 @@
 "LSJPA (adolescents)",
 "Voies de fait",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103a06575bef03bd01b3"
 },
 {
 "col": "decisions",
@@ -2544,7 +2634,8 @@
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",
 "Déclarations"
-]
+],
+"sujets_cle": "b39718103a5d03b128053f182a"
 },
 {
 "col": "decisions",
@@ -2573,7 +2664,8 @@
 "Consentement",
 "Agression sexuelle",
 "Participation, complot, tentative"
-]
+],
+"sujets_cle": "b39718103ad9ffccaf28251cc4"
 },
 {
 "col": "decisions",
@@ -2602,7 +2694,8 @@
 "Participation, complot, tentative",
 "Peine (principes)",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103ac5efa1ddbf3ccd4d"
 },
 {
 "col": "decisions",
@@ -2636,7 +2729,8 @@
 "Interception (636 C.s.r. et common law)",
 "Crédibilité (W.(D.))",
 "Agression sexuelle"
-]
+],
+"sujets_cle": "b39718103ac9506d4bffbb9dca"
 },
 {
 "col": "decisions",
@@ -2667,7 +2761,8 @@
 "Crédit pour détention présentencielle",
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
-]
+],
+"sujets_cle": "b39718103aae75061aabc08159"
 },
 {
 "col": "decisions",
@@ -2692,7 +2787,8 @@
 "sujets": [
 "Code de procédure pénale",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a5051b210e873a50c"
 },
 {
 "col": "decisions",
@@ -2722,7 +2818,8 @@
 "Absolution",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103ad788a082d7f41a64"
 },
 {
 "col": "decisions",
@@ -2756,7 +2853,8 @@
 "Sentence – trafic de stupéfiants",
 "Sentence – violence conjugale",
 "Sentence – armes"
-]
+],
+"sujets_cle": "b39718103a1acab9eccc5bddae"
 },
 {
 "col": "decisions",
@@ -2782,7 +2880,8 @@
 "Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Appel"
-]
+],
+"sujets_cle": "b39718103ae18190d45d4c9ef8"
 },
 {
 "col": "decisions",
@@ -2811,7 +2910,8 @@
 "Cellulaire au volant",
 "Appel",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a0ade757004ec6c82"
 },
 {
 "col": "decisions",
@@ -2837,7 +2937,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103aa8e76af2a045b2bb"
 },
 {
 "col": "decisions",
@@ -2864,7 +2965,8 @@
 "Facultés affaiblies (symptômes)",
 "Appel",
 "Remise"
-]
+],
+"sujets_cle": "b39718103a06d390768090eca4"
 },
 {
 "col": "decisions",
@@ -2890,7 +2992,8 @@
 "Appel",
 "Introduction par effraction",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a27231af34d08dd32"
 },
 {
 "col": "decisions",
@@ -2919,7 +3022,8 @@
 "Peine (principes)",
 "Sursis",
 "Ordonnances accessoires"
-]
+],
+"sujets_cle": "b39718103ad4b393c524de3320"
 },
 {
 "col": "decisions",
@@ -2951,7 +3055,8 @@
 "contexte": "Procédure — Appels criminels — Autorisation — Assistance inadéquate plaidée au procès — Décision motivée défavorable en première instance — Peut‑on autoriser le moyen déjà débattu et tranché? — Gestion au rôle spécial, dossier incomplet — Référence à Morrissette c. R., 2023 QCCQ 12018 — Inclusion au mémoire et annexes permise — Autorisation accordée | Infractions criminelles et réglementaires — Ap",
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103aa3ca0901cfcd07a2"
 },
 {
 "col": "decisions",
@@ -2976,7 +3081,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a83b954dddea93c68"
 },
 {
 "col": "decisions",
@@ -3000,7 +3106,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a11fe549e0ea4ab64"
 },
 {
 "col": "decisions",
@@ -3024,7 +3131,8 @@
 "route": false,
 "sujets": [
 "Secret professionnel"
-]
+],
+"sujets_cle": "b39718103a4f1b8a57a7d3b9ed"
 },
 {
 "col": "decisions",
@@ -3051,7 +3159,8 @@
 "Appel",
 "Apparence de droit",
 "Vol"
-]
+],
+"sujets_cle": "b39718103ace266e1108a5c1b6"
 },
 {
 "col": "decisions",
@@ -3077,7 +3186,8 @@
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
 "Jury"
-]
+],
+"sujets_cle": "b39718103a2b379c9cd0b4c387"
 },
 {
 "col": "decisions",
@@ -3105,7 +3215,8 @@
 "Absolution",
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103aeef133ff34a175dc"
 },
 {
 "col": "decisions",
@@ -3129,7 +3240,8 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)"
-]
+],
+"sujets_cle": "b39718103a10d5ec93cc20fb3d"
 },
 {
 "col": "decisions",
@@ -3156,7 +3268,8 @@
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103a63cd1740466b64a8"
 },
 {
 "col": "decisions",
@@ -3187,7 +3300,8 @@
 "Violence conjugale",
 "Peine (principes)",
 "Sentence – violence conjugale"
-]
+],
+"sujets_cle": "b39718103a29ac9c8aa52dfd13"
 },
 {
 "col": "decisions",
@@ -3212,7 +3326,8 @@
 "sujets": [
 "Appel",
 "Plaidoyers"
-]
+],
+"sujets_cle": "b39718103a826427e1eecb5639"
 },
 {
 "col": "decisions",
@@ -3236,7 +3351,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a9cf409ff44ba15c6"
 },
 {
 "col": "decisions",
@@ -3260,7 +3376,8 @@
 "route": false,
 "sujets": [
 "Drogue"
-]
+],
+"sujets_cle": "b39718103ab3c4dd5546362507"
 },
 {
 "col": "decisions",
@@ -3290,7 +3407,8 @@
 }
 ],
 "contexte": "Droits et libertés — Charte, al. 11b) — Délais déraisonnables — Plafond présumé de 18 mois — Circonstance exceptionnelle, pandémie de COVID-19 — La pandémie justifiait-elle de soustraire une portion quantifiable du délai? — Cadre de R. c. Jordan, 2016 CSC 27 appliqué — Références à R. v. Agpoon, 2023 ONCA 449 et R. c. Costanzo-Peterson, 2024 QCCA 1282 — Appel rejeté | Procédure — Appel criminel — ",
-"sujets": []
+"sujets": [],
+"sujets_cle": "b39718103a6372d5f1b1a4d9b0"
 },
 {
 "col": "decisions",
@@ -3318,7 +3436,8 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Code de procédure pénale",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103abeec3bfb9a4d9e88"
 },
 {
 "col": "decisions",
@@ -3343,7 +3462,8 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Menaces"
-]
+],
+"sujets_cle": "b39718103ae8d82acedd4bda97"
 },
 {
 "col": "decisions",
@@ -3374,7 +3494,8 @@
 "Facultés affaiblies (symptômes)",
 "Dépistage obligatoire (320.27-320.28)",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103a56fb4af52ae2c382"
 },
 {
 "col": "decisions",
@@ -3399,7 +3520,8 @@
 "sujets": [
 "Appel",
 "Remise"
-]
+],
+"sujets_cle": "b39718103aafb19206aaae06df"
 },
 {
 "col": "decisions",
@@ -3429,7 +3551,8 @@
 "Dépistage obligatoire (320.27-320.28)",
 "Appel",
 "Possession"
-]
+],
+"sujets_cle": "b39718103a9ab3f7db3a02a741"
 },
 {
 "col": "decisions",
@@ -3457,7 +3580,8 @@
 "Automatisme",
 "Intoxication / intoxication extrême",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103adb16f343aca832cf"
 },
 {
 "col": "decisions",
@@ -3486,7 +3610,8 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Défense des biens"
-]
+],
+"sujets_cle": "b39718103aea3d75fbcc8dc963"
 },
 {
 "col": "decisions",
@@ -3510,7 +3635,8 @@
 "route": false,
 "sujets": [
 "Crime organisé"
-]
+],
+"sujets_cle": "b39718103a5be392a4dbc0fb78"
 },
 {
 "col": "decisions",
@@ -3538,7 +3664,8 @@
 "Erreur sur l'âge",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a2ef2a68e41636bb7"
 },
 {
 "col": "decisions",
@@ -3563,7 +3690,8 @@
 "sujets": [
 "Cellulaire au volant",
 "Crédibilité (W.(D.))"
-]
+],
+"sujets_cle": "b39718103a7acc5c87b5b2e426"
 },
 {
 "col": "decisions",
@@ -3591,7 +3719,8 @@
 "Échantillons d'haleine",
 "Crédibilité (W.(D.))",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a6ac47b5349add426"
 },
 {
 "col": "decisions",
@@ -3615,7 +3744,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103abde8d37d0ef56b9c"
 },
 {
 "col": "decisions",
@@ -3641,7 +3771,8 @@
 "Appel",
 "Peine (principes)",
 "Sursis"
-]
+],
+"sujets_cle": "b39718103a2e9101c42cb7e68e"
 },
 {
 "col": "decisions",
@@ -3668,7 +3799,8 @@
 "Remise",
 "Peine (principes)",
 "Délinquants autochtones (Gladue)"
-]
+],
+"sujets_cle": "b39718103a2b9cf8198866191e"
 },
 {
 "col": "decisions",
@@ -3697,7 +3829,8 @@
 "Voir-dire",
 "Appel",
 "Défense d'Evans / bolus drinking"
-]
+],
+"sujets_cle": "b39718103ade81d557b6781ce7"
 },
 {
 "col": "decisions",
@@ -3727,7 +3860,8 @@
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Peine minimale obligatoire"
-]
+],
+"sujets_cle": "b39718103a2a6cdab242f25ddd"
 },
 {
 "col": "decisions",
@@ -3757,7 +3891,8 @@
 "Jury",
 "Contrainte",
 "Homicide / meurtre"
-]
+],
+"sujets_cle": "b39718103ab64bb1fa6a237a1b"
 },
 {
 "col": "decisions",
@@ -3784,7 +3919,8 @@
 "Crédibilité (W.(D.))",
 "Voir-dire",
 "Jury"
-]
+],
+"sujets_cle": "b39718103aa1290294bd50b354"
 },
 {
 "col": "decisions",
@@ -3812,7 +3948,8 @@
 "Voies de fait",
 "Harcèlement criminel",
 "Participation, complot, tentative"
-]
+],
+"sujets_cle": "b39718103a1d3e3d80877f5778"
 },
 {
 "col": "decisions",
@@ -3839,7 +3976,8 @@
 "Erreur de fait",
 "Consentement",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103a79eb09fe559d6bb1"
 },
 {
 "col": "decisions",
@@ -3867,7 +4005,8 @@
 "Menaces",
 "Voies de fait",
 "Fraude"
-]
+],
+"sujets_cle": "b39718103a7f841570630107f9"
 },
 {
 "col": "decisions",
@@ -3893,7 +4032,8 @@
 "Bris de conditions (145)",
 "Peine (principes)",
 "Crédit pour détention présentencielle"
-]
+],
+"sujets_cle": "b39718103ad5233d991b9f2f44"
 },
 {
 "col": "decisions",
@@ -3919,7 +4059,8 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 24(2) (exclusion de la preuve)",
 "Fraude"
-]
+],
+"sujets_cle": "b39718103a4be0d24d5750dce4"
 },
 {
 "col": "decisions",
@@ -3948,7 +4089,8 @@
 "Preuve vidéo et numérique",
 "Dossiers de tiers (O'Connor/Mills)",
 "Appel"
-]
+],
+"sujets_cle": "b39718103a2af1a010287c1b03"
 },
 {
 "col": "decisions",
@@ -3973,7 +4115,8 @@
 "sujets": [
 "Appel",
 "Remise"
-]
+],
+"sujets_cle": "b39718103af331e78bc3cc2a7e"
 },
 {
 "col": "decisions",
@@ -3998,7 +4141,8 @@
 "sujets": [
 "Appel",
 "Remise"
-]
+],
+"sujets_cle": "b39718103aa1b1bdb9740283cf"
 },
 {
 "col": "decisions",
@@ -4022,7 +4166,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a6b8015d68d1f5cb4"
 },
 {
 "col": "decisions",
@@ -4047,7 +4192,8 @@
 "sujets": [
 "Appel",
 "Consentement"
-]
+],
+"sujets_cle": "b39718103ac84e89c6e66ea122"
 },
 {
 "col": "decisions",
@@ -4071,7 +4217,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a0540fdac724612bc"
 },
 {
 "col": "decisions",
@@ -4096,7 +4243,8 @@
 "sujets": [
 "Appel",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a7c83827567f53702"
 },
 {
 "col": "decisions",
@@ -4125,7 +4273,8 @@
 "Possession",
 "Menaces",
 "Infractions sexuelles envers les enfants"
-]
+],
+"sujets_cle": "b39718103a86a06fb309d7733a"
 },
 {
 "col": "decisions",
@@ -4163,7 +4312,8 @@
 "Intoxication / intoxication extrême",
 "Menaces",
 "Voies de fait"
-]
+],
+"sujets_cle": "b39718103a8e9629d9341ddc40"
 },
 {
 "col": "decisions",
@@ -4188,7 +4338,8 @@
 "sujets": [
 "Nécessité",
 "Possession"
-]
+],
+"sujets_cle": "b39718103a974a8b51e7c8b327"
 },
 {
 "col": "decisions",
@@ -4220,7 +4371,8 @@
 "contexte": "Infractions criminelles et réglementaires — Cautionnement en appel — Critères de l’art. 679(3) — Application du critère de l’intérêt public — Évaluation du risque et de la protection du public — Le maintien en détention est-il nécessaire dans l’intérêt public au sens de l’art. 679(3) du Code criminel? — Antécédents, dangerosité, probabilité de récidive examinés — Réitération des motifs antérieurs ",
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103ae01ed45a302beb64"
 },
 {
 "col": "decisions",
@@ -4245,7 +4397,8 @@
 "sujets": [
 "Appel",
 "Drogue"
-]
+],
+"sujets_cle": "b39718103a27fd02f620889495"
 },
 {
 "col": "decisions",
@@ -4274,7 +4427,8 @@
 "Entrave",
 "Alibi",
 "Violence conjugale"
-]
+],
+"sujets_cle": "b39718103a65f1f72f94de5136"
 },
 {
 "col": "decisions",
@@ -4299,7 +4453,8 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "LSJPA (adolescents)"
-]
+],
+"sujets_cle": "b39718103a6da4c591dc340efc"
 },
 {
 "col": "decisions",
@@ -4323,7 +4478,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103a42e58b92c9976b07"
 },
 {
 "col": "decisions",
@@ -4347,7 +4503,8 @@
 "route": false,
 "sujets": [
 "Appel"
-]
+],
+"sujets_cle": "b39718103adc43daa2c84feff4"
 },
 {
 "col": "decisions",
@@ -4374,7 +4531,8 @@
 "Remise",
 "Consentement",
 "Peine (principes)"
-]
+],
+"sujets_cle": "b39718103a430911d505b80408"
 },
 {
 "col": "decisions",
@@ -4399,7 +4557,8 @@
 "sujets": [
 "Code de procédure pénale",
 "Appel"
-]
+],
+"sujets_cle": "b39718103ad1fce36359ec8afa"
 },
 {
 "col": "decisions",
@@ -4426,7 +4585,8 @@
 "Expert",
 "Appel",
 "Automatisme"
-]
+],
+"sujets_cle": "b39718103a0caf64ba3384ca6b"
 }
 ]
 }

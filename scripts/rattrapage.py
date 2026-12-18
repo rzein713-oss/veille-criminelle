@@ -51,6 +51,7 @@ def main():
     refs = {i.get("reference") for i in store["items"] if i.get("reference")}
     known = {i["id"] for i in store["items"]}
     budget = {"n": int(BUDGET * (1 - PART_HISTORIQUE))}
+    echecs = {"n": 0}
     ajouts = 0
 
     def api(path, **params):
@@ -59,14 +60,24 @@ def main():
         budget["n"] -= 1
         time.sleep(0.6)
         q = urllib.parse.urlencode({**params, "api_key": key})
-        return json.loads(collect.fetch(f"https://api.canlii.org/v1/caseBrowse/fr/{path}?{q}"))
+        try:
+            return json.loads(collect.fetch(f"https://api.canlii.org/v1/caseBrowse/fr/{path}?{q}", tries=2))
+        except Exception as e:  # noqa: BLE001
+            if getattr(e, "code", None) in (401, 403, 429):
+                raise Epuise() from e  # quota quotidien de CanLII atteint ou clé refusée : on s'arrête et on reprendra demain
+            raise
 
     def api_v1(path):
         if budget["n"] <= 0:
             raise Epuise()
         budget["n"] -= 1
         time.sleep(0.6)
-        return json.loads(collect.fetch(f"https://api.canlii.org/v1/{path}?{urllib.parse.urlencode({'api_key': key})}"))
+        try:
+            return json.loads(collect.fetch(f"https://api.canlii.org/v1/{path}?{urllib.parse.urlencode({'api_key': key})}", tries=2))
+        except Exception as e:  # noqa: BLE001
+            if getattr(e, "code", None) in (401, 403, 429):
+                raise Epuise() from e
+            raise
 
     courts = dict(DBS)
     try:
@@ -98,11 +109,13 @@ def main():
                     raise
                 except Exception as e:  # noqa: BLE001
                     log("métadonnées", ref, "échec:", type(e).__name__)
-                    meta = None
+                    echecs["n"] += 1
+                    if echecs["n"] >= 5:
+                        raise Epuise() from e  # CanLII ne répond plus correctement : arrêt propre, reprise demain
+                    continue  # non marquée comme vue : elle sera redemandée
+                echecs["n"] = 0
                 vus.add(ref)
                 c["vus"] = sorted(vus)
-                if not meta:
-                    continue
                 classification = collect.clean(meta.get("keywords", ""))
                 tribunal = courts[db]
                 if db == "qccq" and re.search(r"LSJPA|adolescent", title + classification, re.I):
