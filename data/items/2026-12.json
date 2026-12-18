@@ -215,7 +215,7 @@
 "reference": "2026 CSC 45",
 "tribunal": "Cour suprême du Canada",
 "date": "2026-12-18",
-"resume": "La Cour suprême du Canada se prononce en matière de contrôle de constitutionnalité (déclaration d’inopérabilité). Éléments de contexte : réparation constitutionnelle examinée; droits et libertés; interception routière sans motif.",
+"resume": "La constitutionnalité du pouvoir d'interception routière sans motif prévu à l'article 636 du Code de la sécurité routière est contestée par M. Luamba. Il fait valoir que ce pouvoir discrétionnaire non structuré mène au profilage racial en produisant des effets disproportionnés fondés sur la race. Il invoque ainsi la violation de ses droits à la liberté et à l'égalité garantis par la Charte canadienne des droits et libertés.",
 "url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc45/2026csc45.html",
 "source": "CanLII",
 "id": "decisions:2026 CSC 45",
@@ -524,11 +524,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Constitution — Contrôle de constitutionnalité — Déclaration d’inopérabilité — Code de la sécurité routière, art. 636 — Charte canadienne des droits et libertés, art. 9, 15(1) — Loi constitutionnelle de 1982, art. 52(1) — La disposition peut-elle demeurer applicable malgré des atteintes à la Charte ? — Réparation constitutionnelle examinée — Pourvoi et pourvoi incident rejetés — Droits et libertés — Détention arbitraire — Interception routière sans motif — Charte canadienne des droits et libertés, art. 9 — Code de la sécurité routière, art. 636 — Absence de critères régissant le pouvoir discrétionnaire — L’interception sans motif constitue-t-elle une détention arbitraire ? — R. c. Ladouceur, R. c. Hufsky, R. c. Grant — Atteinte établie — Droits et libertés — Droit à l’égalité — Profilage racial — Charte canadienne des droits et libertés, par. 15(1) — Article 636 comme source de l’atteinte — Distinction fondée sur la race, effets disproportionnés — L’exercice du pouvoir discrétionnaire non structuré mène-t-il au profilage racial ? — Fraser c. Canada (Procureur général), R. c. Sharma, Québec (Procureur général) c. Kanyinda — Atteinte établie — Constitution — Article premier — Test de l’arrêt Oakes — Charte canadienne des droits et libertés, art. 1 — R. c. Oakes — R. c. Ladouceur, Carter c. Canada (Procureur général), Canada (Procureur général) c. Bedford — Les atteintes sont-elles justifiées et peut-on écarter Ladouceur ? — Atteinte minimale non démontrée, effets…",
-"questions": "La disposition peut-elle demeurer applicable malgré des atteintes à la Charte? L’interception sans motif constitue-t-elle une détention arbitraire? L’exercice du pouvoir discrétionnaire non structuré mène-t-il au profilage racial? Les atteintes sont-elles justifiées et peut-on écarter Ladouceur?",
-"resultat": "Pourvoi et pourvoi incident rejetés",
+"questions": "L'interception routière sans motif prévue à l'article 636 du Code de la sécurité routière constitue-t-elle une détention arbitraire et porte-t-elle atteinte au droit à l'égalité? Les atteintes aux articles 9 et 15(1) de la Charte canadienne des droits et libertés sont-elles justifiées sous l'article 1 et la décision Ladouceur peut-elle être écartée?",
+"resultat": "Le pourvoi et le pourvoi incident sont rejetés.",
 "dispositions": "Code de la sécurité routière, art. 636; Charte canadienne des droits et libertés, art. 9, 15(1); Loi constitutionnelle de 1982, art. 52(1); Charte canadienne des droits et libertés, art. 9; Charte canadienne des droits et libertés, par. 15(1); Charte canadienne des droits et libertés, art. 1",
-"faits": "La Cour suprême du Canada se prononce en matière de contrôle de constitutionnalité (déclaration d’inopérabilité). Éléments de contexte : réparation constitutionnelle examinée; droits et libertés; interception routière sans motif.",
-"motifs": "Absence de critères régissant le pouvoir discrétionnaire. Distinction fondée sur la race, effets disproportionnés. Test de l’arrêt Oakes. Jurisprudence appliquée : R. c. Ladouceur; R. c. Hufsky; R. c. Grant; Fraser c. Canada (Procureur général).",
+"faits": "La constitutionnalité du pouvoir d'interception routière sans motif prévu à l'article 636 du Code de la sécurité routière est contestée par M. Luamba. Il fait valoir que ce pouvoir discrétionnaire non structuré mène au profilage racial en produisant des effets disproportionnés fondés sur la race. Il invoque ainsi la violation de ses droits à la liberté et à l'égalité garantis par la Charte canadienne des droits et libertés.",
+"motifs": "La Cour suprême établit que l'absence de critères encadrant l'interception sans motif entraîne une détention arbitraire (art. 9) et une atteinte au droit à l'égalité (art. 15(1)). En réexaminant l'arrêt Ladouceur à la lumière des critères des décisions Bedford et Carter, la Cour conclut, selon le test de l'arrêt Oakes, que l'atteinte minimale n'est pas démontrée. Les violations des droits fondamentaux ne sont donc pas justifiées au sens de l'article premier de la Charte.",
 "domaine": "penal",
 "route": true,
 "chaine": [
@@ -840,7 +840,14 @@
 "Interception (636 C.s.r. et common law)",
 "Appel"
 ],
-"sujets_cle": "b39718103a7cb09bf881f47e25"
+"sujets_cle": "b39718103a88bc54f42f2c67ff",
+"en": {
+"questions": "Does random roadside stopping under section 636 of the Highway Safety Code constitute arbitrary detention and infringe equality rights? Are the infringements of sections 9 and 15(1) of the Canadian Charter of Rights and Freedoms justified under section 1, and can the decision in Ladouceur be revisited?",
+"faits": "The constitutionality of the power to conduct random roadside stops under section 636 of the Highway Safety Code was challenged by Mr. Luamba. He argued that this unstructured discretionary power leads to racial profiling by producing disproportionate effects based on race. He thus alleged violations of his rights guaranteed under sections 9 and 15(1) of the Canadian Charter of Rights and Freedoms.",
+"motifs": "The Supreme Court established that the absence of criteria governing random stops results in arbitrary detention (s. 9) and an infringement of equality rights (s. 15(1)). Revisiting the Ladouceur precedent in light of the principles set out in Bedford and Carter, the Court concluded under the Oakes test that minimal impairment was not demonstrated. Consequently, the infringements are not justified under section 1 of the Charter.",
+"resultat": "The appeal and cross-appeal are dismissed."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "presse",
@@ -1270,7 +1277,7 @@
 "reference": "2026 QCCA 1684",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-11",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appels criminels (culpabilité et peine). Éléments de contexte : agression sexuelle, voies de fait; voies de fait en étouffant, suffoquant ou étranglant; requête en autorisation d’appel sur la peine déférée.",
+"resume": "M. Giroux fait face à des accusations d'agression sexuelle, de voies de fait ainsi que de voies de fait en étouffant, suffoquant ou étranglant. Il a soumis des requêtes visant à obtenir une prolongation du délai d'appel sur la culpabilité et l'autorisation d'en appeler de la culpabilité et de la peine.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1684/2026qcca1684.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1684",
@@ -1278,11 +1285,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Appels criminels — Culpabilité et peine — Agression sexuelle, voies de fait — Voies de fait en étouffant, suffoquant ou étranglant — Appel sur la peine fondé sur facteurs atténuants et proportionnalité — Peine suffisamment individualisée et proportionnée ? — Requête en autorisation d’appel sur la peine déférée — Procédure — Appels — Prolongation de délai — Code criminel, par. 678(2) — Intention de faire appel dans le délai prescrit — Moyens d’appel soutenables — Diligence raisonnable appréciée selon l’intérêt de la justice — Prolongation du délai d’appel sur la culpabilité accordée — Preuve — Appréciation de la preuve — Verdict déraisonnable — Erreurs alléguées du juge du procès dans l’appréciation de la preuve — Verdicts déraisonnables et non fondés sur la preuve — Obligation de motiver adéquatement en matière criminelle — Autorisation d’appel sur une question mixte de fait et de droit accordée — Procédure — Gestion d’instance — Voie accélérée — R.C.a.Q.m.c., art. 64 — Poursuite de l’instance sans mémoire — Requête en autorisation d’appel sur la peine renvoyée à la formation saisie — Délais de dépôt d’exposés fixés selon les art. 13, 64 et 65 R.C.a.Q.m.c. — Renvoi ordonné, voie accélérée retenue",
-"questions": "Peine suffisamment individualisée et proportionnée?",
-"resultat": "Prolongation du délai d’appel sur la culpabilité accordée; Autorisation d’appel sur une question mixte de fait et de droit accordée; Délais de dépôt d’exposés fixés selon les art. 13; Renvoi ordonné",
+"questions": "Y a-t-il lieu d'accorder une prolongation du délai d'appel sur la culpabilité et l'autorisation d'appeler de verdicts allégués déraisonnables? La requête en autorisation d'appel sur la peine doit-elle être déférée à la formation saisie?",
+"resultat": "La prolongation du délai d'appel et l'autorisation d'appeler sur la culpabilité sont accordées, la requête sur la peine est déférée à la formation et le renvoi en voie accélérée est ordonné.",
 "dispositions": "Code criminel, par. 678(2)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appels criminels (culpabilité et peine). Éléments de contexte : agression sexuelle, voies de fait; voies de fait en étouffant, suffoquant ou étranglant; requête en autorisation d’appel sur la peine déférée.",
-"motifs": "Appel sur la peine fondé sur facteurs atténuants et proportionnalité. Diligence raisonnable appréciée selon l’intérêt de la justice. Appréciation de la preuve. Erreurs alléguées du juge du procès dans l’appréciation de la preuve.",
+"faits": "M. Giroux fait face à des accusations d'agression sexuelle, de voies de fait ainsi que de voies de fait en étouffant, suffoquant ou étranglant. Il a soumis des requêtes visant à obtenir une prolongation du délai d'appel sur la culpabilité et l'autorisation d'en appeler de la culpabilité et de la peine.",
+"motifs": "En vertu du paragraphe 678(2) du Code criminel, la Cour accorde la prolongation du délai d'appel sur la culpabilité, constatant l'intention de faire appel dans le délai prescrit, des moyens soutenables quant à l'appréciation de la preuve et à l'obligation de motiver, ainsi que le respect de la diligence raisonnable selon l'intérêt de la justice. L'autorisation d'appeler sur la culpabilité est accordée sur ces questions mixtes de fait et de droit. La requête en autorisation d'appel sur la peine est déférée à la formation saisie au fond, et l'affaire est dirigée vers la voie accélérée conformément aux règles de procédure de la Cour.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1293,7 +1300,14 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ac0161cab35fcf5e7"
+"sujets_cle": "b39718103abf2413edd6c7f82e",
+"en": {
+"questions": "Should an extension of time to appeal conviction be granted and leave to appeal given regarding allegedly unreasonable verdicts? Should the application for leave to appeal sentence be referred to the hearing panel?",
+"faits": "Mr. Giroux faced charges of sexual assault, assault, and assault by choking, suffocating, or strangling. He filed applications seeking an extension of time to appeal his conviction as well as leave to appeal conviction and sentence.",
+"motifs": "Pursuant to subsection 678(2) of the Criminal Code, the Court grants the extension of time to appeal conviction, finding an intention to appeal within the prescribed delay, arguable grounds regarding the assessment of evidence and the duty to give reasons, and reasonable diligence in the interest of justice. Leave to appeal conviction is granted on these mixed questions of fact and law. The application for leave to appeal sentence is referred to the panel hearing the appeal, and the matter is placed on the expedited track under the Court's rules.",
+"resultat": "The extension of time to appeal and leave to appeal conviction are granted, the sentence application is referred to the panel, and the expedited track is ordered."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -1301,7 +1315,7 @@
 "reference": "2026 QCCA 1674",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-11",
-"resume": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (appel). Éléments de contexte : témoignage de l’accusé; distinction entre témoignage non cru et fabrication; conduite au procès.",
+"resume": "M. Reyes Reyes était accusé d'agression sexuelle. L'affaire reposait sur les questions de consentement ainsi que sur l'évaluation de la crédibilité du témoignage de la plaignante et de celui de l'accusé.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1674/2026qcca1674.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1674",
@@ -1320,11 +1334,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Appel — Consentement et crédibilité au procès — Les motifs reposent-ils sur une évaluation compatible avec R. c. W.(D.)? — Référence à R. c. G.F. et R. c. Kruk — Doute raisonnable et présomption d’innocence rappelés — Requête en autorisation d’appel accueillie — Nouveau procès ordonné — Preuve — Témoignage de l’accusé — Fabrication alléguée — Le juge pouvait-il conclure à des détails inventés sans preuve indépendante de fabrication ? — Distinction entre témoignage non cru et fabrication — Référence à R. v. U.K. et R. c. Laliberté — Absence de preuve extrinsèque retenue — Erreur de droit déterminante — Nouveau procès ordonné — Infractions criminelles et réglementaires — Conduite au procès — Inférence de culpabilité — Une réaction émotive de l’accusé peut-elle fonder une inférence de culpabilité ? — Comportement en salle d’audience et crédibilité — Référence à LSJPA - 121 et R. c. Hibbert — Rejet de l’explication de l’accusé sans valeur probante — Erreur de droit — Nouveau procès ordonné — Infractions criminelles et réglementaires — Fardeau de la preuve — Dénégation — La défense fondée sur les paroles et gestes de la plaignante inverse-t-elle le fardeau ? — Reproche de « justifier » ses actions — Référence à Foomani c. R. et R. c. Ewanchuk — Dénégation compatible avec la présomption d’innocence — Erreur de droit — Nouveau procès ordonné — Procédure — Motifs du jugement — Doute raisonnable — La juge devait-elle…",
-"questions": "Les motifs reposent-ils sur une évaluation compatible avec R. c. W.(D.)? Le juge pouvait-il conclure à des détails inventés sans preuve indépendante de fabrication? Une réaction émotive de l’accusé peut-elle fonder une inférence de culpabilité? La défense fondée sur les paroles et gestes de la plaignante inverse-t-elle le fardeau?",
-"resultat": "Requête en autorisation d’appel accueillie; Nouveau procès ordonné",
+"questions": "Le juge de première instance a-t-il commis des erreurs de droit en concluant à la fabrication du témoignage sans preuve indépendante, en tirant une inférence de culpabilité du comportement de l'accusé et en inversant le fardeau de la preuve ?",
+"resultat": "La requête en autorisation d'appel est accueillie, l'appel est accueilli et un nouveau procès est ordonné.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (appel). Éléments de contexte : témoignage de l’accusé; distinction entre témoignage non cru et fabrication; conduite au procès.",
-"motifs": "Consentement et crédibilité au procès. Doute raisonnable et présomption d’innocence rappelés. Absence de preuve extrinsèque retenue. Erreur de droit déterminante. Jurisprudence appliquée : R. c. G.F. et R. c. Kruk; R. v. U.K. et R. c. Laliberté; R. c. Hibbert; Foomani c. R. et R. c. Ewanchuk.",
+"faits": "M. Reyes Reyes était accusé d'agression sexuelle. L'affaire reposait sur les questions de consentement ainsi que sur l'évaluation de la crédibilité du témoignage de la plaignante et de celui de l'accusé.",
+"motifs": "La Cour d'appel conclut que le juge de première instance a commis des erreurs de droit déterminantes. D'une part, le juge ne pouvait conclure à des détails inventés par l'accusé sans la présence d'une preuve extrinsèque ou indépendante de fabrication (références à R. v. U.K. et R. c. Laliberté). D'autre part, la réaction émotive ou le comportement de l'accusé en salle d'audience ne pouvait fonder une inférence de culpabilité (R. c. Hibbert), et lui reprocher de « justifier » ses actions fondées sur les paroles et gestes de la plaignante constituait une inversion du fardeau de la preuve (Foomani c. R., R. c. Ewanchuk), rendant l'analyse incompatible avec les principes de R. c. W.(D.).",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -1352,7 +1366,14 @@
 "Agression sexuelle",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a5c541f89c2147f68"
+"sujets_cle": "b39718103a1f56ab6dc967d73c",
+"en": {
+"questions": "Did the trial judge commit errors of law by concluding that testimony was fabricated without independent evidence, by drawing an inference of guilt from the accused's demeanor, and by reversing the burden of proof?",
+"faits": "Mr. Reyes Reyes was charged with sexual assault. The trial focused on the issues of consent and the credibility of the testimonies given by the complainant and the accused.",
+"motifs": "The Court of Appeal held that the trial judge committed determinative errors of law. First, the judge could not conclude that the accused fabricated details without extrinsic or independent evidence of fabrication (citing R. v. U.K. and R. c. Laliberté). Second, the accused's emotional reaction or courtroom demeanor could not ground an inference of guilt (R. c. Hibbert), and faulting the accused for attempting to 'justify' his actions based on the complainant's words and conduct constituted an improper reversal of the burden of proof (Foomani c. R., R. c. Ewanchuk), making the assessment incompatible with the principles in R. c. W.(D.).",
+"resultat": "The application for leave to appeal is granted, the appeal is allowed, and a new trial is ordered."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
