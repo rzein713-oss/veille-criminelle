@@ -173,7 +173,9 @@
 "Facultés affaiblies (symptômes)",
 "Appel"
 ],
-"sujets_cle": "b39718103ac23389f8d1799573"
+"sujets_cle": "b39718103ac23389f8d1799573",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -201,7 +203,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a2ab65bf1abf28f1d"
+"sujets_cle": "b39718103a2ab65bf1abf28f1d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -431,7 +435,9 @@
 }
 ],
 "contexte": "Infractions criminelles et réglementaires — Appels en matière criminelle — Infractions d’ordre sexuel sur mineure — Norme d’intervention sur la crédibilité, erreur manifeste et déterminante — Application de W.(D.) rappelée — Concours de crédibilité prohibé, fardeau non renversé — Le verdict était-il vicié par des erreurs de droit affectant l’analyse des témoignages? — R. c. G.F., R. c. W.(D.) — No",
-"sujets_cle": "b39718103ab81f8e9bb885f4c5"
+"sujets_cle": "b39718103ab81f8e9bb885f4c5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -458,7 +464,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad2f53b2bbbc62673"
+"sujets_cle": "b39718103ad2f53b2bbbc62673",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -483,9 +491,27 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Appel",
+"Remise",
+"Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3dce6e2072536e3b"
+"sujets_cle": "b39718103a8037709a5370b1d9",
+"historique": [
+{
+"ref": "2022 QCCA 359",
+"titre": "Nadeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca359/2022qcca359.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCA 359",
+"titre": "Nadeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca359/2022qcca359.html"
+}
+],
+"contexte": "Procédure — Appel criminel — Gestion de multiples requêtes — Prolongation du délai, autorisation d’appel, preuve nouvelle, autorisation d’appeler de la sentence — La Cour peut-elle statuer immédiatement sur certaines requêtes et en déférer d’autres? — Code criminel, art. 678(2), 675(1)a)(ii), 683(1), 675(1)b) — Ordonnances de calendrier fixées — Requêtes accueillies en partie, Requête déférée | Pr"
 },
 {
 "col": "decisions",
@@ -615,7 +641,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6663fdc1f7cea091"
+"sujets_cle": "b39718103a6663fdc1f7cea091",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -732,7 +760,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a106a99545dffa718"
+"sujets_cle": "b39718103a106a99545dffa718",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -768,7 +798,42 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1273/2024qcca1273.html"
 }
 ],
-"contexte": "Procédure — Appels pénaux — Permission d’appeler — Art. 291 C.p.p. — Seuil exigeant au deuxième niveau d’appel — La permission doit-elle être accordée au regard de l’art. 291 C.p.p.? — Moyens sérieux et impact sur l’administration de la justice — Comité paritaire de l’industrie de l’automobile, Gariépy c. Autorité des marchés financiers — Chances raisonnables de succès inexistantes — Permission re"
+"contexte": "Procédure — Appels pénaux — Permission d’appeler — Art. 291 C.p.p. — Seuil exigeant au deuxième niveau d’appel — La permission doit-elle être accordée au regard de l’art. 291 C.p.p.? — Moyens sérieux et impact sur l’administration de la justice — Comité paritaire de l’industrie de l’automobile, Gariépy c. Autorité des marchés financiers — Chances raisonnables de succès inexistantes — Permission re",
+"historique": [
+{
+"ref": "2023 QCCA 1613",
+"titre": "Furlano c. Ville de Montréal",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1613/2023qcca1613.html"
+},
+{
+"ref": "2024 QCCA 278",
+"titre": "Furlano c. Ville de Montréal",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca278/2024qcca278.html"
+},
+{
+"ref": "2023 QCCS 3255",
+"titre": "Furlano c. Ville de Montréal",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs3255/2023qccs3255.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2023 QCCA 1613",
+"titre": "Furlano c. Ville de Montréal",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1613/2023qcca1613.html"
+},
+{
+"ref": "2023 QCCS 3255",
+"titre": "Furlano c. Ville de Montréal",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs3255/2023qccs3255.html"
+},
+{
+"ref": "2024 QCCA 278",
+"titre": "Furlano c. Ville de Montréal",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca278/2024qcca278.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3023,6 +3088,11 @@
 "route": false,
 "suites": [
 {
+"ref": "2024 QCCA 978",
+"titre": "Prévéreault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca978/2024qcca978.html"
+},
+{
 "ref": "2026 QCCA 472",
 "titre": "Prévéreault c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca472/2026qcca472.html"
@@ -3033,7 +3103,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca493/2026qcca493.html"
 }
 ],
-"contexte": "Procédure — Appel criminel — Suspension de l’exécution de la sentence — Pouvoir conféré par l’art. 685(5) C.cr. — Intimé ne conteste pas la requête — Critères appliqués en contexte d’appel en délibéré — La suspension doit-elle être ordonnée pendant les procédures d’appel? — Considération des mesures de contrôle proposées — Exercice du pouvoir discrétionnaire de la Cour d’appel — Requête accueillie — Infractions criminelles et réglementaires — Consentement — Croyance sincère mais erronée au consentement communiqué — Mesures raisonnables, seuil de vraisemblance — Le juge a-t-il imposé un fardeau excédant la vraisemblance des mesures raisonnables? — R. c. Ewanchuk appliqué — R. c. Barton précisé, paragr. 95, 104, 121 à 123 — R. c. Pineault cité — Déclaration de culpabilité infirmée, Nouveau proc",
+"contexte": "Procédure — Appel criminel — Délais — Application de l’art. 31 R.C.a.Q.m.c. — Avis d’appel et requête en autorisation déférée — Dépôt tardif de la demande de transcription expliqué — Absence de contestation par l’intimé considérée — La prolongation du délai pour déposer la demande de transcription doit-elle être accordée? — Pouvoir discrétionnaire exercé selon la diligence démontrée — Prolongation — Procédure — Appel criminel — Suspension de l’exécution de la sentence — Pouvoir conféré par l’art. 685(5) C.cr. — Intimé ne conteste pas la requête — Critères appliqués en contexte d’appel en délibéré — La suspension doit-elle être ordonnée pendant les procédures d’appel? — Considération des mesures de contrôle proposées — Exercice du pouvoir discrétionnaire de la Cour d’appel — Requête accueillie — Infractions criminelles et réglementaires — Consentement — Croyance sincère mais erronée au consentement communiqué — Mesures raisonnables, seuil de vraisemblance — Le juge a-t-il imposé un fardeau excédant la vraisemblance des mesures raisonnables? — R. c. Ewanchuk appliqué — R. c. Barton précisé, paragr. 95, 104, 121 à 123 — R. c. Pineault cité — Déclaration de culpabilité infirmée, Nouvea",
 "sujets": [
 "Appel"
 ],
@@ -3242,7 +3312,15 @@
 "Communication de la preuve (Stinchcombe)",
 "Appel"
 ],
-"sujets_cle": "b39718103af094305ce9a73f96"
+"sujets_cle": "b39718103af094305ce9a73f96",
+"suites": [
+{
+"ref": "2024 QCCA 972",
+"titre": "Shcherbinin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca972/2024qcca972.html"
+}
+],
+"contexte": "Procédure — Appels pénaux — Permission d’appeler — Art. 291 C.p.p. — Deuxième degré d’appel limité aux questions de droit — Quels critères pour accorder la permission d’appeler? — Moyens sérieux et impact sur l’administration de la justice — Référence à BT Céramiques inc., Thiffault, Gariépy, Laverdure — Chances raisonnables de succès inexistantes — Requête en permission rejetée | Infractions crim"
 },
 {
 "col": "decisions",
@@ -4103,6 +4181,11 @@
 "route": false,
 "suites": [
 {
+"ref": "2024 QCCA 935",
+"titre": "R. c. Dubé",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca935/2024qcca935.html"
+},
+{
 "ref": "2026 CSC 36",
 "titre": "R. c. Dubé",
 "url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc36/2026csc36.html"
@@ -4113,7 +4196,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca108/2026qcca108.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel — Cour suprême du Canada — Appel interjeté contre un arrêt de la Cour d’appel du Québec — Présence d’une majorité et d’une dissidence — L’appel est tranché oralement — Rejet de l’appel annoncé par la Cour — Dissidence fondée sur les motifs du juge Vauclair — Appel rejeté | Procédure — Appel — Motifs par renvoi — La Cour peut-elle rejeter l’appel es — Infractions criminelles et réglementaires — Agression sexuelle — Croyance sincère mais erronée — Al. 273.2b) C.cr. — Le juge devait-il identifier des mesures raisonnables pour s’assurer du consentement communiqué? — Portée d’Ewanchuk et Barton sur le consentement et l’ambiguïté du comportement — R. v. I.A.D. appliqué — Défaut d’analyse du critère préalable — Acquittement vicié par erreur de droit ",
+"contexte": "Procédure — Appel criminel — Gestion d’instance — Déclaration du dossier en état — Absence de l’intimé malgré convocation, engagement antérieur non respecté — Règle 75 R.C.a.Q.m.c. — La Cour pouvait-elle déclarer le dossier « en état » en raison de l’absence répétée de l’intimé? — Étapes préalables et avis démontrés — R. c. Dubé, 2024 QCCA 746 — Dossier déclaré en état | Procédure — Appel criminel — Infractions criminelles et réglementaires — Appel — Cour suprême du Canada — Appel interjeté contre un arrêt de la Cour d’appel du Québec — Présence d’une majorité et d’une dissidence — L’appel est tranché oralement — Rejet de l’appel annoncé par la Cour — Dissidence fondée sur les motifs du juge Vauclair — Appel rejeté | Procédure — Appel — Motifs par renvoi — La Cour peut-elle rejeter l’appel es — Infractions criminelles et réglementaires — Agression sexuelle — Croyance sincère mais erronée — Al. 273.2b) C.cr. — Le juge devait-il identifier des mesures raisonnables pour s’assurer du consentement communiqué? — Portée d’Ewanchuk et Barton sur le consentement et l’ambiguïté du comportement — R. v. I.A.D. appliqué — Défaut d’analyse du critère préalable — Acquittement vicié par erreur de ",
 "sujets": [
 "Appel",
 "Remise"

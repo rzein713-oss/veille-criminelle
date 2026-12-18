@@ -16,13 +16,78 @@
 },
 {
 "col": "presse",
-"categorie": "Crimes et procès",
-"titre": "Meurtre d’un patron d’assurance : Luigi Mangione connaîtra sa peine vendredi",
+"categorie": "Police et enquêtes",
+"titre": "Plus question pour les policiers d’intercepter des automobilistes sans motif, tranche la Cour suprême",
 "date": "2026-12-18",
-"resume": "La poursuite a demandé la prison à vie; ses avocats veulent 25 ans au maximum.",
-"url": "https://ici.radio-canada.ca/article/info/2308225/luigi-mangione-peine-meurtre-patron-united-healthcare",
+"resume": "Au Québec, cette pratique policière avait été jugée discriminatoire en 2022, car trop souvent accompagnée de profilage racial.",
+"url": "https://www.ledevoir.com/actualites/justice/1033556/policiers-ne-peuvent-pas-intercepter-automobilistes-motif-tranche-cour-supreme",
+"source": "Le Devoir",
+"id": "presse:plus question pour les policiers d intercepter des automobilistes sans motif tranche la co",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Ottawa refuse d’extrader l’homme jugé coupable de l’attentat de la rue Copernic vers la France",
+"date": "2026-12-18",
+"resume": "Hassan Diab a été condamné à perpétuité en 2023 à Paris en son absence pour cet attentat antisémite perpétré en 1980.",
+"url": "https://www.ledevoir.com/monde/europe/1033565/ottawa-refuse-extrader-homme-juge-coupable-attentat-rue-copernic-vers-france",
+"source": "Le Devoir",
+"id": "presse:ottawa refuse d extrader l homme jugé coupable de l attentat de la rue copernic vers la fr",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Système carcéral",
+"titre": "Malgré un « risque élevé », le meurtrier Gilles Pimparé autorisé à sortir de prison",
+"date": "2026-12-18",
+"resume": "Un rapport souligne pourtant un « risque élevé de récidive » et des « traits psychopathiques ».",
+"url": "https://ici.radio-canada.ca/article/info/2308167/gilles-pimpare-meurtres-pont-jacques-cartier-liberation-conditionnelle",
 "source": "Radio-Canada",
-"id": "presse:meurtre d un patron d assurance luigi mangione connaîtra sa peine vendredi",
+"id": "presse:malgré un risque élevé le meurtrier gilles pimparé autorisé à sortir de prison",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Les contrôles routiers aléatoires favorisent le profilage racial, confirme la Cour suprême",
+"date": "2026-12-18",
+"resume": "Les contrôles routiers aléatoires violent bel et bien les droits garantis par la Charte des droits et libertés. La Cour suprême du Canada confirme les conclusions des tribunaux québécois, qui avaient interdit la pratique au motif qu’elle ouvrait la porte au profilage racial.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/les-controles-routiers-aleatoires-favorisent-le-profilage-racial-confirme-la-cour-supreme.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:les contrôles routiers aléatoires favorisent le profilage racial confirme la cour suprême",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "La SQ à la rencontre des citoyens pour lutter contre la criminalité",
+"date": "2026-12-18",
+"resume": "Vendredi et samedi, les policiers de la Sûreté du Québec mènent une activité de sensibilisation à Sept-Îles.",
+"url": "https://ici.radio-canada.ca/article/info/2308499/sq-criminalite-rue-138-sept-iles",
+"source": "Radio-Canada",
+"id": "presse:la sq à la rencontre des citoyens pour lutter contre la criminalité",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "La Couronne n’a pas présenté de preuve | Accusé d’agression sexuelle, un policier de la SQ est acquitté",
+"date": "2026-12-18",
+"resume": "Un sergent de la Sûreté du Québec accusé d’avoir agressé sexuellement une femme en 2022 a été acquitté mercredi, puisque la Couronne a choisi d’abandonner le dossier dans la foulée de l’acquittement d’un autre policier.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/la-couronne-n-a-pas-presente-de-preuve/accuse-d-agression-sexuelle-un-policier-de-la-sq-est-acquitte.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:la couronne n a pas présenté de preuve accusé d agression sexuelle un policier de la sq es",
 "trouve_le": "2026-12-18",
 "domaine": "criminel",
 "route": false
@@ -39,6 +104,743 @@
 "trouve_le": "2026-12-18",
 "domaine": "criminel",
 "route": false
+},
+{
+"col": "presse",
+"categorie": "Système carcéral",
+"titre": "L’Ontario renonce à son projet de prison à Kemptville",
+"date": "2026-12-18",
+"resume": "La province affirme qu’elle préfère investir dans l’agrandissement du complexe carcéral prévu à Brockville.",
+"url": "https://ici.radio-canada.ca/article/info/2308486/prison-kemptville-abandon-brockville",
+"source": "Radio-Canada",
+"id": "presse:l ontario renonce à son projet de prison à kemptville",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Intimidation à la Cour municipale : Zakaria Rizqy condamné à 7 ans de pénitencier",
+"date": "2026-12-18",
+"resume": "Il est aussi déclaré délinquant à contrôler et fera l'objet d'une surveillance supplémentaire de 10 ans.",
+"url": "https://ici.radio-canada.ca/article/info/2308443/intimidation-cour-municipale-zakaria-rizqy-peine",
+"source": "Radio-Canada",
+"id": "presse:intimidation à la cour municipale zakaria rizqy condamné à 7 ans de pénitencier",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Finies les interceptions «aléatoires» sans motifs par les policiers en raison du profilage racial",
+"date": "2026-12-18",
+"resume": "Les policiers du Québec n’auront plus le droit d’intercepter des automobiles au hasard sans aucune raison, a tranché la Cour suprême du Canada.",
+"url": "https://www.journaldemontreal.com/2026/12/18/fini-les-interceptions-aleatoires-sans-motifs-par-les-policiers-en-raison-du-profilage-racial",
+"source": "Journal de Montréal",
+"id": "presse:finies les interceptions aléatoires sans motifs par les policiers en raison du profilage r",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "Cour suprême: une décision majeure pour plusieurs accusés de la région",
+"date": "2026-12-18",
+"resume": "La décision des neuf juges de la Cour suprême du Canada d'invalider l'article 636 du Code de la Sécurité routière sur les interceptions aléatoires de la part des policiers est majeure et amènera des d ...",
+"url": "https://www.lequotidien.com/actualites/justice-et-faits-divers/2026/12/18/cour-supreme-une-decision-majeure-pour-plusieurs-accuses-de-la-region-KYFLHSGIMJH43C7DQLEKNI75GM/",
+"source": "Le Quotidien",
+"id": "presse:cour suprême une décision majeure pour plusieurs accusés de la région",
+"trouve_le": "2026-12-18",
+"domaine": "penal",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Andrew Mahn avait été condamné pour fraudes | L’avion d’un fugitif américain retrouvé à Saint-Hyacinthe",
+"date": "2026-12-18",
+"resume": "Intermède québécois d’une saga étrange : un fugitif américain du New Hampshire a atterri à bord d’un petit avion jeudi à l’aéroport de Saint-Hyacinthe, a confirmé vendredi matin la Sûreté du Québec (SQ).",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/andrew-mahn-avait-ete-condamne-pour-fraudes/l-avion-d-un-fugitif-americain-retrouve-a-saint-hyacinthe.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:andrew mahn avait été condamné pour fraudes l avion d un fugitif américain retrouvé à sain",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Acquittement confirmé d'une anesthésiste pour homicide involontaire",
+"date": "2026-12-18",
+"resume": "Une anesthésiste acquittée d’homicide n’avait rien à se reprocher lors de l’intervention qui a mené au décès du patient, a réitéré la Cour d’appel.",
+"url": "https://www.journaldemontreal.com/2026/12/18/acquittement-confirme-dune-anesthesiste-pour-homicide-involontaire",
+"source": "Journal de Montréal",
+"id": "presse:acquittement confirmé d une anesthésiste pour homicide involontaire",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Accusée d’entrave à une enquête de meurtre | Une ex-avocate est acquittée, malgré les « invraisemblances » de sa version",
+"date": "2026-12-18",
+"resume": "Malgré ses « oublis opportunistes » et les « invraisemblances » de sa version, l’ex-avocate criminaliste Noémi Tellier a été acquittée vendredi d’avoir entravé la justice dans la foulée d’un meurtre commis par son ex-conjoint en 2019 à Repentigny.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-18/accusee-d-entrave-a-une-enquete-de-meurtre/une-ex-avocate-est-acquittee-malgre-les-invraisemblances-de-sa-version.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:accusée d entrave à une enquête de meurtre une ex avocate est acquittée malgré les invrais",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "8 ans de détention pour une gardienne qui a secoué à mort un bébé de 13 mois",
+"date": "2026-12-18",
+"resume": "Arrêtée après une vaste opération d’infiltration, Diana Torres-Acosta, a été condamnée pour l’homicide involontaire d’une fillette qu’elle gardait.",
+"url": "https://www.journaldemontreal.com/2026/12/18/8-ans-de-detention-pour-une-gardienne-qui-a-secoue-a-mort-un-bebe-de-13-mois",
+"source": "Journal de Montréal",
+"id": "presse:8 ans de détention pour une gardienne qui a secoué à mort un bébé de 13 mois",
+"trouve_le": "2026-12-18",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "decisions",
+"titre": "Québec (Procureur général) c. Luamba",
+"reference": "2026 CSC 45",
+"tribunal": "Cour suprême du Canada",
+"date": "2026-12-18",
+"resume": "La Cour suprême du Canada se prononce en matière de contrôle de constitutionnalité (déclaration d’inopérabilité). Éléments de contexte : réparation constitutionnelle examinée; droits et libertés; interception routière sans motif.",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc45/2026csc45.html",
+"source": "CanLII",
+"id": "decisions:2026 CSC 45",
+"trouve_le": "2026-12-18",
+"historique": [
+{
+"ref": "2002 CSC 84 (CanLII), [2002] 4 RCS 429",
+"titre": "Gosselin c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2002/2002csc84/2002csc84.html"
+},
+{
+"ref": "2022 QCCS 3866",
+"titre": "Luamba c. Procureur général du Québec",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2022/2022qccs3866/2022qccs3866.html"
+},
+{
+"ref": "2024 QCCA 1387",
+"titre": "Procureur général du Québec c. Luamba",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1387/2024qcca1387.html"
+},
+{
+"ref": "2023 QCCA 1243",
+"titre": "Procureur général du Québec c. Luamba",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1243/2023qcca1243.html"
+},
+{
+"ref": "2015 CSC 39 (CanLII), [2015] 2 RCS 789",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Bombardier Inc. (Bombardier Aéronautique Centre de formation)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2015/2015csc39/2015csc39.html"
+},
+{
+"ref": "2013 CSC 5 (CanLII), [2013] 1 RCS 61",
+"titre": "Québec (Procureur général) c. A",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2013/2013csc5/2013csc5.html"
+},
+{
+"ref": "2026 CSC 7",
+"titre": "Québec (Procureur général) c. Kanyinda",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc7/2026csc7.html"
+},
+{
+"ref": "1994 CanLII 5706 (QC CA)",
+"titre": "Commission scolaire St-Jean-sur-Richelieu c. Québec (Commission des droits de la personne)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1994/1994canlii5706/1994canlii5706.html"
+},
+{
+"ref": "1997 CanLII 10586 (QC CA)",
+"titre": "Desroches c. Québec (Commission des droits de la personne)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1997/1997canlii10586/1997canlii10586.html"
+},
+{
+"ref": "1999 CanLII 13818 (QC CA)",
+"titre": "Gosselin c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1999/1999canlii13818/1999canlii13818.html"
+},
+{
+"ref": "1996 CanLII 175 (CSC), [1996] 3 RCS 347",
+"titre": "Guimond c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii175/1996canlii175.html"
+},
+{
+"ref": "1989 CanLII 87 (CSC), [1989] 1 RCS 927",
+"titre": "Irwin Toy Ltd. c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1989/1989canlii87/1989canlii87.html"
+},
+{
+"ref": "1987 CanLII 964 (QC CA)",
+"titre": "Lévesque c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1987/1987canlii964/1987canlii964.html"
+},
+{
+"ref": "1996 CanLII 172 (CSC), [1996] 3 RCS 211",
+"titre": "Québec (Curateur public) c. Syndicat national des employés de l'hôpital St-Ferdinand",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii172/1996canlii172.html"
+},
+{
+"ref": "2018 CSC 18 (CanLII), [2018] 1 RCS 522",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureure générale)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2018/2018csc18/2018csc18.html"
+},
+{
+"ref": "1991 CanLII 3040 (QC CA)",
+"titre": "Lefebvre c. Québec (Commission des affaires sociales)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1991/1991canlii3040/1991canlii3040.html"
+},
+{
+"ref": "2018 CSC 17 (CanLII), [2018] 1 RCS 464",
+"titre": "Québec (Procureure générale) c. Alliance du personnel professionnel et technique de la santé et des services sociaux",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2018/2018csc17/2018csc17.html"
+},
+{
+"ref": "1988 CanLII 20 (CSC), [1988] 2 RCS 790",
+"titre": "Devine c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii20/1988canlii20.html"
+},
+{
+"ref": "1988 CanLII 19 (CSC), [1988] 2 RCS 712",
+"titre": "Ford c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii19/1988canlii19.html"
+},
+{
+"ref": "1988 CanLII 51 (CSC), [1988] 2 RCS 90",
+"titre": "Forget c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii51/1988canlii51.html"
+},
+{
+"ref": "2004 CSC 30 (CanLII), [2004] 1 RCS 789",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Communauté urbaine de Montréal",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2004/2004csc30/2004csc30.html"
+},
+{
+"ref": "2000 CSC 27 (CanLII), [2000] 1 RCS 665",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Montréal (Ville); Québec (Commission des droits de la personne et des droits de la jeunesse) c. Boisbriand (Ville)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2000/2000csc27/2000csc27.html"
+},
+{
+"ref": "1989 CanLII 613 (QC CA)",
+"titre": "Québec (Ville de) c. Commission des droits de la personne du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1989/1989canlii613/1989canlii613.html"
+},
+{
+"ref": "2001 CanLII 27967 (QC CA)",
+"titre": "Ruel c. Québec (Éducation)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2001/2001canlii27967/2001canlii27967.html"
+},
+{
+"ref": "2005 QCCA 748",
+"titre": "Québec (Procureure générale) c. B.T.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2005/2005qcca748/2005qcca748.html"
+},
+{
+"ref": "2020 CSC 32 (CanLII), [2020] 3 RCS 426",
+"titre": "Québec (Procureure générale) c. 9147-0732 Québec inc.",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2020/2020csc32/2020csc32.html"
+},
+{
+"ref": "1988 CanLII 7 (CSC), [1988] 2 RCS 279",
+"titre": "Brossard (Ville) c. Québec (Comm. des droits de la personne)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii7/1988canlii7.html"
+},
+{
+"ref": "1980 CanLII 3942 (QC CA)",
+"titre": "Québec (Comm. des droits de la personne) c. L'Homme",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1980/1980canlii3942/1980canlii3942.html"
+},
+{
+"ref": "1994 CanLII 6112 (QC CA)",
+"titre": "Syndicat national des employés de l'hôpital St-Ferdinand c. Québec (Curateur public)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1994/1994canlii6112/1994canlii6112.html"
+},
+{
+"ref": "1998 CanLII 12481 (QC CA)",
+"titre": "Centrale de l'enseignement du Québec c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1998/1998canlii12481/1998canlii12481.html"
+},
+{
+"ref": "1997 CanLII 326 (CSC), [1997] 3 RCS 569",
+"titre": "Libman c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1997/1997canlii326/1997canlii326.html"
+},
+{
+"ref": "1996 CanLII 167 (CSC), [1996] 3 RCS 3",
+"titre": "Michaud c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii167/1996canlii167.html"
+},
+{
+"ref": "1997 CanLII 10666 (QC CA)",
+"titre": "Whittom c. Québec (Commission des droits de la personne)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1997/1997canlii10666/1997canlii10666.html"
+},
+{
+"ref": "1995 CanLII 5159 (QC CA)",
+"titre": "Guimond c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1995/1995canlii5159/1995canlii5159.html"
+},
+{
+"ref": "1988 CanLII 81 (CSC), [1988] 1 RCS 749",
+"titre": "Bell Canada c. Québec (Commission de la santé et de la sécurité du travail)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii81/1988canlii81.html"
+},
+{
+"ref": "1986 CanLII 186 (QC CA)",
+"titre": "Irwin Toy Ltd. c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1986/1986canlii186/1986canlii186.html"
+},
+{
+"ref": "1987 CanLII 1007 (QC CA)",
+"titre": "Québec (Commission des droits de la personne) c. Montréal (Communauté urbaine)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1987/1987canlii1007/1987canlii1007.html"
+},
+{
+"ref": "2016 QCCA 424",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureure générale)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca424/2016qcca424.html"
+},
+{
+"ref": "2014 QCCS 4197",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs4197/2014qccs4197.html"
+},
+{
+"ref": "2014 QCCS 149",
+"titre": "Alliance du personnel professionnel et technique de la santé et des services sociaux c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs149/2014qccs149.html"
+},
+{
+"ref": "2016 QCCA 1659",
+"titre": "Québec (Procureure générale) c. Alliance du personnel professionnel et technique de la santé et des services sociaux",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1659/2016qcca1659.html"
+},
+{
+"ref": "1996 CanLII 5765 (QC CA)",
+"titre": "Québec (Procureur général) c. Deniso Lebel inc.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1996/1996canlii5765/1996canlii5765.html"
+},
+{
+"ref": "1991 CanLII 13123 (QC CS)",
+"titre": "Québec (Comm. des droits de la personne) c. Montréal (Communauté Urbaine)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1991/1991canlii13123/1991canlii13123.html"
+},
+{
+"ref": "1990 CanLII 2694 (QC CA)",
+"titre": "Québec (Commission des droits de la personne) c. Montréal Nord (Ville)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1990/1990canlii2694/1990canlii2694.html"
+},
+{
+"ref": "1998 CanLII 13250 (QC CA)",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Montréal (Ville)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1998/1998canlii13250/1998canlii13250.html"
+},
+{
+"ref": "1996 CanLII 5791 (QC CA)",
+"titre": "Baillargeon c. Québec (Office des personnes handicapées)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1996/1996canlii5791/1996canlii5791.html"
+},
+{
+"ref": "1987 CanLII 1115 (QC CA)",
+"titre": "Dlugosz c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1987/1987canlii1115/1987canlii1115.html"
+},
+{
+"ref": "1982 CanLII 4913 (QC CS)",
+"titre": "Québec (Comm. des droits de la personne) c. Courtier provincial en alimentation (1971) Inc.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1982/1982canlii4913/1982canlii4913.html"
+},
+{
+"ref": "1996 CanLII 153 (CSC), [1996] 3 RCS 919",
+"titre": "2747-3174 Québec Inc. c. Québec (Régie des permis d'alcool)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii153/1996canlii153.html"
+},
+{
+"ref": "1994 CanLII 6017 (QC CA)",
+"titre": "Québec (Procureur général) c. 2747-3174 Québec inc.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1994/1994canlii6017/1994canlii6017.html"
+},
+{
+"ref": "1995 CanLII 4703 (QC CA)",
+"titre": "Québec (Procureur général) c. Germain",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1995/1995canlii4703/1995canlii4703.html"
+},
+{
+"ref": "1998 CanLII 13212 (QC CA)",
+"titre": "Québec (Procureur général) c. Québec (Tribunal d'arbitrage)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1998/1998canlii13212/1998canlii13212.html"
+},
+{
+"ref": "1995 CanLII 4680 (QC CA)",
+"titre": "Libman c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1995/1995canlii4680/1995canlii4680.html"
+},
+{
+"ref": "1994 CanLII 89 (CSC), [1994] 2 RCS 339",
+"titre": "143471 Canada Inc. c. Québec (Procureur général); Tabah c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1994/1994canlii89/1994canlii89.html"
+},
+{
+"ref": "2013 QCCS 32",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs32/2013qccs32.html"
+},
+{
+"ref": "2002 CanLII 41099 (QC CA)",
+"titre": "Québec (Procureur général du) c. Lambert",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2002/2002canlii41099/2002canlii41099.html"
+},
+{
+"ref": "1991 CanLII 3576 (QC CA)",
+"titre": "Thibodeau-Labbée c. Québec (Régie des permis d'alcool)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1991/1991canlii3576/1991canlii3576.html"
+},
+{
+"ref": "2013 QCCA 2179",
+"titre": "Anglade c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2179/2013qcca2179.html"
+},
+{
+"ref": "1982 CanLII 4918 (QC CS)",
+"titre": "Québec (Comm. des droits de la personne) c. Côte St-Luc (Cité)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1982/1982canlii4918/1982canlii4918.html"
+},
+{
+"ref": "1991 CanLII 4018 (QC CS)",
+"titre": "Québec (Commission des droits de la personne) c. Hôpital Rivière-des-Prairies",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1991/1991canlii4018/1991canlii4018.html"
+}
+],
+"historique_v": 2,
+"source_resume": "Constitution — Contrôle de constitutionnalité — Déclaration d’inopérabilité — Code de la sécurité routière, art. 636 — Charte canadienne des droits et libertés, art. 9, 15(1) — Loi constitutionnelle de 1982, art. 52(1) — La disposition peut-elle demeurer applicable malgré des atteintes à la Charte ? — Réparation constitutionnelle examinée — Pourvoi et pourvoi incident rejetés — Droits et libertés — Détention arbitraire — Interception routière sans motif — Charte canadienne des droits et libertés, art. 9 — Code de la sécurité routière, art. 636 — Absence de critères régissant le pouvoir discrétionnaire — L’interception sans motif constitue-t-elle une détention arbitraire ? — R. c. Ladouceur, R. c. Hufsky, R. c. Grant — Atteinte établie — Droits et libertés — Droit à l’égalité — Profilage racial — Charte canadienne des droits et libertés, par. 15(1) — Article 636 comme source de l’atteinte — Distinction fondée sur la race, effets disproportionnés — L’exercice du pouvoir discrétionnaire non structuré mène-t-il au profilage racial ? — Fraser c. Canada (Procureur général), R. c. Sharma, Québec (Procureur général) c. Kanyinda — Atteinte établie — Constitution — Article premier — Test de l’arrêt Oakes — Charte canadienne des droits et libertés, art. 1 — R. c. Oakes — R. c. Ladouceur, Carter c. Canada (Procureur général), Canada (Procureur général) c. Bedford — Les atteintes sont-elles justifiées et peut-on écarter Ladouceur ? — Atteinte minimale non démontrée, effets…",
+"questions": "La disposition peut-elle demeurer applicable malgré des atteintes à la Charte? L’interception sans motif constitue-t-elle une détention arbitraire? L’exercice du pouvoir discrétionnaire non structuré mène-t-il au profilage racial? Les atteintes sont-elles justifiées et peut-on écarter Ladouceur?",
+"resultat": "Pourvoi et pourvoi incident rejetés",
+"dispositions": "Code de la sécurité routière, art. 636; Charte canadienne des droits et libertés, art. 9, 15(1); Loi constitutionnelle de 1982, art. 52(1); Charte canadienne des droits et libertés, art. 9; Charte canadienne des droits et libertés, par. 15(1); Charte canadienne des droits et libertés, art. 1",
+"faits": "La Cour suprême du Canada se prononce en matière de contrôle de constitutionnalité (déclaration d’inopérabilité). Éléments de contexte : réparation constitutionnelle examinée; droits et libertés; interception routière sans motif.",
+"motifs": "Absence de critères régissant le pouvoir discrétionnaire. Distinction fondée sur la race, effets disproportionnés. Test de l’arrêt Oakes. Jurisprudence appliquée : R. c. Ladouceur; R. c. Hufsky; R. c. Grant; Fraser c. Canada (Procureur général).",
+"domaine": "penal",
+"route": true,
+"chaine": [
+{
+"ref": "1980 CanLII 3942 (QC CA)",
+"titre": "Québec (Comm. des droits de la personne) c. L'Homme",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1980/1980canlii3942/1980canlii3942.html"
+},
+{
+"ref": "1982 CanLII 4913 (QC CS)",
+"titre": "Québec (Comm. des droits de la personne) c. Courtier provincial en alimentation (1971) Inc.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1982/1982canlii4913/1982canlii4913.html"
+},
+{
+"ref": "1982 CanLII 4918 (QC CS)",
+"titre": "Québec (Comm. des droits de la personne) c. Côte St-Luc (Cité)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1982/1982canlii4918/1982canlii4918.html"
+},
+{
+"ref": "1986 CanLII 186 (QC CA)",
+"titre": "Irwin Toy Ltd. c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1986/1986canlii186/1986canlii186.html"
+},
+{
+"ref": "1987 CanLII 1007 (QC CA)",
+"titre": "Québec (Commission des droits de la personne) c. Montréal (Communauté urbaine)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1987/1987canlii1007/1987canlii1007.html"
+},
+{
+"ref": "1987 CanLII 1115 (QC CA)",
+"titre": "Dlugosz c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1987/1987canlii1115/1987canlii1115.html"
+},
+{
+"ref": "1987 CanLII 964 (QC CA)",
+"titre": "Lévesque c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1987/1987canlii964/1987canlii964.html"
+},
+{
+"ref": "1988 CanLII 19 (CSC), [1988] 2 RCS 712",
+"titre": "Ford c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii19/1988canlii19.html"
+},
+{
+"ref": "1988 CanLII 20 (CSC), [1988] 2 RCS 790",
+"titre": "Devine c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii20/1988canlii20.html"
+},
+{
+"ref": "1988 CanLII 51 (CSC), [1988] 2 RCS 90",
+"titre": "Forget c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii51/1988canlii51.html"
+},
+{
+"ref": "1988 CanLII 7 (CSC), [1988] 2 RCS 279",
+"titre": "Brossard (Ville) c. Québec (Comm. des droits de la personne)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii7/1988canlii7.html"
+},
+{
+"ref": "1988 CanLII 81 (CSC), [1988] 1 RCS 749",
+"titre": "Bell Canada c. Québec (Commission de la santé et de la sécurité du travail)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1988/1988canlii81/1988canlii81.html"
+},
+{
+"ref": "1989 CanLII 613 (QC CA)",
+"titre": "Québec (Ville de) c. Commission des droits de la personne du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1989/1989canlii613/1989canlii613.html"
+},
+{
+"ref": "1989 CanLII 87 (CSC), [1989] 1 RCS 927",
+"titre": "Irwin Toy Ltd. c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1989/1989canlii87/1989canlii87.html"
+},
+{
+"ref": "1990 CanLII 2694 (QC CA)",
+"titre": "Québec (Commission des droits de la personne) c. Montréal Nord (Ville)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1990/1990canlii2694/1990canlii2694.html"
+},
+{
+"ref": "1991 CanLII 13123 (QC CS)",
+"titre": "Québec (Comm. des droits de la personne) c. Montréal (Communauté Urbaine)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1991/1991canlii13123/1991canlii13123.html"
+},
+{
+"ref": "1991 CanLII 3040 (QC CA)",
+"titre": "Lefebvre c. Québec (Commission des affaires sociales)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1991/1991canlii3040/1991canlii3040.html"
+},
+{
+"ref": "1991 CanLII 3576 (QC CA)",
+"titre": "Thibodeau-Labbée c. Québec (Régie des permis d'alcool)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1991/1991canlii3576/1991canlii3576.html"
+},
+{
+"ref": "1991 CanLII 4018 (QC CS)",
+"titre": "Québec (Commission des droits de la personne) c. Hôpital Rivière-des-Prairies",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/1991/1991canlii4018/1991canlii4018.html"
+},
+{
+"ref": "1994 CanLII 5706 (QC CA)",
+"titre": "Commission scolaire St-Jean-sur-Richelieu c. Québec (Commission des droits de la personne)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1994/1994canlii5706/1994canlii5706.html"
+},
+{
+"ref": "1994 CanLII 6017 (QC CA)",
+"titre": "Québec (Procureur général) c. 2747-3174 Québec inc.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1994/1994canlii6017/1994canlii6017.html"
+},
+{
+"ref": "1994 CanLII 6112 (QC CA)",
+"titre": "Syndicat national des employés de l'hôpital St-Ferdinand c. Québec (Curateur public)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1994/1994canlii6112/1994canlii6112.html"
+},
+{
+"ref": "1994 CanLII 89 (CSC), [1994] 2 RCS 339",
+"titre": "143471 Canada Inc. c. Québec (Procureur général); Tabah c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1994/1994canlii89/1994canlii89.html"
+},
+{
+"ref": "1995 CanLII 4680 (QC CA)",
+"titre": "Libman c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1995/1995canlii4680/1995canlii4680.html"
+},
+{
+"ref": "1995 CanLII 4703 (QC CA)",
+"titre": "Québec (Procureur général) c. Germain",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1995/1995canlii4703/1995canlii4703.html"
+},
+{
+"ref": "1995 CanLII 5159 (QC CA)",
+"titre": "Guimond c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1995/1995canlii5159/1995canlii5159.html"
+},
+{
+"ref": "1996 CanLII 153 (CSC), [1996] 3 RCS 919",
+"titre": "2747-3174 Québec Inc. c. Québec (Régie des permis d'alcool)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii153/1996canlii153.html"
+},
+{
+"ref": "1996 CanLII 167 (CSC), [1996] 3 RCS 3",
+"titre": "Michaud c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii167/1996canlii167.html"
+},
+{
+"ref": "1996 CanLII 172 (CSC), [1996] 3 RCS 211",
+"titre": "Québec (Curateur public) c. Syndicat national des employés de l'hôpital St-Ferdinand",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii172/1996canlii172.html"
+},
+{
+"ref": "1996 CanLII 175 (CSC), [1996] 3 RCS 347",
+"titre": "Guimond c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1996/1996canlii175/1996canlii175.html"
+},
+{
+"ref": "1996 CanLII 5765 (QC CA)",
+"titre": "Québec (Procureur général) c. Deniso Lebel inc.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1996/1996canlii5765/1996canlii5765.html"
+},
+{
+"ref": "1996 CanLII 5791 (QC CA)",
+"titre": "Baillargeon c. Québec (Office des personnes handicapées)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1996/1996canlii5791/1996canlii5791.html"
+},
+{
+"ref": "1997 CanLII 10586 (QC CA)",
+"titre": "Desroches c. Québec (Commission des droits de la personne)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1997/1997canlii10586/1997canlii10586.html"
+},
+{
+"ref": "1997 CanLII 10666 (QC CA)",
+"titre": "Whittom c. Québec (Commission des droits de la personne)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1997/1997canlii10666/1997canlii10666.html"
+},
+{
+"ref": "1997 CanLII 326 (CSC), [1997] 3 RCS 569",
+"titre": "Libman c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1997/1997canlii326/1997canlii326.html"
+},
+{
+"ref": "1998 CanLII 12481 (QC CA)",
+"titre": "Centrale de l'enseignement du Québec c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1998/1998canlii12481/1998canlii12481.html"
+},
+{
+"ref": "1998 CanLII 13212 (QC CA)",
+"titre": "Québec (Procureur général) c. Québec (Tribunal d'arbitrage)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1998/1998canlii13212/1998canlii13212.html"
+},
+{
+"ref": "1998 CanLII 13250 (QC CA)",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Montréal (Ville)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1998/1998canlii13250/1998canlii13250.html"
+},
+{
+"ref": "1999 CanLII 13818 (QC CA)",
+"titre": "Gosselin c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/1999/1999canlii13818/1999canlii13818.html"
+},
+{
+"ref": "2000 CSC 27 (CanLII), [2000] 1 RCS 665",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Montréal (Ville); Québec (Commission des droits de la personne et des droits de la jeunesse) c. Boisbriand (Ville)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2000/2000csc27/2000csc27.html"
+},
+{
+"ref": "2001 CanLII 27967 (QC CA)",
+"titre": "Ruel c. Québec (Éducation)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2001/2001canlii27967/2001canlii27967.html"
+},
+{
+"ref": "2002 CSC 84 (CanLII), [2002] 4 RCS 429",
+"titre": "Gosselin c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2002/2002csc84/2002csc84.html"
+},
+{
+"ref": "2002 CanLII 41099 (QC CA)",
+"titre": "Québec (Procureur général du) c. Lambert",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2002/2002canlii41099/2002canlii41099.html"
+},
+{
+"ref": "2004 CSC 30 (CanLII), [2004] 1 RCS 789",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Communauté urbaine de Montréal",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2004/2004csc30/2004csc30.html"
+},
+{
+"ref": "2005 QCCA 748",
+"titre": "Québec (Procureure générale) c. B.T.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2005/2005qcca748/2005qcca748.html"
+},
+{
+"ref": "2013 CSC 5 (CanLII), [2013] 1 RCS 61",
+"titre": "Québec (Procureur général) c. A",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2013/2013csc5/2013csc5.html"
+},
+{
+"ref": "2013 QCCA 2179",
+"titre": "Anglade c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2179/2013qcca2179.html"
+},
+{
+"ref": "2013 QCCS 32",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs32/2013qccs32.html"
+},
+{
+"ref": "2014 QCCS 149",
+"titre": "Alliance du personnel professionnel et technique de la santé et des services sociaux c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs149/2014qccs149.html"
+},
+{
+"ref": "2014 QCCS 4197",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs4197/2014qccs4197.html"
+},
+{
+"ref": "2015 CSC 39 (CanLII), [2015] 2 RCS 789",
+"titre": "Québec (Commission des droits de la personne et des droits de la jeunesse) c. Bombardier Inc. (Bombardier Aéronautique Centre de formation)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2015/2015csc39/2015csc39.html"
+},
+{
+"ref": "2016 QCCA 1659",
+"titre": "Québec (Procureure générale) c. Alliance du personnel professionnel et technique de la santé et des services sociaux",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1659/2016qcca1659.html"
+},
+{
+"ref": "2016 QCCA 424",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureure générale)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca424/2016qcca424.html"
+},
+{
+"ref": "2018 CSC 17 (CanLII), [2018] 1 RCS 464",
+"titre": "Québec (Procureure générale) c. Alliance du personnel professionnel et technique de la santé et des services sociaux",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2018/2018csc17/2018csc17.html"
+},
+{
+"ref": "2018 CSC 18 (CanLII), [2018] 1 RCS 522",
+"titre": "Centrale des syndicats du Québec c. Québec (Procureure générale)",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2018/2018csc18/2018csc18.html"
+},
+{
+"ref": "2020 CSC 32 (CanLII), [2020] 3 RCS 426",
+"titre": "Québec (Procureure générale) c. 9147-0732 Québec inc.",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2020/2020csc32/2020csc32.html"
+},
+{
+"ref": "2022 QCCS 3866",
+"titre": "Luamba c. Procureur général du Québec",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2022/2022qccs3866/2022qccs3866.html"
+},
+{
+"ref": "2023 QCCA 1243",
+"titre": "Procureur général du Québec c. Luamba",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1243/2023qcca1243.html"
+},
+{
+"ref": "2024 QCCA 1387",
+"titre": "Procureur général du Québec c. Luamba",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1387/2024qcca1387.html"
+},
+{
+"ref": "2026 CSC 7",
+"titre": "Québec (Procureur général) c. Kanyinda",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc7/2026csc7.html"
+}
+],
+"contexte": "Droits et libertés — Charte canadienne — Contrôle de constitutionnalité — Validité de l’art. 636 C.s.r. — La disposition viole-t-elle les art. 9 et 15(1) de la Charte? — Application de Oakes et Ndhlovu — Portée de Ladouceur réexaminée — Remède en vertu de la Loi constitutionnelle de 1982, art. 52(1) — Déclaration d’invalidité, Suspension de six mois, Appel accueilli en partie | Droits et libertés ",
+"sujets": [
+"Charte 9 (détention arbitraire, motifs)",
+"Charte 24(2) (exclusion de la preuve)",
+"Interception (636 C.s.r. et common law)",
+"Appel"
+],
+"sujets_cle": "b39718103a7cb09bf881f47e25"
 },
 {
 "col": "presse",
@@ -418,6 +1220,19 @@
 "route": false
 },
 {
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "‎Loi d’habilitation : seize matières retenues à l’Assemblée dont le code de procédure pénale‎",
+"date": "2026-12-15",
+"resume": "Kinshasa, 15 décembre 2026 (ACP).- Seize matières ont été retenues pour l'habilitation du Gouvernement, dont la modification du code de procédure pénale, lors d'une séance plénière a l’Assemblée natio ...",
+"url": "https://acp.cd/affaire-judiciare-et-droits-humains/loi-dhabilitation-seize-matieres-retenues-a-lassemblee-dont-le-code-de-procedure-penale/",
+"source": "acp.cd",
+"id": "presse: loi d habilitation seize matières retenues à l assemblée dont le code de procédure pénale",
+"trouve_le": "2026-12-18",
+"domaine": "penal",
+"route": false
+},
+{
 "col": "decisions",
 "titre": "Gravel c. Société de Transport de Montréal",
 "reference": "2026 QCCQ 7506",
@@ -448,6 +1263,211 @@
 "resultat": "The plaintiff's action and the third-party claims between defendants are dismissed."
 },
 "ia_libre": "gemini-3.5-flash"
+},
+{
+"col": "decisions",
+"titre": "Giroux c. R.",
+"reference": "2026 QCCA 1684",
+"tribunal": "Cour d'appel du Québec",
+"date": "2026-12-11",
+"resume": "La Cour d'appel du Québec se prononce en matière d’appels criminels (culpabilité et peine). Éléments de contexte : agression sexuelle, voies de fait; voies de fait en étouffant, suffoquant ou étranglant; requête en autorisation d’appel sur la peine déférée.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1684/2026qcca1684.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCA 1684",
+"trouve_le": "2026-12-18",
+"historique": [],
+"historique_v": 2,
+"source_resume": "Infractions criminelles et réglementaires — Appels criminels — Culpabilité et peine — Agression sexuelle, voies de fait — Voies de fait en étouffant, suffoquant ou étranglant — Appel sur la peine fondé sur facteurs atténuants et proportionnalité — Peine suffisamment individualisée et proportionnée ? — Requête en autorisation d’appel sur la peine déférée — Procédure — Appels — Prolongation de délai — Code criminel, par. 678(2) — Intention de faire appel dans le délai prescrit — Moyens d’appel soutenables — Diligence raisonnable appréciée selon l’intérêt de la justice — Prolongation du délai d’appel sur la culpabilité accordée — Preuve — Appréciation de la preuve — Verdict déraisonnable — Erreurs alléguées du juge du procès dans l’appréciation de la preuve — Verdicts déraisonnables et non fondés sur la preuve — Obligation de motiver adéquatement en matière criminelle — Autorisation d’appel sur une question mixte de fait et de droit accordée — Procédure — Gestion d’instance — Voie accélérée — R.C.a.Q.m.c., art. 64 — Poursuite de l’instance sans mémoire — Requête en autorisation d’appel sur la peine renvoyée à la formation saisie — Délais de dépôt d’exposés fixés selon les art. 13, 64 et 65 R.C.a.Q.m.c. — Renvoi ordonné, voie accélérée retenue",
+"questions": "Peine suffisamment individualisée et proportionnée?",
+"resultat": "Prolongation du délai d’appel sur la culpabilité accordée; Autorisation d’appel sur une question mixte de fait et de droit accordée; Délais de dépôt d’exposés fixés selon les art. 13; Renvoi ordonné",
+"dispositions": "Code criminel, par. 678(2)",
+"faits": "La Cour d'appel du Québec se prononce en matière d’appels criminels (culpabilité et peine). Éléments de contexte : agression sexuelle, voies de fait; voies de fait en étouffant, suffoquant ou étranglant; requête en autorisation d’appel sur la peine déférée.",
+"motifs": "Appel sur la peine fondé sur facteurs atténuants et proportionnalité. Diligence raisonnable appréciée selon l’intérêt de la justice. Appréciation de la preuve. Erreurs alléguées du juge du procès dans l’appréciation de la preuve.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Appel",
+"Diligence raisonnable",
+"Voies de fait",
+"Agression sexuelle",
+"Peine (principes)",
+"Sentence – agression sexuelle"
+],
+"sujets_cle": "b39718103ac0161cab35fcf5e7"
+},
+{
+"col": "decisions",
+"titre": "Reyes Reyes c. R.",
+"reference": "2026 QCCA 1674",
+"tribunal": "Cour d'appel du Québec",
+"date": "2026-12-11",
+"resume": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (appel). Éléments de contexte : témoignage de l’accusé; distinction entre témoignage non cru et fabrication; conduite au procès.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1674/2026qcca1674.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCA 1674",
+"trouve_le": "2026-12-18",
+"historique": [
+{
+"ref": "2022 QCCQ 8692",
+"titre": "R. c. Reyes Reyes",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq8692/2022qccq8692.html"
+},
+{
+"ref": "2023 QCCQ 255",
+"titre": "R. c. Reyes Reyes",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq255/2023qccq255.html"
+}
+],
+"historique_v": 2,
+"source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Appel — Consentement et crédibilité au procès — Les motifs reposent-ils sur une évaluation compatible avec R. c. W.(D.)? — Référence à R. c. G.F. et R. c. Kruk — Doute raisonnable et présomption d’innocence rappelés — Requête en autorisation d’appel accueillie — Nouveau procès ordonné — Preuve — Témoignage de l’accusé — Fabrication alléguée — Le juge pouvait-il conclure à des détails inventés sans preuve indépendante de fabrication ? — Distinction entre témoignage non cru et fabrication — Référence à R. v. U.K. et R. c. Laliberté — Absence de preuve extrinsèque retenue — Erreur de droit déterminante — Nouveau procès ordonné — Infractions criminelles et réglementaires — Conduite au procès — Inférence de culpabilité — Une réaction émotive de l’accusé peut-elle fonder une inférence de culpabilité ? — Comportement en salle d’audience et crédibilité — Référence à LSJPA - 121 et R. c. Hibbert — Rejet de l’explication de l’accusé sans valeur probante — Erreur de droit — Nouveau procès ordonné — Infractions criminelles et réglementaires — Fardeau de la preuve — Dénégation — La défense fondée sur les paroles et gestes de la plaignante inverse-t-elle le fardeau ? — Reproche de « justifier » ses actions — Référence à Foomani c. R. et R. c. Ewanchuk — Dénégation compatible avec la présomption d’innocence — Erreur de droit — Nouveau procès ordonné — Procédure — Motifs du jugement — Doute raisonnable — La juge devait-elle…",
+"questions": "Les motifs reposent-ils sur une évaluation compatible avec R. c. W.(D.)? Le juge pouvait-il conclure à des détails inventés sans preuve indépendante de fabrication? Une réaction émotive de l’accusé peut-elle fonder une inférence de culpabilité? La défense fondée sur les paroles et gestes de la plaignante inverse-t-elle le fardeau?",
+"resultat": "Requête en autorisation d’appel accueillie; Nouveau procès ordonné",
+"dispositions": "",
+"faits": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (appel). Éléments de contexte : témoignage de l’accusé; distinction entre témoignage non cru et fabrication; conduite au procès.",
+"motifs": "Consentement et crédibilité au procès. Doute raisonnable et présomption d’innocence rappelés. Absence de preuve extrinsèque retenue. Erreur de droit déterminante. Jurisprudence appliquée : R. c. G.F. et R. c. Kruk; R. v. U.K. et R. c. Laliberté; R. c. Hibbert; Foomani c. R. et R. c. Ewanchuk.",
+"domaine": "criminel",
+"route": false,
+"chaine": [
+{
+"ref": "2022 QCCQ 8692",
+"titre": "R. c. Reyes Reyes",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq8692/2022qccq8692.html"
+},
+{
+"ref": "2023 QCCQ 255",
+"titre": "R. c. Reyes Reyes",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq255/2023qccq255.html"
+}
+],
+"contexte": "Preuve — Ouï-dire — Déclarations antérieures compatibles — Voir-dire en matière d’agression sexuelle — Pertinence, fiabilité et nécessité examinées — R. c. Schneider, R. c. Khelawon, R. c. Stirling — L’admission des messages textes satisfait-elle aux exceptions applicables? — Portée limitée des usages permis — Mise en balance valeur probante et effet préjudiciable — Admission partielle des message — Infractions criminelles et réglementaires — Agressions sexuelles — Consentement — Actus reus et mens rea — L’absence de consentement est-elle prouvée hors de tout doute raisonnable? — Refus verbal répété, peur et passivité non équivoque — R. c. Ewanchuk appliqué — Absence de violence non déterminante — Conduite de l’accusé interprétée à la lumière des paroles de refus — Déclaration de culpabilité ",
+"sujets": [
+"Confessions",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
+"Voir-dire",
+"Preuve vidéo et numérique",
+"Appel",
+"LSJPA (adolescents)",
+"Consentement",
+"Agression sexuelle",
+"Violence conjugale"
+],
+"sujets_cle": "b39718103a5c541f89c2147f68"
+},
+{
+"col": "decisions",
+"titre": "F.M. c. R.",
+"reference": "2026 QCCA 1685",
+"tribunal": "Cour d'appel du Québec",
+"date": "2026-12-09",
+"resume": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (voies de fait). Éléments de contexte : voies de fait graves; voies de fait causant des lésions corporelles; maltraitance d’un nouveau-né alléguée et non contestée.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1685/2026qcca1685.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCA 1685",
+"trouve_le": "2026-12-18",
+"historique": [],
+"historique_v": 2,
+"source_resume": "Infractions criminelles et réglementaires — Appel en matière criminelle — Voies de fait — Voies de fait graves — Voies de fait causant des lésions corporelles — Maltraitance d’un nouveau-né alléguée et non contestée — Appel contre des verdicts de culpabilité pour sévices — Ordonnance de non-publication, art. 486.4 C.cr. — Appel rejeté — Procédure — Appel — Verdict déraisonnable — Code criminel, sous-al. 686(1)a)(i) — R. c. Brunelle — R. c. C.P. — Le verdict repose-t-il sur un raisonnement illogique ou irrationnel ? — Démarche séquentielle jugée logique et cohérente — Absence de contradiction interne dans les motifs — Appel rejeté — Preuve — Preuve circonstancielle — Inférence raisonnable — R. c. Villaroman — R. c. Vernelus — La culpabilité constituait-elle la seule inférence raisonnable hors de tout doute raisonnable ? — Hypothèse alternative imputant la mère, écartée faute d’appui dans la preuve — Explications de l’appelant jugées invraisemblables ou incompatibles — Appel rejeté — Preuve — Témoignage — Crédibilité — R. c. Brunelle — R. c. R.P. — R. c. Gagnon — R. c. Burke — Le juge du procès pouvait-il retenir le témoignage de la mère malgré des préoccupations de fiabilité ? — Déférence en appel, erreur manifeste et déterminante non démontrée — Aspects corroborés par messages texte et infirmières retenus — Appel rejeté",
+"questions": "Le verdict repose-t-il sur un raisonnement illogique ou irrationnel? La culpabilité constituait-elle la seule inférence raisonnable hors de tout doute raisonnable? Le juge du procès pouvait-il retenir le témoignage de la mère malgré des préoccupations de fiabilité?",
+"resultat": "Appel rejeté",
+"dispositions": "Code criminel, sous-al. 686(1)a)(i)",
+"faits": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (voies de fait). Éléments de contexte : voies de fait graves; voies de fait causant des lésions corporelles; maltraitance d’un nouveau-né alléguée et non contestée.",
+"motifs": "Absence de contradiction interne dans les motifs. Hypothèse alternative imputant la mère, écartée faute d’appui dans la preuve. Déférence en appel, erreur manifeste et déterminante non démontrée. Aspects corroborés par messages texte et infirmières retenus. Jurisprudence appliquée : R. c. Brunelle; R. c. C.P; R. c. Villaroman; R. c. Vernelus.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Lésions",
+"Crédibilité (W.(D.))",
+"Appel",
+"Voies de fait"
+],
+"sujets_cle": "b39718103acf8b21c30d595cd9"
+},
+{
+"col": "decisions",
+"titre": "R. c. Lachance",
+"reference": "2026 QCCQ 7315",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-12-07",
+"resume": "La Cour du Québec se prononce en matière de droits et libertés (atteinte alléguée à la sécurité de la personne et au procès équitable). Éléments de contexte : abus de procédure; notes policières et divulgation; obligation de consignation.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7315/2026qccq7315.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7315",
+"trouve_le": "2026-12-18",
+"source_resume": "Droits et libertés — Charte canadienne des droits et libertés — art. 7, al. 11d), par. 24(1) — Requête en arrêt des procédures fondée sur inconduites étatiques alléguées — Atteinte alléguée à la sécurité de la personne et au procès équitable — Les agissements policiers compromettent-ils l’intégrité du système de justice ? — Arrêt des procédures refusé, Poursuite des procédures ordonnée | Procédure — Abus de procédure — Arrêt des procédures — R. c. Babos — R. c. Brunelle — Analyse combinée des agissements allégués, catégorie résiduelle — Le déroulement du procès révélera-t-il, perpétuera-t-il ou aggravera-t-il une atteinte à l’intégrité du système de justice ? — Mise en balance non requise, Critère de la première étape non satisfait — Requête rejetée | Preuve — Notes policières et divulgation — Obligation de consignation — R. c. Stinchcombe — Wood c. Schaeffer — Omission de consigner la présence d’un supérieur et son interaction avec l’accusé — Divulgation tardive de notes après ordonnance judiciaire — Ces omissions révèlent-elles une volonté de dissimulation ou un manquement de bonne foi ? — Manquement retenu sans mauvaise foi, Arrêt des procédures refusé | Preuve — Conservation de la preuve — Enregistrement audio — R. c. La — R. c. Chaplin — R. v. McCoy — R. v. Palden — Rencontre en cellule captée par vidéosurveillance sans bande sonore — Absence d’inscription au registre de contrôle — Le défaut d’enregistrer crée-t-il un manquement à préserver une preuve qui n’a jamais…",
+"questions": "Les agissements policiers compromettent-ils l’intégrité du système de justice? Le déroulement du procès révélera-t-il, perpétuera-t-il ou aggravera-t-il une atteinte à l’intégrité du système de justice? Ces omissions révèlent-elles une volonté de dissimulation ou un manquement de bonne foi?",
+"resultat": "Requête en arrêt des procédures fondée sur inconduites étatiques alléguées; Arrêt des procédures refusé; Poursuite des procédures ordonnée; Arrêt des procédures; Requête rejetée",
+"dispositions": "Charte canadienne des droits et libertés; art. 7, al. 11d), par. 24(1)",
+"faits": "La Cour du Québec se prononce en matière de droits et libertés (atteinte alléguée à la sécurité de la personne et au procès équitable). Éléments de contexte : abus de procédure; notes policières et divulgation; obligation de consignation.",
+"motifs": "Analyse combinée des agissements allégués, catégorie résiduelle. Mise en balance non requise, Critère de la première étape non satisfait. Jurisprudence appliquée : R. c. Babos; R. c. Brunelle; R. c. Stinchcombe; Wood c. Schaeffer.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Charte 7 (silence, justice fondamentale)",
+"Preuve vidéo et numérique",
+"Communication de la preuve (Stinchcombe)",
+"Arrêt des procédures"
+],
+"sujets_cle": "b39718103a6c2aebb70a626e4c"
+},
+{
+"col": "decisions",
+"titre": "R. c. Charron",
+"reference": "2026 QCCQ 7496",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-12-04",
+"resume": "La Cour du Québec se prononce en matière de détermination de la peine (agression sexuelle grave). Éléments de contexte : agression sexuelle causant des lésions corporelles, art. 273(1)(2)b) C.cr; peines concurrentes et consécutives entre dossiers; ordonnance d’inscription au registre prononcée.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7496/2026qccq7496.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7496",
+"trouve_le": "2026-12-18",
+"source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Agression sexuelle grave — Agression sexuelle causant des lésions corporelles, art. 273(1)(2)b) C.cr. — Facteurs aggravants, conséquences importantes pour les victimes — Peines concurrentes et consécutives entre dossiers — Peine globale d’emprisonnement imposée — Ordonnance d’inscription au registre prononcée | Infractions criminelles et réglementaires — Détermination de la peine — Proportionnalité et totalité — Art. 718.1 C.cr., art. 718.2(c) C.cr. — Application de C.K. — Peines consécutives entre victimes, peines concurrentes pour une même victime — Crédit majoré de détention présentencielle, art. 719(3.1) C.cr. — Peine d’emprisonnement déterminée | Preuve — Expertise — BDSM — Expertise Dr Ravart, culture BDSM — Consentement libre, éclairé, continu et révocable — La preuve sur le BDSM nuance-t-elle la responsabilité morale du délinquant ? — Thèse de transgression des limites rejetée — Diagnostic de trouble de sadisme sexuel retenu — Poids atténuant refusé | Procédure — Détermination de la peine — Faits pouvant fonder une accusation distincte — Art. 725(1)c) C.cr., art. 724(3)e) C.cr. — Application de Larche et Gardiner — La participation de tiers peut-elle être retenue comme circonstance aggravante ? — Preuve hors de tout doute raisonnable retenue — Faits notés sur l’acte d’accusation | Infractions criminelles et réglementaires — Ordonnances accessoires — Registre des délinquants sexuels — Art.…",
+"questions": "La preuve sur le BDSM nuance-t-elle la responsabilité morale du délinquant? La participation de tiers peut-elle être retenue comme circonstance aggravante?",
+"resultat": "Peine globale d’emprisonnement imposée; Thèse de transgression des limites rejetée; Poids atténuant refusé",
+"dispositions": "Art. 718.1 C.cr., art. 718.2(c) C.cr; Art. 725(1)c) C.cr., art. 724(3)e) C.cr",
+"faits": "La Cour du Québec se prononce en matière de détermination de la peine (agression sexuelle grave). Éléments de contexte : agression sexuelle causant des lésions corporelles, art. 273(1)(2)b) C.cr; peines concurrentes et consécutives entre dossiers; ordonnance d’inscription au registre prononcée.",
+"motifs": "Facteurs aggravants, conséquences importantes pour les victimes. Proportionnalité et totalité. Diagnostic de trouble de sadisme sexuel retenu. Preuve hors de tout doute raisonnable retenue.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Lésions",
+"Expert",
+"Consentement",
+"Agression sexuelle",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Sentence – agression sexuelle"
+],
+"sujets_cle": "b39718103a026851488eb65467"
+},
+{
+"col": "decisions",
+"titre": "R. c. Dazulmé",
+"reference": "2026 QCCS 4849",
+"tribunal": "Cour supérieure",
+"date": "2026-11-12",
+"resume": "La Cour supérieure se prononce en matière de preuve (admissibilité). Éléments de contexte : dossiers relatifs à un plaignant; vidéo éditée enregistrée par la plaignante; preuve pertinente à la séquence temporelle et à l’état apparent d’intoxication.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs4849/2026qccs4849.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCS 4849",
+"trouve_le": "2026-12-18",
+"source_resume": "Preuve — Admissibilité — Dossiers relatifs à un plaignant — Code criminel, art. 278.92 — Vidéo éditée enregistrée par la plaignante — Attente raisonnable de protection en matière de vie privée, R. c. J.J. — Preuve pertinente à la séquence temporelle et à l’état apparent d’intoxication — Directives au jury, dépôt sous scellés et huisclos — Preuve déclarée admissible | Interprétation législative — Code criminel — Art. 276 et 278.92 — Paroles de nature sexuelle au sens de l’art. 276(4) — Activité sexuelle à l’origine de l’accusation ou autre activité sexuelle ? — Prudence et analyse contextuelle à la première étape, R. v. Choudhary — Clarification ultérieure des paroles — Conclusion que l’art. 276 C.cr. n’a pas d’application — Régime de l’art. 278.92 retenu | Procédure — Voir-dire — Demande en deux étapes — Code criminel, art. 278.93 et 278.94 — Examen sommaire prima facie — Des possibilités que la preuve soit admissible ? — Tout doute doit favoriser l’accusé à la première étape — Abrègement du délai prévu à l’art. 278.93(4) — Audience ordonnée, plaignantes informées et représentées — Demande accueillie | Preuve — Pondération — Valeur probante et effet préjudiciable — Code criminel, al. 278.92(2)b) et par. 278.92(3) — Pertinence pour le moment des actes sexuels et l’état apparent d’intoxication — Capture d’écran jugée insuffisante — Atténuation par directives au jury, scellés et huisclos — Le risque préjudiciable ne l’emporte pas sensiblement — Preuve admissible en partie à…",
+"questions": "Activité sexuelle à l’origine de l’accusation ou autre activité sexuelle? Des possibilités que la preuve soit admissible?",
+"resultat": "Audience ordonnée; Demande accueillie",
+"dispositions": "Code criminel, art. 278.92; Code criminel; Art. 276 et 278.92; Code criminel, art. 278.93 et 278.94; Code criminel, al. 278.92(2)b) et par. 278.92(3)",
+"faits": "La Cour supérieure se prononce en matière de preuve (admissibilité). Éléments de contexte : dossiers relatifs à un plaignant; vidéo éditée enregistrée par la plaignante; preuve pertinente à la séquence temporelle et à l’état apparent d’intoxication.",
+"motifs": "Conclusion que l’art. 276 C.cr. n’a pas d’application. Régime de l’art. 278.92 retenu. Tout doute doit favoriser l’accusé à la première étape. Capture d’écran jugée insuffisante. Jurisprudence appliquée : R. c. J.J; R. v. Choudhary.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Voir-dire",
+"Preuve vidéo et numérique",
+"Dossiers de tiers (O'Connor/Mills)",
+"Jury",
+"Intoxication / intoxication extrême"
+],
+"sujets_cle": "b39718103a7ed5fcfd5c4bdcc6"
 },
 {
 "col": "decisions",
