@@ -4348,6 +4348,7 @@
 "route": false,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
 "Charte 11 (délais)",
 "Charte 24(2) (exclusion de la preuve)",
 "Plain view / plain smell",
@@ -4370,7 +4371,7 @@
 "Peine minimale obligatoire",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103aa44936f3f0299a18",
+"sujets_cle": "b39718103a3a609652697e39dc",
 "historique": [
 {
 "ref": "2021 QCCQ 11463",
@@ -4416,7 +4417,7 @@
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq6854/2021qccq6854.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Possession de pornographie juvénile — Principes des art. 718, 718.1, 718.2, 718.01 C.cr. — Fourchette et sévérité accrues, Régnier, Friesen — Quels facteurs aggravants et atténuants guident une peine proportionnée? — Référence à Ibrahim, Daudelin — 966 fichiers, activité prolongée, préméditation retenue — Emprisonnement 12 moi — Droits et libertés — Charte — Délai déraisonnable — Calcul du délai net — Le délai excède-t-il le plafond fixé par R. c. Jordan? — Déductions des délais imputables à la défense examinées — Appréciation des reports liés aux démarches de la défense — Périodes litigieuses quantifiées et tranchées — Charte, al. 11b — Présomption de déraisonnabilité analysée — Arrêt des procédures refusé | Droits et li — Infractions criminelles et réglementaires — Possession de pornographie juvénile — Abandon de chefs de production et de leurre — Images classées et saisies sur CD DVD au sous-sol — Déclarations vidéo de l’accusé et admissions — L’ensemble de la preuve établit-il les éléments de l’infraction? — Connaissance et contrôle démontrés — Images cachées, « vieux stock » évoqué — Déclaration de culpabi"
+"contexte": "Droits et libertés — Fouilles, perquisitions et saisies — Mandat — Article 8 de la Charte — Norme appliquée au contrôle d’un mandat, validité apparente et au fond — R. c. Garofoli et R. c. Araujo cités — Le mandat était-il fondé sur des motifs raisonnables au sens de l’art. 487 C.cr.? — R. c. Vu distingué — Mandat confirmé, Fouille raisonnable, Requête rejetée | Preuve — Exclusion — Charte, art. 2 — Infractions criminelles et réglementaires — Détermination de la peine — Possession de pornographie juvénile — Principes des art. 718, 718.1, 718.2, 718.01 C.cr. — Fourchette et sévérité accrues, Régnier, Friesen — Quels facteurs aggravants et atténuants guident une peine proportionnée? — Référence à Ibrahim, Daudelin — 966 fichiers, activité prolongée, préméditation retenue — Emprisonnement 12 moi — Droits et libertés — Charte — Délai déraisonnable — Calcul du délai net — Le délai excède-t-il le plafond fixé par R. c. Jordan? — Déductions des délais imputables à la défense examinées — Appréciation des reports liés aux démarches de la défense — Périodes litigieuses quantifiées et tranchées — Charte, al. 11b — Présomption de déraisonnabilité analysée — Arrêt des procédures refusé | Droits"
 },
 {
 "col": "decisions",
@@ -4906,12 +4907,14 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
+"Crédibilité (W.(D.))",
 "Expert",
 "Communication de la preuve (Stinchcombe)",
 "Dossiers de tiers (O'Connor/Mills)",
-"Appel"
+"Appel",
+"Remise"
 ],
-"sujets_cle": "b39718103a2ecdd1e7ba9f3044",
+"sujets_cle": "b39718103aaef3486ab7444e90",
 "historique": [
 {
 "ref": "2020 QCCA 931",
@@ -4936,7 +4939,8 @@
 "titre": "Legault c. R.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs844/2020qccs844.html"
 }
-]
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec les facultés affaiblies — Présomptions légales — Portée de la présomption d’exactitude prévue au Code criminel, art. 258(1)c) — La mémoire informatique d’un alcootest peut-elle servir à la repousser? — Référence à St-Onge Lamoureux — Contexte d’une « cause type » regroupant de nombreux dossiers — Permission d’appeler accordée | Preuve — Com — Infractions criminelles et réglementaires — Alcool au volant — Appel en matière de divulgation — Présomption d’exactitude — L’appel fondé sur la non-divulgation devait-il être accueilli ou rejeté? — Application de l’al. 258(1)c) du Code criminel — Enseignements de R. c. Gubbins et Ruest c. R. — Défense fondée sur un mauvais fonctionnement non démontrée — Culpabilité maintenue — Appel rejeté | Proc"
 },
 {
 "col": "decisions",

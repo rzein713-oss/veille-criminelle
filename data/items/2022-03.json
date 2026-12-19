@@ -1347,7 +1347,15 @@
 "Sursis",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a0089f0e8d2ed7567"
+"sujets_cle": "b39718103a0089f0e8d2ed7567",
+"suites": [
+{
+"ref": "2023 QCCA 1379",
+"titre": "Berlingieri c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1379/2023qcca1379.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appel de la peine — Proportionnalité — Peine pour possession de cocaïne et arme à autorisation restreinte — Norme d’intervention précisée dans R. c. Friesen, appuyée par R. c. Lacasse — La peine se situe-t-elle dans une fourchette justifiable et proportionnée? — Fourchette de 18 à 36 mois retenue — Appel rejeté | Infractions criminelles et réglementaires"
 },
 {
 "col": "decisions",
@@ -1529,7 +1537,15 @@
 "Vol",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a5522be6b30e5fe05"
+"sujets_cle": "b39718103a5522be6b30e5fe05",
+"suites": [
+{
+"ref": "2024 QCCA 187",
+"titre": "Saint-Jean c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca187/2024qcca187.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Culpabilité maintenue pour vol, utilisation d’une fausse arme, possession d’une arme à feu — Arrêt Stairs, Caslake et Fearon appliqués — Les motifs raisonnables étaient-ils établis au moment des arrestations et fouilles? — Appréciation des faits déférée, Beaver et Storrey cités — Application de Grant à l’art. 24(2) — Appel rejeté | Procédure — A"
 },
 {
 "col": "decisions",
@@ -2705,7 +2721,20 @@
 "Remise",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103ad742e2eaaa793534"
+"sujets_cle": "b39718103ad742e2eaaa793534",
+"suites": [
+{
+"ref": "2024 QCCA 509",
+"titre": "Ziarani c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca509/2024qcca509.html"
+},
+{
+"ref": "2024 QCCS 1129",
+"titre": "Ziarani c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2024/2024qccs1129/2024qccs1129.html"
+}
+],
+"contexte": "Procédure — Appels — Autorisation d’appel — Poursuite sommaire, art. 839 C.cr. — L’autorisation d’appel devait-elle être accordée en présence d’une question de droit d’importance générale? — Critères exigeants confirmés — R. c. Huneault, R. v. Devries, Dorgan and Gavin v. R. — Application au dossier, incidence sur l’administration de la justice non démontrée — Autorisation d’appel refusée | Droits — Droits et libertés — Charte des droits — Délai raisonnable — Art. 11b) — Délai lié à l’exécution d’un mandat — Circonstance exceptionnelle alléguée — Le droit à être jugé dans un délai raisonnable a-t-il été violé? — R. c. Jordan, par. 69 et 112, R. c. Cody, par. 54 — Diligence raisonnable appréciée — Aucune violation établie — Appel rejeté | Procédure — Délais Jordan — Circonstances exceptionnell"
 },
 {
 "col": "decisions",
@@ -4201,7 +4230,20 @@
 "Arrêt des procédures",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad81ef0fb83a8eaef"
+"sujets_cle": "b39718103ad81ef0fb83a8eaef",
+"suites": [
+{
+"ref": "2023 QCCS 4380",
+"titre": "Deschamps c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs4380/2023qccs4380.html"
+},
+{
+"ref": "2024 QCCA 753",
+"titre": "Deschamps c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca753/2024qcca753.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Portée de l’intervention — Déférence aux conclusions factuelles — L’appel doit-il être accueilli en l’absence d’erreur manifeste et déterminante? — Références à R. c. Jordan, R. c. Cody pour le cadre temporel — Preuve et crédibilité réévaluées contextuellement — Infraction de harcèlement criminel, Code criminel, art. 264 — Appel rejeté | Droits  — Infractions criminelles et réglementaires — Appels sommaires — Permission d’appeler — Code criminel, art. 839(1)a) — Test applicable et parcimonie de l’autorisation — La requérante soulève-t-elle une question de droit importante pour l’administration de la justice? — R. v. R.R. appliqué — Absence de question de droit décisive ou de circonstance particulière — Appel proposé non justifié — Permissio"
 },
 {
 "col": "decisions",
@@ -4397,6 +4439,11 @@
 "route": false,
 "suites": [
 {
+"ref": "2024 QCCA 464",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca464/2024qcca464.html"
+},
+{
 "ref": "2026 QCCA 1444",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1444/2026qcca1444.html"
@@ -4407,7 +4454,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Procédure — Appel — Dépôt de mémoires — Requête en prolongation du dépôt de mémoires — Art. 82 R.C.a.Q.m.c. — Dossier d’appel et déclaration de mise en état — La Cour fixe-t-elle un nouveau délai pour le mémoire de l’intimé? — Production au greffe autorisée — Requête accueillie, Délai prorogé | Procédure — Délais — Prorogation — Absence de consentement de l’appelant — Charge de travail du procureu — Procédure — Pouvoirs de la Cour d’appel — Requête pour accès à un ordinateur — Cour d’appel statutaire, compétence définie législativement — La Cour peut-elle ordonner à un établissement fédéral de modifier ses pratiques d’accès informatique? — Administration carcérale et sécurité invoquées — Voies appropriées évoquées : Cour supérieure ou Cour fédérale — Transfert imminent rendant la demande sans",
+"contexte": "Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Applicabilité du régime aux omissions de se conformer à l’OSLD? — Code criminel, art. 752, 753, 753.1, 753(4.1) — R. v. Pascal appliqué — Portée des « sévices graves à la personne » précisée — Substitution de peines déterminées aux chefs non admissibles — Déclaration et peine indéterminée annulées pour ces chefs — Peines c — Procédure — Appel — Dépôt de mémoires — Requête en prolongation du dépôt de mémoires — Art. 82 R.C.a.Q.m.c. — Dossier d’appel et déclaration de mise en état — La Cour fixe-t-elle un nouveau délai pour le mémoire de l’intimé? — Production au greffe autorisée — Requête accueillie, Délai prorogé | Procédure — Délais — Prorogation — Absence de consentement de l’appelant — Charge de travail du procureu — Procédure — Pouvoirs de la Cour d’appel — Requête pour accès à un ordinateur — Cour d’appel statutaire, compétence définie législativement — La Cour peut-elle ordonner à un établissement fédéral de modifier ses pratiques d’accès informatique? — Administration carcérale et sécurité invoquées — Voies appropriées évoquées : Cour supérieure ou Cour fédérale — Transfert imminent rendant la demand",
 "sujets": [
 "Appel"
 ],

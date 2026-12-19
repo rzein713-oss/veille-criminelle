@@ -654,7 +654,15 @@
 "Peine (principes)",
 "Peine minimale obligatoire"
 ],
-"sujets_cle": "b39718103af6ede7f849e54378"
+"sujets_cle": "b39718103af6ede7f849e54378",
+"suites": [
+{
+"ref": "2023 CSC 26",
+"titre": "R. c. Bertrand Marchand",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2023/2023csc26/2023csc26.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Leur­re d’enfants — Code criminel, art. 172.1(1)b), 718.01, 718.1 — Application de R. c. Friesen et de R. c. Lacasse — Erreurs de principe sur la manipulation psychologique et la qualification des actes — Peine concurrente ou consécutive pour leurre et contacts sexuels ? — Peine portée à 12 mois, sursis d’exécution permanent |"
 },
 {
 "col": "decisions",
@@ -1996,12 +2004,17 @@
 "route": true,
 "suites": [
 {
+"ref": "2024 QCCA 793",
+"titre": "R. c. Vigneault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca793/2024qcca793.html"
+},
+{
 "ref": "2026 QCCA 342",
 "titre": "R. c. Vigneault",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca342/2026qcca342.html"
 }
 ],
-"contexte": "demchuck — argumentaire additionnel — valeur cible — arrêts — accueilli",
+"contexte": "valeur cible — certificat du technicien qualifié — présomption d exactitude — test d étalonnage — preuve par ouï-dire admissible — demchuck — argumentaire additionnel — valeur cible — arrêts — accueilli",
 "sujets": [
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",

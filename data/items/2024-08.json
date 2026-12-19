@@ -2412,10 +2412,14 @@
 "Fouille incidente à l'arrestation",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
+"Points d'inaptitude et suspension (SAAQ)",
 "Appel",
-"Consentement"
+"Consentement",
+"Peine (principes)",
+"Sursis",
+"Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a94858585d3046f2c",
+"sujets_cle": "b39718103ad773344618d4d6f4",
 "historique": [
 {
 "ref": "2023 QCCA 222",
@@ -2451,7 +2455,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca222/2023qcca222.html"
 }
 ],
-"contexte": "Procédure — Appel sommaire criminel — Suffisance des motifs — Principes de R. c. G.F., Sheppard, R.E.M., Dinardo rappelés — Les motifs du juge d’appel permettent-ils un examen efficace en appel? — Incapacité de discerner le « résultat » et le « pourquoi » à partir du jugement — Absence d’explication sur motifs raisonnables et fouille sans mandat — Appel accueilli | Procédure — Recours en appel — R"
+"contexte": "Infractions criminelles et réglementaires — Conduite avec alcoolémie supérieure à 80 mg — Appels criminels — Condamnation pour dépassement de 80 mg, acquittement pour facultés affaiblies — Permission d’appeler d’un arrêt de la Cour supérieure — Lacunes des motifs examinées à la lumière de R. c. Bédard et R. c. Sheppard — Faut-il autoriser un second niveau d’appel? — Suspension de la peine, mesures — Procédure — Appel sommaire criminel — Suffisance des motifs — Principes de R. c. G.F., Sheppard, R.E.M., Dinardo rappelés — Les motifs du juge d’appel permettent-ils un examen efficace en appel? — Incapacité de discerner le « résultat » et le « pourquoi » à partir du jugement — Absence d’explication sur motifs raisonnables et fouille sans mandat — Appel accueilli | Procédure — Recours en appel — R"
 },
 {
 "col": "decisions",
@@ -2772,10 +2776,16 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
+"Détention",
 "Appel",
-"Violence conjugale"
+"Remise",
+"Violence conjugale",
+"Peine (principes)",
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ad404b57aebcc7ca9",
+"sujets_cle": "b39718103a47527fe297c83124",
 "historique": [
 {
 "ref": "2018 QCCA 2191",
@@ -2920,7 +2930,8 @@
 "titre": "Dubé c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca190/2021qcca190.html"
 }
-]
+],
+"contexte": "Procédure — Mise en liberté en appel — Annulation — Code criminel, art. 679(6), 524 — Fardeau de démontrer pourquoi la détention n’est pas justifiée — Le cadre de l’art. 524 s’applique-t-il, avec adaptations, à l’appel? — R. c. Marceau et R. c. Goyette cités — Examen contextuel et non automatique de la révocation — Requête d’annulation accueillie | Preuve — Standard de preuve — Manquements aux con — Procédure — Appels criminels — Rejet pour outrage à l’autorité — L’appel peut-il être rejeté lorsque l’appelant est en fuite? — Retards répétés et mémoires non déposés — Révocation de la mise en liberté, mandat d’arrestation — Pouvoir discrétionnaire confirmé, Mansoor c. R., R. v. Fontaine — Règles de la C.A.Q. en matière criminelle appliquées — Appels rejetés, Forclusion déclarée | Procédure — Ap"
 },
 {
 "col": "decisions",

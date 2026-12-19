@@ -485,9 +485,14 @@
 "Menaces",
 "Voies de fait",
 "Agression sexuelle",
+"Violence conjugale",
 "Peine (principes)",
+"Sursis",
+"Crédit pour détention présentencielle",
+"Peine minimale obligatoire",
 "Délinquants dangereux",
-"Sentence – agression sexuelle"
+"Sentence – agression sexuelle",
+"Sentence – violence conjugale"
 ],
 "en": {
 "questions": "Does the counsel's workload justify an extension of time to file the respondent's factum despite the appellant's lack of consent, and should the Court set a new deadline while authorizing the introduction of fresh evidence concerning conditions of detention?",
@@ -575,6 +580,11 @@
 ],
 "chaine": [
 {
+"ref": "2019 QCCA 1447",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1447/2019qcca1447.html"
+},
+{
 "ref": "2019 QCCA 163",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca163/2019qcca163.html"
@@ -598,6 +608,11 @@
 "ref": "2019 QCCA 2243",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2243/2019qcca2243.html"
+},
+{
+"ref": "2019 QCCA 589",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca589/2019qcca589.html"
 },
 {
 "ref": "2020 QCCA 1464",
@@ -655,9 +670,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Éléments de l’infraction — Prise de la fesse dans un escalier mécanique — Témoignage direct crédible et précis — Vidéosurveillance circonstancielle corroborante — Les éléments de l’agression sexuelle sont-ils établis hors de tout doute raisonnable? — Doute raisonnable écarté au regard du récit de la plaignante — R. c. Vuradin cité po — Procédure — Appel criminel — Requête en rejet sommaire du mémoire de l’intimée — Les moyens soulevés doivent-ils être décidés préliminairement ou à l’audition au fond? — Arguments pertinents au fond identifiés — Examen prématuré écarté — Requête déférée à la formation saisie du fond — Gestion judiciaire de l’appel — Requête déférée — Infractions criminelles et réglementaires — Appels criminels — Agressions sexuelles — Ordonnance de surveillance de longue durée — Norme d’intervention en appel — L’appelant démontre-t-il une erreur de droit déterminante? — R. c. R.E.M. examiné sur l’obligation de motivation — Contexte factuel appuyé par vidéos de surveillance — R. c. W.(D). invoqué — Appréciation des faits réservée au juge du pro — Infractions criminelles et réglementaires — Délinquant dan",
+"contexte": "Procédure — Mise en liberté en appel — Critères de l’art. 679 C.cr. — La mise en liberté en attendant l’appel devait-elle être accordée? — Fardeau de l’appelant non rencontré — Intérêt public et conformité à l’ordonnance non démontrés — Arguments déjà plaidés et écartés — Référence aux analyses antérieures retenues — Application de l’art. 679 C.cr. confirmée — Demande de mise en liberté rejetée |  — Procédure — Appel criminel — Renvoi de la requête — Autorisation d’appel — Parties dispensées de comparaître, consentement au renvoi — La requête en autorisation doit-elle être déférée à la formation qui entendra l’appel? — Gestion de l’instance d’appel — Coordination entre requête et appel principal — Mesure procédurale préalable à l’examen au fond — Requête déférée | Infractions criminelles et r — Infractions criminelles et réglementaires — Appel — Délinquant à contrôler — Code criminel, art. 753.1(1), 753.1(3) — Ordre procédural, peine minimale et surveillance de longue durée — Peut-on confirmer la déclaration malgré des peines individuelles sous deux ans? — Wust, Sipos, Hall et H.P.W. appliqués — Totalité des peines retenue — Requête pour preuve nouvelle rejetée — Permission d’appel",
 "historique_v": 2,
-"sujets_cle": "b39718103a25362f00f40b8fe9"
+"sujets_cle": "b39718103a8000a8b277bb0826"
 },
 {
 "col": "decisions",
