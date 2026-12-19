@@ -1537,7 +1537,7 @@
 "reference": "2026 QCCA 1685",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-09",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (voies de fait). Éléments de contexte : voies de fait graves; voies de fait causant des lésions corporelles; maltraitance d’un nouveau-né alléguée et non contestée.",
+"resume": "L'accusé a été déclaré coupable de voies de fait graves et de voies de fait causant des lésions corporelles à l'endroit d'un nouveau-né, dans un contexte où les sévices et la maltraitance n'étaient pas contestés. Pour sa défense, l'accusé a fourni des explications et a soulevé une hypothèse alternative imputant les gestes à la mère. Il a interjeté appel des verdicts de culpabilité.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1685/2026qcca1685.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1685",
@@ -1545,11 +1545,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Appel en matière criminelle — Voies de fait — Voies de fait graves — Voies de fait causant des lésions corporelles — Maltraitance d’un nouveau-né alléguée et non contestée — Appel contre des verdicts de culpabilité pour sévices — Ordonnance de non-publication, art. 486.4 C.cr. — Appel rejeté — Procédure — Appel — Verdict déraisonnable — Code criminel, sous-al. 686(1)a)(i) — R. c. Brunelle — R. c. C.P. — Le verdict repose-t-il sur un raisonnement illogique ou irrationnel ? — Démarche séquentielle jugée logique et cohérente — Absence de contradiction interne dans les motifs — Appel rejeté — Preuve — Preuve circonstancielle — Inférence raisonnable — R. c. Villaroman — R. c. Vernelus — La culpabilité constituait-elle la seule inférence raisonnable hors de tout doute raisonnable ? — Hypothèse alternative imputant la mère, écartée faute d’appui dans la preuve — Explications de l’appelant jugées invraisemblables ou incompatibles — Appel rejeté — Preuve — Témoignage — Crédibilité — R. c. Brunelle — R. c. R.P. — R. c. Gagnon — R. c. Burke — Le juge du procès pouvait-il retenir le témoignage de la mère malgré des préoccupations de fiabilité ? — Déférence en appel, erreur manifeste et déterminante non démontrée — Aspects corroborés par messages texte et infirmières retenus — Appel rejeté",
-"questions": "Le verdict repose-t-il sur un raisonnement illogique ou irrationnel? La culpabilité constituait-elle la seule inférence raisonnable hors de tout doute raisonnable? Le juge du procès pouvait-il retenir le témoignage de la mère malgré des préoccupations de fiabilité?",
-"resultat": "Appel rejeté",
+"questions": "Le verdict de culpabilité repose-t-il sur un raisonnement illogique ou irrationnel le rendant déraisonnable en vertu du sous-alinéa 686(1)a)(i) du Code criminel? La culpabilité de l'accusé constituait-elle la seule inférence raisonnable à tirer de la preuve circonstancielle? Le juge du procès pouvait-il retenir le témoignage de la mère malgré des préoccupations quant à sa fiabilité?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "Code criminel, sous-al. 686(1)a)(i)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (voies de fait). Éléments de contexte : voies de fait graves; voies de fait causant des lésions corporelles; maltraitance d’un nouveau-né alléguée et non contestée.",
-"motifs": "Absence de contradiction interne dans les motifs. Hypothèse alternative imputant la mère, écartée faute d’appui dans la preuve. Déférence en appel, erreur manifeste et déterminante non démontrée. Aspects corroborés par messages texte et infirmières retenus. Jurisprudence appliquée : R. c. Brunelle; R. c. C.P; R. c. Villaroman; R. c. Vernelus.",
+"faits": "L'accusé a été déclaré coupable de voies de fait graves et de voies de fait causant des lésions corporelles à l'endroit d'un nouveau-né, dans un contexte où les sévices et la maltraitance n'étaient pas contestés. Pour sa défense, l'accusé a fourni des explications et a soulevé une hypothèse alternative imputant les gestes à la mère. Il a interjeté appel des verdicts de culpabilité.",
+"motifs": "La Cour d'appel conclut que le verdict n'est pas déraisonnable, la démarche séquentielle du juge étant logique, cohérente et exempte de contradiction interne. En appliquant les principes régissant la preuve circonstancielle (R. c. Villaroman), le juge du procès a valablement écarté l'hypothèse alternative visant la mère en l'absence d'appui dans la preuve, les explications de l'appelant s'avérant invraisemblables ou incompatibles. Enfin, avec la déférence requise à l'égard de l'appréciation de la crédibilité (R. c. Gagnon), le juge pouvait retenir les éléments du témoignage de la mère corroborés par des messages texte et par des infirmières, aucune erreur manifeste et déterminante n'ayant été démontrée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1558,7 +1558,14 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103acf8b21c30d595cd9"
+"sujets_cle": "b39718103affe13a620cb10970",
+"en": {
+"questions": "Did the guilty verdict rest on illogical or irrational reasoning rendering it unreasonable pursuant to subparagraph 686(1)(a)(i) of the Criminal Code? Was the guilt of the accused the only reasonable inference to be drawn from the circumstantial evidence? Did the trial judge err in accepting the mother's testimony despite concerns regarding its reliability?",
+"faits": "The accused was found guilty of aggravated assault and assault causing bodily harm against a newborn, in a context where the mistreatment and abuse were uncontested. In his defence, the accused provided explanations and raised an alternative hypothesis implicating the mother. He appealed the guilty verdicts.",
+"motifs": "The Court of Appeal concluded that the verdict was not unreasonable, as the trial judge's sequential approach was logical, coherent, and free from internal contradictions. Applying the principles of circumstantial evidence (R. v. Villaroman), the trial judge properly rejected the alternative hypothesis implicating the mother for lack of evidentiary support, while the appellant's explanations were implausible or incompatible. Finally, applying the appropriate appellate deference to credibility findings (R. v. Gagnon), the trial judge was entitled to accept the portions of the mother's testimony corroborated by text messages and nurses, as no palpable and overriding error was shown.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
@@ -1566,17 +1573,17 @@
 "reference": "2026 QCCQ 7315",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-07",
-"resume": "La Cour du Québec se prononce en matière de droits et libertés (atteinte alléguée à la sécurité de la personne et au procès équitable). Éléments de contexte : abus de procédure; notes policières et divulgation; obligation de consignation.",
+"resume": "M. Lachance a présenté une requête en arrêt des procédures en raison d'inconduites étatiques alléguées fondées sur la Charte canadienne des droits et libertés. Il invoque notamment l'omission de consigner l'interaction d'un supérieur avec lui, la divulgation tardive de notes policières ainsi que l'absence de bande sonore lors d'une rencontre en cellule et le défaut d'inscription au registre de contrôle.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7315/2026qccq7315.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7315",
 "trouve_le": "2026-12-18",
 "source_resume": "Droits et libertés — Charte canadienne des droits et libertés — art. 7, al. 11d), par. 24(1) — Requête en arrêt des procédures fondée sur inconduites étatiques alléguées — Atteinte alléguée à la sécurité de la personne et au procès équitable — Les agissements policiers compromettent-ils l’intégrité du système de justice ? — Arrêt des procédures refusé, Poursuite des procédures ordonnée | Procédure — Abus de procédure — Arrêt des procédures — R. c. Babos — R. c. Brunelle — Analyse combinée des agissements allégués, catégorie résiduelle — Le déroulement du procès révélera-t-il, perpétuera-t-il ou aggravera-t-il une atteinte à l’intégrité du système de justice ? — Mise en balance non requise, Critère de la première étape non satisfait — Requête rejetée | Preuve — Notes policières et divulgation — Obligation de consignation — R. c. Stinchcombe — Wood c. Schaeffer — Omission de consigner la présence d’un supérieur et son interaction avec l’accusé — Divulgation tardive de notes après ordonnance judiciaire — Ces omissions révèlent-elles une volonté de dissimulation ou un manquement de bonne foi ? — Manquement retenu sans mauvaise foi, Arrêt des procédures refusé | Preuve — Conservation de la preuve — Enregistrement audio — R. c. La — R. c. Chaplin — R. v. McCoy — R. v. Palden — Rencontre en cellule captée par vidéosurveillance sans bande sonore — Absence d’inscription au registre de contrôle — Le défaut d’enregistrer crée-t-il un manquement à préserver une preuve qui n’a jamais…",
-"questions": "Les agissements policiers compromettent-ils l’intégrité du système de justice? Le déroulement du procès révélera-t-il, perpétuera-t-il ou aggravera-t-il une atteinte à l’intégrité du système de justice? Ces omissions révèlent-elles une volonté de dissimulation ou un manquement de bonne foi?",
-"resultat": "Requête en arrêt des procédures fondée sur inconduites étatiques alléguées; Arrêt des procédures refusé; Poursuite des procédures ordonnée; Arrêt des procédures; Requête rejetée",
+"questions": "Les agissements policiers constituent-ils un abus de procédure compromettant l'intégrité du système de justice de manière à justifier un arrêt des procédures? Les omissions quant aux notes policières et à l'absence d'enregistrement sonore révèlent-elles de la mauvaise foi ou une volonté de dissimulation?",
+"resultat": "La requête en arrêt des procédures est rejetée et la poursuite des procédures est ordonnée.",
 "dispositions": "Charte canadienne des droits et libertés; art. 7, al. 11d), par. 24(1)",
-"faits": "La Cour du Québec se prononce en matière de droits et libertés (atteinte alléguée à la sécurité de la personne et au procès équitable). Éléments de contexte : abus de procédure; notes policières et divulgation; obligation de consignation.",
-"motifs": "Analyse combinée des agissements allégués, catégorie résiduelle. Mise en balance non requise, Critère de la première étape non satisfait. Jurisprudence appliquée : R. c. Babos; R. c. Brunelle; R. c. Stinchcombe; Wood c. Schaeffer.",
+"faits": "M. Lachance a présenté une requête en arrêt des procédures en raison d'inconduites étatiques alléguées fondées sur la Charte canadienne des droits et libertés. Il invoque notamment l'omission de consigner l'interaction d'un supérieur avec lui, la divulgation tardive de notes policières ainsi que l'absence de bande sonore lors d'une rencontre en cellule et le défaut d'inscription au registre de contrôle.",
+"motifs": "En appliquant les principes des arrêts R. c. Babos et R. c. Brunelle relatifs à la catégorie résiduelle de l'abus de procédure, le tribunal conclut que le critère de la première étape n'est pas satisfait et que le déroulement du procès ne perpétuera pas d'atteinte à l'intégrité du système de justice. Bien qu'un manquement à l'obligation de consignation et de divulgation fondée sur R. c. Stinchcombe soit retenu, il s'agit d'une omission commise de bonne foi sans volonté de dissimulation.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1585,7 +1592,14 @@
 "Communication de la preuve (Stinchcombe)",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a6c2aebb70a626e4c"
+"sujets_cle": "b39718103a1ba34f8bdf051c9e",
+"en": {
+"questions": "Do the police actions constitute an abuse of process compromising the integrity of the justice system so as to warrant a stay of proceedings? Do the omissions regarding the police notes and the absence of an audio recording reveal bad faith or an intent to conceal?",
+"faits": "Mr. Lachance filed an application for a stay of proceedings based on alleged state misconduct under the Canadian Charter of Rights and Freedoms. He notably cited the failure to record a superior officer's interaction with him, the late disclosure of police notes, the absence of an audio track during a cell meeting captured on video surveillance, and the failure to make an entry in the control register.",
+"motifs": "Applying the principles from R. v. Babos and R. v. Brunelle regarding the residual category of abuse of process, the court concluded that the first-stage threshold was not met and that continuing the trial would not perpetuate an harm to the integrity of the justice system. Although a breach of the duty to record and disclose under R. v. Stinchcombe was recognized, it constituted a good-faith failure without intent to conceal.",
+"resultat": "The application for a stay of proceedings is dismissed, and the continuation of proceedings is ordered."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
