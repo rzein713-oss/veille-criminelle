@@ -743,7 +743,9 @@
 "Appel",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103ae948cfc8d1b5e7f0"
+"sujets_cle": "b39718103ae948cfc8d1b5e7f0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -775,7 +777,9 @@
 "Sentence – agression sexuelle",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ac083e9bc97eedaa5"
+"sujets_cle": "b39718103ac083e9bc97eedaa5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -832,7 +836,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1468/2023qcca1468.html"
 }
 ],
-"contexte": "Procédure — Appels en matière pénale — Permission d’appeler — Code de procédure pénale, art. 291 — Filtrage des questions de droit, chances raisonnables de succès, opportunité d’intervention — Les critères exigeants de Drouin c. Agence du revenu du Québec s’appliquent-ils et sont-ils satisfaits? — Question non déterminante pour l’administration de la justice — Absence d’erreur de droit évidente — "
+"contexte": "Procédure — Appels en matière pénale — Permission d’appeler — Code de procédure pénale, art. 291 — Filtrage des questions de droit, chances raisonnables de succès, opportunité d’intervention — Les critères exigeants de Drouin c. Agence du revenu du Québec s’appliquent-ils et sont-ils satisfaits? — Question non déterminante pour l’administration de la justice — Absence d’erreur de droit évidente — ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -893,7 +899,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac8a927c55ca5c919"
+"sujets_cle": "b39718103ac8a927c55ca5c919",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -925,7 +933,9 @@
 "Possession conjointe",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103af18863fb9f4eea1a"
+"sujets_cle": "b39718103af18863fb9f4eea1a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1010,7 +1020,9 @@
 "Interception (636 C.s.r. et common law)",
 "Appel"
 ],
-"sujets_cle": "b39718103a2c0d64be53bb8fe0"
+"sujets_cle": "b39718103a2c0d64be53bb8fe0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1064,7 +1076,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a3448384e8b133ea8"
+"sujets_cle": "b39718103a3448384e8b133ea8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1155,7 +1169,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103add094d2f94853c9b"
+"sujets_cle": "b39718103add094d2f94853c9b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1192,7 +1208,9 @@
 "Consentement",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a22e5f7a426af77e9"
+"sujets_cle": "b39718103a22e5f7a426af77e9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1471,7 +1489,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1326/2023qcca1326.html"
 }
 ],
-"contexte": "Procédure — Appels — Mise en liberté provisoire — Modification des conditions — Pouvoir de modifier une ordonnance de mise en liberté en appel? — Règles de procédure de la Cour d’appel en matière criminelle, art. 34b — Ordonnance antérieure référencée, Lamothe c. R., 2023 QCCA 1052 — Demande non contestée, audience brève — Pouvoir exercé, condition de présentation hebdomadaire remplacée — Demande "
+"contexte": "Procédure — Appels — Mise en liberté provisoire — Modification des conditions — Pouvoir de modifier une ordonnance de mise en liberté en appel? — Règles de procédure de la Cour d’appel en matière criminelle, art. 34b — Ordonnance antérieure référencée, Lamothe c. R., 2023 QCCA 1052 — Demande non contestée, audience brève — Pouvoir exercé, condition de présentation hebdomadaire remplacée — Demande ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1494,12 +1514,49 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
+"Charte 24(2) (exclusion de la preuve)",
+"Expert",
 "Appel",
 "Récusation",
+"Armes à feu",
+"Drogue",
+"Possession",
+"Vol",
 "Peine (principes)",
-"Sursis"
+"Sursis",
+"Sentence – possession de stupéfiants",
+"Sentence – production de stupéfiants",
+"Sentence – armes"
 ],
-"sujets_cle": "b39718103af2a34da8dcc09966"
+"sujets_cle": "b39718103ad4eae216a29abb60",
+"historique": [
+{
+"ref": "2022 QCCQ 27",
+"titre": "R. c. Versailles",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq27/2022qccq27.html"
+},
+{
+"ref": "2022 QCCA 195",
+"titre": "Versailles c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca195/2022qcca195.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCA 195",
+"titre": "Versailles c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca195/2022qcca195.html"
+},
+{
+"ref": "2022 QCCQ 27",
+"titre": "R. c. Versailles",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq27/2022qccq27.html"
+}
+],
+"contexte": "Droits et libertés — Fouilles, perquisitions et saisies — Exclusion de la preuve — Charte canadienne, art. 8, art. 24(2) — Télémandat fondé sur renseignements corroborés et données d’Hydro-Québec — L’autorisation reposait-elle sur des motifs raisonnables? — Référence à R. c. Tessling, R. c. Plant, Beauséjour c. R. — Preuve obtenue validement — Appel rejeté | Procédure — Impartialité judiciaire — A — Infractions criminelles et réglementaires — Détermination de la peine — Production de cannabis — Peine proportionnée pour une production de cannabis illicite visée par la Loi sur le cannabis? — Fourchette jurisprudentielle retenue — Marin c. R., St‑Germain c. R., R. v. Pham cités — Gravité objective, sophistication de l’installation, potentiel de récoltes — Possession de cocaïne et d’amphétamines "
 },
 {
 "col": "decisions",
@@ -1643,7 +1700,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103aa4a6cda1eda036c6"
+"sujets_cle": "b39718103aa4a6cda1eda036c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1675,7 +1734,22 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a7cad8a1cf2f0444d"
+"sujets_cle": "b39718103a7cad8a1cf2f0444d",
+"historique": [
+{
+"ref": "2019 QCCQ 1244",
+"titre": "R. c. CFG Construction inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq1244/2019qccq1244.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCQ 1244",
+"titre": "R. c. CFG Construction inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq1244/2019qccq1244.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1863,7 +1937,9 @@
 "Homicide / meurtre",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0aca47daac8df82c"
+"sujets_cle": "b39718103a0aca47daac8df82c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1891,7 +1967,9 @@
 "Peine (principes)",
 "Délinquants autochtones (Gladue)"
 ],
-"sujets_cle": "b39718103afa90715a4be6be93"
+"sujets_cle": "b39718103afa90715a4be6be93",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1915,9 +1993,43 @@
 "route": false,
 "sujets": [
 "Charte 9 (détention arbitraire, motifs)",
-"Appel"
+"Appel",
+"Remise",
+"Armes à feu",
+"Violence conjugale",
+"Vol",
+"Peine (principes)",
+"Peine minimale obligatoire",
+"Sentence – violence conjugale",
+"Sentence – armes"
 ],
-"sujets_cle": "b39718103a58bc19d75e2af374"
+"sujets_cle": "b39718103ad710db1db1cb439b",
+"historique": [
+{
+"ref": "2021 QCCA 1797",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1797/2021qcca1797.html"
+},
+{
+"ref": "2022 QCCA 926",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca926/2022qcca926.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCA 1797",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1797/2021qcca1797.html"
+},
+{
+"ref": "2022 QCCA 926",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca926/2022qcca926.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Autorisation d’appel de la sentence — Moyens d’appel sérieux établis — art. 675(1)b) C.cr. — Peine minimale de quatre ans évoquée — art. 344(1)a.1) C.cr. — L’autorisation d’appeler de la peine doit-elle être accordée? — Accusation de vol qualifié avec arme à feu — Appel autorisé, Dossier fixé pour audition | Procédure — Mise en liberté — mise en liberté — modification des conditions — greffière-audiencière — énoncée — dispensées"
 },
 {
 "col": "decisions",
@@ -1942,7 +2054,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a050bc09b48c58b31"
+"sujets_cle": "b39718103a050bc09b48c58b31",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1965,11 +2079,28 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Identification",
 "Appel",
 "Fraude",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a81d53d090f3b21ac"
+"sujets_cle": "b39718103a6adca2bbba5d2dd4",
+"historique": [
+{
+"ref": "2023 QCCQ 2334",
+"titre": "R. c. Mbounou",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq2334/2023qccq2334.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2023 QCCQ 2334",
+"titre": "R. c. Mbounou",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2023/2023qccq2334/2023qccq2334.html"
+}
+],
+"contexte": "accusé — billets — preuve — identification — liasses"
 },
 {
 "col": "decisions",
@@ -1995,7 +2126,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0f9eb4c4a0cae17e"
+"sujets_cle": "b39718103a0f9eb4c4a0cae17e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2115,7 +2248,9 @@
 "Agression sexuelle",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1e6c73bb0a258c64"
+"sujets_cle": "b39718103a1e6c73bb0a258c64",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2142,7 +2277,9 @@
 "Appel",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103a2d7abd58a45b0bd6"
+"sujets_cle": "b39718103a2d7abd58a45b0bd6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2169,7 +2306,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103aa108e6334604210f"
+"sujets_cle": "b39718103aa108e6334604210f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2259,7 +2398,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ad96961a7fade9ab7"
+"sujets_cle": "b39718103ad96961a7fade9ab7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2288,7 +2429,9 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a5641235871395edc"
+"sujets_cle": "b39718103a5641235871395edc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2313,7 +2456,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abcdaa72816e585d6"
+"sujets_cle": "b39718103abcdaa72816e585d6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2341,7 +2486,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a85d2b1c5d7193c50"
+"sujets_cle": "b39718103a85d2b1c5d7193c50",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2368,7 +2515,9 @@
 "Diligence raisonnable",
 "Sursis"
 ],
-"sujets_cle": "b39718103a23b9de517f5bf55a"
+"sujets_cle": "b39718103a23b9de517f5bf55a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2394,7 +2543,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a5a2207f13887656a"
+"sujets_cle": "b39718103a5a2207f13887656a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2420,7 +2571,9 @@
 "Appel",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a3a366db0e1647cdd"
+"sujets_cle": "b39718103a3a366db0e1647cdd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2448,7 +2601,9 @@
 "Appel",
 "Légitime défense"
 ],
-"sujets_cle": "b39718103a35f20c9763a5594f"
+"sujets_cle": "b39718103a35f20c9763a5594f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2479,7 +2634,23 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a627561b131713581"
+"sujets_cle": "b39718103ae2bf0899c7c7c07f",
+"historique": [
+{
+"ref": "2021 QCCQ 13581",
+"titre": "R. c. Laberge",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq13581/2021qccq13581.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCQ 13581",
+"titre": "R. c. Laberge",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq13581/2021qccq13581.html"
+}
+],
+"contexte": "Interprétation législative — Code criminel — Mesures de rechange — Confiscation d’armes après PMRG — Art. 491, 491.1, 717(4)a) C.cr. — La confiscation est‑elle obligatoire en l’absence de condamnation après l’art. 717(4)a) C.cr.? — Portée du libellé « sont confisquées » examinée — Effet du rejet des accusations considéré — Distinction avec l’art. 491.1 retenue — Confiscation non ordonnée | Preuve "
 },
 {
 "col": "decisions",
@@ -2534,9 +2705,50 @@
 "Identification",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
-"Appel"
+"Preuve vidéo et numérique",
+"Communication de la preuve (Stinchcombe)",
+"Appel",
+"Diligence raisonnable",
+"Menaces",
+"Harcèlement criminel"
 ],
-"sujets_cle": "b39718103af7b5f5ceca61bd77"
+"sujets_cle": "b39718103abb78f363510d19f3",
+"historique": [
+{
+"ref": "2021 QCCA 1302",
+"titre": "Lanthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1302/2021qcca1302.html"
+},
+{
+"ref": "2021 QCCA 1786",
+"titre": "Lanthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1786/2021qcca1786.html"
+},
+{
+"ref": "2021 QCCQ 2026",
+"titre": "R. c. Lanthier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq2026/2021qccq2026.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCA 1302",
+"titre": "Lanthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1302/2021qcca1302.html"
+},
+{
+"ref": "2021 QCCA 1786",
+"titre": "Lanthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1786/2021qcca1786.html"
+},
+{
+"ref": "2021 QCCQ 2026",
+"titre": "R. c. Lanthier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq2026/2021qccq2026.html"
+}
+],
+"contexte": "Procédure — Appel criminel — Prorogation du délai — Art. 678(2) C.cr. — Requête en prolongation déposée par le requérant — Allégués jugés suffisants malgré l’incomplétude — La prorogation du délai d’appel doit-elle être accordée en vertu de l’art. 678(2) C.cr.? — Délai d’appel prorogé pour une durée déterminée — Décision rendue par la cour d’appel — Requête accueillie, Délai prorogé | Procédure —  — Procédure — Appels criminels — Prolongation de délai — Code criminel, art. 678(2) — Critères de l’intention d’appeler, diligence raisonnable, moyens soutenables — Le juge devait-il accorder la prorogation de délai? — R. c. Roberge cité — R. c. Lamontagne appliqué — Gagné c. R. mentionné — Pouvoir discrétionnaire exercé conformément aux principes — Requête accueillie, Délai prorogé | Preuve — Commu — Infractions criminelles et réglementaires — Harcèlement criminel — Conduite menaçante et communications répétées — Art. 264 — La crainte raisonnable pour la sécurité inclut-elle la sécurité psychologique et émotionnelle? — Contexte carcéral, menaces voilées et propos insultants — R c. Côté rappelé — Application aux faits établis sur plusieurs mois — Accusé déclaré coupable | Preuve — Preuve "
 },
 {
 "col": "decisions",
@@ -2560,9 +2772,45 @@
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
-"Appel"
+"Preuve vidéo et numérique",
+"Appel",
+"LSJPA (adolescents)",
+"Consentement",
+"Intoxication / intoxication extrême",
+"Amnésie / blackout / GHB",
+"Agression sexuelle",
+"Peine (principes)",
+"Absolution",
+"Sursis",
+"Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a4cd8b09243f7200a"
+"sujets_cle": "b39718103a21eda0bffb013e6e",
+"historique": [
+{
+"ref": "2023 QCCS 2183",
+"titre": "Hébert-Ledoux c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs2183/2023qccs2183.html"
+},
+{
+"ref": "2020 QCCQ 976",
+"titre": "R. c. Hébert-Ledoux",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq976/2020qccq976.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCQ 976",
+"titre": "R. c. Hébert-Ledoux",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq976/2020qccq976.html"
+},
+{
+"ref": "2023 QCCS 2183",
+"titre": "Hébert-Ledoux c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2023/2023qccs2183/2023qccs2183.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Défenses — Intoxication volontaire — Code criminel, art. 33.1 — L’intoxication alléguée peut-elle écarter l’intention générale requise? — Black-out invoqué par l’accusé — Incapacité de se souvenir versus responsabilité pénale — Conduite sexualisée décrite par la plaignante — Excuse d’ivresse exclue par l’art. 33.1 — Culpabilité maintenue | Preuve — Crédi — Infractions criminelles et réglementaires — Détermination de la peine — Agression sexuelle — Proportionnalité et individualisation — Objectifs de dénonciation et dissuasion — Application des art. 718 à 718.2 et 742.3 du Code criminel — La fourchette retenue est-elle justifiée par la gravité et la culpabilité? — Référence à R. c. Friesen, R. c. Lacasse — Peine avec sursis maintenue, Appel rejeté | "
 },
 {
 "col": "decisions",
@@ -2613,11 +2861,64 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Chaîne de possession",
+"Preuve vidéo et numérique",
+"Expert",
 "Appel",
+"Remise",
 "Consentement",
+"Diligence raisonnable",
+"Possession",
 "Sursis"
 ],
-"sujets_cle": "b39718103a9f51fd68989b923b"
+"sujets_cle": "b39718103a74af438df38c5ad8",
+"historique": [
+{
+"ref": "2021 QCCA 1928",
+"titre": "Arcelormittal Canada inc. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1928/2021qcca1928.html"
+},
+{
+"ref": "2021 QCCQ 10578",
+"titre": "R. c. ArcelorMittal Canada inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq10578/2021qccq10578.html"
+},
+{
+"ref": "2020 QCCQ 4346",
+"titre": "R. c. ArcelorMittal Canada inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq4346/2020qccq4346.html"
+},
+{
+"ref": "2020 QCCQ 698",
+"titre": "R. c. ArcelorMittal Canada inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq698/2020qccq698.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCQ 4346",
+"titre": "R. c. ArcelorMittal Canada inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq4346/2020qccq4346.html"
+},
+{
+"ref": "2020 QCCQ 698",
+"titre": "R. c. ArcelorMittal Canada inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq698/2020qccq698.html"
+},
+{
+"ref": "2021 QCCA 1928",
+"titre": "Arcelormittal Canada inc. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1928/2021qcca1928.html"
+},
+{
+"ref": "2021 QCCQ 10578",
+"titre": "R. c. ArcelorMittal Canada inc.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq10578/2021qccq10578.html"
+}
+],
+"contexte": "Preuve — Preuve d’expert — Cadre d’admissibilité — R. c. Mohan, White Burgess — R. v. Abbey, 2009 ONCA 624 — Poursuite pour rejets de MES, Loi sur les pêches — Le tribunal doit-il admettre les trois opinions d’experts proposées? — Pertinence, nécessité, fiabilité et impartialité analysées — Pouvoir de gardien exercé — Témoignage statistique exclu, Opinion générale sur nuisance exclue, Témoignage s — Droits et libertés — Fouilles, perquisitions et saisies — Charte — La saisie est-elle abusive au regard de l’art. 8? — Expectative raisonnable de vie privée d’une société confirmée — Consentement valable requis et autorité nécessaire pour y renoncer — Hunter c. Southam Inc., R. c. Cole, R. c. Reeves, R. c. Jarvis cités — Preuve saisie auprès de l’employée exclue, Remise volontaire subsistante | Dr — Procédure — Appels en matière pénale — Conditions d’appel sommaire — Articulation des critères de l’art. 675(1.1) C.cr. — Procédure sommaire et acte criminel jugés ensemble — L’infraction sommaire peut-elle faire l’objet d’un appel dès lors que l’acte criminel est déjà en appel? — Dossiers liés et avis d’appel sur questions de droit déposés — Autorisation d’appel sommaire accordée | Procédur"
 }
 ]
 }
