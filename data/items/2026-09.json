@@ -577,18 +577,18 @@
 "reference": "2026 QCCQ 4807",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-28",
-"resume": "La Cour du Québec se prononce en matière de voies de fait (légitime défense). Éléments de contexte : morsure à l’oreille; bousculade pour un téléphone en enregistrement vidéo; menace de mort alléguée.",
+"resume": "Mme Bergeron a été accusée de voies de fait pour avoir mordu l'oreille d'une personne lors d'une bousculade concernant un téléphone en enregistrement vidéo, ainsi que de menaces de mort qu'elle nie avoir proférées. Elle faisait également face à des chefs de conduite avec les capacités affaiblies et d'alcoolémie supérieure à la limite permise. En cours de dossier, des admissions ont été faites concernant les infractions d'alcool au volant et la défense de nécessité annoncée n'a pas été soutenue.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4807/2026qccq4807.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4807",
 "trouve_le": "2026-09-28",
 "source_resume": "Infractions criminelles et réglementaires — Voies de fait — Légitime défense — Code criminel, art. 34 — Morsure à l’oreille — Bousculade pour un téléphone en enregistrement vidéo — Le geste de l’accusée peut-il être assimilé à de la légitime défense? — Récit jugé non déraisonnable, réaction non disproportionnée — Acquittement prononcé | Infractions criminelles et réglementaires — Menaces — Doute raisonnable — Menace de mort alléguée — Négation de l’accusée — Appréciation globale des versions contradictoires — La poursuite a-t-elle prouvé la menace hors de tout doute raisonnable? — Absence de motif de ne pas croire l’accusée — Doute raisonnable retenu — Acquittement prononcé | Infractions criminelles et réglementaires — Alcool au volant — Admissions — Conduite avec les capacités affaiblies — Conduite avec une alcoolémie supérieure à la limite permise — Défense de nécessité initialement annoncée puis non soutenue — La condamnation devient-elle inévitable vu les admissions? — Déclaration de culpabilité, arrêt des procédures ultérieur quant à un chef | Preuve — Appréciation de la preuve — Crédibilité — R. c. W.(D.) — R. c. Kruk — Versions contradictoires — Récit étrange mais non contradictoire — Le témoignage de la défense est-il cru ou soulève-t-il un doute raisonnable? — Fardeau du ministère public rappelé, méthode en trois étapes appliquée — Doute raisonnable retenu, acquittement prononcé",
-"questions": "Le geste de l’accusée peut-il être assimilé à de la légitime défense? La poursuite a-t-elle prouvé la menace hors de tout doute raisonnable? La condamnation devient-elle inévitable vu les admissions? Le témoignage de la défense est-il cru ou soulève-t-il un doute raisonnable?",
-"resultat": "Acquittement prononcé; arrêt des procédures ultérieur quant à un chef; acquittement prononcé",
+"questions": "L'accusée peut-elle invoquer la légitime défense à l'égard du chef de voies de fait pour une morsure à l'oreille lors d'une bousculade? La poursuite a-t-elle prouvé hors de tout doute raisonnable l'accusation de menace de mort? La déclaration de culpabilité pour les infractions d'alcool au volant est-elle inévitable en raison des admissions et de l'abandon de la défense de nécessité?",
+"resultat": "Mme Bergeron est acquittée des chefs de voies de fait et de menaces, mais est déclarée coupable des infractions d'alcool au volant, avec un arrêt des procédures ordonné ultérieurement sur l'un des chefs.",
 "dispositions": "Code criminel, art. 34",
-"faits": "La Cour du Québec se prononce en matière de voies de fait (légitime défense). Éléments de contexte : morsure à l’oreille; bousculade pour un téléphone en enregistrement vidéo; menace de mort alléguée.",
-"motifs": "Récit jugé non déraisonnable, réaction non disproportionnée. Appréciation globale des versions contradictoires. Absence de motif de ne pas croire l’accusée. Doute raisonnable retenu. Jurisprudence appliquée : R. c. W.(D.); R. c. Kruk.",
+"faits": "Mme Bergeron a été accusée de voies de fait pour avoir mordu l'oreille d'une personne lors d'une bousculade concernant un téléphone en enregistrement vidéo, ainsi que de menaces de mort qu'elle nie avoir proférées. Elle faisait également face à des chefs de conduite avec les capacités affaiblies et d'alcoolémie supérieure à la limite permise. En cours de dossier, des admissions ont été faites concernant les infractions d'alcool au volant et la défense de nécessité annoncée n'a pas été soutenue.",
+"motifs": "En vertu des principes de l'arrêt R. c. W.(D.) et de l'affaire R. c. Kruk, le tribunal estime que le récit de l'accusée quant aux voies de fait n'est pas déraisonnable et que sa réaction n'était pas disproportionnée, établissant la légitime défense prévue à l'article 34 du Code criminel. Quant aux menaces, l'absence de motif de ne pas croire l'accusée soulève un doute raisonnable que la poursuite n'a pas réussi à dissiper. Enfin, les admissions de la défense à l'égard de l'alcool au volant rendent la condamnation inévitable à ce sujet.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -601,7 +601,14 @@
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a0ce7de076c6e918b"
+"sujets_cle": "b39718103af63eb00e8a2a4cfb",
+"en": {
+"questions": "Can the accused invoke self-defence regarding the assault charge for an ear bite during a scuffle over a video-recording phone? Did the Crown prove the death threat charge beyond a reasonable doubt? Is a conviction for impaired driving offences inevitable given the admissions and the abandonment of the defence of necessity?",
+"faits": "Ms. Bergeron was charged with assault for biting a person's ear during a scuffle over a phone recording video, as well as uttering death threats, which she denied. She also faced charges of driving while impaired and driving with a blood alcohol concentration over the legal limit. Admissions were made regarding the impaired driving charges, and the defence of necessity initially announced was not pursued.",
+"motifs": "Under the framework of R. v. W.(D.) and R. v. Kruk, the court found that the accused's account regarding the scuffle was not unreasonable and her reaction was not disproportionate, establishing self-defence under section 34 of the Criminal Code. Regarding the threat, the lack of reason to disbelieve the accused raised a reasonable doubt that the Crown failed to overcome. Finally, the defence's admissions concerning impaired driving rendered a conviction inevitable on those counts.",
+"resultat": "Ms. Bergeron is acquitted of the assault and threat charges, but found guilty of the impaired driving offences, with a stay of proceedings subsequently ordered on one count."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -609,18 +616,18 @@
 "reference": "2026 QCCQ 4805",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-28",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (conduite dangereuse causant des lésions corporelles). Éléments de contexte : dépression majeure et détresse psychologique; dénonciation et dissuasion générale atténuées; suivi thérapeutique et conditions médicales à la probation.",
+"resume": "M. Théberge était accusé de conduite dangereuse causant des lésions corporelles à la suite d'événements marqués par sa détresse psychologique et une tentative de suicide, ce qui a mené à des débats sur la peine et l'interdiction de conduire appropriées.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4805/2026qccq4805.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4805",
 "trouve_le": "2026-09-28",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Conduite dangereuse causant des lésions corporelles — Code criminel, art. 718, art. 718.2, art. 320.2a) — La peine doit-elle être proportionnelle malgré une tentative de suicide ? — Fourchette de peines, R. c. Silbande — Guides jurisprudentiels, R. c. Lacasse — Amende minimale et probation imposées | Santé — Santé mentale — Dépression majeure et détresse psychologique — Dénonciation et dissuasion générale atténuées — La maladie mentale contribue-t-elle à écarter la détention ? — Réhabilitation et traitement privilégiés, R. c. Bertrand Marchand — Suivi thérapeutique et conditions médicales à la probation — Détention refusée | Infractions criminelles et réglementaires — Ordonnance d’interdiction de conduire — Mesure punitive et dissuasive — Code criminel, art. 320.24(4) — Code de la sécurité routière, art. 180, art. 76 — Une interdiction absolue de conduire est-elle nécessaire ? — Condition de probation avec exceptions, travail et soins médicaux — Interdiction modulée ordonnée via la probation",
-"questions": "La peine doit-elle être proportionnelle malgré une tentative de suicide? La maladie mentale contribue-t-elle à écarter la détention? Une interdiction absolue de conduire est-elle nécessaire?",
-"resultat": "Amende minimale et probation imposées; Détention refusée; Interdiction modulée ordonnée via la probation",
+"questions": "La peine doit-elle être proportionnelle malgré une tentative de suicide et la maladie mentale de l'accusé? Une interdiction absolue de conduire est-elle nécessaire en pareilles circonstances?",
+"resultat": "Le tribunal a imposé une amende minimale et une probation assortie de conditions médicales et d'une interdiction de conduire modulée.",
 "dispositions": "Code criminel, art. 718, art. 718.2, art. 320.2a); Code criminel, art. 320.24(4); Code de la sécurité routière, art. 180, art. 76",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (conduite dangereuse causant des lésions corporelles). Éléments de contexte : dépression majeure et détresse psychologique; dénonciation et dissuasion générale atténuées; suivi thérapeutique et conditions médicales à la probation.",
-"motifs": "Jurisprudence appliquée : R. c. Silbande; R. c. Lacasse; R. c. Bertrand Marchand.",
+"faits": "M. Théberge était accusé de conduite dangereuse causant des lésions corporelles à la suite d'événements marqués par sa détresse psychologique et une tentative de suicide, ce qui a mené à des débats sur la peine et l'interdiction de conduire appropriées.",
+"motifs": "Le tribunal a appliqué les principes de détermination de la peine prévus au Code criminel, notamment en tenant compte de la dépression majeure et de la détresse psychologique de l'accusé pour atténuer la dénonciation et la dissuasion générale au profit de la réhabilitation, conformément à la jurisprudence applicable en matière de santé mentale et de fourchettes de peines. Il a également modulé l'ordonnance d'interdiction de conduire par le biais de la probation afin de permettre le travail et les soins médicaux.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -631,7 +638,14 @@
 "Ordonnances accessoires",
 "Sentence – conduite dangereuse"
 ],
-"sujets_cle": "b39718103a4e7ab80913e3fde4"
+"sujets_cle": "b39718103a0ee9304a922cf892",
+"en": {
+"questions": "Must the sentence be proportional despite an attempted suicide and the accused's mental illness? Is an absolute driving ban necessary under such circumstances?",
+"faits": "Mr. Théberge was charged with dangerous driving causing bodily harm following events marked by psychological distress and a suicide attempt, leading to debates on the appropriate sentence and driving prohibition.",
+"motifs": "The court applied the sentencing principles set out in the Criminal Code, taking into account the accused's major depression and psychological distress to mitigate denunciation and general deterrence in favor of rehabilitation, in accordance with applicable jurisprudence on mental health and sentencing ranges. It also modulated the driving prohibition order through probation to allow for work and medical care.",
+"resultat": "The court imposed a minimum fine and probation with medical conditions and a modulated driving prohibition."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -639,28 +653,36 @@
 "reference": "2026 QCCA 1279",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-28",
-"resume": "La Cour d'appel du Québec se prononce en matière de requête (cesser d’occuper). Éléments de contexte : requête de l’avocat pour cesser d’occuper en appel; opportunité de se constituer un nouvel avocat mentionnée; décision de ne plus recourir aux services de l’avocat alléguée.",
+"resume": "L'appelant Pitl et son avocat se sont trouvés dans une situation où le lien de confiance était rompu, l'appelant ayant décidé de ne plus recourir aux services de son avocat et l'avocat ayant présenté une requête pour cesser d'occuper en appel.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1279/2026qcca1279.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1279",
 "trouve_le": "2026-09-28",
 "source_resume": "Procédure — Requête — Cesser d’occuper — Art. 18 R.C.a.Q.m.c. — Requête de l’avocat pour cesser d’occuper en appel — L’appelant a-t-il mis fin au mandat en raison du lien de confiance rompu? — Opportunité de se constituer un nouvel avocat mentionnée — Requête accueillie, Autorisation accordée | Procédure — Représentation — Cesser d’occuper — Lien de confiance rompu entre appelant et avocat — Décision de ne plus recourir aux services de l’avocat alléguée — L’autorisation de cesser d’occuper découle-t-elle de cette rupture? — Démarche de l’avocat visant à permettre une nouvelle constitution — Autorisation de cesser d’occuper | Procédure — Délais — Mémoire — Art. 32 des Règles de la Cour d’appel du Québec en matière criminelle — Avis de dossier complet reçu et délai pour produire le mémoire qui court — L’appelant doit-il aviser le greffe s’il a trouvé un avocat ou s’il agit seul? — Obligation d’aviser par courriel imposée — Requête accueillie, Autorisation accordée",
-"questions": "L’appelant a-t-il mis fin au mandat en raison du lien de confiance rompu? L’autorisation de cesser d’occuper découle-t-elle de cette rupture? L’appelant doit-il aviser le greffe s’il a trouvé un avocat ou s’il agit seul?",
-"resultat": "Requête accueillie; Autorisation accordée; Obligation d’aviser par courriel imposée",
+"questions": "L'avocat de l'appelant peut-il être autorisé à cesser d'occuper en raison d'un lien de confiance rompu et de la volonté de l'appelant de mettre fin au mandat, et quelles sont les obligations de ce dernier quant aux délais de production du mémoire?",
+"resultat": "La requête pour cesser d'occuper a été accueillie et l'autorisation a été accordée.",
 "dispositions": "Art. 18 R.C.a.Q.m.c; Art. 32 des Règles de la Cour d’appel du Québec en matière criminelle",
-"faits": "La Cour d'appel du Québec se prononce en matière de requête (cesser d’occuper). Éléments de contexte : requête de l’avocat pour cesser d’occuper en appel; opportunité de se constituer un nouvel avocat mentionnée; décision de ne plus recourir aux services de l’avocat alléguée.",
-"motifs": "Lien de confiance rompu entre appelant et avocat.",
+"faits": "L'appelant Pitl et son avocat se sont trouvés dans une situation où le lien de confiance était rompu, l'appelant ayant décidé de ne plus recourir aux services de son avocat et l'avocat ayant présenté une requête pour cesser d'occuper en appel.",
+"motifs": "La Cour d'appel a accueilli la requête en raison du lien de confiance rompu et de la décision de l'appelant de mettre fin au mandat, tout en soulignant l'opportunité de se constituer un nouvel avocat et l'obligation d'aviser le greffe par courriel quant à la suite des procédures.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Preuve vidéo et numérique",
-"Appel"
+"Appel",
+"Drogue"
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103aa39dc9e7485d1954"
+"sujets_cle": "b39718103a2c2b2d775c158576",
+"en": {
+"questions": "Can the appellant's counsel be authorized to cease acting due to a broken bond of trust and the appellant's decision to terminate the mandate, and what are the appellant's obligations regarding the deadlines for filing the brief?",
+"faits": "The appellant Pitl and his counsel found themselves in a situation where the bond of trust was broken, the appellant having decided to no longer use the services of his counsel and the counsel having filed an application to cease acting on appeal.",
+"motifs": "The Court of Appeal granted the application due to the broken bond of trust and the appellant's decision to terminate the mandate, while emphasizing the opportunity to retain new counsel and the obligation to notify the registry by email regarding the continuation of proceedings.",
+"resultat": "The application to cease acting was granted and authorization was given."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -668,18 +690,18 @@
 "reference": "2026 QCCA 1277",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-28",
-"resume": "La Cour d'appel du Québec se prononce en matière de sentence (crimes de nature sexuelle). Éléments de contexte : personne d’âge mineur; peine globale d’incarcération; autorisation d’appel de la sentence et mise en liberté en attendant l’appel.",
+"resume": "L'accusé a présenté des requêtes en autorisation d'appel d'une peine globale d'incarcération pour des crimes de nature sexuelle commis envers une personne d'âge mineur, ainsi qu'en mise en liberté en attendant l'appel. Le poursuivant n'a pas contesté ces demandes.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1277/2026qcca1277.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1277",
 "trouve_le": "2026-09-28",
 "source_resume": "Infractions criminelles et réglementaires — Sentence — Crimes de nature sexuelle — Personne d’âge mineur — Peine globale d’incarcération — Autorisation d’appel de la sentence et mise en liberté en attendant l’appel — Ordonnance limitant la publication, art. 486.4 C.cr. — Requêtes accueillies | Procédure — Appel — Autorisation d’appel de la sentence (art. 675(1)b) C.cr.) — Moyens d’appel non frivoles — Norme rigoureuse d’intervention — L’autorisation d’appel devait-elle être accordée malgré la norme d’intervention? — Requête non contestée par le poursuivant — Requête accueillie | Procédure — Mise en liberté — Mise en liberté en attendant l’appel (art. 679 C.cr.) — Par. 679(4) C.cr. respecté — La mise en liberté devait-elle être accordée en attendant l’appel? — Absence d’objection du poursuivant — Conditions édictées respectées — Requête accueillie | Procédure — Mise en liberté — Conditions d’engagement — Ne pas communiquer avec X — Ne pas quitter le Québec — Dépôt du passeport au greffe — La mise en liberté devait-elle être assortie des conditions énoncées au dispositif? — Engagement à souscrire — Interdiction de référence au dossier sur les médias sociaux — Conditions imposées | Procédure — Appel — Gestion du dossier — Inscription au rôle — Échéances de dépôt des exposés — Art. 65 R.C.a.Q.m.c. — Art. 13, 46 et 64 R.C.a.Q.m.c., Avis du greffier no 3 — La Cour devait-elle fixer le rôle et les délais de notification et dépôt? — Échéancier déterminé — Dossier mis au rôle et…",
-"questions": "L’autorisation d’appel devait-elle être accordée malgré la norme d’intervention? La mise en liberté devait-elle être accordée en attendant l’appel? La mise en liberté devait-elle être assortie des conditions énoncées au dispositif? La Cour devait-elle fixer le rôle et les délais de notification et dépôt?",
-"resultat": "Requêtes accueillies; Requête accueillie; Conditions imposées",
+"questions": "L'autorisation d'appel de la sentence et la mise en liberté en attendant l'appel devaient-elles être accordées malgré la norme rigoureuse d'intervention, en l'absence de contestation du poursuivant et considérant les conditions respectées?",
+"resultat": "Les requêtes en autorisation d'appel et en mise en liberté en attendant l'appel ont été accueillies.",
 "dispositions": "Art. 65 R.C.a.Q.m.c; Art. 13, 46 et 64 R.C.a.Q.m.c., Avis du greffier no 3",
-"faits": "La Cour d'appel du Québec se prononce en matière de sentence (crimes de nature sexuelle). Éléments de contexte : personne d’âge mineur; peine globale d’incarcération; autorisation d’appel de la sentence et mise en liberté en attendant l’appel.",
-"motifs": "",
+"faits": "L'accusé a présenté des requêtes en autorisation d'appel d'une peine globale d'incarcération pour des crimes de nature sexuelle commis envers une personne d'âge mineur, ainsi qu'en mise en liberté en attendant l'appel. Le poursuivant n'a pas contesté ces demandes.",
+"motifs": "La Cour a accueilli les requêtes non contestées du poursuivant après avoir constaté que les critères applicables, incluant les moyens d'appel non frivoles et les conditions d'engagement requises, étaient respectés, tout en fixant l'échéancier pour la gestion du dossier.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -688,7 +710,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a3da4d27803a15fd6"
+"sujets_cle": "b39718103ad0f1f5078f07b9d1",
+"en": {
+"questions": "Should the application for leave to appeal the sentence and the motion for release pending appeal be granted despite the strict standard of review, given the absence of opposition from the prosecutor and the fulfillment of the required conditions?",
+"faits": "The accused brought applications for leave to appeal a global sentence of imprisonment for sexual offences committed against a minor, as well as for release pending appeal. The prosecutor did not contest these motions.",
+"motifs": "The Court granted the uncontested motions after noting that the applicable criteria, including non-frivolous grounds of appeal and the required undertaking conditions, were met, while establishing the schedule for case management.",
+"resultat": "The applications for leave to appeal and release pending appeal were granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -696,18 +725,18 @@
 "reference": "2026 QCCA 1276",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-28",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel criminel (déclaration de culpabilité). Éléments de contexte : requête en autorisation d’en appeler; verdicts de culpabilité attaqués; questions de droit et de fait.",
+"resume": "M. Dolce a été déclaré coupable d'infractions criminelles et conteste ses verdicts de culpabilité en formulant une requête en autorisation d'en appeler soulevant des erreurs de droit et divers moyens d'appel distincts.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1276/2026qcca1276.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1276",
 "trouve_le": "2026-09-28",
 "source_resume": "Infractions criminelles et réglementaires — Appel criminel — Déclaration de culpabilité — Requête en autorisation d’en appeler — Verdicts de culpabilité attaqués — Le requérant obtient-il l’autorisation d’en appeler de verdicts de culpabilité? — Moyens d’appel invoquant erreurs de droit — Requête accueillie en partie | Procédure — Autorisation d’appel — Questions de droit et de fait — Code criminel, art. 675(1)a)(ii) — Autorisation d’en appeler d’une déclaration de culpabilité — L’autorisation d’en appeler sur des questions de droit et de fait est-elle accordée? — Nature des moyens d’appel considérée — Autorisation accordée sur les deux premiers moyens | Procédure — Autorisation d’appel — Motif autre — Code criminel, art. 675(1)a)(iii) — Requête en autorisation d’en appeler — Le requérant obtient-il l’autorisation d’en appeler pour un motif autre? — Troisième moyen distinct des deux premiers — Requête accueillie en partie, renvoi à la formation pour le troisième moyen | Procédure — Gestion d’instance — Renvoi à la formation — Déférer la requête — Commentaires des parties à l’audience — Le troisième moyen doit-il être déféré à la formation qui entendra l’appel? — Traitement distinct des moyens d’appel — Requête déférée quant au troisième moyen",
-"questions": "Le requérant obtient-il l’autorisation d’en appeler de verdicts de culpabilité? L’autorisation d’en appeler sur des questions de droit et de fait est-elle accordée? Le requérant obtient-il l’autorisation d’en appeler pour un motif autre? Le troisième moyen doit-il être déféré à la formation qui entendra l’appel?",
-"resultat": "Requête accueillie en partie; Autorisation accordée sur les deux premiers moyens",
+"questions": "Le requérant obtient-il l'autorisation d'en appeler de ses verdicts de culpabilité sur des questions de droit et de fait, ainsi que pour un motif autre en vertu du Code criminel?",
+"resultat": "La requête en autorisation d'en appeler est accueillie en partie et le troisième moyen est déféré à la formation qui entendra l'appel.",
 "dispositions": "Code criminel, art. 675(1)a)(ii); Code criminel, art. 675(1)a)(iii)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel criminel (déclaration de culpabilité). Éléments de contexte : requête en autorisation d’en appeler; verdicts de culpabilité attaqués; questions de droit et de fait.",
-"motifs": "Moyens d’appel invoquant erreurs de droit. Nature des moyens d’appel considérée.",
+"faits": "M. Dolce a été déclaré coupable d'infractions criminelles et conteste ses verdicts de culpabilité en formulant une requête en autorisation d'en appeler soulevant des erreurs de droit et divers moyens d'appel distincts.",
+"motifs": "La Cour d'appel analyse la nature des moyens d'appel invoqués au soutien de la requête en autorisation d'en appeler. Elle applique les dispositions pertinentes du Code criminel régissant l'autorisation d'en appeler d'une déclaration de culpabilité sur des questions de droit et de fait ainsi que pour tout autre motif.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -715,7 +744,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a710021fcad03c4b0"
+"sujets_cle": "b39718103a8429ea33e24ed7dd",
+"en": {
+"questions": "Does the applicant obtain leave to appeal the guilty verdicts on questions of law and fact, as well as on any other ground pursuant to the Criminal Code?",
+"faits": "Mr. Dolce was found guilty of criminal offences and is challenging his guilty verdicts by filing an application for leave to appeal raising errors of law and various distinct grounds of appeal.",
+"motifs": "The Court of Appeal analyzes the nature of the grounds of appeal raised in support of the application for leave to appeal. It applies the relevant provisions of the Criminal Code governing leave to appeal from a conviction on questions of law and fact as well as on any other ground.",
+"resultat": "The application for leave to appeal is granted in part and the third ground is referred to the panel that will hear the appeal."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
