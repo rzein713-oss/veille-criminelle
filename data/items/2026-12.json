@@ -1685,17 +1685,17 @@
 "reference": "2026 QCCQ 7496",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-04",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (agression sexuelle grave). Éléments de contexte : agression sexuelle causant des lésions corporelles, art. 273(1)(2)b) C.cr; peines concurrentes et consécutives entre dossiers; ordonnance d’inscription au registre prononcée.",
+"resume": "M. Charron a été déclaré coupable d'agression sexuelle grave et d'agression sexuelle causant des lésions corporelles à l'endroit de plusieurs victimes. Ces infractions ont entraîné des conséquences importantes pour les victimes, dans un contexte où la culture BDSM et l'implication de tiers ont été soulevées. L'affaire est au stade de la détermination de la peine.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7496/2026qccq7496.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7496",
 "trouve_le": "2026-12-18",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Agression sexuelle grave — Agression sexuelle causant des lésions corporelles, art. 273(1)(2)b) C.cr. — Facteurs aggravants, conséquences importantes pour les victimes — Peines concurrentes et consécutives entre dossiers — Peine globale d’emprisonnement imposée — Ordonnance d’inscription au registre prononcée | Infractions criminelles et réglementaires — Détermination de la peine — Proportionnalité et totalité — Art. 718.1 C.cr., art. 718.2(c) C.cr. — Application de C.K. — Peines consécutives entre victimes, peines concurrentes pour une même victime — Crédit majoré de détention présentencielle, art. 719(3.1) C.cr. — Peine d’emprisonnement déterminée | Preuve — Expertise — BDSM — Expertise Dr Ravart, culture BDSM — Consentement libre, éclairé, continu et révocable — La preuve sur le BDSM nuance-t-elle la responsabilité morale du délinquant ? — Thèse de transgression des limites rejetée — Diagnostic de trouble de sadisme sexuel retenu — Poids atténuant refusé | Procédure — Détermination de la peine — Faits pouvant fonder une accusation distincte — Art. 725(1)c) C.cr., art. 724(3)e) C.cr. — Application de Larche et Gardiner — La participation de tiers peut-elle être retenue comme circonstance aggravante ? — Preuve hors de tout doute raisonnable retenue — Faits notés sur l’acte d’accusation | Infractions criminelles et réglementaires — Ordonnances accessoires — Registre des délinquants sexuels — Art.…",
-"questions": "La preuve sur le BDSM nuance-t-elle la responsabilité morale du délinquant? La participation de tiers peut-elle être retenue comme circonstance aggravante?",
-"resultat": "Peine globale d’emprisonnement imposée; Thèse de transgression des limites rejetée; Poids atténuant refusé",
+"questions": "Quelle est la peine globale d'emprisonnement juste et proportionnée à imposer à M. Charron? La preuve relative à la culture BDSM atténue-t-elle sa responsabilité morale? La participation de tiers peut-elle être retenue comme circonstance aggravante?",
+"resultat": "Une peine globale d'emprisonnement et une ordonnance d'inscription au registre des délinquants sexuels sont imposées à M. Charron.",
 "dispositions": "Art. 718.1 C.cr., art. 718.2(c) C.cr; Art. 725(1)c) C.cr., art. 724(3)e) C.cr",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (agression sexuelle grave). Éléments de contexte : agression sexuelle causant des lésions corporelles, art. 273(1)(2)b) C.cr; peines concurrentes et consécutives entre dossiers; ordonnance d’inscription au registre prononcée.",
-"motifs": "Facteurs aggravants, conséquences importantes pour les victimes. Proportionnalité et totalité. Diagnostic de trouble de sadisme sexuel retenu. Preuve hors de tout doute raisonnable retenue.",
+"faits": "M. Charron a été déclaré coupable d'agression sexuelle grave et d'agression sexuelle causant des lésions corporelles à l'endroit de plusieurs victimes. Ces infractions ont entraîné des conséquences importantes pour les victimes, dans un contexte où la culture BDSM et l'implication de tiers ont été soulevées. L'affaire est au stade de la détermination de la peine.",
+"motifs": "Le tribunal écarte la thèse de la transgression de limites BDSM, retient le diagnostic de trouble de sadisme sexuel et refuse d'accorder un poids atténuant à cet élément. Il conclut que la participation de tiers est prouvée hors de tout doute raisonnable et peut être retenue à titre de circonstance aggravante en vertu des arrêts Larche et Gardiner. Conformément aux principes de proportionnalité et de totalité, des peines consécutives sont ordonnées entre les victimes et concurrentes pour une même victime, avec l'octroi d'un crédit majoré pour détention présentencielle.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1708,7 +1708,14 @@
 "Crédit pour détention présentencielle",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a026851488eb65467"
+"sujets_cle": "b39718103ab3517ee713cfa2a1",
+"en": {
+"questions": "What is the fit and proportionate global term of imprisonment to be imposed on Mr. Charron? Does evidence concerning BDSM culture mitigate his moral culpability? Can the participation of third parties be considered an aggravating circumstance?",
+"faits": "Mr. Charron was convicted of aggravated sexual assault and sexual assault causing bodily harm against multiple victims. The offences had significant consequences for the victims, arising in a context where BDSM culture and the involvement of third parties were raised. The matter is at the sentencing stage.",
+"motifs": "The court rejected the defence theory of transgressing BDSM boundaries, accepted the diagnosis of sexual sadism disorder, and refused to grant mitigating weight to this evidence. It found that the participation of third parties was proven beyond a reasonable doubt and could be treated as an aggravating circumstance pursuant to Larche and Gardiner. In accordance with the principles of proportionality and totality, consecutive sentences were imposed between victims and concurrent sentences for the same victim, taking into account enhanced presentence custody credit.",
+"resultat": "A global sentence of imprisonment and an order for registration in the sex offender registry are imposed on Mr. Charron."
+},
+"ia_libre": "gemini-3.8-flash"
 },
 {
 "col": "decisions",
@@ -1716,17 +1723,17 @@
 "reference": "2026 QCCS 4849",
 "tribunal": "Cour supérieure",
 "date": "2026-11-12",
-"resume": "La Cour supérieure se prononce en matière de preuve (admissibilité). Éléments de contexte : dossiers relatifs à un plaignant; vidéo éditée enregistrée par la plaignante; preuve pertinente à la séquence temporelle et à l’état apparent d’intoxication.",
+"resume": "Dans le cadre de procédures criminelles concernant M. Dazulmé, l'admissibilité d'une vidéo éditée enregistrée par la plaignante a été soumise au tribunal. La preuve comportait des paroles à caractère sexuel et concernait notamment la séquence temporelle des actes ainsi que l'état apparent d'intoxication. Les plaignantes ont été avisées et représentées lors du voir-dire.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs4849/2026qccs4849.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCS 4849",
 "trouve_le": "2026-12-18",
 "source_resume": "Preuve — Admissibilité — Dossiers relatifs à un plaignant — Code criminel, art. 278.92 — Vidéo éditée enregistrée par la plaignante — Attente raisonnable de protection en matière de vie privée, R. c. J.J. — Preuve pertinente à la séquence temporelle et à l’état apparent d’intoxication — Directives au jury, dépôt sous scellés et huisclos — Preuve déclarée admissible | Interprétation législative — Code criminel — Art. 276 et 278.92 — Paroles de nature sexuelle au sens de l’art. 276(4) — Activité sexuelle à l’origine de l’accusation ou autre activité sexuelle ? — Prudence et analyse contextuelle à la première étape, R. v. Choudhary — Clarification ultérieure des paroles — Conclusion que l’art. 276 C.cr. n’a pas d’application — Régime de l’art. 278.92 retenu | Procédure — Voir-dire — Demande en deux étapes — Code criminel, art. 278.93 et 278.94 — Examen sommaire prima facie — Des possibilités que la preuve soit admissible ? — Tout doute doit favoriser l’accusé à la première étape — Abrègement du délai prévu à l’art. 278.93(4) — Audience ordonnée, plaignantes informées et représentées — Demande accueillie | Preuve — Pondération — Valeur probante et effet préjudiciable — Code criminel, al. 278.92(2)b) et par. 278.92(3) — Pertinence pour le moment des actes sexuels et l’état apparent d’intoxication — Capture d’écran jugée insuffisante — Atténuation par directives au jury, scellés et huisclos — Le risque préjudiciable ne l’emporte pas sensiblement — Preuve admissible en partie à…",
-"questions": "Activité sexuelle à l’origine de l’accusation ou autre activité sexuelle? Des possibilités que la preuve soit admissible?",
-"resultat": "Audience ordonnée; Demande accueillie",
+"questions": "Une vidéo éditée enregistrée par la plaignante est-elle admissible en vertu de l'article 278.92 du Code criminel? L'article 276 du Code criminel s'applique-t-il aux paroles de nature sexuelle qui y sont contenues?",
+"resultat": "La demande est accueillie et la preuve est déclarée admissible.",
 "dispositions": "Code criminel, art. 278.92; Code criminel; Art. 276 et 278.92; Code criminel, art. 278.93 et 278.94; Code criminel, al. 278.92(2)b) et par. 278.92(3)",
-"faits": "La Cour supérieure se prononce en matière de preuve (admissibilité). Éléments de contexte : dossiers relatifs à un plaignant; vidéo éditée enregistrée par la plaignante; preuve pertinente à la séquence temporelle et à l’état apparent d’intoxication.",
-"motifs": "Conclusion que l’art. 276 C.cr. n’a pas d’application. Régime de l’art. 278.92 retenu. Tout doute doit favoriser l’accusé à la première étape. Capture d’écran jugée insuffisante. Jurisprudence appliquée : R. c. J.J; R. v. Choudhary.",
+"faits": "Dans le cadre de procédures criminelles concernant M. Dazulmé, l'admissibilité d'une vidéo éditée enregistrée par la plaignante a été soumise au tribunal. La preuve comportait des paroles à caractère sexuel et concernait notamment la séquence temporelle des actes ainsi que l'état apparent d'intoxication. Les plaignantes ont été avisées et représentées lors du voir-dire.",
+"motifs": "La Cour supérieure retient que l'article 276 du Code criminel ne s'applique pas aux paroles de nature sexuelle en l'espèce et applique le régime de l'article 278.92 relatif aux dossiers pour lesquels il existe une attente raisonnable de protection en matière de vie privée. La valeur probante de l'enregistrement quant au moment des actes et à l'état d'intoxication n'est pas sensiblement surpassée par son effet préjudiciable, lequel peut être atténué par des directives au jury, une mise sous scellés et le huis clos.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1736,7 +1743,14 @@
 "Jury",
 "Intoxication / intoxication extrême"
 ],
-"sujets_cle": "b39718103a7ed5fcfd5c4bdcc6"
+"sujets_cle": "b39718103a3e08d2a7a773a7c7",
+"en": {
+"questions": "Is an edited video recorded by the complainant admissible under section 278.92 of the Criminal Code? Does section 276 of the Criminal Code apply to the sexual words contained therein?",
+"faits": "In criminal proceedings involving Mr. Dazulmé, the admissibility of an edited video recorded by the complainant was brought before the court. The evidence contained words of a sexual nature and was relevant to the timeline of the acts and the apparent state of intoxication. The complainants were notified and represented at the voir-dire.",
+"motifs": "The Superior Court concluded that section 276 of the Criminal Code does not apply to the sexual words in this context, applying instead the records regime under section 278.92 where a reasonable expectation of privacy exists. The probative value of the recording regarding the timing of the acts and apparent intoxication is not substantially outweighed by its prejudicial effect, which can be mitigated through jury instructions, a sealing order, and in camera proceedings.",
+"resultat": "The application is granted and the evidence is ruled admissible."
+},
+"ia_libre": "gemini-3.8-flash"
 },
 {
 "col": "decisions",
@@ -1777,23 +1791,30 @@
 "reference": "2026 QCCQ 7517",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-04",
-"resume": "La Cour du Québec se prononce en matière d’excès de vitesse (défaut allégué de l’indicateur de vitesse, clémence demandée). Éléments de contexte : déclaration de culpabilité; conducteur d’expérience, indicateur de vitesse ne dépasse jamais 100 km/h; vitesse captée lors d’un dépassement.",
+"resume": "M. Kaleba a été intercepté pour un excès de vitesse capté lors d'un dépassement sur l'autoroute en vertu de l'article 328 du Code de la sécurité routière. Pour sa défense, il a invoqué une défectuosité de son indicateur de vitesse, affirmant que celui-ci ne dépassait jamais 100 km/h, et a demandé la clémence du tribunal.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7517/2026qccq7517.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7517",
 "trouve_le": "2026-12-18",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Excès de vitesse — Code de la sécurité routière, art. 328 — L’infraction d’excès de vitesse est-elle prouvée hors de tout doute raisonnable ? — Défaut allégué de l’indicateur de vitesse, clémence demandée — Directeur des poursuites criminelles et pénales c. Savard — Déclaration de culpabilité | Transport — Circulation autoroutière — Appréciation des circonstances de conduite — Conducteur d’expérience, indicateur de vitesse ne dépasse jamais 100 km/h — Devait-il savoir qu’il dépassait largement la vitesse autorisée sur l’autoroute ? — Vitesse captée lors d’un dépassement — Inférence de volonté ou d’insouciance — Déclaration de culpabilité confirmée",
-"questions": "L’infraction d’excès de vitesse est-elle prouvée hors de tout doute raisonnable? Devait-il savoir qu’il dépassait largement la vitesse autorisée sur l’autoroute?",
-"resultat": "Déclaration de culpabilité confirmée",
+"questions": "L'infraction d'excès de vitesse prévue à l'article 328 du Code de la sécurité routière est-elle prouvée hors de tout doute raisonnable? Le défendeur, conducteur d'expérience alléguant une défectuosité de son indicateur de vitesse, devait-il savoir qu'il dépassait largement la vitesse autorisée lors d'un dépassement sur l'autoroute?",
+"resultat": "Déclaration de culpabilité prononcée.",
 "dispositions": "Code de la sécurité routière; Code de la sécurité routière, art. 328",
-"faits": "La Cour du Québec se prononce en matière d’excès de vitesse (défaut allégué de l’indicateur de vitesse, clémence demandée). Éléments de contexte : déclaration de culpabilité; conducteur d’expérience, indicateur de vitesse ne dépasse jamais 100 km/h; vitesse captée lors d’un dépassement.",
-"motifs": "Appréciation des circonstances de conduite.",
+"faits": "M. Kaleba a été intercepté pour un excès de vitesse capté lors d'un dépassement sur l'autoroute en vertu de l'article 328 du Code de la sécurité routière. Pour sa défense, il a invoqué une défectuosité de son indicateur de vitesse, affirmant que celui-ci ne dépassait jamais 100 km/h, et a demandé la clémence du tribunal.",
+"motifs": "Le tribunal conclut que le défendeur, étant un conducteur d'expérience, devait savoir qu'il dépassait largement la vitesse permise lors de sa manœuvre de dépassement sur l'autoroute. En application de la décision Directeur des poursuites criminelles et pénales c. Savard, les circonstances permettent de déduire une inférence de volonté ou d'insouciance. L'infraction est ainsi établie hors de tout doute raisonnable, sans que le défaut allégué de l'indicateur de vitesse ne permette de l'exonérer.",
 "domaine": "penal",
 "route": true,
 "sujets": [
 "Excès de vitesse"
 ],
-"sujets_cle": "b39718103a7471a4ec541bb03d"
+"sujets_cle": "b39718103a619a95042c3cc552",
+"en": {
+"questions": "Was the speeding offence under section 328 of the Highway Safety Code proven beyond a reasonable doubt? Ought the defendant, an experienced driver alleging a speedometer malfunction, to have known that he was significantly exceeding the posted speed limit while overtaking on the highway?",
+"faits": "Mr. Kaleba was intercepted for speeding under section 328 of the Highway Safety Code while overtaking another vehicle on the highway. In his defence, he claimed that his speedometer was defective because it never exceeded 100 km/h, and he sought leniency from the court.",
+"motifs": "The court found that, as an experienced driver, the defendant ought to have known that he was driving well over the authorized speed limit during his passing manoeuvre on the highway. In accordance with Directeur des poursuites criminelles et pénales c. Savard, the circumstances supported an inference of intent or recklessness. Consequently, the offence was proven beyond a reasonable doubt, and the alleged speedometer defect did not excuse his conduct.",
+"resultat": "Finding of guilt entered."
+},
+"ia_libre": "gemini-3.8-flash"
 },
 {
 "col": "presse",

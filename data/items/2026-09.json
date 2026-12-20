@@ -464,18 +464,18 @@
 "reference": "2026 QCCA 1293",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-29",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (verdict). Éléments de contexte : harcèlement (Code criminel, al. 264(2)); omission de se conformer à des conditions d’une promesse (Code criminel, al. 145(4)a)); pouvoirs de la cour.",
+"resume": "M. Bouffard a été déclaré coupable sous les chefs 14 à 16 d'infractions d'harcèlement (art. 264(2) C.cr.) et d'omission de se conformer à des conditions d'une promesse (art. 145(4)a) C.cr.), alors qu'il a été acquitté sur d'autres chefs. Il a contesté ces déclarations de culpabilité en soutenant que le verdict était contradictoire. À la suite d'une conférence de facilitation pénale, les parties ont soumis une demande conjointe à la Cour d'appel.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1293/2026qcca1293.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1293",
 "trouve_le": "2026-09-29",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Verdict — Harcèlement (Code criminel, al. 264(2)) — Omission de se conformer à des conditions d’une promesse (Code criminel, al. 145(4)a)) — Verdict contradictoire sur les chefs 14 à 16, erreur révisable ? — Motifs d’acquittement sur les autres chefs considérés — Appel accueilli, Acquittement substitué | Procédure — Appel — Pouvoirs de la cour — La Cour d’appel devait-elle accueillir l’appel et substituer un verdict d’acquittement sur les chefs 14 à 16 ? — Demande conjointe des parties — Jugement infirmé sur les chefs 14, 15 et 16 — Verdict d’acquittement substitué — Appel accueilli, Acquittement ordonné | Procédure — Autorisation d’appel — Facilitation pénale — La requête en autorisation d’appel sur une déclaration de culpabilité devait-elle être accueillie sans audience ? — Conférence de facilitation pénale tenue, sans audience — Requête en autorisation d’appel accueillie — Appel accueilli — Jugement infirmé, Acquittement prononcé",
-"questions": "Verdict contradictoire sur les chefs 14 à 16, erreur révisable? La Cour d’appel devait-elle accueillir l’appel et substituer un verdict d’acquittement sur les chefs 14 à 16? La requête en autorisation d’appel sur une déclaration de culpabilité devait-elle être accueillie sans audience?",
-"resultat": "Motifs d’acquittement sur les autres chefs considérés; Appel accueilli; Acquittement substitué; Jugement infirmé sur les chefs 14; Verdict d’acquittement substitué; Acquittement ordonné; Requête en autorisation d’appel accueillie; Jugement infirmé; Acquittement prononcé",
+"questions": "Le verdict de culpabilité sur les chefs 14 à 16 était-il contradictoire avec les motifs d'acquittement sur les autres chefs et justifiait-il que la Cour d'appel accueille l'appel et substitue un verdict d'acquittement sans audience, à la suite d'une conférence de facilitation pénale?",
+"resultat": "L'appel est accueilli, le jugement est infirmé sur les chefs 14, 15 et 16 et un verdict d'acquittement y est substitué.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (verdict). Éléments de contexte : harcèlement (Code criminel, al. 264(2)); omission de se conformer à des conditions d’une promesse (Code criminel, al. 145(4)a)); pouvoirs de la cour.",
-"motifs": "",
+"faits": "M. Bouffard a été déclaré coupable sous les chefs 14 à 16 d'infractions d'harcèlement (art. 264(2) C.cr.) et d'omission de se conformer à des conditions d'une promesse (art. 145(4)a) C.cr.), alors qu'il a été acquitté sur d'autres chefs. Il a contesté ces déclarations de culpabilité en soutenant que le verdict était contradictoire. À la suite d'une conférence de facilitation pénale, les parties ont soumis une demande conjointe à la Cour d'appel.",
+"motifs": "La Cour d'appel accueille la requête en autorisation d'appel sans audience à la suite de la conférence de facilitation pénale. En tenant compte de la demande conjointe des parties et des motifs d'acquittement sur les autres chefs, la Cour constate l'existence d'un verdict contradictoire constitutif d'une erreur révisable. Faisant usage de ses pouvoirs, elle infirme le jugement de culpabilité quant aux chefs 14 à 16.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -486,7 +486,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103ab4efb8f135ae101a"
+"sujets_cle": "b39718103ac1c62177535aae66",
+"en": {
+"questions": "Was the verdict of guilt on counts 14 to 16 inconsistent with the reasons for acquittal on the other counts, and did it justify the Court of Appeal allowing the appeal and substituting an acquittal without a hearing following a criminal facilitation conference?",
+"faits": "Mr. Bouffard was found guilty on counts 14 to 16 of criminal harassment (s. 264(2) Cr.C.) and failure to comply with the conditions of an undertaking (s. 145(4)(a) Cr.C.), but was acquitted on other counts. He challenged these convictions on the grounds that the verdicts were inconsistent. Following a criminal facilitation conference, the parties submitted a joint application to the Court of Appeal.",
+"motifs": "The Court of Appeal granted the application for leave to appeal without a hearing following the criminal facilitation conference. Taking into account the joint application of the parties and the reasons for acquittal on the other counts, the Court found an inconsistent verdict amounting to a reviewable error. Exercising its appellate powers, it set aside the convictions on counts 14, 15, and 16.",
+"resultat": "The appeal is allowed, the judgment is set aside on counts 14, 15, and 16, and an acquittal is substituted."
+},
+"ia_libre": "gemini-3.8-flash"
 },
 {
 "col": "decisions",
@@ -494,18 +501,18 @@
 "reference": "2026 QCCQ 4873",
 "tribunal": "Chambre de la jeunesse",
 "date": "2026-09-28",
-"resume": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière d’infractions d’ordre sexuel (adolescent). Éléments de contexte : accusations d’agression sexuelle, contacts sexuels; incitation à des contacts sexuels; consentement non en cause vu le jeune âge.",
+"resume": "L'accusé, un adolescent, a été accusé d'agression sexuelle, de contacts sexuels et d'incitation à des contacts sexuels envers un jeune plaignant. Compte tenu du jeune âge de ce dernier, le consentement n'était pas en cause. Lors du procès devant la Chambre de la jeunesse, la poursuite et la défense ont présenté des versions contradictoires.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4873/2026qccq4873.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4873",
 "trouve_le": "2026-09-28",
 "source_resume": "Infractions criminelles et réglementaires — Infractions d’ordre sexuel — Adolescent — Accusations d’agression sexuelle, contacts sexuels — Incitation à des contacts sexuels — Code criminel, art. 271 a), 151 a), 152 a) — Consentement non en cause vu le jeune âge — Procès devant la Chambre de la jeunesse — Déclaration de non-culpabilité — Acquittement | Preuve — Témoignage — Fiabilité — Témoignage du plaignant, souvenirs flous — Repères temporels limités — Incohérences sur l’âge de l’agresseur — La poursuite a-t-elle prouvé hors de tout doute raisonnable que l’accusé est responsable? — R. c. Lifchus, R. c. Starr — Doute raisonnable retenu — Acquittement | Procédure — Fardeau et norme de preuve — Appréciation globale — Versions contradictoires poursuivant et défense — Application du modèle de R. c. W.(D.) — Verdict fondé sur l’existence d’un doute raisonnable — R c. C.L.Y. — Le Tribunal devait-il choisir entre les versions ou analyser l’ensemble de la preuve? — Doute raisonnable non écarté — Acquittement | Interprétation législative — Infractions sexuelles — Éléments constitutifs — Actus reus et mens rea — Agression sexuelle, attouchements et absence de consentement — Contacts sexuels à des fins d’ordre sexuel — Distinction art. 151 et art. 152 — Code criminel, art. 150.1(3) — R. c. Ewanchuk, R. c. Rhynes, Casavant c. R., R. c. Legare — Acquittement",
-"questions": "La poursuite a-t-elle prouvé hors de tout doute raisonnable que l’accusé est responsable? Le Tribunal devait-il choisir entre les versions ou analyser l’ensemble de la preuve?",
-"resultat": "Acquittement",
+"questions": "La poursuite a-t-elle prouvé hors de tout doute raisonnable la culpabilité de l'accusé à l'égard des accusations d'infractions sexuelles, compte tenu de la fiabilité du témoignage du plaignant et des versions contradictoires présentées?",
+"resultat": "Acquittement de l'accusé.",
 "dispositions": "Code criminel, art. 271 a), 151 a), 152 a); Code criminel, art. 150.1(3)",
-"faits": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière d’infractions d’ordre sexuel (adolescent). Éléments de contexte : accusations d’agression sexuelle, contacts sexuels; incitation à des contacts sexuels; consentement non en cause vu le jeune âge.",
-"motifs": "Doute raisonnable retenu. Fardeau et norme de preuve. Verdict fondé sur l’existence d’un doute raisonnable. Doute raisonnable non écarté. Jurisprudence appliquée : R. c. Lifchus; R. c. Starr; R. c. W.(D.); R. c. Ewanchuk.",
+"faits": "L'accusé, un adolescent, a été accusé d'agression sexuelle, de contacts sexuels et d'incitation à des contacts sexuels envers un jeune plaignant. Compte tenu du jeune âge de ce dernier, le consentement n'était pas en cause. Lors du procès devant la Chambre de la jeunesse, la poursuite et la défense ont présenté des versions contradictoires.",
+"motifs": "En appliquant les enseignements de l'arrêt R. c. W.(D.) et les principes relatifs au fardeau de preuve énoncés dans R. c. Lifchus et R. c. Starr, le Tribunal a procédé à une appréciation globale de la preuve plutôt que de simplement choisir entre les versions. Il a retenu des doutes quant à la fiabilité du témoignage du plaignant en raison de souvenirs flous, de repères temporels limités et d'incohérences concernant l'âge de l'agresseur. Le doute raisonnable n'ayant pas été dissipé, la culpabilité de l'accusé n'a pas été établie.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -515,7 +522,14 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a1fa8dc00f00a7298"
+"sujets_cle": "b39718103a3df4eaddfc354599",
+"en": {
+"questions": "Did the Crown prove the guilt of the accused beyond a reasonable doubt on the sexual offence charges, in light of the reliability of the complainant's testimony and the contradictory versions presented?",
+"faits": "The accused, a young person, was charged with sexual assault, sexual interference, and invitation to sexual touching involving a young complainant. Given the complainant's young age, consent was not at issue. At trial before the Youth Division, contradictory accounts were offered by the Crown and the defence.",
+"motifs": "Applying the framework from R. v. W.(D.) and the burden of proof principles set out in R. v. Lifchus and R. v. Starr, the court evaluated the evidence as a whole rather than merely choosing between competing accounts. The court identified reliability concerns regarding the complainant's testimony due to vague memories, limited temporal markers, and inconsistencies regarding the assailant's age. As reasonable doubt was not eliminated, the guilt of the accused was not proven.",
+"resultat": "Acquittal of the accused."
+},
+"ia_libre": "gemini-3.8-flash"
 },
 {
 "col": "decisions",
@@ -523,18 +537,18 @@
 "reference": "2026 QCCQ 4808",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-28",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (facteurs aggravants et atténuants). Éléments de contexte : plaidoyers de culpabilité, récidive et bris de conditions; peines concurrentes et consécutives; multiplicité de dossiers et de chefs.",
+"resume": "M. Laflamme a plaidé coupable à plusieurs infractions en vertu du Code criminel et de la Loi réglementant certaines drogues et autres substances, touchant notamment des bris de conditions, des bris de probation et la possession de substances. L'affaire comporte une multiplicité de dossiers et de chefs d'accusation commis dans un contexte d'assuétude et de récidive.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4808/2026qccq4808.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4808",
 "trouve_le": "2026-09-28",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Facteurs aggravants et atténuants — Code criminel, art. 344(1)b), 733.1(1)a), 145(5)a) — Loi réglementant certaines drogues et autres substances, art. 4(1)(3)b) — La peine globale réclamée est-elle appropriée malgré l’assuétude et les antécédents ? — Plaidoyers de culpabilité, récidive et bris de conditions — Peine globale ordonnée | Procédure — Sentence — Peines concurrentes et consécutives — Multiplicité de dossiers et de chefs — Le tribunal a-t-il correctement ordonné des peines concurrentes entre chefs mais consécutives aux autres peines ? — Conditions de remise en liberté et probation violées — Ordonnance de peine structurée par dossier — Peines concurrentes et consécutives imposées | Procédure — Sentence — Détention préventive — Soustraction du crédit de détention — La période de détention préventive majorée doit-elle être soustraite de la peine globale ? — Computation du temps à purger à compter du jugement — Déduction appliquée à la peine d’emprisonnement — Crédit soustrait, peine à purger fixée",
-"questions": "La peine globale réclamée est-elle appropriée malgré l’assuétude et les antécédents? Le tribunal a-t-il correctement ordonné des peines concurrentes entre chefs mais consécutives aux autres peines? La période de détention préventive majorée doit-elle être soustraite de la peine globale?",
-"resultat": "Peine globale ordonnée; Peines concurrentes et consécutives imposées; peine à purger fixée",
+"questions": "La peine globale réclamée est-elle appropriée compte tenu des plaidoyers de culpabilité, de l'assuétude, des antécédents judiciaires et des récidives de M. Laflamme? Comment convient-il de structurer les peines concurrentes et consécutives entre les multiples dossiers et chefs, et quel crédit de détention préventive doit être soustrait de la peine globale?",
+"resultat": "Une peine globale d'emprisonnement comportant des peines concurrentes et consécutives est imposée, sous déduction du crédit de détention préventive.",
 "dispositions": "Code criminel, art. 344(1)b), 733.1(1)a), 145(5)a); Loi réglementant certaines drogues et autres substances, art. 4(1)(3)b)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (facteurs aggravants et atténuants). Éléments de contexte : plaidoyers de culpabilité, récidive et bris de conditions; peines concurrentes et consécutives; multiplicité de dossiers et de chefs.",
-"motifs": "Facteurs aggravants et atténuants. Déduction appliquée à la peine d’emprisonnement.",
+"faits": "M. Laflamme a plaidé coupable à plusieurs infractions en vertu du Code criminel et de la Loi réglementant certaines drogues et autres substances, touchant notamment des bris de conditions, des bris de probation et la possession de substances. L'affaire comporte une multiplicité de dossiers et de chefs d'accusation commis dans un contexte d'assuétude et de récidive.",
+"motifs": "Le tribunal soupèse les facteurs aggravants et atténuants, notamment les plaidoyers de culpabilité, les antécédents criminels et la problématique de toxicomanie, pour déterminer une peine globale juste et proportionnée. Il structure la peine en imposant des peines concurrentes entre certains chefs d'un même dossier et consécutives entre les dossiers distincts. Enfin, il applique la déduction du crédit bonifié pour la détention préventive subie afin de fixer la période d'emprisonnement qu'il reste à purger.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -544,10 +558,18 @@
 "Plaidoyers",
 "Intoxication / intoxication extrême",
 "Drogue",
+"Possession",
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103aaa191f80c6b791e3"
+"sujets_cle": "b39718103a7d1652c6b45274be",
+"en": {
+"questions": "Is the requested global sentence appropriate in light of Mr. Laflamme's guilty pleas, addiction, criminal record, and recidivism? How should concurrent and consecutive sentences be structured across multiple files and counts, and what pre-sentence custody credit must be deducted from the global sentence?",
+"faits": "Mr. Laflamme pleaded guilty to several offences under the Criminal Code and the Controlled Drugs and Substances Act, notably involving breaches of release conditions, breaches of probation, and possession of substances. The matter involves multiple files and counts committed in a context of addiction and recidivism.",
+"motifs": "The court weighed the aggravating and mitigating factors, including the guilty pleas, prior criminal record, and substance abuse issues, to determine a fair and proportionate global sentence. It structured the sentence by ordering concurrent terms between certain counts within the same file and consecutive terms between distinct files. Finally, the court deducted enhanced pre-sentence custody credit to calculate the remaining term of imprisonment to be served.",
+"resultat": "A global sentence of imprisonment comprising concurrent and consecutive sentences is imposed, less credit for pre-sentence custody."
+},
+"ia_libre": "gemini-3.8-flash"
 },
 {
 "col": "decisions",
