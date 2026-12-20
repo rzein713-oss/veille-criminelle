@@ -55,7 +55,9 @@
 "Appel",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a7ff6b80c7b225aa9"
+"sujets_cle": "b39718103a7ff6b80c7b225aa9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -334,11 +336,76 @@
 "route": true,
 "sujets": [
 "Conduite dangereuse",
+"Causant la mort",
+"Excès de vitesse",
 "Appel",
+"Arrêt des procédures",
 "Erreur de fait",
-"Diligence raisonnable"
+"Diligence raisonnable",
+"Violence conjugale",
+"Peine (principes)",
+"Absolution",
+"Sentence – conduite dangereuse",
+"Sentence – causant la mort",
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ae9eaa14abe985208"
+"sujets_cle": "b39718103ade2863500a7efeeb",
+"historique": [
+{
+"ref": "2018 QCCA 2029",
+"titre": "Laurin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca2029/2018qcca2029.html"
+},
+{
+"ref": "2017 QCCQ 224",
+"titre": "R. c. Laurin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq224/2017qccq224.html"
+},
+{
+"ref": "2019 QCCQ 5274",
+"titre": "R. c. Laurin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq5274/2019qccq5274.html"
+},
+{
+"ref": "2020 QCCQ 400",
+"titre": "R. c. Laurin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq400/2020qccq400.html"
+},
+{
+"ref": "2019 QCCA 1698",
+"titre": "Laurin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1698/2019qcca1698.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCQ 224",
+"titre": "R. c. Laurin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq224/2017qccq224.html"
+},
+{
+"ref": "2018 QCCA 2029",
+"titre": "Laurin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca2029/2018qcca2029.html"
+},
+{
+"ref": "2019 QCCA 1698",
+"titre": "Laurin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1698/2019qcca1698.html"
+},
+{
+"ref": "2019 QCCQ 5274",
+"titre": "R. c. Laurin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq5274/2019qccq5274.html"
+},
+{
+"ref": "2020 QCCQ 400",
+"titre": "R. c. Laurin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq400/2020qccq400.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Autorisation d’appel — Code criminel, art. 675(1)a)(ii) — Questions mixtes soulevées par le rejet d’une requête en arrêt des procédures et par des verdicts de culpabilité moindres incluses — Les critères de permission d’appeler sont-ils satisfaits? — Requête non contestée par le ministère public — Autorisation accordée — Permission d’appeler accordée | Procédure — Ge — Infractions criminelles et réglementaires — Conduite dangereuse — Actus reus — Vitesse de 181 à 182 km/h, route 148, achalandage du Rockfest — Analyse des risques pour le public, configuration des lieux et circulation — La conduite était-elle objectivement dangereuse eu égard aux circonstances? — Code criminel, al. 249(1)a) — Roy c. R., Beatty c. R. cités — Conduite dangereuse établie | Infraction — Infractions criminelles et réglementaires — Peine — Détermination de la peine — Proportionnalité et individualisation — Application des art. 718, 718.1 C.cr. — La peine reflète-t-elle la gravité de la conduite dangereuse et le degré de responsabilité? — Facteurs aggravants et atténuants pondérés — Référence à R. c. Proulx — Mesure réparatrice privilégiée — Sentence suspendue, Probation ordon"
 },
 {
 "col": "decisions",
@@ -366,7 +433,9 @@
 "Possession",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a2cf11df70d7353a4"
+"sujets_cle": "b39718103a2cf11df70d7353a4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -392,7 +461,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a3c6ec09df5fb573d"
+"sujets_cle": "b39718103a3c6ec09df5fb573d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -419,7 +490,9 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ab453790a5c867dc5"
+"sujets_cle": "b39718103ab453790a5c867dc5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -472,7 +545,9 @@
 "Appel",
 "Exhibitionnisme / actions indécentes (173-174)"
 ],
-"sujets_cle": "b39718103a80fadd68b77bbf72"
+"sujets_cle": "b39718103a80fadd68b77bbf72",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -633,10 +708,27 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Appel",
+"Contrainte",
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ab29a9452b8cb5761"
+"sujets_cle": "b39718103aaf272b54a0a08325",
+"historique": [
+{
+"ref": "2020 QCCQ 2164",
+"titre": "R. c. Dupuis",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq2164/2020qccq2164.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCQ 2164",
+"titre": "R. c. Dupuis",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq2164/2020qccq2164.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Infractions contre la personne — Séquestration et voies de fait — Méfait — Éléments essentiels établis — Séquestration analysée à la lumière de Tremblay c. R. 2019 QCCA 1749, Pritchard, Magoon — La preuve établit-elle voies de fait et méfait hors de tout doute raisonnable? — Témoignage policier corroborant la plaignante — Menaces non prouvées — Déclarati"
 },
 {
 "col": "decisions",
@@ -661,7 +753,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a252a9557ca96d3bf"
+"sujets_cle": "b39718103a252a9557ca96d3bf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -687,7 +781,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a232d208cbd11bf40"
+"sujets_cle": "b39718103a232d208cbd11bf40",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -717,7 +813,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a5a035dff9bfb9b2b"
+"sujets_cle": "b39718103a5a035dff9bfb9b2b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -745,7 +843,17 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103aa3beec11d99a4262"
+"sujets_cle": "b39718103aa3beec11d99a4262",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2023 QCCA 69",
+"titre": "Pons c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca69/2023qcca69.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Mise en liberté en appel — La Cour peut-elle modifier une condition de remise en liberté en vertu de l’art. 679(1)a) C.cr.? — Respect constant des conditions, attaches familiales au Québec et non-opposition du ministère public — Déplacement professionnel à l’étranger encadré, référence à Pons c. R., 2022 QCCA 1313 — Requête accueillie, Conditions modifiées | Infracti"
 },
 {
 "col": "decisions",
@@ -801,7 +909,9 @@
 "Provocation policière (piège)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aac5afe9df7f5c8c6"
+"sujets_cle": "b39718103aac5afe9df7f5c8c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -831,6 +941,16 @@
 "sujets_cle": "b39718103a04f59006e2decbf4",
 "suites": [
 {
+"ref": "2022 QCCA 1539",
+"titre": "Landry c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1539/2022qcca1539.html"
+},
+{
+"ref": "2022 QCCA 1766",
+"titre": "Landry c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1766/2022qcca1766.html"
+},
+{
 "ref": "2023 QCCA 1102",
 "titre": "Landry c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1102/2023qcca1102.html"
@@ -839,9 +959,16 @@
 "ref": "2023 QCCA 1179",
 "titre": "Landry c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1179/2023qcca1179.html"
+},
+{
+"ref": "2023 QCCA 767",
+"titre": "Landry c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca767/2023qcca767.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Code criminel, art. 679 — Faut-il démontrer des circonstances nouvelles pour modifier une condition de passeport? — Absence de faits nouveaux pertinents — Référence à la décision antérieure analysant le risque — Condition initiale maintenue pour assurer la présence de l’appelant — Demande de modifi — Infractions criminelles et réglementaires — Mise en liberté en appel — Article 679 C.cr. — Remise du passeport refusée — Critères de modification des conditions rappelés — Le requérant a‑t‑il démontré des circonstances nouvelles depuis la décision autorisant la mise en liberté? — Référence à Landry c. R., 2023 QCCA 767, et Landry c. R., 2022 QCCA 1539 — Absence de faits nouveaux, départ du Québec "
+"contexte": "Procédure — Appels criminels — Mise en liberté en appel — Code criminel, art. 679(3) — Fardeau de la prépondérance des probabilités — Moyens non futiles, risque de fuite, intérêt public — La détention est-elle nécessaire pour maintenir la confiance du public? — R. c. Oland, 2017 CSC 17, paragr. 39, 40, 48 — Peine susceptible d’être purgée avant l’audition — Requête accueillie | Procédure — Caution — Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Changement important de circonstances requis — R. c. Pearson, R. c. Daniels — Le juge pouvait-il modifier l’ordonnance sans fait nouveau significatif? — Art. 679(1)c), 679(3) C.cr. — Contexte d’un refus antérieur d’obtempérer — Analyse de la fiabilité future — Requête en modification rejetée | Infr — Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Code criminel, art. 679 — Faut-il démontrer des circonstances nouvelles pour modifier une condition de passeport? — Absence de faits nouveaux pertinents — Référence à la décision antérieure analysant le risque — Condition initiale maintenue pour assurer la présence de l’appelant — Demande de ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -871,7 +998,9 @@
 "Jury",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103aaa9e56d443707f57"
+"sujets_cle": "b39718103aaa9e56d443707f57",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -901,7 +1030,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a296a6ec226dd6a91"
+"sujets_cle": "b39718103a296a6ec226dd6a91",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -927,7 +1058,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a520b484d9bce7815"
+"sujets_cle": "b39718103a520b484d9bce7815",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1095,7 +1228,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a71bfca2b332c80a7"
+"sujets_cle": "b39718103a71bfca2b332c80a7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1122,7 +1257,23 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a4bd401f14cb43380"
+"sujets_cle": "b39718103a08e6f1154a9c8027",
+"historique": [
+{
+"ref": "2022 QCCA 110",
+"titre": "Guérard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca110/2022qcca110.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCA 110",
+"titre": "Guérard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca110/2022qcca110.html"
+}
+],
+"contexte": "permission d en appeler — plaignantes — conjointes — diffusion — verdicts"
 },
 {
 "col": "decisions",
@@ -1150,7 +1301,9 @@
 "Intoxication / intoxication extrême",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a87fb71eade2e6bd2"
+"sujets_cle": "b39718103a87fb71eade2e6bd2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1178,7 +1331,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a7ca97902368878a3"
+"sujets_cle": "b39718103a7ca97902368878a3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1480,7 +1635,20 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5f8f146f860f6519"
+"sujets_cle": "b39718103a5f8f146f860f6519",
+"suites": [
+{
+"ref": "2023 QCCA 10",
+"titre": "J.T. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca10/2023qcca10.html"
+},
+{
+"ref": "2023 QCCA 197",
+"titre": "J.T. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca197/2023qcca197.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Gestion de l’instance — Relevé du défaut de produire l’exposé — Pouvoir discrétionnaire de la Cour d’appel — L’appelant devait-il être relevé du défaut constaté en vertu de l’art. 59 al. 3 des Règles de la Cour d’appel du Québec en matière criminelle? — Requêtes non contestées, intérêt de la justice retenu — Relevé du défaut accordé | Procédure — Délais — Appels crim — Procédure — Appel criminel — Gestion de l’instance — Prolongation des délais pour l’exposé — L’appelant peut-il obtenir une nouvelle prolongation pour déposer son exposé? — Relevé du défaut de produire l’exposé et les documents de l’art. 60 des Règles de la Cour d’appel du Québec en matière criminelle — Référence à J.T. c. R., 2023 QCCA 10 — Délais de l’intimé ajustés — Requête accueillie, Délais "
 },
 {
 "col": "decisions",
@@ -2540,7 +2708,15 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a4e9864f9f9fbf25c"
+"sujets_cle": "b39718103a4e9864f9f9fbf25c",
+"suites": [
+{
+"ref": "2023 QCCA 101",
+"titre": "Tardif c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca101/2023qcca101.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Prolongation du délai — Art. 678(2) C.cr. — L’appréciation du bien-fondé du pourvoi doit-elle guider la prolongation du délai d’appel? — Lien entre autorisation et prolongation confirmé — R. c. Roberge et Napert c. R. appliqués — Critères non satisfaits par le requérant — Requête en prolongation du délai d’appel rejetée | Infractions criminelles et réglementaires — A"
 },
 {
 "col": "decisions",
@@ -3897,7 +4073,15 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad9ffcdfd9394706d"
+"sujets_cle": "b39718103ad9ffcdfd9394706d",
+"suites": [
+{
+"ref": "2022 QCCA 1418",
+"titre": "Alkhalil c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1418/2022qcca1418.html"
+}
+],
+"contexte": "Procédure — Appel en matière criminelle — Abandon de l’appel — Application de l’art. 683(3) C.cr. — Arts. 50 et 75 des Règles — Appelant en fuite — Preuve abondante de l’intimé — Référence à R. c. Perez, 2022 QCCA 144 — La Cour peut-elle déclarer l’appel abandonné dans ces circonstances? — Appel déclaré abandonné | Procédure — Représentation par avocat — Cessation d’occuper — Application de l’art."
 },
 {
 "col": "decisions",
@@ -4108,6 +4292,16 @@
 "sujets_cle": "b39718103a6f4abb0f6b65529f",
 "suites": [
 {
+"ref": "2022 QCCA 1539",
+"titre": "Landry c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1539/2022qcca1539.html"
+},
+{
+"ref": "2022 QCCA 1766",
+"titre": "Landry c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1766/2022qcca1766.html"
+},
+{
 "ref": "2023 QCCA 1102",
 "titre": "Landry c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1102/2023qcca1102.html"
@@ -4118,12 +4312,17 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1179/2023qcca1179.html"
 },
 {
+"ref": "2023 QCCA 767",
+"titre": "Landry c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca767/2023qcca767.html"
+},
+{
 "ref": "2024 CSC 2",
 "titre": "R. c. Landry",
 "url": "https://www.canlii.org/fr/ca/csc/doc/2024/2024csc2/2024csc2.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Code criminel, art. 679 — Faut-il démontrer des circonstances nouvelles pour modifier une condition de passeport? — Absence de faits nouveaux pertinents — Référence à la décision antérieure analysant le risque — Condition initiale maintenue pour assurer la présence de l’appelant — Demande de modifi — Infractions criminelles et réglementaires — Mise en liberté en appel — Article 679 C.cr. — Remise du passeport refusée — Critères de modification des conditions rappelés — Le requérant a‑t‑il démontré des circonstances nouvelles depuis la décision autorisant la mise en liberté? — Référence à Landry c. R., 2023 QCCA 767, et Landry c. R., 2022 QCCA 1539 — Absence de faits nouveaux, départ du Québec  — Infractions criminelles et réglementaires — Fraude — Éléments de l’infraction — Privation, lien de causalité — Policier déclaré coupable d’avoir fraudé son employeur — Mensonges et omission volontaire lors d’une évaluation par un médecin-arbitre — La privation et le lien de causalité suffisant étaient-ils établis ? — R. c. D’Amico mentionné — Déclaration de culpabilité confirmée — Appel reje"
+"contexte": "Procédure — Appels criminels — Mise en liberté en appel — Code criminel, art. 679(3) — Fardeau de la prépondérance des probabilités — Moyens non futiles, risque de fuite, intérêt public — La détention est-elle nécessaire pour maintenir la confiance du public? — R. c. Oland, 2017 CSC 17, paragr. 39, 40, 48 — Peine susceptible d’être purgée avant l’audition — Requête accueillie | Procédure — Caution — Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Changement important de circonstances requis — R. c. Pearson, R. c. Daniels — Le juge pouvait-il modifier l’ordonnance sans fait nouveau significatif? — Art. 679(1)c), 679(3) C.cr. — Contexte d’un refus antérieur d’obtempérer — Analyse de la fiabilité future — Requête en modification rejetée | Infr — Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Code criminel, art. 679 — Faut-il démontrer des circonstances nouvelles pour modifier une condition de passeport? — Absence de faits nouveaux pertinents — Référence à la décision antérieure analysant le risque — Condition initiale maintenue pour assurer la présence de l’appelant — Demande de "
 },
 {
 "col": "decisions",
