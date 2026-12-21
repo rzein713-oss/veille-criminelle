@@ -52,11 +52,16 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Preuve vidéo et numérique",
+"Expert",
 "Appel",
+"Remise",
 "Consentement",
+"Vol",
+"Fraude",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a644ad9a0c0d37355",
+"sujets_cle": "b39718103a08b852630a4e958c",
 "historique": [
 {
 "ref": "2018 QCCQ 2265",
@@ -71,7 +76,8 @@
 "titre": "R. c. Lefebvre",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq2265/2018qccq2265.html"
 }
-]
+],
+"contexte": "Infractions criminelles et réglementaires — Vol — Preuve circonstancielle — Art. 322, 334 Code criminel — Écarts « montant serveur » et « montant compteur » — Signature des pièces de 1$ et 2$ manquantes — La preuve documentaire suffit‑elle à établir l’appropriation frauduleuse hors de tout doute raisonnable? — Vidéo en cabine, déclarations incriminantes corroborantes — Déclarations de culpabilité "
 },
 {
 "col": "decisions",
@@ -2002,7 +2008,7 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103a9b6b76df75160d81",
+"sujets_cle": "b39718103a43c43eeaf60db3c2",
 "historique": [
 {
 "ref": "2018 QCCS 2521",
@@ -2117,7 +2123,8 @@
 "titre": "Roy c. Barreau du Québec",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca330/2022qcca330.html"
 }
-]
+],
+"contexte": "dispensées — appeler — prononcée — continuée — voué"
 },
 {
 "col": "decisions",

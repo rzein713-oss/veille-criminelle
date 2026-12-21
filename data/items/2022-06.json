@@ -4046,11 +4046,15 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Appel",
 "Arrêt des procédures",
-"Consentement"
+"Jury",
+"Remise",
+"Consentement",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a6fe834d4885da81b",
+"sujets_cle": "b39718103abfb3ca9ecf3f365b",
 "historique": [
 {
 "ref": "2018 QCCA 1144",
@@ -4065,7 +4069,8 @@
 "titre": "Accurso c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1144/2018qcca1144.html"
 }
-]
+],
+"contexte": "Procédure — Mise en liberté en appel — Intérêt public — Application de l’art. 679(3) C.cr. — Mise en balance force exécutoire et caractère révisable — La confiance du public serait-elle ébranlée par la mise en liberté? — Référence à R. c. Oland, R. c. Farinacci, Matteo c. R. — Absence de risque pour la sécurité, appel défendable, délais d’appel considérés — Mise en liberté accordée | Procédure — A"
 },
 {
 "col": "decisions",
@@ -4896,14 +4901,19 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
+"Charte 10a) (information des motifs)",
+"Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",
 "Enquête caution",
+"Détention pour fins d'enquête",
 "Preuve vidéo et numérique",
 "Appel",
 "Remise",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103a91c5751f08fed28f",
+"sujets_cle": "b39718103ae80a74f7873417f0",
 "suites": [
 {
 "ref": "2022 QCCA 936",
@@ -4911,7 +4921,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca936/2022qcca936.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Révision (art. 680 C.cr.) — Critère de filtrage tiré de R. c. Oland, par. 64 — La décision refusant la mise en liberté était-elle clairement injustifiée? — Référence à R. v. Ponney, R. v. K.M., R. v. Beairsto, R. v. St-Cloud — Analyse globale des facteurs, déférence au juge désigné — Demande de révision rejetée | Procédure — Ap"
+"contexte": "Droits et libertés — Charte canadienne — Arrestation et fouille — Art. 8, 9, 10a), 10b), 24(2) — Détention arbitraire constatée, pouvoir de fouille incident non applicable — La fouille du véhicule sans mandat viole-t-elle l’art. 8? — Mise en balance Grant, facteurs précisés dans R. c. Vu et R. c. Reilly — Profilage racial allégué, critères de Bombardier et R. c. Le — Requête accueillie en partie | — Infractions criminelles et réglementaires — Mise en liberté en appel — Révision (art. 680 C.cr.) — Critère de filtrage tiré de R. c. Oland, par. 64 — La décision refusant la mise en liberté était-elle clairement injustifiée? — Référence à R. v. Ponney, R. v. K.M., R. v. Beairsto, R. v. St-Cloud — Analyse globale des facteurs, déférence au juge désigné — Demande de révision rejetée | Procédure — Ap",
+"historique": [
+{
+"ref": "2022 QCCS 1227",
+"titre": "Charbonneau c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2022/2022qccs1227/2022qccs1227.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCS 1227",
+"titre": "Charbonneau c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2022/2022qccs1227/2022qccs1227.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -5110,7 +5135,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103af872baeb487d768a"
+"sujets_cle": "b39718103af872baeb487d768a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5136,7 +5163,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a831bc63551d8b66c"
+"sujets_cle": "b39718103a831bc63551d8b66c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5163,7 +5192,22 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a9bad6ab677cb37ee"
+"sujets_cle": "b39718103a9bad6ab677cb37ee",
+"historique": [
+{
+"ref": "2022 QCCQ 2213",
+"titre": "Director of Criminal and Penal Prosecutions c. Poehler",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq2213/2022qccq2213.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCQ 2213",
+"titre": "Director of Criminal and Penal Prosecutions c. Poehler",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2022/2022qccq2213/2022qccq2213.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -5191,7 +5235,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abbe5d0c77f55caec"
+"sujets_cle": "b39718103abbe5d0c77f55caec",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5217,7 +5263,9 @@
 "Bris de conditions (145)",
 "Appel"
 ],
-"sujets_cle": "b39718103a3245a4af427bba83"
+"sujets_cle": "b39718103a3245a4af427bba83",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5254,7 +5302,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1093/2023qcca1093.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Emprisonnement avec sursis — Violence conjugale et sécurité du public — Rapport présentenciel et dynamique de consommation — La dangerosité justificative du refus d’un emprisonnement dans la collectivité est-elle établie? — Évaluation des facteurs liés au risque relationnel — Refus fondé malgré les efforts de réhabilitation — Appel rejeté | Proc"
+"contexte": "Infractions criminelles et réglementaires — Peines — Emprisonnement avec sursis — Violence conjugale et sécurité du public — Rapport présentenciel et dynamique de consommation — La dangerosité justificative du refus d’un emprisonnement dans la collectivité est-elle établie? — Évaluation des facteurs liés au risque relationnel — Refus fondé malgré les efforts de réhabilitation — Appel rejeté | Proc",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

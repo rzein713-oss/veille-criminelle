@@ -1206,12 +1206,18 @@
 "Retrait de plaidoyer",
 "Remise",
 "Consentement",
+"Autrefois acquit / convict, Kienapple",
+"Armes à feu",
+"Menaces",
+"Voies de fait",
 "Peine (principes)",
+"Crédit pour détention présentencielle",
 "Délinquants autochtones (Gladue)",
 "Délinquants dangereux",
-"Ordonnances accessoires"
+"Ordonnances accessoires",
+"Sentence – armes"
 ],
-"sujets_cle": "b39718103a39f2c7b1d9a29c21",
+"sujets_cle": "b39718103a6622789c0da5ca63",
 "historique": [
 {
 "ref": "2022 QCCA 387",
@@ -1237,7 +1243,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca387/2022qcca387.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Peine — Les conclusions sur la culpabilité, la peine et l’ordonnance génétique justifient-elles une intervention? — Appel sur la culpabilité examiné à la lumière de R. c. Wong — Prélèvement génétique traité sous l’art. 487.051(1) C.cr. — Rapport de type Gladue ordonné selon l’art. 718.2e) C.cr. — Appel sur la culpabilité rejeté, Appel "
+"contexte": "Infractions criminelles et réglementaires — Délinquant à contrôler — Code criminel, art. 753.1 — Risque élevé de récidive violente établi — Application de R. c. Boutilier, R. c. Johnson et Guindon c. R. — Les trois conditions de l’art. 753.1 sont-elles remplies? — Antécédents de violence, évaluations VRAG et LS/CMI — Possibilité réelle de maîtrise dans la collectivité démontrée — Déclaration de dé — Infractions criminelles et réglementaires — Appels criminels — Peine — Les conclusions sur la culpabilité, la peine et l’ordonnance génétique justifient-elles une intervention? — Appel sur la culpabilité examiné à la lumière de R. c. Wong — Prélèvement génétique traité sous l’art. 487.051(1) C.cr. — Rapport de type Gladue ordonné selon l’art. 718.2e) C.cr. — Appel sur la culpabilité rejeté, Appel "
 },
 {
 "col": "decisions",
@@ -3881,13 +3887,16 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 12 (peine cruelle)",
 "Détention",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
 "Expert",
 "Appel",
 "Peine (principes)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103a483778beb1dd2776",
+"sujets_cle": "b39718103a5de60a280e7ddcf2",
 "historique": [
 {
 "ref": "2017 QCCQ 8440",
@@ -3912,7 +3921,8 @@
 "titre": "R. c. Auguste",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq1994/2018qccq1994.html"
 }
-]
+],
+"contexte": "Infractions criminelles et réglementaires — Délinquant dangereux — Critères de l’art. 753(1) C. cr. — Infraction constituant des sévices graves à la personne, récidive violente, indifférence marquée — Le délinquant doit-il être déclaré délinquant dangereux? — Référence à R. v. Johnson, R. v. Currie, R. v. Lyons, R. v. Steele — Application de 752 et 753(4)a) — Déclaration de délinquant dangereux, P — Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Application de l’art. 753(1)a)(i) à (iii) — Sévices graves à la personne établis — Répétition d’actes agressifs et incapacité de contrôle — Le comportement en détention peut-il fonder la dangerosité? — R. c. Currie, R. c. Jones cités — Application de l’art. 753(4)a) — Détention pour une période indéterminée ordonnée | Cons"
 },
 {
 "col": "decisions",

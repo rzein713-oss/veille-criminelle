@@ -283,6 +283,11 @@
 "route": false,
 "suites": [
 {
+"ref": "2021 QCCA 1868",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1868/2021qcca1868.html"
+},
+{
 "ref": "2024 QCCA 464",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca464/2024qcca464.html"
@@ -298,7 +303,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Applicabilité du régime aux omissions de se conformer à l’OSLD? — Code criminel, art. 752, 753, 753.1, 753(4.1) — R. v. Pascal appliqué — Portée des « sévices graves à la personne » précisée — Substitution de peines déterminées aux chefs non admissibles — Déclaration et peine indéterminée annulées pour ces chefs — Peines c — Procédure — Appel — Dépôt de mémoires — Requête en prolongation du dépôt de mémoires — Art. 82 R.C.a.Q.m.c. — Dossier d’appel et déclaration de mise en état — La Cour fixe-t-elle un nouveau délai pour le mémoire de l’intimé? — Production au greffe autorisée — Requête accueillie, Délai prorogé | Procédure — Délais — Prorogation — Absence de consentement de l’appelant — Charge de travail du procureu — Procédure — Pouvoirs de la Cour d’appel — Requête pour accès à un ordinateur — Cour d’appel statutaire, compétence définie législativement — La Cour peut-elle ordonner à un établissement fédéral de modifier ses pratiques d’accès informatique? — Administration carcérale et sécurité invoquées — Voies appropriées évoquées : Cour supérieure ou Cour fédérale — Transfert imminent rendant la demand",
+"contexte": "Procédure — Appels en matière pénale — Mise en liberté pendant l’appel — Critères de l’art. 679 C.cr. — Sécurité publique et confiance du public — Condamnation pour agression sexuelle et manquements à une OSLD — Décision antérieure sur le risque élevé citée — Le critère d’intérêt public justifie-t-il la détention? — Yombo c. R. 2020 QCCA 1738 — Demande de mise en liberté rejetée | Procédure — Déte — Infractions criminelles et réglementaires — Peines — Délinquant dangereux — Applicabilité du régime aux omissions de se conformer à l’OSLD? — Code criminel, art. 752, 753, 753.1, 753(4.1) — R. v. Pascal appliqué — Portée des « sévices graves à la personne » précisée — Substitution de peines déterminées aux chefs non admissibles — Déclaration et peine indéterminée annulées pour ces chefs — Peines c — Procédure — Appel — Dépôt de mémoires — Requête en prolongation du dépôt de mémoires — Art. 82 R.C.a.Q.m.c. — Dossier d’appel et déclaration de mise en état — La Cour fixe-t-elle un nouveau délai pour le mémoire de l’intimé? — Production au greffe autorisée — Requête accueillie, Délai prorogé | Procédure — Délais — Prorogation — Absence de consentement de l’appelant — Charge de travail du pr",
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Appel"
@@ -1067,7 +1072,15 @@
 "Informateur",
 "Drogue"
 ],
-"sujets_cle": "b39718103ad77b0e6f5c169fc1"
+"sujets_cle": "b39718103ad77b0e6f5c169fc1",
+"suites": [
+{
+"ref": "2021 QCCA 1789",
+"titre": "R. c. Rizzuto",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2021/2021qcca1789/2021qcca1789.html"
+}
+],
+"contexte": "Evidence — Search warrants — Excision rule — Whether intercepted law office communications must be excised from the ITO before reviewing the issuance of the warrant — Garofoli and Grant principles applied to exclude Charter‑infringing information — Distinction between facial and subfacial challenges addressed with World Bank Group v. Wallace — Police good faith cannot cleanse tainted content — App"
 },
 {
 "col": "decisions",
@@ -1203,7 +1216,15 @@
 "Charte 11 (délais)",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a74fb673bc8343f9e"
+"sujets_cle": "b39718103a74fb673bc8343f9e",
+"suites": [
+{
+"ref": "2022 CSC 17",
+"titre": "R. c. J.F.",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2022/2022csc17/2022csc17.html"
+}
+],
+"contexte": "Droits et libertés — Charte canadienne des droits et libertés — Procès dans un délai raisonnable — Charte canadienne des droits et libertés, art. 11b) — Requête en arrêt des procédures pour délai déraisonnable — Ordonnance de nouveau procès — Obligation de mesures proactives — Arrêt des procédures annulé, Affaire renvoyée pour continuation du procès | Constitution — Charte des droits — Portée temp"
 },
 {
 "col": "decisions",
@@ -3202,7 +3223,15 @@
 "sujets": [
 "Faits similaires / preuve de caractère"
 ],
-"sujets_cle": "b39718103a6d7b072782bb6f02"
+"sujets_cle": "b39718103a6d7b072782bb6f02",
+"suites": [
+{
+"ref": "2022 QCCA 401",
+"titre": "Poitras-Dallaire c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca401/2022qcca401.html"
+}
+],
+"contexte": "condamnations antérieures — antécédents judiciaires d un accusé — jury — preuve — similaires"
 },
 {
 "col": "decisions",
@@ -3338,12 +3367,17 @@
 "route": false,
 "suites": [
 {
+"ref": "2022 QCCA 290",
+"titre": "Theus c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca290/2022qcca290.html"
+},
+{
 "ref": "2026 QCCA 1107",
 "titre": "Theus c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1107/2026qcca1107.html"
 }
 ],
-"contexte": "Preuve — Expertises — ADN probabiliste — STR-MIX mis à jour — Mise à jour des calculs de probabilité — Admissibilité au second procès contestée — Le renforcement de MP4 rendait-il le procès inéquitable? — R. c. Richard appliqué — Agence du revenu du Québec c. Février distingué — Preuve déjà en dossier aux premiers débats — Absence de colmatage de brèche — Verdict confirmé | Droits et libertés — Ch",
+"contexte": "Infractions criminelles et réglementaires — Appel criminel — Nouveau procès — Admission d’une preuve de conduite indigne — R. c. Handy appliqué — Portée des comportements postérieurs à l’infraction — L’admissibilité fondée sur la seule propension était-elle erronée? — R. c. Calnen cité — R. c. Pickton distingué — Restriction des directives au jury jugée insuffisante — Condamnation annulée — Nouvea — Preuve — Expertises — ADN probabiliste — STR-MIX mis à jour — Mise à jour des calculs de probabilité — Admissibilité au second procès contestée — Le renforcement de MP4 rendait-il le procès inéquitable? — R. c. Richard appliqué — Agence du revenu du Québec c. Février distingué — Preuve déjà en dossier aux premiers débats — Absence de colmatage de brèche — Verdict confirmé | Droits et libertés — Ch",
 "sujets": [
 "Charte 24(2) (exclusion de la preuve)",
 "Jury"
@@ -3905,7 +3939,15 @@
 "Apparence de droit",
 "Sursis"
 ],
-"sujets_cle": "b39718103a79bd3a0c6262cead"
+"sujets_cle": "b39718103a79bd3a0c6262cead",
+"suites": [
+{
+"ref": "2022 QCCA 360",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca360/2022qcca360.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Compétence de la Cour d’appel après refus d’autorisation par un juge unique en matière sommaire — La Cour peut-elle statuer sur une requête rejetée en vertu de l’art. 675(4) C.cr.? — Schéma d’appel de la partie XXVII rappelé — Brassard c. R., R. c. Graton — Cour incompétente, Requête rejetée | Infractions criminelles et réglementaires — Appels sommaires — Applicabili"
 },
 {
 "col": "decisions",
@@ -4012,7 +4054,15 @@
 "Non-responsabilité criminelle (troubles mentaux)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3baa3e6b9efbc0c1"
+"sujets_cle": "b39718103a3baa3e6b9efbc0c1",
+"suites": [
+{
+"ref": "2022 CSC 23",
+"titre": "R. c. Bissonnette",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2022/2022csc23/2022csc23.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Inadmissibilité à la libération conditionnelle — Code criminel, art. 745.51 — Meurtres multiples au premier degré — Cumul consécutif de périodes de 25 ans — Emprisonnement à perpétuité sans possibilité réaliste de libération conditionnelle — Pourvoi rejeté | Droits et libertés — Charte canadienne des droits et libertés, art. 1"
 },
 {
 "col": "decisions",
@@ -4513,7 +4563,15 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ab4d1c06232fd556f"
+"sujets_cle": "b39718103ab4d1c06232fd556f",
+"suites": [
+{
+"ref": "2022 QCCA 499",
+"titre": "Chahinian c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca499/2022qcca499.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Déclarations de culpabilité et peines — Permission d’appeler accordée en partie — Appels sur la culpabilité et sur la peine — Norme de déférence rappelée — Les verdicts sont-ils affectés par une erreur manifeste et déterminante? — Pouvoir d’intervention limité, motifs suffisants — Ordonnance de se livrer aux autorités — Appels rejetés | Preuve —"
 },
 {
 "col": "decisions",
@@ -4795,7 +4853,15 @@
 "Possession conjointe",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103af73b0e4f0019dd9f"
+"sujets_cle": "b39718103af73b0e4f0019dd9f",
+"suites": [
+{
+"ref": "2022 QCCA 452",
+"titre": "Brideau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca452/2022qcca452.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Stupéfiants — Possession en vue de trafic — LRCDAS, art. 5(2), 5(3)a), 4(1), 4(5) — Perquisition au domicile, saisie de crack et de marijuana — Éléments de connaissance et contrôle — Les déclarations de culpabilité de possession en vue de trafic doivent-elles être confirmées? — Analyse globale des circonstances — Culpabilités maintenues, Appels rejetés |"
 },
 {
 "col": "decisions",
