@@ -291,7 +291,15 @@
 "Appel",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a24ac65f829fb5227"
+"sujets_cle": "b39718103a24ac65f829fb5227",
+"suites": [
+{
+"ref": "2021 QCCA 1421",
+"titre": "Drolet c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1421/2021qcca1421.html"
+}
+],
+"contexte": "Droits et libertés — Droit à l’assistance d’un avocat — Première occasion raisonnable — Charte, art. 10b) — Attente jusqu’au poste justifiée par la sécurité et la confidentialité — Taylor, paragr. 31, 33, Tremblay, paragr. 50 — Les policiers pouvaient-ils différer l’accès à l’avocat jusqu’au poste? — Absence de diligence fautive de l’accusé — Aucune violation constatée sur ce point | Droits et lib"
 },
 {
 "col": "decisions",
@@ -2395,12 +2403,17 @@
 "route": false,
 "suites": [
 {
+"ref": "2021 QCCA 1379",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1379/2021qcca1379.html"
+},
+{
 "ref": "2022 QCCA 360",
 "titre": "Cozak c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca360/2022qcca360.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Compétence de la Cour d’appel après refus d’autorisation par un juge unique en matière sommaire — La Cour peut-elle statuer sur une requête rejetée en vertu de l’art. 675(4) C.cr.? — Schéma d’appel de la partie XXVII rappelé — Brassard c. R., R. c. Graton — Cour incompétente, Requête rejetée | Infractions criminelles et réglementaires — Appels sommaires — Applicabili",
+"contexte": "Procédure — Appels — Autorisation d’appel — Code criminel, art. 839 — Deuxième palier d’appel, importance pour l’administration de la justice, questions de droit seulement — Les moyens soulevés justifient-ils l’autorisation d’appel en poursuite sommaire? — Références à Kiki c. R., Blais c. R., R. v. R.R. — Autorisation refusée | Preuve — Expertise — Admissibilité — Application de R. c. Mohan — Rap — Procédure — Appels criminels — Compétence de la Cour d’appel après refus d’autorisation par un juge unique en matière sommaire — La Cour peut-elle statuer sur une requête rejetée en vertu de l’art. 675(4) C.cr.? — Schéma d’appel de la partie XXVII rappelé — Brassard c. R., R. c. Graton — Cour incompétente, Requête rejetée | Infractions criminelles et réglementaires — Appels sommaires — Applicabili",
 "sujets": [
 "Charte 11 (délais)",
 "Communication de la preuve (Stinchcombe)",
