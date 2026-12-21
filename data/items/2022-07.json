@@ -1244,7 +1244,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103a8a2559cdbc4314d1"
+"sujets_cle": "b39718103a8a2559cdbc4314d1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1271,7 +1273,9 @@
 "Homicide / meurtre",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6fc375de3aa905a1"
+"sujets_cle": "b39718103a6fc375de3aa905a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1300,7 +1304,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103ac2d908ce1d0e8aa7"
+"sujets_cle": "b39718103ac2d908ce1d0e8aa7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1374,13 +1380,36 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Délais remorqueuse (saisie du véhicule)",
+"Confessions",
+"Déclarations",
 "Crédibilité (W.(D.))",
 "Appel",
+"Arrêt des procédures",
+"Autrefois acquit / convict, Kienapple",
+"Infractions sexuelles envers les enfants",
+"Fraude",
 "Peine (principes)",
 "Sursis",
 "Peine minimale obligatoire"
 ],
-"sujets_cle": "b39718103abca6fab9815069b9"
+"sujets_cle": "b39718103a627ecbb05c26e219",
+"historique": [
+{
+"ref": "2020 QCCQ 12239",
+"titre": "R. c. Monchamp",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq12239/2020qccq12239.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCQ 12239",
+"titre": "R. c. Monchamp",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq12239/2020qccq12239.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Éléments des infractions — Loi de 2001 sur l’accise, art. 32, 216 — Loi sur les douanes, art. 153, 159 — L’intention spécifique et la connaissance coupable sont-elles établies? — Comportements au poste frontalier — Indices circonstanciels concordants — Déclarations incriminantes — Exploitation d’une entreprise de transport — Culpabilité prononcée, Arrêt "
 },
 {
 "col": "decisions",
@@ -1406,7 +1435,9 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Appel"
 ],
-"sujets_cle": "b39718103aac935563e1317a08"
+"sujets_cle": "b39718103aac935563e1317a08",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1441,7 +1472,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2023/2023qcca1595/2023qcca1595.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Proportionnalité — Détermination de la peine — Erreurs de principe dans l’identification des facteurs aggravants — Double emploi de l’âge de la victime et gravité objective — La peine de deux ans moins un jour était-elle manifestement non indiquée? — Références à R. c. Friesen, R. c. Lacasse, R. c. Parranto — Peine substituée à douze mois avec s"
+"contexte": "Infractions criminelles et réglementaires — Peines — Proportionnalité — Détermination de la peine — Erreurs de principe dans l’identification des facteurs aggravants — Double emploi de l’âge de la victime et gravité objective — La peine de deux ans moins un jour était-elle manifestement non indiquée? — Références à R. c. Friesen, R. c. Lacasse, R. c. Parranto — Peine substituée à douze mois avec s",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1468,7 +1501,9 @@
 "Contrainte",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103ad6353fba5ea361c7"
+"sujets_cle": "b39718103ad6353fba5ea361c7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1529,7 +1564,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1371/2022qcca1371.html"
 }
 ],
-"contexte": "Procédure — Appels pénaux provinciaux — Permission d’appeler — Critère de l’art. 291 C.p.p. — La demande soulève-t-elle une question de droit méritant l’attention de la Cour? — Fonction de filtrage, impact sur l’administration de la justice, erreur évidente — Gariépy c. Autorité des marchés financiers et Hammami c. Agence du revenu du Québec cités — Absence de chance raisonnable de succès démontré"
+"contexte": "Procédure — Appels pénaux provinciaux — Permission d’appeler — Critère de l’art. 291 C.p.p. — La demande soulève-t-elle une question de droit méritant l’attention de la Cour? — Fonction de filtrage, impact sur l’administration de la justice, erreur évidente — Gariépy c. Autorité des marchés financiers et Hammami c. Agence du revenu du Québec cités — Absence de chance raisonnable de succès démontré",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1593,7 +1630,9 @@
 "Appel",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aabb7ce47058bec36"
+"sujets_cle": "b39718103aabb7ce47058bec36",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1622,7 +1661,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a6ab079cf626c3cf8"
+"sujets_cle": "b39718103a6ab079cf626c3cf8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1710,12 +1751,18 @@
 "Preuve vidéo et numérique",
 "Appel",
 "LSJPA (adolescents)",
+"Consentement",
+"Autrefois acquit / convict, Kienapple",
+"Drogue",
+"Possession",
+"Possession conjointe",
+"Voies de fait",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ae74cc5e181e69d9b",
+"sujets_cle": "b39718103a7fa1f856fb895298",
 "suites": [
 {
 "ref": "2022 QCCA 1035",
@@ -1723,7 +1770,32 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1035/2022qcca1035.html"
 }
 ],
-"contexte": "Procédure — Compétence — Mise en liberté en attendant l’issue d’une demande d’autorisation — Art. 679(1)c) C.cr. — Avis déposé, mémoire non produit — Un avis de demande d’autorisation suffit-il pour saisir le juge? — Jurisprudence constante citée, R. v. Zundel, R. c. Vermacchia, Lepage c. R. — Ambiguïté textuelle reconnue — Choix d’entendre la requête malgré l’incomplétude — Demande de mise en lib"
+"contexte": "Infractions criminelles et réglementaires — Exploitation sexuelle d’un adolescent — Autorité, confiance ou dépendance — Application de l’art. 153 C.cr. — La relation faisait‑elle naître une situation d’autorité, de confiance ou de dépendance invalidant tout consentement? — R. c. Audet appliqué — Invitation à se toucher confirmée, R. c. Fong cité — Attouchements et exploitation établis — Déclaratio — Infractions criminelles et réglementaires — Détermination de la peine — Infractions sexuelles contre un adolescent — Application des art. 718, 718.01, 718.2 — Dénonciation et dissuasion priment pour victime mineure — La jurisprudence sur les enfants s’applique-t‑elle aux adolescents? — R. c. L. (J.-J.), R. c. Bergeron, Blondeau c. R. — Facteurs aggravants nombreux, peu d’atténuants — Peine globale — Procédure — Compétence — Mise en liberté en attendant l’issue d’une demande d’autorisation — Art. 679(1)c) C.cr. — Avis déposé, mémoire non produit — Un avis de demande d’autorisation suffit-il pour saisir le juge? — Jurisprudence constante citée, R. v. Zundel, R. c. Vermacchia, Lepage c. R. — Ambiguïté textuelle reconnue — Choix d’entendre la requête malgré l’incomplétude — Demande de mise ",
+"historique": [
+{
+"ref": "2019 QCCQ 11267",
+"titre": "R. c. Croisetière",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq11267/2019qccq11267.html"
+},
+{
+"ref": "2019 QCCQ 11268",
+"titre": "R. c. Croisetière",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq11268/2019qccq11268.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCQ 11267",
+"titre": "R. c. Croisetière",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq11267/2019qccq11267.html"
+},
+{
+"ref": "2019 QCCQ 11268",
+"titre": "R. c. Croisetière",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq11268/2019qccq11268.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1751,7 +1823,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103aea59cb34058c0a83"
+"sujets_cle": "b39718103aea59cb34058c0a83",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1777,7 +1851,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6482d096cc4202b0"
+"sujets_cle": "b39718103a6482d096cc4202b0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1896,7 +1972,9 @@
 "Absolution",
 "Sursis"
 ],
-"sujets_cle": "b39718103a40859badc26142f4"
+"sujets_cle": "b39718103a40859badc26142f4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1924,7 +2002,122 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103a9b6b76df75160d81"
+"sujets_cle": "b39718103a9b6b76df75160d81",
+"historique": [
+{
+"ref": "2018 QCCS 2521",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018qccs2521/2018qccs2521.html"
+},
+{
+"ref": "2019 QCCS 4048",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs4048/2019qccs4048.html"
+},
+{
+"ref": "2021 QCCS 1107",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2021/2021qccs1107/2021qccs1107.html"
+},
+{
+"ref": "2021 QCCS 2510",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2021/2021qccs2510/2021qccs2510.html"
+},
+{
+"ref": "2018 QCCA 1374",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1374/2018qcca1374.html"
+},
+{
+"ref": "2019 QCCA 2052",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2052/2019qcca2052.html"
+},
+{
+"ref": "2022 QCCA 330",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca330/2022qcca330.html"
+},
+{
+"ref": "2019 QCCS 204",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs204/2019qccs204.html"
+},
+{
+"ref": "2018 QCCA 1311",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1311/2018qcca1311.html"
+},
+{
+"ref": "2017 QCCS 6008",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs6008/2017qccs6008.html"
+},
+{
+"ref": "2018 QCCQ 5635",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq5635/2018qccq5635.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCS 6008",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs6008/2017qccs6008.html"
+},
+{
+"ref": "2018 QCCA 1311",
+"titre": "Roy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1311/2018qcca1311.html"
+},
+{
+"ref": "2018 QCCA 1374",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1374/2018qcca1374.html"
+},
+{
+"ref": "2018 QCCQ 5635",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq5635/2018qccq5635.html"
+},
+{
+"ref": "2018 QCCS 2521",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018qccs2521/2018qccs2521.html"
+},
+{
+"ref": "2019 QCCA 2052",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2052/2019qcca2052.html"
+},
+{
+"ref": "2019 QCCS 204",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs204/2019qccs204.html"
+},
+{
+"ref": "2019 QCCS 4048",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs4048/2019qccs4048.html"
+},
+{
+"ref": "2021 QCCS 1107",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2021/2021qccs1107/2021qccs1107.html"
+},
+{
+"ref": "2021 QCCS 2510",
+"titre": "Barreau du Québec c. Roy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2021/2021qccs2510/2021qccs2510.html"
+},
+{
+"ref": "2022 QCCA 330",
+"titre": "Roy c. Barreau du Québec",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca330/2022qcca330.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1979,7 +2172,9 @@
 "Appel",
 "Entrave"
 ],
-"sujets_cle": "b39718103abcf1027c9bb8c4b7"
+"sujets_cle": "b39718103abcf1027c9bb8c4b7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2009,7 +2204,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a1ee1c75574881da3"
+"sujets_cle": "b39718103a1ee1c75574881da3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2035,7 +2232,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a36686561d1c1d0b7"
+"sujets_cle": "b39718103a36686561d1c1d0b7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2066,7 +2265,9 @@
 "Consentement",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a17594fb492927bf0"
+"sujets_cle": "b39718103a17594fb492927bf0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2094,7 +2295,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a6fecd65c1746c5f0"
+"sujets_cle": "b39718103a6fecd65c1746c5f0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2205,7 +2408,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3c52b487a89fd644"
+"sujets_cle": "b39718103a3c52b487a89fd644",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2230,7 +2435,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2d2bead094cd1c68"
+"sujets_cle": "b39718103a2d2bead094cd1c68",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2264,7 +2471,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca29/2024qcca29.html"
 }
 ],
-"contexte": "Procédure — Appel criminel — Modification des moyens — Requête pour permission d’amender — Déférence à la formation saisie du fond — Absence d’opposition de l’intimé considérée — La demande de modification doit-elle être tranchée par la formation? — C.cr., art. 675(1)a)(ii) mentionné pour le contexte de l’autorisation — R.c.a.Q.m.c., gestion de l’instance d’appel — Requête déférée à la formation |"
+"contexte": "Procédure — Appel criminel — Modification des moyens — Requête pour permission d’amender — Déférence à la formation saisie du fond — Absence d’opposition de l’intimé considérée — La demande de modification doit-elle être tranchée par la formation? — C.cr., art. 675(1)a)(ii) mentionné pour le contexte de l’autorisation — R.c.a.Q.m.c., gestion de l’instance d’appel — Requête déférée à la formation |",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2291,7 +2500,9 @@
 "LSJPA (adolescents)",
 "Consentement"
 ],
-"sujets_cle": "b39718103a8a1c734cdef90bd4"
+"sujets_cle": "b39718103a8a1c734cdef90bd4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2314,11 +2525,40 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Crédibilité (W.(D.))",
 "Dossiers de tiers (O'Connor/Mills)",
 "Appel",
+"LSJPA (adolescents)",
+"Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a47f8c706ef29cbf5"
+"sujets_cle": "b39718103a5ce5003937a64704",
+"historique": [
+{
+"ref": "2021 QCCA 1472",
+"titre": "Chevalier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1472/2021qcca1472.html"
+},
+{
+"ref": "2021 QCCQ 8288",
+"titre": "R. c. Chevalier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq8288/2021qccq8288.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCA 1472",
+"titre": "Chevalier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1472/2021qcca1472.html"
+},
+{
+"ref": "2021 QCCQ 8288",
+"titre": "R. c. Chevalier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2021/2021qccq8288/2021qccq8288.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Autorisation d’appel — Déclaration de culpabilité — Code criminel, art. 675(1)a)(ii) — Critères d’autorisation examinés — Les moyens d’appel proposés soulèvent-ils une question défendable? — Allégations fondées sur l’al. 686(1)a)iii) C.cr. — Requête accueillie et portée de l’appel circonscrite — Autorisation d’appel accordée | Preuve — Appel — Nouvelle preuve — Code  — Infractions criminelles et réglementaires — Infractions sexuelles contre adolescents — Chefs multiples — Attouchements sexuels, agression sexuelle, services sexuels — Quels chefs sont établis et quelles décisions s’ensuivent? — Application de R. c. W. (D.), R. c. Hibbert, R. c. Nedelcu — Code criminel, art. 153(1)a), 271(1)a), 286.1(2) — Culpabilité prononcée sous 153(1)a), arrêt conditionnel sous"
 },
 {
 "col": "decisions",
@@ -2351,7 +2591,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103adf3876a866847472"
+"sujets_cle": "b39718103adf3876a866847472",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2381,7 +2623,9 @@
 "Récusation",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103acb22665426498463"
+"sujets_cle": "b39718103acb22665426498463",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2472,7 +2716,9 @@
 "Voies de fait",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a36c15da46ef50659"
+"sujets_cle": "b39718103a36c15da46ef50659",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2497,7 +2743,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0e158f04b5963cd7"
+"sujets_cle": "b39718103a0e158f04b5963cd7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2526,7 +2774,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a7cad83c9e592e366"
+"sujets_cle": "b39718103a7cad83c9e592e366",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2549,11 +2799,39 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Identification",
+"Déclarations",
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a821df2d91c07e0ff"
+"sujets_cle": "b39718103a6a62dd8a1d4e420c",
+"historique": [
+{
+"ref": "2022 QCCA 506",
+"titre": "Chénard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca506/2022qcca506.html"
+},
+{
+"ref": "2022 QCCA 883",
+"titre": "Chénard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca883/2022qcca883.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2022 QCCA 506",
+"titre": "Chénard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca506/2022qcca506.html"
+},
+{
+"ref": "2022 QCCA 883",
+"titre": "Chénard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca883/2022qcca883.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Prolongation de délai — Critères pratiques — Intention d’interjeter appel dans le délai, diligence, absence de préjudice indu — L’intérêt de la justice justifie-t-il la prorogation? — Application de l’art. 678(2) C.cr. — Admissions du ministère public déterminantes — Décisions sommaires et actes criminels liés — Prolongation accordée | Infractions criminelles et régl — Infractions criminelles et réglementaires — Mise en liberté en appel — Détention avant la peine — Application combinée des art. 523(2) et 679(3) C.cr. — Règle de retenue rappelée, I.M. c. R. — Le sérieux des moyens d’appel justifie-t-il la remise en liberté avant la peine? — Considération du délai jusqu’au prononcé — Intérêt public apprécié — R. v. N.A.A. citée — Mise en liberté ordonnée | Procédu"
 },
 {
 "col": "decisions",
@@ -2634,7 +2912,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103ad840e823c6a745a7"
+"sujets_cle": "b39718103ad840e823c6a745a7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2671,7 +2951,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2024/2024qcca1125/2024qcca1125.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Mise en liberté provisoire — Conditions — Pouvoir de modification en appel — Code criminel, art. 679 — R.C.a.Q.m.c., art. 33 — Antécédents de modifications mentionnés, Hamel c. R. 2022 QCCA 995, 2022 QCCA 1044, 2023 QCCA 1533 — Le maintien du couvre-feu peut-il être assoupli pour motifs professionnels? — Exception de travail encadrée, période déterminée "
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté provisoire — Conditions — Pouvoir de modification en appel — Code criminel, art. 679 — R.C.a.Q.m.c., art. 33 — Antécédents de modifications mentionnés, Hamel c. R. 2022 QCCA 995, 2022 QCCA 1044, 2023 QCCA 1533 — Le maintien du couvre-feu peut-il être assoupli pour motifs professionnels? — Exception de travail encadrée, période déterminée ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2712,7 +2994,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1294/2022qcca1294.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Autorisation — Deuxième niveau d’appel — Art. 839(1) Code criminel — Critères de R c. Huneault et R. c. Lebel rappelés — Autorisation n’accordée qu’avec parcimonie selon Bouchard c. R. — Les motifs du requérant soulèvent-ils des questions de droit seulement? — Seuil non atteint — Requête en autorisation rejetée | Procédure — Autorisation d’appel — Art. 839(1) Code cr"
+"contexte": "Procédure — Appels criminels — Autorisation — Deuxième niveau d’appel — Art. 839(1) Code criminel — Critères de R c. Huneault et R. c. Lebel rappelés — Autorisation n’accordée qu’avec parcimonie selon Bouchard c. R. — Les motifs du requérant soulèvent-ils des questions de droit seulement? — Seuil non atteint — Requête en autorisation rejetée | Procédure — Autorisation d’appel — Art. 839(1) Code cr",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2770,7 +3054,9 @@
 "Peine (principes)",
 "Délinquants autochtones (Gladue)"
 ],
-"sujets_cle": "b39718103a56f4757b40c25433"
+"sujets_cle": "b39718103a56f4757b40c25433",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2881,7 +3167,9 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103ac9806718a912d061"
+"sujets_cle": "b39718103ac9806718a912d061",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2935,7 +3223,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a282081ed73c0fa6e"
+"sujets_cle": "b39718103a282081ed73c0fa6e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2967,7 +3257,9 @@
 "Infractions sexuelles envers les enfants",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a0c7300680ae9eaf7"
+"sujets_cle": "b39718103a0c7300680ae9eaf7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2998,7 +3290,9 @@
 "Violence conjugale",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103ab8de6688606fd91e"
+"sujets_cle": "b39718103ab8de6688606fd91e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3048,7 +3342,23 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4fe2faf1c4fc3f2c"
+"sujets_cle": "b39718103a598fcd14e913a20e",
+"historique": [
+{
+"ref": "2021 QCCA 518",
+"titre": "Kafando c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca518/2021qcca518.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCA 518",
+"titre": "Kafando c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca518/2021qcca518.html"
+}
+],
+"contexte": "Procédure — Appel criminel — Pouvoirs de la Cour d’appel — Code criminel, absence de mécanisme de révision interne — La Cour peut-elle rétracter le jugement d’une juge siégeant seule refusant une prorogation? — Distinction avec les recours prévus au Code criminel — Irrecevabilité du recours en rétractation dans le cadre criminel — Appel inexistant, Formation sans compétence — Appel rejeté | Procéd"
 },
 {
 "col": "decisions",
@@ -3073,7 +3383,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5853bfcff909b07e"
+"sujets_cle": "b39718103a5853bfcff909b07e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3109,7 +3421,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1565/2022qcca1565.html"
 }
 ],
-"contexte": "Procédure — Appels pénaux provinciaux — Permission d’appeler — Art. 291 C.p.p. — Critère de la « question de droit seulement » — Question de droit mérite-t-elle l’attention de la Cour? — Filtrage, impact sur l’administration de la justice, erreur évidente — Gariépy c. Autorité des marchés financiers appliqué — Hammami c. Agence du revenu du Québec mentionné — Absence de question déterminante démon"
+"contexte": "Procédure — Appels pénaux provinciaux — Permission d’appeler — Art. 291 C.p.p. — Critère de la « question de droit seulement » — Question de droit mérite-t-elle l’attention de la Cour? — Filtrage, impact sur l’administration de la justice, erreur évidente — Gariépy c. Autorité des marchés financiers appliqué — Hammami c. Agence du revenu du Québec mentionné — Absence de question déterminante démon",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3135,7 +3449,9 @@
 "Appel",
 "Récusation"
 ],
-"sujets_cle": "b39718103aa6a3d8f3ff5b19c9"
+"sujets_cle": "b39718103aa6a3d8f3ff5b19c9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3161,7 +3477,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a51799ccf027a763a"
+"sujets_cle": "b39718103a51799ccf027a763a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3220,7 +3538,9 @@
 "Agression sexuelle",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a656c9b4a5d85dc59"
+"sujets_cle": "b39718103a656c9b4a5d85dc59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3255,7 +3575,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1338/2022qcca1338.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Compétence du greffier — L’art. 77 R.C.a.Q.m.c. permet-il au greffier de proroger un délai fixé par la Cour? — Délai qualifié de « délai imparti par les règles » — Renvoi à l’art. 42 R.C.a.Q.m.c. pour le dépôt du mémoire — Contestation de l’intimé écartée — Portée des pouvoirs du greffier confirmée — Compétence confirmée | Procédure — Appels criminels — Prolongation "
+"contexte": "Procédure — Appels criminels — Compétence du greffier — L’art. 77 R.C.a.Q.m.c. permet-il au greffier de proroger un délai fixé par la Cour? — Délai qualifié de « délai imparti par les règles » — Renvoi à l’art. 42 R.C.a.Q.m.c. pour le dépôt du mémoire — Contestation de l’intimé écartée — Portée des pouvoirs du greffier confirmée — Compétence confirmée | Procédure — Appels criminels — Prolongation ",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
