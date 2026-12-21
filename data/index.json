@@ -1,12 +1,12 @@
 {
- "mis_a_jour": "2026-12-21T19:54+00:00",
+ "mis_a_jour": "2026-12-21T20:04+00:00",
  "total": 18115,
  "comptes": {
-  "juridique-criminel": 35,
-  "presse-criminel": 546,
-  "presse-penal": 31,
   "decisions-criminel": 15593,
   "decisions-penal": 1906,
+  "presse-criminel": 546,
+  "juridique-criminel": 35,
+  "presse-penal": 31,
   "juridique-penal": 4
  },
  "mois": [

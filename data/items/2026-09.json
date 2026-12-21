@@ -880,18 +880,18 @@
 "reference": "2026 QCCQ 4716",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-24",
-"resume": "La Cour du Québec se prononce en matière de procès criminel (chefs multiples). Éléments de contexte : leurre, exploitation sexuelle, agressions sexuelles; collusion, contamination, indépendance des versions; valeur probante, effet préjudiciable.",
+"resume": "M. Martel faisait face à de multiples chefs d'accusation, notamment de leurre, d'exploitation sexuelle et d'agressions sexuelles, à l'égard de plaignantes. Il a nié les accusations et a présenté une version disculpatoire.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4716/2026qccq4716.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4716",
 "trouve_le": "2026-09-24",
 "source_resume": "Infractions criminelles et réglementaires — Procès criminel — Chefs multiples — Leurre, exploitation sexuelle, agressions sexuelles — Code criminel, art. 172.1, 153, 271, 151, 152, 171.1, 163.1 — Le poursuivant a-t-il prouvé hors de tout doute raisonnable les éléments essentiels ? — Témoignages des plaignantes retenus, version disculpatoire généralement rejetée — Culpabilité déclarée sur la majorité des chefs, acquittements sur certains chefs | Preuve — Faits similaires — Admissibilité — R. c. Handy, R. c. Shearing, R. v. Ateyah — Collusion, contamination, indépendance des versions — La preuve de faits similaires est-elle admissible entre les chefs d’accusation ? — Valeur probante, effet préjudiciable — Modus operandi, intention criminelle, réfutation d’accident et d’impossibilité — Preuve de faits similaires admise en partie, preuve relative à E.B. écartée pour usage inter-chefs | Preuve — Norme de preuve — Doute raisonnable — R. c. W.(D.), R. c. Lifchus, R. c. Kruk, R. c. Villaroman, Foomani c. R. — Crédibilité, fiabilité, contradictions, version évolutive — L’évaluation globale des témoignages respecte-t-elle le hors de tout doute raisonnable ? — Témoignage de l’accusé jugé peu fiable — Doutes retenus pour certains chefs, preuve suffisante pour la majorité | Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Code criminel, art. 271, 273.1, 273.2 — R. c. G.F., R. c. Chase, R. c. Ewanchuk, R. c. Rioux, R. c. Barton — Absence de consentement et…",
-"questions": "Le poursuivant a-t-il prouvé hors de tout doute raisonnable les éléments essentiels? La preuve de faits similaires est-elle admissible entre les chefs d’accusation? L’évaluation globale des témoignages respecte-t-elle le hors de tout doute raisonnable?",
-"resultat": "version disculpatoire généralement rejetée; acquittements sur certains chefs",
+"questions": "Le poursuivant a-t-il prouvé hors de tout doute raisonnable les éléments essentiels des infractions reprochées ? La preuve de faits similaires est-elle admissible entre les chefs d'accusation ? L'évaluation globale des témoignages respecte-t-elle la norme du doute raisonnable ?",
+"resultat": "L'accusé a été déclaré coupable sur la majorité des chefs d'accusation et acquitté sur certains autres.",
 "dispositions": "Code criminel, art. 172.1, 153, 271, 151, 152, 171.1, 163.1; Code criminel, art. 271, 273.1, 273.2",
-"faits": "La Cour du Québec se prononce en matière de procès criminel (chefs multiples). Éléments de contexte : leurre, exploitation sexuelle, agressions sexuelles; collusion, contamination, indépendance des versions; valeur probante, effet préjudiciable.",
-"motifs": "Preuve de faits similaires admise en partie, preuve relative à E.B. écartée pour usage inter-chefs. Crédibilité, fiabilité, contradictions, version évolutive. Doutes retenus pour certains chefs, preuve suffisante pour la majorité. Jurisprudence appliquée : R. c. Handy; R. c. Shearing; R. v. Ateyah; R. c. W.(D.).",
+"faits": "M. Martel faisait face à de multiples chefs d'accusation, notamment de leurre, d'exploitation sexuelle et d'agressions sexuelles, à l'égard de plaignantes. Il a nié les accusations et a présenté une version disculpatoire.",
+"motifs": "Le tribunal a retenu les témoignages des plaignantes tout en rejetant généralement la version disculpatoire de l'accusé jugée peu fiable, appliquant les critères jurisprudentiels relatifs à la crédibilité, à la fiabilité et à la preuve de faits similaires. La preuve de faits similaires a été admise en partie, tandis que celle relative à E.B. a été écartée pour un usage inter-chefs, permettant de conclure à la culpabilité sur la majorité des chefs tout en accordant le bénéfice du doute sur certains autres.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -902,7 +902,14 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a6453862302b3b294"
+"sujets_cle": "b39718103aa93977d45faf6598",
+"en": {
+"questions": "Did the Crown prove the essential elements of the offenses beyond a reasonable doubt? Is similar fact evidence admissible between the counts? Did the global assessment of the testimonies respect the standard of proof beyond a reasonable doubt?",
+"faits": "Mr. Martel faced multiple charges, including luring, sexual exploitation, and sexual assaults against complainants. He denied the allegations and presented an exculpatory version.",
+"motifs": "The court accepted the testimonies of the complainants while generally rejecting the accused's exculpatory version, which was deemed unreliable, applying jurisprudential criteria concerning credibility, reliability, and similar fact evidence. Similar fact evidence was partially admitted, while the evidence relating to E.B. was excluded for cross-count use, leading to findings of guilt on the majority of counts while granting the benefit of the doubt on certain others.",
+"resultat": "The accused was found guilty on the majority of the charges and acquitted on certain others."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -910,18 +917,18 @@
 "reference": "2026 QCCQ 4626",
 "tribunal": "Chambre de la jeunesse",
 "date": "2026-09-24",
-"resume": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière de détermination de la peine (infractions sexuelles contre les enfants). Éléments de contexte : abus de confiance, vulnérabilité d’une adolescente; disponibilité et convenance; seuil de moins de deux ans.",
+"resume": "L'adolescent était accusé d'infractions sexuelles commises à l'encontre d'une adolescente vulnérable, caractérisées par un abus de confiance. L'intéressé a nié les faits reprochés tout au long de la procédure.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4626/2026qccq4626.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4626",
 "trouve_le": "2026-09-24",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Infractions sexuelles contre les enfants — Code criminel, art. 718, 718.1, 718.2, 718.01 — R. c. Friesen, Sheppard, R. c. Cloutier — La peine est-elle proportionnelle à la gravité et à la responsabilité morale? — Abus de confiance, vulnérabilité d’une adolescente — Harmonisation avec la jurisprudence — Emprisonnement imposé | Procédure — Emprisonnement avec sursis — Disponibilité et convenance — Code criminel, art. 742.1 — Lajoie c. R., R. c. Dubois — Le Tribunal devait-il considérer une peine à purger dans la collectivité comme sanction légalement possible? — Seuil de moins de deux ans — Dénonciation et dissuasion prépondérantes — Sursis écarté | Droits et libertés — Droits fondamentaux — Maintien de l’innocence — A.M. c. R. — Le Tribunal peut-il traiter le déni des faits comme circonstance aggravante à la peine? — Déni qualifié facteur neutre — Absence de responsabilisation considérée dans l’analyse — Préservation des droits fondamentaux de l’accusé — Peine déterminée sans pénalisation du déni | Procédure — Ordonnances accessoires — Protection du public — Code criminel, art. 161 — Une ordonnance en vertu de l’art. 161 est-elle nécessaire dans les circonstances du dossier? — Interdiction jugée non nécessaire — Mesure refusée malgré la nature sexuelle de l’infraction — Protection du public évaluée — Ordonnance refusée",
-"questions": "La peine est-elle proportionnelle à la gravité et à la responsabilité morale? Le Tribunal devait-il considérer une peine à purger dans la collectivité comme sanction légalement possible? Le Tribunal peut-il traiter le déni des faits comme circonstance aggravante à la peine? Une ordonnance en vertu de l’art. 161 est-elle nécessaire dans les circonstances du dossier?",
-"resultat": "Emprisonnement imposé; Emprisonnement avec sursis; Sursis écarté; Mesure refusée malgré la nature sexuelle de l’infraction; Ordonnance refusée",
+"questions": "La peine imposée à l'adolescent est-elle proportionnelle à la gravité de l'infraction et à sa responsabilité morale? Le Tribunal devait-il considérer une peine purgée dans la collectivité comme une sanction légalement possible? Le Tribunal peut-il traiter le déni des faits comme une circonstance aggravante lors de la détermination de la peine? Une ordonnance en vertu de l'article 161 du Code criminel est-elle nécessaire dans les circonstances?",
+"resultat": "Une peine d'emprisonnement a été imposée, tandis que le sursis et l'ordonnance accessoire ont été refusés.",
 "dispositions": "Code criminel, art. 718, 718.1, 718.2, 718.01; Code criminel, art. 742.1; Code criminel, art. 161",
-"faits": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière de détermination de la peine (infractions sexuelles contre les enfants). Éléments de contexte : abus de confiance, vulnérabilité d’une adolescente; disponibilité et convenance; seuil de moins de deux ans.",
-"motifs": "Harmonisation avec la jurisprudence. Dénonciation et dissuasion prépondérantes. Déni qualifié facteur neutre. Absence de responsabilisation considérée dans l’analyse. Jurisprudence appliquée : R. c. Friesen; R. c. Cloutier; Lajoie c. R; R. c. Dubois.",
+"faits": "L'adolescent était accusé d'infractions sexuelles commises à l'encontre d'une adolescente vulnérable, caractérisées par un abus de confiance. L'intéressé a nié les faits reprochés tout au long de la procédure.",
+"motifs": "Le Tribunal a appliqué les principes de détermination de la peine prévus aux articles 718 et suivants du Code criminel, en tenant compte de la jurisprudence applicable, notamment R. c. Friesen et R. c. Cloutier, tout en écartant l'emprisonnement avec sursis en raison de la prépondérance de la dénonciation et de la dissuasion. Il a jugé que le déni des faits constitue un facteur neutre qui ne peut aggraver la peine, préservant ainsi les droits fondamentaux de l'accusé en matière de maintien de l'innocence. Enfin, après avoir évalué la protection du public, le Tribunal a conclu que l'ordonnance accessoire visée à l'article 161 du Code criminel n'était pas nécessaire.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -929,7 +936,14 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103aa57525fc8c94990d"
+"sujets_cle": "b39718103af89f97bc4784280c",
+"en": {
+"questions": "Is the sentence imposed on the young person proportionate to the gravity of the offence and moral responsibility? Should the Court have considered a conditional sentence as a legally available sanction? Can the Court treat the denial of the facts as an aggravating factor in sentencing? Is an order pursuant to section 161 of the Criminal Code necessary under the circumstances?",
+"faits": "The young person was accused of sexual offences committed against a vulnerable teenage girl, characterized by an abuse of trust. The individual denied the alleged facts throughout the proceedings.",
+"motifs": "The Court applied the sentencing principles set out in sections 718 et seq. of the Criminal Code, taking into account applicable jurisprudence such as R. v. Friesen and R. v. Cloutier, while dismissing a conditional sentence due to the predominance of denunciation and deterrence. It held that the denial of the facts constitutes a neutral factor that cannot aggravate the sentence, thereby preserving the accused's fundamental rights regarding the presumption of innocence. Finally, after assessing public protection, the Court concluded that the ancillary order under section 161 of the Criminal Code was not necessary.",
+"resultat": "A sentence of imprisonment was imposed, while the conditional sentence and the ancillary order were refused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",

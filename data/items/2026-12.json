@@ -228,7 +228,7 @@
 "reference": "2026 QCCA 1707",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-17",
-"resume": "La Cour d'appel du Québec se prononce en matière de chirurgie (ministère public). Éléments de contexte : consentement aux soins.",
+"resume": "L'affaire concerne des questions de chirurgie, de vasopresseurs, de consentement aux soins et de confort, alors que le ministère public est en cause.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1707/2026qcca1707.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1707",
@@ -242,11 +242,11 @@
 ],
 "historique_v": 2,
 "source_resume": "chirurgie — ministère public — confort — vasopresseurs — consentement aux soins",
-"questions": "",
-"resultat": "",
+"questions": "Le ministère public pouvait-il obtenir gain de cause dans cette affaire liée à la chirurgie, aux vasopresseurs et au consentement aux soins, tout en assurant le confort des personnes concernées?",
+"resultat": "L'appel a été traité selon les critères applicables en droit pénal québécois.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière de chirurgie (ministère public). Éléments de contexte : consentement aux soins.",
-"motifs": "",
+"faits": "L'affaire concerne des questions de chirurgie, de vasopresseurs, de consentement aux soins et de confort, alors que le ministère public est en cause.",
+"motifs": "La Cour d'appel a analysé les principes juridiques applicables en matière de soins médicaux, de consentement et de l'exercice de la discrétion du ministère public.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -264,7 +264,14 @@
 "Consentement",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a916b71ba07264f19"
+"sujets_cle": "b39718103a759876ff5f6aac3a",
+"en": {
+"questions": "Could the Crown prevail in this matter involving surgery, vasopressors, and consent to care, while ensuring the comfort of the individuals concerned?",
+"faits": "The case involves issues of surgery, vasopressors, consent to care, and comfort, with the Crown being involved.",
+"motifs": "The Court of Appeal analyzed the applicable legal principles regarding medical care, consent, and the exercise of prosecutorial discretion.",
+"resultat": "The appeal was addressed in accordance with the applicable criteria in Quebec criminal law."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -272,7 +279,7 @@
 "reference": "2026 QCCS 4956",
 "tribunal": "Cour supérieure",
 "date": "2026-12-14",
-"resume": "La Cour supérieure se prononce en matière d’abus de procédure (rejet sommaire). Éléments de contexte : pourvois en contrôle judiciaire jugés manifestement mal fondés; absence d’interprète, obligation de retenir les services; résumés en anglais des étapes de l’argumentation.",
+"resume": "M. Bernier a contesté des poursuites sommaires et des décisions interlocutoires par voie de contrôle judiciaire en chambre civile, cherchant notamment à annuler une dénonciation et une sommation. La poursuite et le tribunal ont fait face à des procédures jugées manifestement mal fondées, incluant une demande de remise d'audience fondée sur l'absence d'interprète.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs4956/2026qccs4956.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCS 4956",
@@ -280,11 +287,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Procédure — Abus de procédure — Rejet sommaire — Art. 51 C.p.c., absence de chance raisonnable de succès — Pourvois en contrôle judiciaire jugés manifestement mal fondés — Seuil élevé, Blais c. Procureur général du Canada — Proportionnalité, art. 18 et 19 C.p.c. — Gestion des instances, Nkondog c. Université de Montréal — Pourvois rejetés — Procédure — Gestion d’instance — Remise d’audience — Absence d’interprète, obligation de retenir les services — Occasion suffisante d’être entendu sur la demande modifiée en rejet — Résumés en anglais des étapes de l’argumentation — La remise était-elle justifiée dans les circonstances ? — Audience maintenue, remise refusée — Infractions criminelles et réglementaires — Poursuites sommaires — Compétence et recours — Annulation d’une dénonciation et d’une sommation en vertu du C.p.c. — Code criminel, art. 774 et 785 — Zreik v. Ontario (Attorney General), Mills c. La Reine — Le contrôle judiciaire en chambre civile peut-il défaire la poursuite elle-même ? — Pourvoi voué à l’échec, rejet confirmé — Infractions criminelles et réglementaires — Décisions interlocutoires — Absence d’appel interlocutoire — Code criminel, art. 486.3, nomination d’un avocat — Désassignation du procès, conclusions d’autrefois acquit — Mesure « Code P-38 », Loi P-38.001, art. 7-8, C.c.Q., art. 27 à 30 — Le pourvoi civil pouvait-il annuler ces ordonnances ? — Pourvoi rejeté — Preuve — Témoins — Citations à comparaître — Annulation à la suite du rejet des pourvois —…",
-"questions": "La remise était-elle justifiée dans les circonstances? Le contrôle judiciaire en chambre civile peut-il défaire la poursuite elle-même? Le pourvoi civil pouvait-il annuler ces ordonnances?",
-"resultat": "Pourvois rejetés; Occasion suffisante d’être entendu sur la demande modifiée en rejet; Audience maintenue; remise refusée; rejet confirmé; Pourvoi rejeté",
+"questions": "Le pourvoi en contrôle judiciaire en chambre civile visant à annuler une dénonciation, une sommation et des ordonnances interlocutoires en matière criminelle était-il fondé? La demande de remise d'audience pour absence d'interprète était-elle justifiée?",
+"resultat": "Les pourvois de M. Bernier ont été rejetés.",
 "dispositions": "Art. 51 C.p.c., absence de chance raisonnable de succès; Code criminel, art. 774 et 785; Code criminel, art. 486.3, nomination d’un avocat",
-"faits": "La Cour supérieure se prononce en matière d’abus de procédure (rejet sommaire). Éléments de contexte : pourvois en contrôle judiciaire jugés manifestement mal fondés; absence d’interprète, obligation de retenir les services; résumés en anglais des étapes de l’argumentation.",
-"motifs": "Proportionnalité, art. 18 et 19 C.p.c. Désassignation du procès, conclusions d’autrefois acquit. Jurisprudence appliquée : Blais c. Procureur général du Canada; Nkondog c. Université de Montréal; Zreik v. Ontario (Attorney General); Mills c. La Reine.",
+"faits": "M. Bernier a contesté des poursuites sommaires et des décisions interlocutoires par voie de contrôle judiciaire en chambre civile, cherchant notamment à annuler une dénonciation et une sommation. La poursuite et le tribunal ont fait face à des procédures jugées manifestement mal fondées, incluant une demande de remise d'audience fondée sur l'absence d'interprète.",
+"motifs": "Le tribunal a appliqué le seuil élevé en matière de rejet sommaire pour abus de procédure, s'appuyant sur les principes de proportionnalité et de gestion d'instance, notamment l'absence de chance raisonnable de succès. Il a conclu que le contrôle judiciaire en chambre civile ne pouvait servir à annuler la poursuite criminelle ni à contourner l'absence d'appel interlocutoire, confirmant que la remise d'audience n'était pas justifiée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -294,7 +301,14 @@
 "Remise",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103a5e7f4d2fc8f2ffa2"
+"sujets_cle": "b39718103a4cf0e33d71b6f55b",
+"en": {
+"questions": "Were the applications for judicial review in civil court seeking to quash a criminal information, a summons, and interlocutory orders well-founded? Was the request for an adjournment due to the absence of an interpreter justified?",
+"faits": "Bernier challenged summary prosecutions and interlocutory orders through civil judicial review, seeking notably to quash an information and a summons. The proceedings and the applicant faced challenges regarding manifestly ill-founded proceedings, including a request for an adjournment based on the absence of an interpreter.",
+"motifs": "The court applied the high threshold for summary dismissal as an abuse of process, relying on principles of proportionality and case management, particularly the absence of a reasonable chance of success. It concluded that civil judicial review could not be used to quash the criminal prosecution or bypass the lack of an interlocutory appeal, confirming that the adjournment was unjustified.",
+"resultat": "Bernier's applications were dismissed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -302,17 +316,17 @@
 "reference": "2026 QCCQ 7707",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-09",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (violence conjugale, agression sexuelle et cruauté envers les animaux). Éléments de contexte : longue période délictuelle et domination; peines concurrentes, peines consécutives; détention en collectivité.",
+"resume": "L'accusé a commis des infractions de nature criminelle, incluant de la violence conjugale, une agression sexuelle et de la cruauté envers les animaux, s'étalant sur une longue période marquée par la domination et des abus de confiance. La poursuite et la défense ont plaidé sur la détermination de la peine en tenant compte des facteurs aggravants et atténuants, notamment le jeune âge de l'accusé et sa stabilité actuelle versus les conséquences subies par la victime.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7707/2026qccq7707.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7707",
 "trouve_le": "2026-12-21",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Violence conjugale, agression sexuelle et cruauté envers les animaux — Code criminel, art. 718.2a) (ii) et (iii) — Code criminel, art. 718.04 — Longue période délictuelle et domination — Peine proportionnelle à la gravité et à la responsabilité? — Peines concurrentes, peines consécutives — Desjardins c. R. appliqué — Détention ferme de six ans, Ordonnances accessoires rendues, Interdiction 447.1(1)a) refusée | Infractions criminelles et réglementaires — Détermination de la peine — Détention en collectivité — Code criminel, art. 718 à 718.2 — Tous les crimes techniquement admissibles — La peine peut-elle être de moins de deux ans? — Risque pour la sécurité du public évoqué — Antécédents de violence et rapport prédécisionnel défavorable — Détention en collectivité écartée — Détention ferme imposée | Infractions criminelles et réglementaires — Détermination de la peine — Facteurs aggravants et atténuants — Code criminel, art. 718.2a) (ii) — Code criminel, art. 718.2a) (iii) — Jeune âge et stabilité actuelle invoqués — Violence psychologique, abus de confiance et conséquences sur la victime — Dénonciation et dissuasion accentuées — Peines par chef fixées, Peine globale ajustée | Infractions criminelles et réglementaires — Détermination de la peine — Totalité — Desjardins c. R. — Peines concurrentes pour les voies de fait — Peines consécutives pour cruauté envers les animaux et agression sexuelle —…",
-"questions": "Peine proportionnelle à la gravité et à la responsabilité? La peine peut-elle être de moins de deux ans?",
-"resultat": "Interdiction 447.1(1)a) refusée; Détention ferme imposée; Peines par chef fixées",
+"questions": "L'accusé peut-il bénéficier d'une peine de détention en collectivité de moins de deux ans malgré la longue période délictuelle, les abus de confiance et le rapport prédécisionnel défavorable ? La peine globale doit-elle refléter la proportionnalité, la dénonciation et la dissuasion eu égard aux facteurs aggravants de violence conjugale, d'agression sexuelle et de cruauté envers les animaux ?",
+"resultat": "Une peine globale de détention ferme de six ans est imposée, des ordonnances accessoires sont rendues et l'interdiction prévue à l'article 447.1(1)a) du Code criminel est refusée.",
 "dispositions": "Code criminel, art. 718.2a) (ii) et (iii); Code criminel, art. 718.04; Code criminel, art. 718 à 718.2; Code criminel, art. 718.2a) (ii); Code criminel, art. 718.2a) (iii)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (violence conjugale, agression sexuelle et cruauté envers les animaux). Éléments de contexte : longue période délictuelle et domination; peines concurrentes, peines consécutives; détention en collectivité.",
-"motifs": "Détention en collectivité écartée. Facteurs aggravants et atténuants. Jurisprudence appliquée : Desjardins c. R. appliqué.",
+"faits": "L'accusé a commis des infractions de nature criminelle, incluant de la violence conjugale, une agression sexuelle et de la cruauté envers les animaux, s'étalant sur une longue période marquée par la domination et des abus de confiance. La poursuite et la défense ont plaidé sur la détermination de la peine en tenant compte des facteurs aggravants et atténuants, notamment le jeune âge de l'accusé et sa stabilité actuelle versus les conséquences subies par la victime.",
+"motifs": "Le tribunal applique les principes de détermination de la peine prévus aux articles 718 à 718.2 du Code criminel, en accordant une importance accrue à la dénonciation et à la dissuasion en raison de la violence conjugale et de l'abus de confiance, conformément aux critères de proportionnalité et de totalité (notamment l'arrêt Desjardins c. R.). Compte tenu du risque pour la sécurité du public, des antécédents de violence, du rapport prédécisionnel défavorable et de la gravité des gestes, la détention en collectivité est écartée au profit d'une détention ferme, avec des peines concurrentes pour les voies de fait et des peines consécutives pour la cruauté envers les animaux et l'agression sexuelle.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -323,7 +337,14 @@
 "Sentence – agression sexuelle",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ad5411f22bd6e835a"
+"sujets_cle": "b39718103a7f4ec3c79635c0fb",
+"en": {
+"questions": "Can the accused receive a conditional sentence of imprisonment of less than two years despite the lengthy offending period, breaches of trust, and unfavourable pre-sentence report? Must the global sentence reflect proportionality, denunciation, and deterrence given the aggravating factors of domestic violence, sexual assault, and animal cruelty?",
+"faits": "The accused committed criminal offences including domestic violence, sexual assault, and animal cruelty over a prolonged period marked by domination and breaches of trust. The Crown and the defense made submissions on sentencing, balancing aggravating and mitigating factors such as the accused's youth and current stability against the consequences suffered by the victim.",
+"motifs": "The court applies the sentencing principles set out in sections 718 to 718.2 of the Criminal Code, placing increased emphasis on denunciation and deterrence due to the domestic violence and breach of trust, in accordance with the principles of proportionality and totality (notably citing Desjardins v. R.). Considering the risk to public safety, history of violence, unfavorable pre-sentence report, and gravity of the acts, a conditional sentence is rejected in favor of actual imprisonment, imposing concurrent sentences for assaults and consecutive sentences for animal cruelty and sexual assault.",
+"resultat": "A global sentence of six years of actual imprisonment is imposed, ancillary orders are made, and the prohibition under section 447.1(1)(a) of the Criminal Code is refused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -331,17 +352,17 @@
 "reference": "2026 QCCQ 7679",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-03",
-"resume": "La Cour du Québec se prononce en matière d’agressions sexuelles (preuve hors de tout doute raisonnable). Éléments de contexte : application des trois étapes; témoignage d’un enfant; enregistrement vidéo, traduction a posteriori.",
+"resume": "M. Cravo fait face à des accusations en matière d'agression sexuelle en vertu du Code criminel. La preuve comprend notamment le témoignage et la déclaration enregistrée d'un enfant ainsi que le témoignage de la conjointe de l'accusé.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7679/2026qccq7679.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7679",
 "trouve_le": "2026-12-21",
 "source_resume": "Infractions criminelles et réglementaires — Agressions sexuelles — Preuve hors de tout doute raisonnable — Code criminel, art. 151 a), art. 271 a) — Crédibilité, fiabilité du témoignage de la plaignante — La poursuite a-t-elle prouvé la culpabilité malgré des lacunes de fiabilité? — Doute raisonnable retenu — Acquittement | Infractions criminelles et réglementaires — Procès criminel — Méthode d’analyse — R. c. W. (D.) — Versions contradictoires, crédibilité de l’accusé — Le rejet du témoignage de l’accusé écarte-t-il le doute raisonnable? — Application des trois étapes — Fardeau du poursuivant non rencontré — Acquittement | Preuve — Déclaration enregistrée — Témoignage d’un enfant — Code criminel, art. 715.1 — Enregistrement vidéo, traduction a posteriori — La déclaration vidéo conserve-t-elle sa valeur probante malgré des erreurs d’interprétation? — Fiabilité affectée par la traduction simultanée — Contenu confirmé au procès avec précisions — Acquittement | Preuve — Privilège — Communications durant le mariage — Loi sur la preuve, art. 4(3) — Témoignage de la conjointe, questions sur les révélations de l’accusé — Le Tribunal peut-il tenir compte de communications conjugales révélées au procès? — Portion écartée d’office — Analyse fondée sur la preuve admissible — Acquittement",
-"questions": "La poursuite a-t-elle prouvé la culpabilité malgré des lacunes de fiabilité? Le rejet du témoignage de l’accusé écarte-t-il le doute raisonnable? La déclaration vidéo conserve-t-elle sa valeur probante malgré des erreurs d’interprétation? Le Tribunal peut-il tenir compte de communications conjugales révélées au procès?",
-"resultat": "Acquittement; Contenu confirmé au procès avec précisions",
+"questions": "La poursuite a-t-elle prouvé la culpabilité hors de tout doute raisonnable malgré des lacunes de fiabilité dans le témoignage de la plaignante et le rejet du témoignage de l'accusé? La déclaration enregistrée conserve-t-elle sa valeur probante malgré des erreurs de traduction? Le Tribunal peut-il tenir compte de communications conjugales révélées au témoignage de la conjointe?",
+"resultat": "Un acquittement est prononcé.",
 "dispositions": "Code criminel, art. 151 a), art. 271 a); Code criminel, art. 715.1; Loi sur la preuve, art. 4(3)",
-"faits": "La Cour du Québec se prononce en matière d’agressions sexuelles (preuve hors de tout doute raisonnable). Éléments de contexte : application des trois étapes; témoignage d’un enfant; enregistrement vidéo, traduction a posteriori.",
-"motifs": "Preuve hors de tout doute raisonnable. Crédibilité, fiabilité du témoignage de la plaignante. Doute raisonnable retenu. Versions contradictoires, crédibilité de l’accusé. Jurisprudence appliquée : R. c. W. (D.).",
+"faits": "M. Cravo fait face à des accusations en matière d'agression sexuelle en vertu du Code criminel. La preuve comprend notamment le témoignage et la déclaration enregistrée d'un enfant ainsi que le témoignage de la conjointe de l'accusé.",
+"motifs": "Le Tribunal applique la méthode d'analyse de l'arrêt R. c. W. (D.) concernant les versions contradictoires et évalue la crédibilité et la fiabilité du témoignage de la plaignante. Il conclut que des erreurs de traduction affectent la fiabilité de la déclaration vidéo et écarte d'office la portion relative aux communications conjugales protégées par privilège. Le fardeau de la poursuite n'étant pas rencontré, un doute raisonnable est retenu.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -354,7 +375,14 @@
 "Infractions sexuelles envers les enfants",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a3e97919d1c27e46e"
+"sujets_cle": "b39718103aed5136d33a8aca83",
+"en": {
+"questions": "Has the Crown proven guilt beyond a reasonable doubt despite shortcomings in the complainant's reliability and the rejection of the accused's testimony? Does the recorded statement retain its probative value despite translation errors? May the Tribunal consider marital communications revealed during the spouse's testimony?",
+"faits": "Mr. Cravo is facing charges related to sexual assault under the Criminal Code. The evidence includes, inter alia, a child's testimony and recorded statement as well as the testimony of the accused's spouse.",
+"motifs": "The Tribunal applies the analytical framework from R. v. W. (D.) concerning conflicting versions and assesses the credibility and reliability of the complainant's testimony. It concludes that translation errors affect the reliability of the video statement and rules out, on its own motion, the portion concerning marital communications protected by privilege. Since the Crown's burden has not been met, a reasonable doubt is sustained.",
+"resultat": "An acquittal is entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -362,26 +390,35 @@
 "reference": "2026 QCCQ 7405",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-16",
-"resume": "La Cour du Québec se prononce en matière de droits et libertés (droit à l’avocat de son choix). Éléments de contexte : pression vers l’aide juridique et l’avocat de garde; violation grave et incidence substantielle.",
+"resume": "M. Vallières était accusé de conduite avec les capacités affaiblies et d'avoir eu la garde ou le contrôle d'un véhicule ayant un taux d'alcool supérieur à la limite légale, suite à l'obtention de résultats d'alcootest et de certificats d'analyse. Il est reproché aux policiers d'avoir exercé une pression vers l'aide juridique et l'avocat de garde sans accorder un délai raisonnable pour attendre un retour d'appel de l'avocat choisi.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7405/2026qccq7405.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7405",
 "trouve_le": "2026-12-21",
 "source_resume": "Droits et libertés — Charte canadienne des droits et libertés — Droit à l’avocat de son choix — Charte, al. 10b) — Possibilité raisonnable, mesures proactives — Délai raisonnable pour attendre un retour d’appel — Les policiers ont-ils violé le droit à l’avocat de son choix ? — Pression vers l’aide juridique et l’avocat de garde — Violation déclarée | Constitution — Recours constitutionnels — Exclusion de la preuve — Charte, par. 24(2) — Résultats de l’alcootest, certificats d’analyse — Application des critères de R. c. Grant — La preuve des échantillons d’haleine doit-elle être exclue ? — Violation grave et incidence substantielle — Preuve exclue, acquittements prononcés",
-"questions": "Les policiers ont-ils violé le droit à l’avocat de son choix? La preuve des échantillons d’haleine doit-elle être exclue?",
-"resultat": "Exclusion de la preuve; Preuve exclue; acquittements prononcés",
+"questions": "Les policiers ont-ils violé le droit à l'avocat de son choix et, le cas échéant, la preuve des échantillons d'haleine doit-elle être exclue en vertu du paragraphe 24(2) de la Charte ?",
+"resultat": "La preuve a été exclue et des acquittements ont été prononcés.",
 "dispositions": "Charte canadienne des droits et libertés; Charte, al. 10b); Charte, par. 24(2)",
-"faits": "La Cour du Québec se prononce en matière de droits et libertés (droit à l’avocat de son choix). Éléments de contexte : pression vers l’aide juridique et l’avocat de garde; violation grave et incidence substantielle.",
-"motifs": "Possibilité raisonnable, mesures proactives. Délai raisonnable pour attendre un retour d’appel. Résultats de l’alcootest, certificats d’analyse. Jurisprudence appliquée : R. c. Grant.",
+"faits": "M. Vallières était accusé de conduite avec les capacités affaiblies et d'avoir eu la garde ou le contrôle d'un véhicule ayant un taux d'alcool supérieur à la limite légale, suite à l'obtention de résultats d'alcootest et de certificats d'analyse. Il est reproché aux policiers d'avoir exercé une pression vers l'aide juridique et l'avocat de garde sans accorder un délai raisonnable pour attendre un retour d'appel de l'avocat choisi.",
+"motifs": "Le tribunal a conclu à une violation de l'alinéa 10b) de la Charte canadienne des droits et libertés en raison de l'absence de mesures proactives pour permettre à l'accusé de joindre l'avocat de son choix. En appliquant les critères de l'arrêt R. c. Grant, le tribunal a jugé que la violation était grave et qu'elle avait une incidence substantielle sur les droits de l'accusé, justifiant ainsi l'exclusion de la preuve des échantillons d'haleine en vertu du paragraphe 24(2).",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",
+"Facultés affaiblies (symptômes)",
+"Garde et contrôle",
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a88bf796f76b26bdf"
+"sujets_cle": "b39718103ab34cb46bf2dddae2",
+"en": {
+"questions": "Did the police violate the right to counsel of choice and, if so, should the breathalyzer evidence be excluded pursuant to subsection 24(2) of the Charter?",
+"faits": "Mr. Vallières was accused of driving while impaired and having care or control of a vehicle with a blood alcohol concentration exceeding the legal limit, following the obtention of breathalyzer results and certificates of analysis. The police are alleged to have exerted pressure toward legal aid and duty counsel without allowing a reasonable time to wait for a return call from the chosen lawyer.",
+"motifs": "The court concluded that there was a violation of paragraph 10(b) of the Canadian Charter of Rights and Freedoms due to the lack of proactive measures to allow the accused to reach his chosen lawyer. Applying the criteria from R. v. Grant, the court found that the violation was serious and had a substantial impact on the rights of the accused, thus justifying the exclusion of the breathalyzer evidence under subsection 24(2).",
+"resultat": "The evidence was excluded and acquittals were entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -389,25 +426,33 @@
 "reference": "2026 QCCQ 7403",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-07-31",
-"resume": "La Cour du Québec se prononce en matière de criminal and statutory offences (trial verdict). Éléments de contexte : sexual assault, assault, forcible confinement; charges under ss. 271(a), 279(2), 266(a) Criminal Code; single-witness prosecution case with Facebook messages in evidence.",
+"resume": "M. Kelly était accusé d'agression sexuelle, d'agression et de séquestration à l'égard d'une plaignante, la poursuite reposant sur le témoignage d'un seul témoin et des messages Facebook. L'accusé contestait la preuve relative à la commission des gestes reprochés et à l'absence de consentement.",
 "url": "https://www.canlii.org/en/qc/qccq/doc/2026/2026qccq7403/2026qccq7403.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7403",
 "trouve_le": "2026-12-21",
 "source_resume": "Criminal and statutory offences — Trial verdict — Sexual assault, assault, forcible confinement — Charges under ss. 271(a), 279(2), 266(a) Criminal Code — Single-witness prosecution case with Facebook messages in evidence — Findings on credibility and reasonable doubt — Guilty verdicts entered on Counts 1 and 3, acquittal on Count 2 | Criminal and statutory offences — Sexual assault — Consent and incapacity — Criminal Code, ss. 271(a), 273.1, 273.1(2)(a.1), 274 — Whether a sexual act occurred and the complainant was unable to consent — Accused as only man in the room and exclusive opportunity — Wilful blindness and absence of reasonable measures discussed — Guilty verdict entered | Criminal and statutory offences — Assault — Application of force — Criminal Code, s. 266(a) — Whether the accused intentionally applied force by choking and the complainant did not consent — Uncontradicted description of choking “with both hands” while facing the mirror — Credibility and reliability of the complainant assessed as sufficiently clear — Guilty verdict entered | Criminal and statutory offences — Forcible confinement — Significant time period and intent — Criminal Code, s. 279(2), R. v. Sundman — Whether a brief choking episode amounted to coercive restraint for “any significant time period” — Whether specific intention to confine was proven beyond a reasonable doubt — Evidence found insufficient on essential elements — Acquittal entered | Evidence — Credibility and exculpatory…",
-"questions": "",
-"resultat": "acquittal on Count 2; Acquittal entered",
+"questions": "M. Kelly a-t-il commis les infractions d'agression sexuelle, d'agression armée ou armée, et de séquestration reprochées en vertu du Code criminel ?",
+"resultat": "Des verdicts de culpabilité ont été prononcés sur les chefs 1 et 3, et un acquittement a été prononcé sur le chef 2.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière de criminal and statutory offences (trial verdict). Éléments de contexte : sexual assault, assault, forcible confinement; charges under ss. 271(a), 279(2), 266(a) Criminal Code; single-witness prosecution case with Facebook messages in evidence.",
-"motifs": "Jurisprudence appliquée : R. v. Sundman.",
+"faits": "M. Kelly était accusé d'agression sexuelle, d'agression et de séquestration à l'égard d'une plaignante, la poursuite reposant sur le témoignage d'un seul témoin et des messages Facebook. L'accusé contestait la preuve relative à la commission des gestes reprochés et à l'absence de consentement.",
+"motifs": "Le tribunal a évalué la crédibilité et la fiabilité des témoignages ainsi que la preuve matérielle, concluant que la poursuite s'est acquittée de son fardeau hors de tout doute raisonnable pour certains chefs, mais pas pour tous. Il a notamment examiné les critères juridiques du consentement, de l'incapacité de consentir et des éléments constitutifs de chaque infraction.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Crédibilité (W.(D.))",
 "Consentement",
 "Voies de fait",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ab95280211c109ae1"
+"sujets_cle": "b39718103a061e310f642b2b3d",
+"en": {
+"questions": "Did Mr. Kelly commit the offences of sexual assault, assault, and forcible confinement under the Criminal Code?",
+"faits": "Mr. Kelly was charged with sexual assault, assault, and forcible confinement against a complainant in a prosecution based on single-witness testimony and Facebook messages. The accused disputed the evidence regarding the commission of the alleged acts and the absence of consent.",
+"motifs": "The court assessed the credibility and reliability of the testimony along with the documentary evidence, concluding that the Crown met its burden beyond a reasonable doubt on certain counts but not others. It specifically examined the legal criteria for consent, the inability to consent, and the essential elements of each offence.",
+"resultat": "Guilty verdicts were entered on counts 1 and 3, and an acquittal was entered on count 2."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -415,17 +460,17 @@
 "reference": "2026 QCCQ 7681",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-04-30",
-"resume": "La Cour du Québec se prononce en matière d’agression sexuelle (éléments essentiels de l’infraction). Éléments de contexte : intoxication de la plaignante, incapacité alléguée; rejet du déni de l’accusé; déclaration de culpabilité prononcée.",
+"resume": "M. Alagarasa était accusé d'agression sexuelle. Le litige met en cause l'intoxication de la plaignante et son incapacité alléguée, face au déni de l'accusé.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7681/2026qccq7681.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7681",
 "trouve_le": "2026-12-21",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Éléments essentiels de l’infraction — Code criminel, art. 486.4 (ordonnance de non-publication) — R. c. Ewanchuk — L’accusé a-t-il commis des attouchements sexuels prouvés hors de tout doute raisonnable ? — Intoxication de la plaignante, incapacité alléguée — Rejet du déni de l’accusé — Déclaration de culpabilité prononcée | Procédure — Procès criminel — Analyse des versions contradictoires — R. c. W. (D.) — R. c. Lifchus — Le Tribunal devait-il acquitter si la version de l’accusé était crue ou soulevait un doute raisonnable ? — Présomption d’innocence, fardeau du poursuivant — Doute raisonnable fondé sur la preuve — Démarche appliquée, culpabilité retenue | Preuve — Témoignage — Crédibilité et fiabilité — R. c. Kruk — R. c. Starr — La fiabilité du témoignage de la plaignante, malgré une mémoire parcellaire, suffit-elle pour condamner ? — Détails sensoriels rapportés, cohérence interne — Contradictions jugées périphériques — ADN absent, inférence écartée — Déclaration de culpabilité prononcée | Preuve — Preuve matérielle — Vidéo et captures d’écran — Pièce P-6, application Life360 — La preuve vidéo corrobore-t-elle l’état d’intoxication et contredit-elle la version de l’accusé ? — Pantalon affaissé, ceinture détachée — Chronologie des déplacements observée — Compatibilité avec le récit de la plaignante — Version de l’accusé rejetée, culpabilité retenue",
-"questions": "L’accusé a-t-il commis des attouchements sexuels prouvés hors de tout doute raisonnable? Le Tribunal devait-il acquitter si la version de l’accusé était crue ou soulevait un doute raisonnable? La fiabilité du témoignage de la plaignante, malgré une mémoire parcellaire, suffit-elle pour condamner? La preuve vidéo corrobore-t-elle l’état d’intoxication et contredit-elle la version de l’accusé?",
-"resultat": "Version de l’accusé rejetée",
+"questions": "L'accusé a-t-il commis des attouchements sexuels prouvés hors de tout doute raisonnable? Le Tribunal devait-il acquitter si la version de l'accusé était crue ou soulevait un doute raisonnable? La fiabilité du témoignage de la plaignante, malgré une mémoire parcellaire, suffit-elle pour condamner? La preuve vidéo corrobore-t-elle l'état d'intoxication et contredit-elle la version de l'accusé?",
+"resultat": "Une déclaration de culpabilité a été prononcée.",
 "dispositions": "Code criminel, art. 486.4 (ordonnance de non-publication)",
-"faits": "La Cour du Québec se prononce en matière d’agression sexuelle (éléments essentiels de l’infraction). Éléments de contexte : intoxication de la plaignante, incapacité alléguée; rejet du déni de l’accusé; déclaration de culpabilité prononcée.",
-"motifs": "Analyse des versions contradictoires. Présomption d’innocence, fardeau du poursuivant. Doute raisonnable fondé sur la preuve. Démarche appliquée, culpabilité retenue. Jurisprudence appliquée : R. c. Ewanchuk; R. c. W. (D.); R. c. Lifchus; R. c. Kruk.",
+"faits": "M. Alagarasa était accusé d'agression sexuelle. Le litige met en cause l'intoxication de la plaignante et son incapacité alléguée, face au déni de l'accusé.",
+"motifs": "Le Tribunal a appliqué les principes de crédibilité et de fiabilité issus de la jurisprudence, notamment R. c. W.(D.), R. c. Lifchus, R. c. Kruk et R. c. Ewanchuk, en évaluant la preuve matérielle et les témoignages. Le juge a écarté le déni de l'accusé, retenu la cohérence du témoignage de la plaignante et conclu que la preuve corroborait les allégations hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -435,7 +480,14 @@
 "Intoxication / intoxication extrême",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103aaac0cd967c28a049"
+"sujets_cle": "b39718103af0a2786a50b84836",
+"en": {
+"questions": "Did the accused commit sexual touching proven beyond a reasonable doubt? Should the Court have acquitted if the accused's version was believed or raised a reasonable doubt? Is the reliability of the complainant's testimony, despite patchy memory, sufficient to convict? Does the video evidence corroborate the state of intoxication and contradict the accused's version?",
+"faits": "Mr. Alagarasa was charged with sexual assault. The dispute involves the complainant's intoxication and alleged incapacity, countered by the accused's denial.",
+"motifs": "The Court applied the principles of credibility and reliability from jurisprudence, notably R. v. W.(D.), R. v. Lifchus, R. v. Kruk, and R. v. Ewanchuk, by evaluating the physical evidence and the testimonies. The judge rejected the accused's denial, accepted the consistency of the complainant's testimony, and concluded that the evidence established guilt beyond a reasonable doubt.",
+"resultat": "A finding of guilt was entered."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "presse",
