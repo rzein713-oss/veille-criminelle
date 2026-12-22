@@ -4,12 +4,38 @@
 {
 "col": "presse",
 "categorie": "Police et enquêtes",
-"titre": "Un homme de 32 ans arrêté pour le vol d’une ambulance",
-"date": "2026-12-21",
-"resume": "Un homme de 32 ans fait face à plusieurs accusations après le vol d’une ambulance.",
-"url": "https://ici.radio-canada.ca/article/info/2308767/vol-ambulance-suspect-homme-32-ans-arrete-accusation-police-provinciale-north-bay-ontario",
+"titre": "Woman charged with first-degree murder in death of 5-year-old in Quebec",
+"date": "2026-12-22",
+"resume": "Police say emergency services were called to a home around 2:15 a.m. When officers arrived, they found a woman in her 30s and a child, both unresponsive.",
+"url": "https://globalnews.ca/news/12202213/woman-charged-first-degree-murder-5-year-old-quebec/",
+"source": "Global News",
+"id": "presse:woman charged with first degree murder in death of 5 year old in quebec",
+"trouve_le": "2026-12-21",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Mort d’un enfant à Saint-Constant : une femme accusée de meurtre",
+"date": "2026-12-22",
+"resume": "Le bambin et la femme dans la trentaine ont été retrouvés inanimés par les policiers.",
+"url": "https://ici.radio-canada.ca/article/info/2308766/enfant-mort-saint-constant",
 "source": "Radio-Canada",
-"id": "presse:un homme de 32 ans arrêté pour le vol d une ambulance",
+"id": "presse:mort d un enfant à saint constant une femme accusée de meurtre",
+"trouve_le": "2026-12-21",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Une femme accusée de meurtre au premier degré dans le drame survenu à Saint-Constant",
+"date": "2026-12-21",
+"resume": "Une femme, retrouvée inconsciente sur les lieux de l’incident, a été rencontrée par la police.",
+"url": "https://www.ledevoir.com/actualites/justice/1033997/sq-enquete-mort-suspecte-enfant-saint-constant-monteregie",
+"source": "Le Devoir",
+"id": "presse:une femme accusée de meurtre au premier degré dans le drame survenu à saint constant",
 "trouve_le": "2026-12-21",
 "domaine": "criminel",
 "route": false
@@ -17,12 +43,12 @@
 {
 "col": "presse",
 "categorie": "Police et enquêtes",
-"titre": "Six ans après l’explosion au port de Beyrouth : arrestations de hauts responsables",
+"titre": "Un homme de 32 ans arrêté pour le vol d’une ambulance",
 "date": "2026-12-21",
-"resume": "La justice libanaise a pris des mesures sans précédent dans un pays miné par l'impunité.",
-"url": "https://ici.radio-canada.ca/article/info/2308864/explosion-port-beyrouth-arrestations-responsables",
+"resume": "Un homme de 32 ans fait face à plusieurs accusations après le vol d’une ambulance.",
+"url": "https://ici.radio-canada.ca/article/info/2308767/vol-ambulance-suspect-homme-32-ans-arrete-accusation-police-provinciale-north-bay-ontario",
 "source": "Radio-Canada",
-"id": "presse:six ans après l explosion au port de beyrouth arrestations de hauts responsables",
+"id": "presse:un homme de 32 ans arrêté pour le vol d une ambulance",
 "trouve_le": "2026-12-21",
 "domaine": "criminel",
 "route": false
@@ -95,6 +121,19 @@
 {
 "col": "presse",
 "categorie": "Crimes et procès",
+"titre": "Montérégie | Une mère accusée d’avoir tué son fils",
+"date": "2026-12-21",
+"resume": "À quelques jours de Noël, une mère est accusée d’avoir commis l’irréparable en tuant son fils de 5 ans avant de tenter de se donner la mort, indiquent des sources policières. Sharmin Afroz, 38 ans, fait face à une accusation de meurtre au premier degré.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/monteregie/une-mere-accusee-d-avoir-tue-son-fils.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:montérégie une mère accusée d avoir tué son fils",
+"trouve_le": "2026-12-21",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
 "titre": "Meurtre de Kelly Morrisseau : une vingtaine de témoignages recueillis par le SPVG",
 "date": "2026-12-21",
 "resume": "Les enquêteurs rappellent qu'un souvenir en apparence anodin pourrait être déterminant.",
@@ -133,6 +172,19 @@
 },
 {
 "col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Le tueur raciste de Buffalo reconnu coupable de tous les chefs d’accusation",
+"date": "2026-12-21",
+"resume": "Payton Gendron risque la peine de mort pour la tuerie qui a fait 10 morts dans un supermarché en 2022.",
+"url": "https://www.ledevoir.com/monde/etats-unis/1034204/tueur-raciste-buffalo-reconnu-coupable-tous-chefs-accusation",
+"source": "Le Devoir",
+"id": "presse:le tueur raciste de buffalo reconnu coupable de tous les chefs d accusation",
+"trouve_le": "2026-12-21",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
 "categorie": "Police et enquêtes",
 "titre": "Le budget du SPVM est-il trop gros?",
 "date": "2026-12-21",
@@ -156,6 +208,19 @@
 "trouve_le": "2026-12-21",
 "domaine": "criminel",
 "route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Quatre piétons de moins de 20 ans happés par une conductrice",
+"date": "2026-12-21",
+"resume": "Quatre piétons, dont trois adolescents, ont été happés lundi après-midi par une conductrice, dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cote-des-neiges-notre-dame-de-grace/quatre-pietons-de-moins-de-20-ans-happes-par-une-conductrice.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:côte des neiges notre dame de grâce quatre piétons de moins de 20 ans happés par une condu",
+"trouve_le": "2026-12-21",
+"domaine": "criminel",
+"route": true
 },
 {
 "col": "presse",
@@ -274,6 +339,19 @@
 "ia_libre": "gemini-3.5-flash-lite"
 },
 {
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "Amende de 59 $ au chauffeur qui a écrasé une voiture dans Limoilou",
+"date": "2026-12-15",
+"resume": "Le conducteur a reçu un constat d'infraction pour ne pas avoir respecté la signalisation installée.",
+"url": "https://www.msn.com/fr-ca/actualites/other/amende-de-59-au-chauffeur-qui-a-%C3%A9cras%C3%A9-une-voiture-dans-limoilou/ar-AA2dwfFC",
+"source": "ICI Radio-Canada via MSN",
+"id": "presse:amende de 59 au chauffeur qui a écrasé une voiture dans limoilou",
+"trouve_le": "2026-12-21",
+"domaine": "penal",
+"route": false
+},
+{
 "col": "decisions",
 "titre": "Bernier c. Directeur des poursuites criminelles et pénales",
 "reference": "2026 QCCS 4956",
@@ -309,6 +387,47 @@
 "resultat": "Bernier's applications were dismissed."
 },
 "ia_libre": "gemini-3.5-flash-lite"
+},
+{
+"col": "decisions",
+"titre": "Bédard c. R.",
+"reference": "2026 QCCA 1694",
+"tribunal": "Cour d'appel du Québec",
+"date": "2026-12-14",
+"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (autorisation d’appel). Éléments de contexte : risque de fuite; engagement de demeurer dans la province; présence au tribunal respectée en première instance.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1694/2026qcca1694.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCA 1694",
+"trouve_le": "2026-12-21",
+"historique": [
+{
+"ref": "2026 QCCA 546",
+"titre": "Bédard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca546/2026qcca546.html"
+}
+],
+"historique_v": 2,
+"source_resume": "Procédure — Mise en liberté provisoire — Autorisation d’appel — Code criminel, art. 679(3) — R. c. Oland — La demande d’autorisation d’appel est-elle futile ? — Moyens sérieux allégués, critère peu exigeant — Critères cumulatifs examinés selon la prépondérance des probabilités — Requête accueillie — Procédure — Mise en liberté provisoire — Risque de fuite — Code criminel, art. 679(3) — Engagement de demeurer dans la province — L’appelant se livrera-t-il en conformité avec l’ordonnance ? — Absence de passeport, engagement à ne pas en demander — Présence au tribunal respectée en première instance — Requête accueillie — Procédure — Mise en liberté provisoire — Intérêt public — R. c. Oland — Véronneau c. R. — La détention est-elle nécessaire dans l’intérêt public ? — Sécurité du public et confiance envers l’administration de la justice — Mise en balance force exécutoire et caractère révisable — Conditions jugées rassurantes — Requête accueillie — Preuve — Déclarations sous serment — Cause pendante — Omission initiale corrigée — L’omission de divulguer une cause pendante compromet-elle l’analyse ? — Explication retenue comme erreur de bonne foi — Information inexacte reconnue, déclaration subséquente détaillée — Incidence sur le respect des conditions appréciée — Requête accueillie",
+"questions": "La demande d’autorisation d’appel est-elle futile? L’appelant se livrera-t-il en conformité avec l’ordonnance? La détention est-elle nécessaire dans l’intérêt public? L’omission de divulguer une cause pendante compromet-elle l’analyse?",
+"resultat": "Requête accueillie",
+"dispositions": "Code criminel, art. 679(3)",
+"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (autorisation d’appel). Éléments de contexte : risque de fuite; engagement de demeurer dans la province; présence au tribunal respectée en première instance.",
+"motifs": "Moyens sérieux allégués, critère peu exigeant. Critères cumulatifs examinés selon la prépondérance des probabilités. Absence de passeport, engagement à ne pas en demander. Explication retenue comme erreur de bonne foi. Jurisprudence appliquée : R. c. Oland.",
+"domaine": "criminel",
+"route": false,
+"chaine": [
+{
+"ref": "2026 QCCA 546",
+"titre": "Bédard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca546/2026qcca546.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Prolongation du délai — Code criminel, art. 678(2) — L’absence de contestation par le ministère public suffit-elle pour accorder la prolongation? — Avis d’appel déposé, requête non contestée — Pouvoir discrétionnaire exercé séance tenante — Gestion judiciaire expéditive en Cour d’appel du Québec — Prolongation du délai d’appel accordée | Procédure — Appels criminels ",
+"sujets": [
+"Enquête caution",
+"Appel"
+],
+"sujets_cle": "b39718103ae99c6ffcd46ce04a"
 },
 {
 "col": "decisions",
@@ -386,6 +505,89 @@
 },
 {
 "col": "decisions",
+"titre": "R. c. Audette",
+"reference": "2026 QCCQ 7408",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-12-02",
+"resume": "La Cour du Québec se prononce en matière de détermination de la peine (emprisonnement à perpétuité prononcé).",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7408/2026qccq7408.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7408",
+"trouve_le": "2026-12-21",
+"source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Homicide involontaire coupable — Code criminel, arts. 234, 236(b), 718, 718.2(b) — L’emprisonnement à perpétuité est-il proportionnel malgré mécanisme du décès inconnu ? — Agression sexuelle concomitante, antécédents et libération conditionnelle — Parité et proportionnalité, R. c. Vallée — R. c. Solowan, R. c. Cheddesingh, R. c. M.(C.A.), R. c. Friesen — Emprisonnement à perpétuité prononcé",
+"questions": "L’emprisonnement à perpétuité est-il proportionnel malgré mécanisme du décès inconnu?",
+"resultat": "Homicide involontaire coupable; antécédents et libération conditionnelle",
+"dispositions": "Code criminel, arts. 234, 236(b), 718, 718.2(b)",
+"faits": "La Cour du Québec se prononce en matière de détermination de la peine (emprisonnement à perpétuité prononcé).",
+"motifs": "Jurisprudence appliquée : R. c. Vallée; R. c. Solowan; R. c. Cheddesingh; R. c. M.(C.A.).",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Agression sexuelle",
+"Homicide / meurtre",
+"Peine (principes)",
+"Sentence – causant la mort",
+"Sentence – agression sexuelle"
+],
+"sujets_cle": "b39718103a7d54d1a8c194ff08"
+},
+{
+"col": "decisions",
+"titre": "R. c. Traoré",
+"reference": "2026 QCCQ 7407",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-11-18",
+"resume": "La Cour du Québec se prononce en matière de violence conjugale (voies de fait, menaces de mort). Éléments de contexte : conflit de versions entre plaignante et accusé; témoignage de l’accusé; réponses imprécises et mémoire faible.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7407/2026qccq7407.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7407",
+"trouve_le": "2026-12-21",
+"source_resume": "Infractions criminelles et réglementaires — Violence conjugale — Voies de fait, menaces de mort — Code criminel, art. 266 b), art. 264.1(1)a) — Conflit de versions entre plaignante et accusé — Crédibilité et corroboration policière appréciées — Le poursuivant démontre-t-il les infractions hors de tout doute raisonnable ? — Déclaration de culpabilité, chefs retenus | Preuve — Crédibilité — Témoignage de l’accusé — Réponses imprécises et mémoire faible — Contradictions, réponses évolutives — Invraisemblances relevées au contre-interrogatoire — Le Tribunal croit-il l’accusé ? — Analyse contextualisée de la version — Version écartée, témoignage jugé non crédible et non fiable | Preuve — Doute raisonnable — Dénégation générale — R. c. W.D. — Foomani c. R. — R. c. Prud’homme — Présomption d’innocence et fardeau du poursuivant — La dénégation générale soulève-t-elle un doute raisonnable ? — Témoignage de la plaignante et de l’agente retenus — Doute raisonnable écarté, thèse de la défense rejetée | Infractions criminelles et réglementaires — Éléments constitutifs — Séquestration, étranglement — Code criminel, art. 279(2)b), art. 267 c) — R. c. Sundman — Zerouil c. R. — Contraintes, peur et privation de liberté analysées — La preuve établit-elle les éléments essentiels ? — Menaces et gestes d’étranglement retenus — Culpabilité déclarée, infractions prouvées hors de tout doute raisonnable",
+"questions": "Le poursuivant démontre-t-il les infractions hors de tout doute raisonnable? Le Tribunal croit-il l’accusé? La dénégation générale soulève-t-elle un doute raisonnable? La preuve établit-elle les éléments essentiels?",
+"resultat": "thèse de la défense rejetée",
+"dispositions": "Code criminel, art. 266 b), art. 264.1(1)a); Code criminel, art. 279(2)b), art. 267 c)",
+"faits": "La Cour du Québec se prononce en matière de violence conjugale (voies de fait, menaces de mort). Éléments de contexte : conflit de versions entre plaignante et accusé; témoignage de l’accusé; réponses imprécises et mémoire faible.",
+"motifs": "Crédibilité et corroboration policière appréciées. Déclaration de culpabilité, chefs retenus. Analyse contextualisée de la version. Version écartée, témoignage jugé non crédible et non fiable. Jurisprudence appliquée : R. c. W.D; R. c. Prud’homme; R. c. Sundman.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Crédibilité (W.(D.))",
+"Menaces",
+"Voies de fait",
+"Violence conjugale"
+],
+"sujets_cle": "b39718103aa914e1483ca0f9c2"
+},
+{
+"col": "decisions",
+"titre": "R. c. Mayer",
+"reference": "2026 QCCQ 7406",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-11-16",
+"resume": "La Cour du Québec se prononce en matière d’agression sexuelle (attouchements non contestés). Éléments de contexte : versions contradictoires plaignant et accusé; réponses invraisemblables, contradictoires et évolutives; faible mémoire et affirmations spéculatives.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7406/2026qccq7406.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7406",
+"trouve_le": "2026-12-21",
+"source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Code criminel, art. 271a) — Attouchements non contestés — Absence de consentement alléguée lors d’un massage — La défense de croyance sincère mais erronée au consentement communiqué soulève-t-elle un doute raisonnable ? — Code criminel, art. 273.2(b) — R. c. Barton — Défense rejetée, Accusé déclaré coupable | Preuve — Appréciation de la preuve testimoniale — Crédibilité et fiabilité — Versions contradictoires plaignant et accusé — Grille d’analyse R. c. W.(D.) — Le Tribunal croit-il l’accusé ? — Réponses invraisemblables, contradictoires et évolutives — Faible mémoire et affirmations spéculatives — Témoignage de l’accusé rejeté | Infractions criminelles et réglementaires — Consentement — Actus reus — Absence de consentement subjective — Code criminel, art. 271a) — Le poursuivant a-t-il prouvé hors de tout doute raisonnable l’absence de consentement du plaignant ? — R. c. Ewanchuk — Conduite postérieure pertinente pour crédibilité — Absence de consentement retenue | Infractions criminelles et réglementaires — Mens rea — Connaissance, insouciance, aveuglement volontaire — L’accusé savait que le plaignant ne disait pas « oui » — La mens rea a-t-elle été prouvée hors de tout doute raisonnable ? — R. c. Ewanchuk — Absence de mesures raisonnables, Code criminel, art. 273.2(b) — Culpabilité établie",
+"questions": "La défense de croyance sincère mais erronée au consentement communiqué soulève-t-elle un doute raisonnable? Le Tribunal croit-il l’accusé? Le poursuivant a-t-il prouvé hors de tout doute raisonnable l’absence de consentement du plaignant? La mens rea a-t-elle été prouvée hors de tout doute raisonnable?",
+"resultat": "Défense rejetée; Accusé déclaré coupable; Témoignage de l’accusé rejeté",
+"dispositions": "Code criminel, art. 271a); Code criminel, art. 273.2(b)",
+"faits": "La Cour du Québec se prononce en matière d’agression sexuelle (attouchements non contestés). Éléments de contexte : versions contradictoires plaignant et accusé; réponses invraisemblables, contradictoires et évolutives; faible mémoire et affirmations spéculatives.",
+"motifs": "Absence de consentement alléguée lors d’un massage. Appréciation de la preuve testimoniale. Crédibilité et fiabilité. Absence de consentement subjective. Jurisprudence appliquée : R. c. Barton; R. c. W.(D.); R. c. Ewanchuk.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Confessions",
+"Crédibilité (W.(D.))",
+"Croyance sincère au consentement (273.2)",
+"Consentement",
+"Agression sexuelle"
+],
+"sujets_cle": "b39718103a482dc4ab211d7e0d"
+},
+{
+"col": "decisions",
 "titre": "R. c. Vallières",
 "reference": "2026 QCCQ 7405",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
@@ -402,7 +604,7 @@
 "faits": "M. Vallières était accusé de conduite avec les capacités affaiblies et d'avoir eu la garde ou le contrôle d'un véhicule ayant un taux d'alcool supérieur à la limite légale, suite à l'obtention de résultats d'alcootest et de certificats d'analyse. Il est reproché aux policiers d'avoir exercé une pression vers l'aide juridique et l'avocat de garde sans accorder un délai raisonnable pour attendre un retour d'appel de l'avocat choisi.",
 "motifs": "Le tribunal a conclu à une violation de l'alinéa 10b) de la Charte canadienne des droits et libertés en raison de l'absence de mesures proactives pour permettre à l'accusé de joindre l'avocat de son choix. En appliquant les critères de l'arrêt R. c. Grant, le tribunal a jugé que la violation était grave et qu'elle avait une incidence substantielle sur les droits de l'accusé, justifiant ainsi l'exclusion de la preuve des échantillons d'haleine en vertu du paragraphe 24(2).",
 "domaine": "criminel",
-"route": false,
+"route": true,
 "sujets": [
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",

@@ -4189,7 +4189,9 @@
 "Ordonnances accessoires",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a4bcb38849dcf8518"
+"sujets_cle": "b39718103a4bcb38849dcf8518",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4213,11 +4215,49 @@
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel",
 "Légitime défense",
+"Consentement",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a37b08c59853a277c"
+"sujets_cle": "b39718103a8cd20c1d60ae6083",
+"historique": [
+{
+"ref": "2018 QCCA 1604",
+"titre": "Foti c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1604/2018qcca1604.html"
+},
+{
+"ref": "2020 QCCA 60",
+"titre": "Foti c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca60/2020qcca60.html"
+},
+{
+"ref": "2018 QCCQ 8789",
+"titre": "R. c. Foti",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq8789/2018qccq8789.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCA 1604",
+"titre": "Foti c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1604/2018qcca1604.html"
+},
+{
+"ref": "2018 QCCQ 8789",
+"titre": "R. c. Foti",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq8789/2018qccq8789.html"
+},
+{
+"ref": "2020 QCCA 60",
+"titre": "Foti c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca60/2020qcca60.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Permission d’appeler d’un verdict de culpabilité — Portée de l’art. 675(1)b) C.cr. — La permission d’appeler doit-elle être examinée par la formation saisie? — R.c.a.m.c., art. 21 et s., applicables à la gestion de la requête — Accord des parties et avis d’appel déjà déposé pris en compte — Requête déférée à la formation | Procédure —  — Infractions criminelles et réglementaires — Moyens de défense — Légitime défense — Code criminel, art. 34 — Cadre d’analyse objectif et subjectif — La réaction de l’accusé était-elle raisonnable dans les circonstances? — Séquence des gestes distinguée, force excessive et immodérée — Absence d’arme, disproportion marquée — Application des facteurs de l’art. 34(2) — Verdict de culpabilité prononcé | — déférée — sna — permission d appeler — formation qui sera — pénales"
 },
 {
 "col": "decisions",
@@ -4255,7 +4295,9 @@
 "Détention",
 "Appel"
 ],
-"sujets_cle": "b39718103a5e32712a82158543"
+"sujets_cle": "b39718103a5e32712a82158543",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4309,7 +4351,9 @@
 "Vol",
 "Fraude"
 ],
-"sujets_cle": "b39718103abf1ac69171293124"
+"sujets_cle": "b39718103abf1ac69171293124",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4365,7 +4409,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abe76909a8c85ee4d"
+"sujets_cle": "b39718103abe76909a8c85ee4d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4393,7 +4439,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6f0cc545fea3b17a"
+"sujets_cle": "b39718103a6f0cc545fea3b17a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4420,7 +4468,23 @@
 "Faits similaires / preuve de caractère",
 "Appel"
 ],
-"sujets_cle": "b39718103aa6b06fd1eea4058f"
+"sujets_cle": "b39718103a849558cf5cc31a67",
+"historique": [
+{
+"ref": "2018 QCCA 1914",
+"titre": "Beaurivage c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1914/2018qcca1914.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCA 1914",
+"titre": "Beaurivage c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1914/2018qcca1914.html"
+}
+],
+"contexte": "appels énoncés aux paragraphes — amc — moyens d appels énoncés — permission — pénales"
 },
 {
 "col": "decisions",
@@ -4455,7 +4519,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca1225/2022qcca1225.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peine — Appel de la peine — Proportionnalité, art. 718.1 C.cr. — Norme d’intervention resserrée, erreurs de principe et peine manifestement non indiquée — La peine d’emprisonnement concurrente de courte durée est-elle déraisonnable? — Répétition, abus de confiance, vulnérabilité, séquelles reconnues — Référence à R. c. Lacasse, R. c. Friesen, R. c. Clout"
+"contexte": "Infractions criminelles et réglementaires — Peine — Appel de la peine — Proportionnalité, art. 718.1 C.cr. — Norme d’intervention resserrée, erreurs de principe et peine manifestement non indiquée — La peine d’emprisonnement concurrente de courte durée est-elle déraisonnable? — Répétition, abus de confiance, vulnérabilité, séquelles reconnues — Référence à R. c. Lacasse, R. c. Friesen, R. c. Clout",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4478,11 +4544,12 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 10b) (droit à l'avocat)",
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a9efa1a78674e2a02",
+"sujets_cle": "b39718103aa1b804d7d094473c",
 "suites": [
 {
 "ref": "2024 CSC 3",
@@ -4490,7 +4557,22 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2024/2024csc3/2024csc3.html"
 }
 ],
-"contexte": "Droits et libertés — Charte canadienne des droits et libertés — Réparation — Par. 24(1) — Abus de procédure et arrêt des procédures — Conduite étatique minant l’intégrité du système de justice — Conditions des « cas les plus manifestes » — R. c. O’Connor, R. c. Regan, R. c. Babos — Nouveau procès et nouvelles auditions requis, Pourvoi rejeté | Procédure — Intérêt pour agir — Réparations constituti"
+"contexte": "mandats — perquisition secrète — policiers — arrestation — accusés — Droits et libertés — Charte canadienne des droits et libertés — Réparation — Par. 24(1) — Abus de procédure et arrêt des procédures — Conduite étatique minant l’intégrité du système de justice — Conditions des « cas les plus manifestes » — R. c. O’Connor, R. c. Regan, R. c. Babos — Nouveau procès et nouvelles auditions requis, Pourvoi rejeté | Procédure — Intérêt pour agir — Réparations constituti",
+"historique": [
+{
+"ref": "2018 QCCS 6155",
+"titre": "R. c. Brunelle",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018qccs6155/2018qccs6155.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCS 6155",
+"titre": "R. c. Brunelle",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018qccs6155/2018qccs6155.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -4627,7 +4709,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a11580206d9d39f38"
+"sujets_cle": "b39718103a11580206d9d39f38",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4739,7 +4823,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5052bad3ce011f4a"
+"sujets_cle": "b39718103a5052bad3ce011f4a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4767,7 +4853,9 @@
 "Jury",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a7f6083a544c2a84c"
+"sujets_cle": "b39718103a7f6083a544c2a84c",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

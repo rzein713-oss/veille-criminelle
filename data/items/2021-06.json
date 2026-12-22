@@ -29,7 +29,9 @@
 "Récusation",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103abd2c6166508a9703"
+"sujets_cle": "b39718103abd2c6166508a9703",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -114,7 +116,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103af2ce292c4bca8851"
+"sujets_cle": "b39718103af2ce292c4bca8851",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -141,7 +145,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3e22b8a76839e549"
+"sujets_cle": "b39718103a3e22b8a76839e549",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -172,7 +178,9 @@
 "Drogue",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a6dac5697b74d2034"
+"sujets_cle": "b39718103a6dac5697b74d2034",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -197,7 +205,23 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a7bb5e47617d5ce67"
+"sujets_cle": "b39718103a3289f2e2757abc9f",
+"historique": [
+{
+"ref": "2021 QCCA 277",
+"titre": "Monchamp c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca277/2021qcca277.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCA 277",
+"titre": "Monchamp c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca277/2021qcca277.html"
+}
+],
+"contexte": "motifs comportant des questions — visioconférence — appeler — culpabilité prononcée — déclaration"
 },
 {
 "col": "decisions",
@@ -252,7 +276,15 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103af8f7e454c9b3f3de"
+"sujets_cle": "b39718103af8f7e454c9b3f3de",
+"suites": [
+{
+"ref": "2021 QCCA 1190",
+"titre": "Létourneau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1190/2021qcca1190.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Révision — Application de l’art. 680 C.cr. — La détention est-elle nécessaire dans l’intérêt public? — Facteurs de R. c. Oland examinés — Admission de l’intimée et état mental considérés — Durée de la peine et délais d’appel mis en balance — Conditions strictes de mise en liberté substituées — Révision accueillie, Mise en liber"
 },
 {
 "col": "decisions",
@@ -4649,7 +4681,15 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a157e32cfad1ea30d"
+"sujets_cle": "b39718103a157e32cfad1ea30d",
+"suites": [
+{
+"ref": "2021 QCCA 1162",
+"titre": "R. c. Bélanger",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1162/2021qcca1162.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Exigence d’immédiateté — Ordre de fournir un échantillon d’haleine donné immédiatement? — Art. 254(2) C.cr., contexte d’ADA disponible — Portée de Breault c. R. et de Petit c. R. — Distinction Woods, pertinence de R. v. Quansah — Délais inhérents à l’interception et échanges évalués — Verdict d’acquittement contesté — "
 },
 {
 "col": "decisions",
@@ -4884,7 +4924,15 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aac25307e3dcfda22"
+"sujets_cle": "b39718103aac25307e3dcfda22",
+"suites": [
+{
+"ref": "2021 QCCA 1133",
+"titre": "Vézina c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1133/2021qcca1133.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Mise en liberté en attendant l’appel — Code criminel, art. 679(3) — La détention est-elle nécessaire dans l’intérêt public? — Facteurs examinés, gravité des crimes et solidité des moyens — Référence à R. c. Oland pour le cadre analytique — Risques de fuite et sécurité publique écartés — Force exécutoire du jugement privilégiée — Requêt"
 }
 ]
 }
