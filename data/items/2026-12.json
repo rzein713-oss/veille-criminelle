@@ -176,7 +176,7 @@
 "reference": "2026 QCCA 1728",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-18",
-"resume": "La Cour d'appel du Québec se prononce en matière de peine (contrôle en appel). Éléments de contexte : dénonciation et dissuasion priorisées; dossier de conduite; nature et proximité des constats examinées.",
+"resume": "M. Ngo a été condamné à une peine pour des infractions criminelles et réglementaires et s'est vu refuser l'octroi d'une peine avec sursis dans la collectivité. Les faits précis sous-jacents aux infractions ne sont pas précisés dans la classification. M. Ngo conteste en appel la peine imposée, contestant notamment la prise en compte de son dossier de conduite, l'absence de crédit formel pour un séjour en thérapie fermée et la consécutivité des peines.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1728/2026qcca1728.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1728",
@@ -190,11 +190,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Peine — Contrôle en appel — Erreur de principe dans la pondération des facteurs aggravants et atténuants ? — R. c. Lacasse, pouvoir discrétionnaire du juge qui prononce la peine — Dénonciation et dissuasion priorisées — Exercice déraisonnable de la discrétion non démontré — Appel rejeté — Infractions criminelles et réglementaires — Peine — Dossier de conduite — Le dossier de conduite en vertu du Code de la sécurité routière peut-il être considéré à la peine ? — R. c. Lacasse, condamnations utiles à l’évaluation — Mépris de respecter le Code de la sécurité routière retenu — Nature et proximité des constats examinées — Appel rejeté — Infractions criminelles et réglementaires — Peine — Thérapie fermée — Un crédit de peine devait-il être accordé pour une thérapie fermée, comme à l’art. 719 C.cr. ? — Lemieux c. R., absence de calcul mathématique — Gauthier c. R., quantification comptable écartée — Thérapie considérée comme facteur atténuant — Appel rejeté — Infractions criminelles et réglementaires — Peine — Peine manifestement non indiquée — La peine et la consécutivité étaient-elles manifestement non indiquées, incluant la peine dans la collectivité ? — Fourchette Comeau lue à la lumière de R. c. Lacasse — Art. 742.1 C.cr., R. c. Proulx et R. c. Fice — Peine dans la collectivité non envisageable — Appel rejeté",
-"questions": "Erreur de principe dans la pondération des facteurs aggravants et atténuants? Le dossier de conduite en vertu du Code de la sécurité routière peut-il être considéré à la peine? Un crédit de peine devait-il être accordé pour une thérapie fermée, comme à l’art. 719 C.cr.? La peine et la consécutivité étaient-elles manifestement non indiquées, incluant la peine dans la collectivité?",
-"resultat": "Appel rejeté; condamnations utiles à l’évaluation",
+"questions": "Le juge de première instance a-t-il commis une erreur de principe dans la pondération des facteurs aggravants et atténuants en priorisant la dénonciation et la dissuasion? Le dossier de conduite sous le Code de la sécurité routière pouvait-il être pris en compte lors de l'imposition de la peine? Un crédit pour le séjour en thérapie fermée devait-il être accordé en vertu de l'article 719 C.cr.? La peine globale, son caractère consécutif et le refus d'ordonner une peine avec sursis dans la collectivité étaient-ils manifestement non indiqués?",
+"resultat": "Appel rejeté.",
 "dispositions": "Art. 742.1 C.cr., R. c. Proulx et R. c. Fice",
-"faits": "La Cour d'appel du Québec se prononce en matière de peine (contrôle en appel). Éléments de contexte : dénonciation et dissuasion priorisées; dossier de conduite; nature et proximité des constats examinées.",
-"motifs": "Exercice déraisonnable de la discrétion non démontré. Mépris de respecter le Code de la sécurité routière retenu. Thérapie considérée comme facteur atténuant. Jurisprudence appliquée : R. c. Lacasse; Lemieux c. R; Gauthier c. R.",
+"faits": "M. Ngo a été condamné à une peine pour des infractions criminelles et réglementaires et s'est vu refuser l'octroi d'une peine avec sursis dans la collectivité. Les faits précis sous-jacents aux infractions ne sont pas précisés dans la classification. M. Ngo conteste en appel la peine imposée, contestant notamment la prise en compte de son dossier de conduite, l'absence de crédit formel pour un séjour en thérapie fermée et la consécutivité des peines.",
+"motifs": "La Cour d'appel conclut qu'aucun exercice déraisonnable de la discrétion judiciaire n'a été démontré quant à la priorité accordée à la dénonciation et à la dissuasion, conformément aux principes de l'arrêt Lacasse. Le dossier de conduite sous le Code de la sécurité routière pouvait valablement servir à évaluer le mépris des règles routières compte tenu de la nature et de la proximité des constats. De plus, selon les arrêts Lemieux et Gauthier, la thérapie fermée ne requiert aucun calcul mathématique de crédit selon l'article 719 C.cr. et a été adéquatement considérée comme un facteur atténuant; par conséquent, à la lumière des critères des arrêts Proulx, Fice et Comeau, la peine d'emprisonnement ferme et consécutive n'était pas manifestement non indiquée.",
 "domaine": "criminel",
 "route": true,
 "chaine": [
@@ -216,7 +216,14 @@
 "Sentence – facultés affaiblies causant la mort",
 "Sentence – causant la mort"
 ],
-"sujets_cle": "b39718103ada760965c91d5083"
+"sujets_cle": "b39718103ad95bfbc750ed6221",
+"en": {
+"questions": "Did the trial judge commit an error in principle in weighing aggravating and mitigating factors by prioritizing denunciation and deterrence? Could the driving record under the Highway Safety Code be considered at sentencing? Should credit have been granted for time spent in closed therapy under section 719 of the Criminal Code? Were the overall sentence, its consecutiveness, and the refusal to order a conditional sentence manifestly unfit?",
+"faits": "Mr. Ngo was sentenced for criminal and regulatory offences and was denied a conditional sentence of imprisonment in the community. The specific factual details underlying the offences are not provided in the classification. Mr. Ngo appealed his sentence, challenging in particular the consideration of his driving record, the failure to grant formal credit for a stay in closed therapy, and the consecutive nature of the sentences.",
+"motifs": "The Court of Appeal found that no unreasonable exercise of sentencing discretion was demonstrated regarding the emphasis placed on denunciation and deterrence, in accordance with the principles set out in Lacasse. The driving record under the Highway Safety Code could properly be considered to assess disregard for traffic safety rules given the nature and proximity of the infractions. Furthermore, pursuant to Lemieux and Gauthier, closed therapy does not require a mathematical credit under section 719 of the Criminal Code and was appropriately weighed as a mitigating factor; thus, in light of Proulx, Fice, and Comeau, the consecutive sentence of imprisonment was not manifestly unfit.",
+"resultat": "Appeal dismissed."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
@@ -224,7 +231,7 @@
 "reference": "2026 QCCA 1727",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-18",
-"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (modification des conditions). Éléments de contexte : modification des conditions de mise en liberté provisoire en raison d’un domicile fixe; remplacement de l’obligation de se présenter au poste de police; intérêt de la justice.",
+"resume": "L'accusé a présenté une requête pour faire modifier ses conditions de mise en liberté provisoire en vertu de l'article 679(1)a) du Code criminel en raison d'un changement de domicile fixe. Il a produit une déclaration assermentée sur sa nouvelle adresse, mesure à laquelle l'intimé ne s'oppose pas. La demande vise notamment à modifier l'obligation de se présenter au poste de police et à encadrer les communications sur les médias sociaux ainsi qu'envers des personnes désignées et des mineurs.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1727/2026qcca1727.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1727",
@@ -268,11 +275,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Mise en liberté provisoire — Modification des conditions — Code criminel, art. 679(1)a) — Modification des conditions de mise en liberté provisoire en raison d’un domicile fixe — Remplacement de l’obligation de se présenter au poste de police — Intérêt de la justice retenu — Requête en modification accueillie — Infractions criminelles et réglementaires — Mise en liberté provisoire — Intérêt de la justice — Code criminel, art. 679(1)a) — L’intérêt de la justice justifie-t-il de modifier l’engagement? — Déclaration assermentée sur la nouvelle adresse — Intimé ne s’oppose pas — Conditions de résidence imposées — Conditions de présentation et de déplacement maintenues — Modification accordée — Communications et technologie — Médias sociaux — Conditions de non-publication ciblée — Interdiction de faire référence sur quelque média social — Condition de mise en liberté visant une personne désignée — Encadrement des communications directes et indirectes — Ne pas communiquer, ne pas être en présence physique — Modification des conditions accordée — Infractions criminelles et réglementaires — Mise en liberté provisoire — Personnes mineures — Interdiction d’être en présence d’une personne mineure de moins de seize ans — Interdiction d’emploi ou de bénévolat en relation de confiance — Conditions de non-communication et de distance avec personnes désignées — Conditions de mise en liberté visant les personnes mineures maintenues après…",
-"questions": "L’intérêt de la justice justifie-t-il de modifier l’engagement?",
-"resultat": "Requête en modification accueillie; Conditions de résidence imposées; Conditions de présentation et de déplacement maintenues; Modification accordée; Modification des conditions accordée",
+"questions": "L'intérêt de la justice justifie-t-il de modifier l'engagement de mise en liberté provisoire de l'accusé sous l'article 679(1)a) du Code criminel afin d'ajuster les conditions relatives à son domicile fixe et à ses communications?",
+"resultat": "La requête en modification des conditions de mise en liberté provisoire est accueillie.",
 "dispositions": "Code criminel, art. 679(1)a)",
-"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (modification des conditions). Éléments de contexte : modification des conditions de mise en liberté provisoire en raison d’un domicile fixe; remplacement de l’obligation de se présenter au poste de police; intérêt de la justice.",
-"motifs": "Intérêt de la justice retenu.",
+"faits": "L'accusé a présenté une requête pour faire modifier ses conditions de mise en liberté provisoire en vertu de l'article 679(1)a) du Code criminel en raison d'un changement de domicile fixe. Il a produit une déclaration assermentée sur sa nouvelle adresse, mesure à laquelle l'intimé ne s'oppose pas. La demande vise notamment à modifier l'obligation de se présenter au poste de police et à encadrer les communications sur les médias sociaux ainsi qu'envers des personnes désignées et des mineurs.",
+"motifs": "La Cour conclut que l'intérêt de la justice justifie la modification des conditions de l'engagement. S'appuyant sur la déclaration assermentée concernant la nouvelle adresse et constatant l'absence d'opposition de l'intimé, le tribunal impose de nouvelles conditions de résidence et remplace l'obligation de présentation au poste de police. Les interdictions de communication, les restrictions d'accès aux médias sociaux ainsi que les conditions de protection à l'égard des personnes mineures de moins de seize ans sont précisées ou maintenues.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -329,7 +336,14 @@
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103af8873e3c0740bd37"
+"sujets_cle": "b39718103a5f063daf4b8e375c",
+"en": {
+"questions": "Does the interest of justice justify modifying the accused's interim release undertaking under section 679(1)(a) of the Criminal Code to adjust conditions regarding his fixed residence and communications?",
+"faits": "The accused applied to modify his interim release conditions under section 679(1)(a) of the Criminal Code due to a change in fixed residence. He provided an affidavit regarding his new address, to which the respondent did not object. The application also sought to modify the reporting requirement at the police station and regulate communications on social media as well as toward designated persons and minors.",
+"motifs": "The Court concluded that the interest of justice justifies modifying the terms of the undertaking. Relying on the affidavit regarding the new address and noting the absence of objection from the respondent, the court imposed new residence conditions and replaced the police reporting requirement. Communication bans, social media restrictions, and protective conditions regarding minors under sixteen years of age were specified or maintained.",
+"resultat": "The application to modify interim release conditions is granted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -337,7 +351,7 @@
 "reference": "2026 QCCA 1726",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-18",
-"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (demande pendant une demande d’autorisation d’appel). Éléments de contexte : actus reus de l’importation et application aux faits; probabilité de se livrer; mise en liberté respectée en première instance et en appel.",
+"resume": "M. Donciu présente une requête en mise en liberté provisoire en vertu de l'article 679 du Code criminel dans le cadre d'une demande d'autorisation d'appel. Il invoque des moyens d'appel portant sur l'actus reus de l'importation et sur le paragraphe 24(2) de la Charte. M. Donciu a respecté ses conditions de mise en liberté tant en première instance qu'en appel.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1726/2026qcca1726.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1726",
@@ -366,11 +380,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Procédure — Mise en liberté provisoire — Demande pendant une demande d’autorisation d’appel — Code criminel, art. 679(1)c), 679(3) — Principes confirmés dans Xanthokudakis c. R. — Analyse des critères de R. c. Oland — Conditions imposées, engagements et couvre-feu — Requête pour mise en liberté provisoire accueillie — Procédure — Mise en liberté provisoire — Critère du caractère suffisamment justifié — Code criminel, par. 679(3)a) — R. c. Oland — Les moyens invoqués ne sont-ils pas futiles? — Actus reus de l’importation et application aux faits — Paragraphe 24(2) de la Charte et R. c. Grant invoqués — Premier critère rempli — Procédure — Mise en liberté provisoire — Probabilité de se livrer — Code criminel, par. 679(3)b) — Mise en liberté respectée en première instance et en appel — Rien ne permet de croire à un défaut de se livrer — Ordonnance assortie d’engagements — Le requérant se livrera-t-il en conformité avec l’ordonnance? — Deuxième critère rempli — Procédure — Mise en liberté provisoire — Intérêt public, sécurité du public — Code criminel, par. 679(3)c) — Casier judiciaire et risque de récidive — Antécédents non en semblable matière — Respect des conditions de mise en liberté — La détention est-elle nécessaire pour la sécurité publique? — Absence de risque retenue — Volet sécurité satisfait — Procédure — Mise en liberté provisoire — Intérêt public, confiance du public — Code criminel, par. 679(3)c) — R. c. Oland, Accurso c. R, Mukendi Wa Bukole c. R. — Gravité des…",
-"questions": "Les moyens invoqués ne sont-ils pas futiles? Le requérant se livrera-t-il en conformité avec l’ordonnance? La détention est-elle nécessaire pour la sécurité publique?",
-"resultat": "Conditions imposées; Requête pour mise en liberté provisoire accueillie",
+"questions": "M. Donciu remplit-il les critères prévus au paragraphe 679(3) du Code criminel pour obtenir sa mise en liberté provisoire pendant une demande d'autorisation d'appel?",
+"resultat": "La requête pour mise en liberté provisoire est accueillie avec des engagements, des conditions et un couvre-feu.",
 "dispositions": "Code criminel, art. 679(1)c), 679(3); Code criminel, par. 679(3)a); Code criminel, par. 679(3)b); Code criminel, par. 679(3)c)",
-"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (demande pendant une demande d’autorisation d’appel). Éléments de contexte : actus reus de l’importation et application aux faits; probabilité de se livrer; mise en liberté respectée en première instance et en appel.",
-"motifs": "Critère du caractère suffisamment justifié. Premier critère rempli. Deuxième critère rempli. Absence de risque retenue. Jurisprudence appliquée : R. c. Oland; R. c. Grant invoqués.",
+"faits": "M. Donciu présente une requête en mise en liberté provisoire en vertu de l'article 679 du Code criminel dans le cadre d'une demande d'autorisation d'appel. Il invoque des moyens d'appel portant sur l'actus reus de l'importation et sur le paragraphe 24(2) de la Charte. M. Donciu a respecté ses conditions de mise en liberté tant en première instance qu'en appel.",
+"motifs": "En appliquant les principes de l'arrêt R. c. Oland, la Cour conclut que les moyens d'appel ne sont pas futiles et satisfont au premier critère. De plus, rien ne permet de croire que M. Donciu ne se livrera pas en conformité avec l'ordonnance. Enfin, sa détention n'est pas nécessaire pour la sécurité publique ou l'intérêt public, compte tenu de l'absence de risque et du fait que ses antécédents judiciaires ne sont pas en semblable matière.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -414,7 +428,14 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a3564523dfbd1b9e5"
+"sujets_cle": "b39718103a6ee0f403e7c2631c",
+"en": {
+"questions": "Does Mr. Donciu satisfy the criteria under subsection 679(3) of the Criminal Code to obtain interim release pending an application for leave to appeal?",
+"faits": "Mr. Donciu filed an application for interim release under section 679 of the Criminal Code pending an application for leave to appeal. He raises grounds of appeal regarding the actus reus of importation and subsection 24(2) of the Charter. Mr. Donciu complied with his release conditions both at trial and on appeal.",
+"motifs": "Applying the principles from R. v. Oland, the Court finds that the grounds of appeal are not frivolous, satisfying the first criterion. Furthermore, there is no reason to believe that Mr. Donciu will fail to surrender into custody as ordered. Finally, his detention is not necessary for public safety or the public interest, given the lack of risk and the fact that his criminal record does not involve similar offences.",
+"resultat": "The application for interim release is granted, subject to undertakings, conditions, and a curfew."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -422,7 +443,7 @@
 "reference": "2026 QCCA 1720",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-18",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (permission d’appeler de bene esse). Éléments de contexte : jugement de la Cour supérieure fixant un protocole d’examen de documents sous scellés; requête de type Lavallee; jugement portant sur des modalités de protocole.",
+"resume": "Dans le cadre d'une requête de type Lavallee, la Cour supérieure a rendu un jugement établissant un protocole d'examen de documents sous scellés. M. Polyzos a présenté une demande de permission d'appeler de bene esse, invoquant notamment l'article 292 du Code de procédure pénale et un risque pour le secret professionnel lié à l'assistance accordée à l'amicus curiae par un informaticien à l'emploi de l'intimée.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1720/2026qcca1720.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1720",
@@ -430,11 +451,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Procédure — Appel — Permission d’appeler de bene esse — Art. 292 C.p.p. invoqué — Jugement de la Cour supérieure fixant un protocole d’examen de documents sous scellés — Requête de type Lavallee — La demande de permission d’appeler devait-elle être accueillie? — Absence de démonstration du champ d’application — Demande de permission d’appeler rejetée — Interprétation législative — Voies d’appel — Appel immédiat — Code de procédure pénale, art. 292 — Jugement portant sur des modalités de protocole — Le requérant soutient l’absence d’autorisation requise — L’art. 292 C.p.p. vise-t-il ce type de jugement? — Décision ne statuant pas sur le caractère confidentiel — Permission d’appeler refusée — Interprétation législative — Confidentialité — Chose saisie — Code de procédure pénale, art. 292 — Distinction entre protocole et fond — Paragr. 49 du jugement entrepris — L’entérinement d’un protocole équivaut-il à statuer sur la confidentialité? — Gavriil c. Autorité des marchés financiers appliqué — Débat sur la confidentialité non tranché — Permission d’appeler refusée — Droits et libertés — Charte — Secret professionnel — Charte des droits et libertés de la personne, art. 9 — Privilège de la communication avocat client — Lignes directrices Lavallee — Informaticien à l’emploi de l’intimée assistant l’amicus curiae — Justice naturelle respectée? — Risque pour le secret professionnel allégué — Permission d’appeler refusée",
-"questions": "La demande de permission d’appeler devait-elle être accueillie? L’art. 292 C.p.p. vise-t-il ce type de jugement? L’entérinement d’un protocole équivaut-il à statuer sur la confidentialité? Justice naturelle respectée?",
-"resultat": "Demande de permission d’appeler rejetée; Permission d’appeler refusée",
+"questions": "L'article 292 du Code de procédure pénale s'applique-t-il à un jugement fixant les modalités d'un protocole d'examen de documents sous scellés, et la demande de permission d'appeler de bene esse de M. Polyzos doit-elle être accueillie?",
+"resultat": "La demande de permission d'appeler est rejetée.",
 "dispositions": "Art. 292 C.p.p. invoqué; Code de procédure pénale, art. 292; Charte; Charte des droits et libertés de la personne, art. 9",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (permission d’appeler de bene esse). Éléments de contexte : jugement de la Cour supérieure fixant un protocole d’examen de documents sous scellés; requête de type Lavallee; jugement portant sur des modalités de protocole.",
-"motifs": "Absence de démonstration du champ d’application. Privilège de la communication avocat client. Jurisprudence appliquée : Gavriil c. Autorité des marchés financiers appliqué.",
+"faits": "Dans le cadre d'une requête de type Lavallee, la Cour supérieure a rendu un jugement établissant un protocole d'examen de documents sous scellés. M. Polyzos a présenté une demande de permission d'appeler de bene esse, invoquant notamment l'article 292 du Code de procédure pénale et un risque pour le secret professionnel lié à l'assistance accordée à l'amicus curiae par un informaticien à l'emploi de l'intimée.",
+"motifs": "La Cour d'appel souligne que le jugement entrepris se limite à fixer les modalités d'un protocole sans trancher la question de la confidentialité des documents. Appliquant la jurisprudence Gavriil c. Autorité des marchés financiers, elle conclut que l'entérinement d'un protocole n'équivaut pas à statuer sur la confidentialité et que l'applicabilité de l'article 292 C.p.p. n'a pas été démontrée.",
 "domaine": "penal",
 "route": false,
 "sujets": [
@@ -443,7 +464,14 @@
 "Secret professionnel",
 "Appel"
 ],
-"sujets_cle": "b39718103a3a4c35d9e38ecb2f"
+"sujets_cle": "b39718103a8e18e9c52f24f737",
+"en": {
+"questions": "Does article 292 of the Code of Penal Procedure apply to a judgment setting out the terms of a protocol for inspecting sealed documents, and should Mr. Polyzos's application for leave to appeal de bene esse be granted?",
+"faits": "In the context of a Lavallee application, the Superior Court rendered a judgment establishing a protocol for inspecting sealed documents. Mr. Polyzos filed an application for leave to appeal de bene esse, invoking article 292 of the Code of Penal Procedure and alleging a risk to solicitor-client privilege stemming from an IT specialist employed by the respondent assisting the amicus curiae.",
+"motifs": "The Court of Appeal emphasizes that the impugned judgment merely sets out procedural terms for a protocol without deciding the issue of document confidentiality. Applying Gavriil v. Autorité des marchés financiers, it concludes that endorsing a protocol is not equivalent to ruling on confidentiality and that the applicability of article 292 C.P.P. was not established.",
+"resultat": "The application for leave to appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -451,7 +479,7 @@
 "reference": "2026 QCCA 1721",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-17",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (nouveau procès). Éléments de contexte : agression sexuelle, voies de fait et séquestration alléguées; contre-interrogatoire et preuve contradictoire; observations des parties.",
+"resume": "L'accusé a été déclaré coupable d'allégations d'agression sexuelle, de voies de fait et de séquestration. Il interjette appel des verdicts de culpabilité en soulevant des erreurs de droit commises par le juge dans l'appréciation de la preuve et un manquement à l'équité procédurale. Il reproche notamment au juge d'avoir réduit la valeur probante de son témoignage sans lui avoir donné l'occasion de présenter des observations.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1721/2026qcca1721.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1721",
@@ -459,11 +487,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Appel — Nouveau procès — Erreurs de droit dans l’appréciation de la preuve — Agression sexuelle, voies de fait et séquestration alléguées — Les erreurs de droit imposent-elles l’annulation des verdicts? — Verdicts de culpabilité annulés — Tenue d’un nouveau procès ordonnée — Preuve — Témoignage — Crédibilité et fiabilité — Principe de Browne c. Dunn — Contre-interrogatoire et preuve contradictoire — Le juge a-t-il réduit à tort la valeur probante du témoignage de l’accusé? — Référence à R. c. Lyttle et B.P. c. R. — Appréciation de la preuve jugée viciée — Procédure — Équité procédurale — Observations des parties — Application de Browne c. Dunn sans avis — Le juge devait-il informer les parties de son intention d’appliquer le principe? — Référence à Chandroo c. R. — Occasion de présenter des observations non donnée — Erreur de droit retenue — Procédure — Appel — Disposition réparatrice — Code criminel, sous-al. 686(1)b)(iii) — Erreur de droit inoffensive ou négligeable — L’intimé a-t-il établi que l’erreur n’a eu aucune incidence? — Référence à R. c. Tayo Tompouba et R. c. Samaniego — Disposition réparatrice écartée",
-"questions": "Les erreurs de droit imposent-elles l’annulation des verdicts? Le juge a-t-il réduit à tort la valeur probante du témoignage de l’accusé? Le juge devait-il informer les parties de son intention d’appliquer le principe? L’intimé a-t-il établi que l’erreur n’a eu aucune incidence?",
-"resultat": "Verdicts de culpabilité annulés; Tenue d’un nouveau procès ordonnée",
+"questions": "Le juge de première instance a-t-il commis une erreur de droit dans l'appréciation de la preuve en réduisant à tort la valeur probante du témoignage de l'accusé en application du principe de Browne c. Dunn sans aviser les parties, et la disposition réparatrice du sous-alinéa 686(1)b)(iii) du Code criminel s'applique-t-elle?",
+"resultat": "L'appel est accueilli, les verdicts de culpabilité sont annulés et la tenue d'un nouveau procès est ordonnée.",
 "dispositions": "Code criminel, sous-al. 686(1)b)(iii)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (nouveau procès). Éléments de contexte : agression sexuelle, voies de fait et séquestration alléguées; contre-interrogatoire et preuve contradictoire; observations des parties.",
-"motifs": "Erreurs de droit dans l’appréciation de la preuve. Crédibilité et fiabilité. Appréciation de la preuve jugée viciée. Erreur de droit retenue. Jurisprudence appliquée : Browne c. Dunn; R. c. Lyttle et B.P. c. R; Browne c. Dunn sans avis; R. c. Tayo Tompouba et R. c. Samaniego.",
+"faits": "L'accusé a été déclaré coupable d'allégations d'agression sexuelle, de voies de fait et de séquestration. Il interjette appel des verdicts de culpabilité en soulevant des erreurs de droit commises par le juge dans l'appréciation de la preuve et un manquement à l'équité procédurale. Il reproche notamment au juge d'avoir réduit la valeur probante de son témoignage sans lui avoir donné l'occasion de présenter des observations.",
+"motifs": "La Cour d'appel conclut que l'appréciation de la preuve est viciée, car le juge a réduit à tort la valeur probante du témoignage de l'accusé. En appliquant la règle de Browne c. Dunn sans informer les parties ni leur donner l'occasion de se faire entendre, le juge a commis une erreur de droit et manqué à l'équité procédurale. La disposition réparatrice du sous-alinéa 686(1)b)(iii) du Code criminel est écartée puisque l'intimé n'a pas établi que cette erreur de droit était inoffensive ou négligeable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -472,7 +500,14 @@
 "Voies de fait",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103af28380bdea6cb251"
+"sujets_cle": "b39718103a27e12a34d0f93f88",
+"en": {
+"questions": "Did the trial judge commit an error of law in assessing the evidence by improperly reducing the probative value of the accused's testimony under the rule in Browne v. Dunn without notice to the parties, and does the curative proviso of subparagraph 686(1)(b)(iii) of the Criminal Code apply?",
+"faits": "The accused was found guilty of alleged sexual assault, assault, and unlawful confinement. He appeals the guilty verdicts, arguing that the trial judge committed errors of law in evaluating the evidence and breached procedural fairness. Specifically, he contends that the judge reduced the probative value of his testimony without providing an opportunity to make submissions.",
+"motifs": "The Court of Appeal holds that the assessment of the evidence was vitiated because the trial judge improperly diminished the probative value of the accused's testimony. By applying the rule in Browne v. Dunn without informing the parties or affording them an opportunity to be heard, the trial judge committed an error of law and breached procedural fairness. The curative proviso under subparagraph 686(1)(b)(iii) of the Criminal Code is rejected because the respondent failed to establish that the error of law was harmless or trivial.",
+"resultat": "The appeal is allowed, the guilty verdicts are set aside, and a new trial is ordered."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -480,7 +515,7 @@
 "reference": "2026 QCCA 1712",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-17",
-"resume": "La Cour d'appel du Québec se prononce en matière de coordonnatrice (coaccusés). Éléments de contexte : prolongation du délai.",
+"resume": "M. Lapointe et des coaccusés sollicitent une prolongation du délai dans le cadre de leur dossier. Ils font valoir l'existence de moyens défendables à l'appui de leur démarche.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1712/2026qcca1712.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1712",
@@ -494,11 +529,11 @@
 ],
 "historique_v": 2,
 "source_resume": "coordonnatrice — coaccusés — défendables — défère — prolongation du délai",
-"questions": "",
-"resultat": "",
+"questions": "Y a-t-il lieu d'accorder une prolongation du délai et de déférer la requête concernant les coaccusés à la juge coordonnatrice en présence de moyens défendables?",
+"resultat": "La requête est déférée à la juge coordonnatrice quant à la prolongation du délai.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière de coordonnatrice (coaccusés). Éléments de contexte : prolongation du délai.",
-"motifs": "",
+"faits": "M. Lapointe et des coaccusés sollicitent une prolongation du délai dans le cadre de leur dossier. Ils font valoir l'existence de moyens défendables à l'appui de leur démarche.",
+"motifs": "La Cour prend en considération la présence de moyens défendables soulevés par M. Lapointe et les coaccusés au soutien de la prolongation du délai sollicitée. Au vu de ces éléments, il convient de déférer le dossier à la juge coordonnatrice.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -510,12 +545,19 @@
 ],
 "contexte": "Infractions criminelles et réglementaires — Fraude — Tentative — Code criminel, al. 380(1)b)(i) — Lettres de change déposées — Banque du Canada comme tiré — Les accusés ont-ils tenté de frustrer une institution financière? — Insistance auprès de la directrice de succursale — Absence de risque de privation discutée — Déclaration de culpabilité pour tentative de fraude | Infractions criminelles et r",
 "sujets": [
-"Appel",
 "Violence conjugale",
 "Fraude",
-"Participation, complot, tentative"
+"Participation, complot, tentative",
+"Appel"
 ],
-"sujets_cle": "b39718103aa9e9d7ec0d59c00f"
+"sujets_cle": "b39718103a002fe72cda3d9404",
+"en": {
+"questions": "Should an extension of time be granted and the application concerning the co-accused be referred to the coordinating judge given the presence of arguable grounds?",
+"faits": "Mr. Lapointe and co-accused seek an extension of time in their case. They assert the existence of arguable grounds in support of their application.",
+"motifs": "The Court considers the presence of arguable grounds raised by Mr. Lapointe and the co-accused in support of the requested extension of time. In light of these factors, the matter should be referred to the coordinating judge.",
+"resultat": "The application regarding the extension of time is referred to the coordinating judge."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -523,7 +565,7 @@
 "reference": "2026 QCCA 1711",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-17",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (prolongation du délai d’appel). Éléments de contexte : intention d’interjeter appel dans le délai imparti; diligence pour régulariser la situation alléguée; ministère public ne conteste pas la requête.",
+"resume": "M. Métivier a été déclaré coupable de tentative de fraude. Désirant contester le jugement rendu par la Cour du Québec, il présente une requête afin d'obtenir une prolongation du délai d'appel.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1711/2026qcca1711.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1711",
@@ -531,11 +573,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Procédure — Appel — Prolongation du délai d’appel — Code criminel, par. 678(2) — Le requérant remplit-il les conditions du par. 678(2) C.cr. ? — Intention d’interjeter appel dans le délai imparti — Diligence pour régulariser la situation alléguée — Ministère public ne conteste pas la requête — Prolongation accordée — Infractions criminelles et réglementaires — Fraude — Tentative de fraude — Déclaration de culpabilité pour tentative de fraude — Le requérant présente-t-il des moyens défendables en appel ? — Référence à R. c. Lapointe, 2026 QCCQ 7000 — Démarche d’appel liée au jugement de la Cour du Québec — Moyens défendables retenus — Autorisation de déposer une requête en autorisation d’appel accordée",
-"questions": "Le requérant remplit-il les conditions du par. 678(2) C.cr.? Le requérant présente-t-il des moyens défendables en appel?",
-"resultat": "Prolongation accordée; Autorisation de déposer une requête en autorisation d’appel accordée",
+"questions": "M. Métivier remplit-il les conditions du paragraphe 678(2) du Code criminel afin d'obtenir une prolongation du délai d'appel et présente-t-il des moyens défendables en appel ?",
+"resultat": "La prolongation du délai d'appel est accordée et l'autorisation de déposer une requête en autorisation d'appel est accordée.",
 "dispositions": "Code criminel, par. 678(2)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (prolongation du délai d’appel). Éléments de contexte : intention d’interjeter appel dans le délai imparti; diligence pour régulariser la situation alléguée; ministère public ne conteste pas la requête.",
-"motifs": "Moyens défendables retenus. Jurisprudence appliquée : R. c. Lapointe.",
+"faits": "M. Métivier a été déclaré coupable de tentative de fraude. Désirant contester le jugement rendu par la Cour du Québec, il présente une requête afin d'obtenir une prolongation du délai d'appel.",
+"motifs": "La Cour retient que M. Métivier avait l'intention d'interjeter appel dans le délai imparti et qu'il a fait preuve de diligence pour régulariser la situation. Elle constate également qu'il présente des moyens défendables en appel, en référence à l'affaire R. c. Lapointe (2026 QCCQ 7000), et note que le ministère public ne conteste pas la requête.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -543,7 +585,14 @@
 "Fraude",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a54ee9809cfec7d38"
+"sujets_cle": "b39718103a21032b8e37bf2176",
+"en": {
+"questions": "Does Mr. Métivier meet the criteria under subsection 678(2) of the Criminal Code to obtain an extension of time to appeal, and does he present arguable grounds of appeal?",
+"faits": "Mr. Métivier was convicted of attempted fraud. Wishing to appeal the judgment rendered by the Court of Québec, he filed an application for an extension of time to appeal.",
+"motifs": "The Court finds that Mr. Métivier formed the intention to appeal within the prescribed time limit and exercised due diligence to regularize the situation. It also finds that he presents arguable grounds of appeal, referencing R. c. Lapointe (2026 QCCQ 7000), and notes that the Crown does not oppose the application.",
+"resultat": "The extension of time to appeal is granted, and leave to file an application for leave to appeal is granted."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -551,7 +600,7 @@
 "reference": "2026 QCCA 1710",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-17",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (prolongation du délai d’appel). Éléments de contexte : déclaration de culpabilité, requête en prolongation; dépôt d’un avis d’appel comportant uniquement des questions de droit; délai d’appel prorogé.",
+"resume": "À la suite de leur déclaration de culpabilité rendue lors d'un même procès devant la Cour du Québec, M. Dubé et trois coaccusés ont présenté des requêtes en prolongation du délai d'appel et en autorisation d'appel sur des questions de fait. Ils ont également déposé des avis d'appel comportant uniquement des questions de droit.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1710/2026qcca1710.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1710",
@@ -559,17 +608,24 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Procédure — Appel — Prolongation du délai d’appel — Déclaration de culpabilité, requête en prolongation — Les requérants remplissent-ils les conditions pour la prolongation du délai d’appel ? — Dépôt d’un avis d’appel comportant uniquement des questions de droit — Jugement de la Cour du Québec (R. c. Lapointe) visé — Délai d’appel prorogé | Procédure — Appel — Autorisation d’appel sur questions de fait — Requête en autorisation d’appel, questions de fait — Les requêtes en autorisation d’appel comportant des questions de fait doivent-elles être déférées à la formation chargée d’entendre l’appel au fond ? — Déclaration de culpabilité contestée — Instance d’appel au fond appelée à trancher — Requêtes déférées | Procédure — Gestion d’instance — Dossiers de coaccusés — Même événement, un seul procès — La gestion des dossiers doit-elle être déférée à la juge coordonnatrice de la Cour ? — Quatre coaccusés visés — Coordination de la suite procédurale en appel — Gestion des dossiers déférée à la juge coordonnatrice de la Cour",
-"questions": "Les requérants remplissent-ils les conditions pour la prolongation du délai d’appel? Les requêtes en autorisation d’appel comportant des questions de fait doivent-elles être déférées à la formation chargée d’entendre l’appel au fond? La gestion des dossiers doit-elle être déférée à la juge coordonnatrice de la Cour?",
-"resultat": "",
+"questions": "Les requérants remplissent-ils les conditions pour obtenir la prolongation du délai d'appel ? Les requêtes en autorisation d'appel comportant des questions de fait doivent-elles être déférées à la formation chargée d'entendre l'appel au fond ? La gestion des dossiers des coaccusés doit-elle être déférée à la juge coordonnatrice de la Cour ?",
+"resultat": "Le délai d'appel est prorogé, les requêtes en autorisation d'appel sont déférées à la formation chargée d'entendre l'appel au fond et la gestion des dossiers est déférée à la juge coordonnatrice.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (prolongation du délai d’appel). Éléments de contexte : déclaration de culpabilité, requête en prolongation; dépôt d’un avis d’appel comportant uniquement des questions de droit; délai d’appel prorogé.",
-"motifs": "",
+"faits": "À la suite de leur déclaration de culpabilité rendue lors d'un même procès devant la Cour du Québec, M. Dubé et trois coaccusés ont présenté des requêtes en prolongation du délai d'appel et en autorisation d'appel sur des questions de fait. Ils ont également déposé des avis d'appel comportant uniquement des questions de droit.",
+"motifs": "La Cour constate que les requérants satisfont aux conditions nécessaires pour obtenir la prolongation du délai d'appel. Les requêtes en autorisation d'appel portant sur des questions de fait doivent être déférées à la formation d'appel appelée à statuer sur le fond. De plus, la gestion des dossiers des quatre coaccusés issus du même événement doit être confiée à la juge coordonnatrice de la Cour pour coordonner la suite de la procédure.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeaa49936b769dac7"
+"sujets_cle": "b39718103a11a283ad5b2ff7dc",
+"en": {
+"questions": "Do the applicants satisfy the conditions for an extension of time to appeal? Should the applications for leave to appeal on questions of fact be referred to the panel hearing the appeal on the merits? Should the case management of the co-accused's files be referred to the Court's coordinating judge?",
+"faits": "Following their conviction in a single trial before the Court of Québec, Mr. Dubé and three co-accused filed applications for an extension of time to appeal and for leave to appeal on questions of fact. Notices of appeal raising only questions of law were also filed.",
+"motifs": "The Court finds that the applicants meet the requirements to obtain an extension of time to appeal. The applications for leave to appeal involving questions of fact must be referred to the panel hearing the appeal on the merits. Furthermore, to coordinate the procedural steps for all four co-accused arising from the same event, the case management of the files is referred to the Court's coordinating judge.",
+"resultat": "The time to appeal is extended, the applications for leave to appeal are referred to the panel hearing the appeal on the merits, and case management is referred to the coordinating judge."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
