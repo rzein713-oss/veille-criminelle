@@ -230,7 +230,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2640f8ec1f809ad2"
+"sujets_cle": "b39718103a2640f8ec1f809ad2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -256,7 +258,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a4f078ac0a07f79ec"
+"sujets_cle": "b39718103a4f078ac0a07f79ec",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -291,7 +295,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca830/2021qcca830.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Autorisation d’appeler — Code criminel, art. 675(1)b) — Critères d’autorisation pour contester une peine — Les moyens d’appel démontrent-ils une perspective raisonnable de succès? — Requête déférée à la Cour, audience abrégée — Évaluation sommaire des moyens — Absence d’erreur déterminante identifiée — Décision rendue séance tenante — Autorisation refusée | Infractio"
+"contexte": "Procédure — Appels criminels — Autorisation d’appeler — Code criminel, art. 675(1)b) — Critères d’autorisation pour contester une peine — Les moyens d’appel démontrent-ils une perspective raisonnable de succès? — Requête déférée à la Cour, audience abrégée — Évaluation sommaire des moyens — Absence d’erreur déterminante identifiée — Décision rendue séance tenante — Autorisation refusée | Infractio",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -322,7 +328,33 @@
 "Vol",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103aff6ecca17bfb7aa6"
+"sujets_cle": "b39718103a9a83effd30659386",
+"historique": [
+{
+"ref": "2018 QCCA 1365",
+"titre": "Bouzaiene-Kais c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1365/2018qcca1365.html"
+},
+{
+"ref": "2018 QCCQ 10692",
+"titre": "R. c. Bouzaiene-Kais",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq10692/2018qccq10692.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCA 1365",
+"titre": "Bouzaiene-Kais c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1365/2018qcca1365.html"
+},
+{
+"ref": "2018 QCCQ 10692",
+"titre": "R. c. Bouzaiene-Kais",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq10692/2018qccq10692.html"
+}
+],
+"contexte": "permission d appeler — amc — audience — culpabilité — suivra — Infractions criminelles et réglementaires — Infractions contre les biens — Introduction par effraction, menaces, vol qualifié — Invasion de domicile et violence — La preuve établit-elle la culpabilité hors de tout doute raisonnable? — Preuve d’identification et ADN appréciées globalement — Preuve circonstancielle jugée suffisante — Norme appliquée conformément au bon sens judiciaire — Déclarations"
 },
 {
 "col": "decisions",
@@ -353,7 +385,9 @@
 "Absolution",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a0e48dd1f0a485f1a"
+"sujets_cle": "b39718103a0e48dd1f0a485f1a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -383,7 +417,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a43c353edc42c8d0b"
+"sujets_cle": "b39718103a43c353edc42c8d0b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -575,7 +611,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103aa0e4a6a1b3c097f3"
+"sujets_cle": "b39718103aa0e4a6a1b3c097f3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -601,7 +639,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af0034105a5ffef8d"
+"sujets_cle": "b39718103af0034105a5ffef8d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -631,7 +671,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ae189d570bb066834"
+"sujets_cle": "b39718103ae189d570bb066834",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -662,7 +704,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a869b8f813508b222"
+"sujets_cle": "b39718103a869b8f813508b222",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -738,7 +782,9 @@
 "Jury",
 "Menaces"
 ],
-"sujets_cle": "b39718103a6188a53ce2bd3671"
+"sujets_cle": "b39718103a6188a53ce2bd3671",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -852,7 +898,33 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a1557d381c374957a"
+"sujets_cle": "b39718103af13ce31058abb0c2",
+"historique": [
+{
+"ref": "2020 QCCA 1814",
+"titre": "Webb c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1814/2020qcca1814.html"
+},
+{
+"ref": "2020 QCCS 2005",
+"titre": "Webb c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs2005/2020qccs2005.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCA 1814",
+"titre": "Webb c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1814/2020qcca1814.html"
+},
+{
+"ref": "2020 QCCS 2005",
+"titre": "Webb c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs2005/2020qccs2005.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté provisoire — Détention provisoire — Ordonnance rendue sous l’art. 522 C.cr. — Facteurs de l’al. 515(10)c) C.cr. examinés — Le maintien en détention reflète‑t‑il adéquatement la confiance du public? — Prise en compte du lieu de résidence et de la force de la preuve — Mesure provisoire avant procès — Autorisation de révision accordée | Proc — Infractions criminelles et réglementaires — Mise en liberté provisoire — Détention et confiance du public — Code criminel, al. 515(10)c) — R. c. St-Cloud — La détention est-elle nécessaire pour ne pas miner la confiance du public? — Meurtre au deuxième degré, gravité reconnue — Preuve apparente forte, circonstances inexpliquées — Facteurs pertinents pondérés — R. c. Antic mentionné quant au cadre "
 },
 {
 "col": "decisions",
@@ -883,7 +955,9 @@
 "Arrêt des procédures",
 "Légitime défense"
 ],
-"sujets_cle": "b39718103aa81b16c25b104fbd"
+"sujets_cle": "b39718103aa81b16c25b104fbd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -912,7 +986,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ad67ccf77150e105a"
+"sujets_cle": "b39718103ad67ccf77150e105a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -941,7 +1017,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a9b0f9ab83083da04"
+"sujets_cle": "b39718103a9b0f9ab83083da04",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -964,11 +1042,51 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Biens infractionnels",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Secret professionnel",
 "Appel",
+"Fraude",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad6a08dd22f46abf1"
+"sujets_cle": "b39718103a7e1cae48fdc8bac4",
+"historique": [
+{
+"ref": "2020 QCCA 20",
+"titre": "Bebawi c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca20/2020qcca20.html"
+},
+{
+"ref": "2020 QCCS 22",
+"titre": "R. c. Bebawi",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs22/2020qccs22.html"
+},
+{
+"ref": "2020 QCCS 2670",
+"titre": "R. c. Bebawi",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs2670/2020qccs2670.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCA 20",
+"titre": "Bebawi c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca20/2020qcca20.html"
+},
+{
+"ref": "2020 QCCS 22",
+"titre": "R. c. Bebawi",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs22/2020qccs22.html"
+},
+{
+"ref": "2020 QCCS 2670",
+"titre": "R. c. Bebawi",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2020/2020qccs2670/2020qccs2670.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en attendant l’appel — Appel non futile — Art. 679(3)a) C.cr. — Moyens défendables relatifs au privilège avocat‑client et à la suffisance de la preuve — L’appel n’est-il pas futile au sens de l’art. 679(3)a) C.cr.? — R. c. Oland appliqué — Xanthoudakis c. R. cité — Condition remplie — Requête accordée | Procédure — Cautionnement en appel  — Infractions criminelles et réglementaires — Détermination de la peine — Corruption d’agents publics étrangers — Gravité objective élevée, fraude sophistiquée — Primauté de la dénonciation et de la dissuasion — La peine doit-elle se situer dans la limite supérieure de la fourchette? — Loi sur la corruption d’agents publics étrangers — R. c. Karigar, R. c. Watts, R. c. Griffiths Energy International — Infractions criminelles et réglementaires — Produits de la criminalité — Amende de remplacement — Fixation du délai — Fardeau relatif à la capacité de payer — Le délai doit-il être accordé au contrevenant qui allègue l’indigence? — Application des art. 462.37, 734 C.cr., supplétivité de Lavigne — R. c. Rafilovich et R. c. Vallières rappelés — Délai raisonnable de paiement accordé — Délai de "
 },
 {
 "col": "decisions",
@@ -3329,7 +3447,15 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103a2fd61ce031cf2ed7"
+"sujets_cle": "b39718103a2fd61ce031cf2ed7",
+"suites": [
+{
+"ref": "2020 QCCA 1506",
+"titre": "Guillemette-Lamontagne c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1506/2020qcca1506.html"
+}
+],
+"contexte": "Procédure — Appels — Sursis d’exécution — Art. 679(1)c) C.cr., art. 65.1 Loi sur la Cour suprême — Sursis de la probation et de l’emprisonnement avec sursis — Les motifs d’appel sont-ils non frivoles et l’appelant est-il sans danger pour la collectivité? — Peine susceptible d’être purgée avant l’issue — Guillemette-Lamontagne c. R., 2020 QCCA 1303 — Requête accueillie | Procédure — Appels — Mesure"
 },
 {
 "col": "decisions",
