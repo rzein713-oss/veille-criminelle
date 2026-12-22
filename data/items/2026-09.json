@@ -951,18 +951,18 @@
 "reference": "2026 QCCM 42",
 "tribunal": "Cour municipale",
 "date": "2026-09-24",
-"resume": "La cour municipale se prononce en matière de constats d’infraction (infractions alléguées aux art. 359, 443.1, 636 et 638.1 C.s.r). Éléments de contexte : droits et libertés; téléphone cellulaire et immobilisation exigée; témoignages des agents, présomption d’utilisation.",
+"resume": "M. Paul contestait des constats d'infraction alléguant des manquements aux articles 359, 443.1, 636 et 638.1 du Code de la sécurité routière, invoquant notamment du profilage racial et une violation de la Charte canadienne des droits et libertés.",
 "url": "https://www.canlii.org/fr/qc/qccm/doc/2026/2026qccm42/2026qccm42.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCM 42",
 "trouve_le": "2026-09-24",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Constats d’infraction — Infractions alléguées aux art. 359, 443.1, 636 et 638.1 C.s.r. — Appréciation de la crédibilité, vidéo au dossier — La poursuite a-t-elle prouvé les constats hors de tout doute raisonnable? — Acquittement partiel, culpabilité partielle — Requête rejetée | Droits et libertés — Charte canadienne des droits et libertés — Profilage racial — Charte canadienne des droits et libertés, art. 7, 9, 15 et 24 — R. c. Le, Luamba c. P-G du Québec — Preuve circonstancielle, prépondérance des probabilités — Le traitement par l’agent était-il fondé sur la race? — Arrêt des procédures et exclusion de la preuve refusés — Requête rejetée | Infractions criminelles et réglementaires — Code de la sécurité routière — Téléphone cellulaire et immobilisation exigée — C.s.r., art. 443.1 et 636 — Témoignages des agents, présomption d’utilisation — Le défendeur a-t-il repoussé la présomption de l’art. 443.1 C.s.r.? — Signaux d’un agent identifiable, gyrophares et sirène — Déclaration de culpabilité confirmée | Infractions criminelles et réglementaires — Code de la sécurité routière — Entrave à un agent de la paix — C.s.r., art. 638.1 — Ville de Montréal c. Derisse, Ville de Montréal c. Bousksou — Arsenault c. le Roi, R c. Khan — Les questions et le délai constituaient-ils une entrave objectivement? — Infraction non établie — Acquittement prononcé",
-"questions": "La poursuite a-t-elle prouvé les constats hors de tout doute raisonnable? Le traitement par l’agent était-il fondé sur la race? Le défendeur a-t-il repoussé la présomption de l’art. 443.1 C.s.r.? Les questions et le délai constituaient-ils une entrave objectivement?",
-"resultat": "Acquittement partiel; Requête rejetée; Arrêt des procédures et exclusion de la preuve refusés; Déclaration de culpabilité confirmée; Acquittement prononcé",
+"questions": "La poursuite a-t-elle prouvé hors de tout doute raisonnable les constats d'infraction reprochés au défendeur en vertu du Code de la sécurité routière, et le traitement réservé au défendeur par l'agent constituait-il du profilage racial menant à un arrêt des procédures et à l'exclusion de la preuve ?",
+"resultat": "Le tribunal a prononcé un acquittement partiel, une culpabilité partielle et a rejeté la requête en arrêt des procédures et en exclusion de la preuve.",
 "dispositions": "Code de la sécurité routière; Charte canadienne des droits et libertés; Charte canadienne des droits et libertés, art. 7, 9, 15 et 24; C.s.r., art. 443.1 et 636; C.s.r., art. 638.1",
-"faits": "La cour municipale se prononce en matière de constats d’infraction (infractions alléguées aux art. 359, 443.1, 636 et 638.1 C.s.r). Éléments de contexte : droits et libertés; téléphone cellulaire et immobilisation exigée; témoignages des agents, présomption d’utilisation.",
-"motifs": "Appréciation de la crédibilité, vidéo au dossier. Preuve circonstancielle, prépondérance des probabilités. Infraction non établie. Jurisprudence appliquée : R. c. Le; Luamba c. P-G du Québec; Montréal c. Derisse; Montréal c. Bousksou.",
+"faits": "M. Paul contestait des constats d'infraction alléguant des manquements aux articles 359, 443.1, 636 et 638.1 du Code de la sécurité routière, invoquant notamment du profilage racial et une violation de la Charte canadienne des droits et libertés.",
+"motifs": "S'appuyant sur l'appréciation de la crédibilité et de la preuve vidéo au dossier ainsi que sur la jurisprudence applicable, le tribunal a conclu que la poursuite a partiellement prouvé les infractions reprochées et que le défendeur n'a pas repoussé la présomption d'utilisation d'un téléphone cellulaire, tout en rejetant les arguments relatifs au profilage racial et à l'entrave.",
 "domaine": "penal",
 "route": true,
 "sujets": [
@@ -975,7 +975,14 @@
 "Arrêt des procédures",
 "Entrave"
 ],
-"sujets_cle": "b39718103ac0bf14731c3114b7"
+"sujets_cle": "b39718103a8a61becfd6a2d18c",
+"en": {
+"questions": "Did the prosecution prove beyond a reasonable doubt the statements of offence alleged against the defendant under the Highway Safety Board, and did the treatment of the defendant by the officer constitute racial profiling leading to a stay of proceedings and exclusion of evidence?",
+"faits": "Mr. Paul contested statements of offence alleging violations of sections 359, 443.1, 636, and 638.1 of the Highway Safety Code, invoking notably racial profiling and a violation of the Canadian Charter of Rights and Freedoms.",
+"motifs": "Relying on the assessment of credibility and video evidence in the record as well as applicable jurisprudence, the court concluded that the prosecution partially proved the alleged offences and that the defendant failed to rebut the presumption of cell phone use, while dismissing the arguments regarding racial profiling and obstruction.",
+"resultat": "The court entered a partial acquittal, partial guilt, and dismissed the application for a stay of proceedings and exclusion of evidence."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -983,18 +990,18 @@
 "reference": "2026 QCCA 1287",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-23",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (chef de port d’arme dans un dessein dangereux pour la paix publique). Éléments de contexte : disposition réparatrice, art. 686(1)b)(iii); témoignage de la plaignante; W.(D.) cité par analogie.",
+"resume": "Pierre a été déclaré coupable de plusieurs infractions criminelles, dont un chef de port d'arme dans un dessein dangereux pour la paix publique à l'égard de la plaignante, ce que l'appelant conteste en invoquant des erreurs d'analyse de la preuve et d'insuffisance de motifs.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1287/2026qcca1287.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1287",
 "trouve_le": "2026-09-23",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Code criminel — Art. 88(2), art. 686(1)a) — Chef de port d’arme dans un dessein dangereux pour la paix publique — L’appelant démontre-t-il une erreur manifeste et déterminante quant aux déclarations de culpabilité? — Appel accueilli sur un chef, Nouveau procès ordonné | Procédure — Appel — Suffisance des motifs — Code criminel, art. 88(2) — R. c. R.E.M., R. c. Sheppard — Les motifs sont-ils muets sur le dessein dangereux, empêchant un examen valable en appel? — Disposition réparatrice, art. 686(1)b)(iii) — Appel accueilli sur un chef, Nouveau procès ordonné | Preuve — Appel — Crédibilité et fiabilité — Témoignage de la plaignante — Vetrovec c. La Reine, R. c. Kruk — Le juge de première instance a-t-il interprété erronément la preuve au point de rendre les verdicts déraisonnables ou de causer une erreur judiciaire? — W.(D.) cité par analogie — Appel rejeté quant aux autres déclarations de culpabilité",
-"questions": "L’appelant démontre-t-il une erreur manifeste et déterminante quant aux déclarations de culpabilité? Les motifs sont-ils muets sur le dessein dangereux, empêchant un examen valable en appel? Le juge de première instance a-t-il interprété erronément la preuve au point de rendre les verdicts déraisonnables ou de causer une erreur judiciaire?",
-"resultat": "Appel accueilli sur un chef; Nouveau procès ordonné; Appel rejeté quant aux autres déclarations de culpabilité",
+"questions": "Pierre démontre-t-il une erreur manifeste et déterminante quant à ses déclarations de culpabilité, notamment en raison de motifs muets sur le dessein dangereux et d'une interprétation erronée de la preuve par le juge de première instance?",
+"resultat": "L'appel est accueilli sur le chef de port d'arme dans un dessein dangereux et un nouveau procès est ordonné pour ce chef, tandis que l'appel est rejeté quant aux autres déclarations de culpabilité.",
 "dispositions": "Code criminel; Art. 88(2), art. 686(1)a); Code criminel, art. 88(2)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (chef de port d’arme dans un dessein dangereux pour la paix publique). Éléments de contexte : disposition réparatrice, art. 686(1)b)(iii); témoignage de la plaignante; W.(D.) cité par analogie.",
-"motifs": "Suffisance des motifs. Crédibilité et fiabilité. Jurisprudence appliquée : R. c. R.E.M; R. c. Sheppard; Vetrovec c. La Reine; R. c. Kruk.",
+"faits": "Pierre a été déclaré coupable de plusieurs infractions criminelles, dont un chef de port d'arme dans un dessein dangereux pour la paix publique à l'égard de la plaignante, ce que l'appelant conteste en invoquant des erreurs d'analyse de la preuve et d'insuffisance de motifs.",
+"motifs": "La Cour d'appel conclut que les motifs du juge de première instance sont muets sur l'élément constitutif du dessein dangereux en vertu de l'article 88(2) du Code criminel, ce qui empêche un examen valable en appel et ne permet pas d'appliquer la disposition réparatrice. Quant aux autres déclarations de culpabilité, l'appelant n'a pas démontré que le juge a interprété erronément la preuve au point de rendre les verdicts déraisonnables ou d'entraîner une erreur judiciaire.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1055,7 +1062,14 @@
 ],
 "historique_v": 2,
 "contexte": "Infractions criminelles et réglementaires — Armes à feu — Art. 244.2(1)(b) C.cr. — Tir dans un appartement, immeuble mitoyen — Insouciance subjective quant au risque pour autrui — Le tir vers la cuisine dans un espace restreint satisfait-il l’insouciance requise? — Analyse de R. c. Vézina, R. c. Goupil, R. v. Ratt — Conduite intentionnelle, intimidation de la plaignante — Déclarations de culpabili — Procédure — Appels — Permission d’appeler — Requête en autorisation d'appel en vertu de l’art. 675(1)a)ii) C.cr. — Audience sans contestation, dispense de présence des parties — La requête doit-elle être tranchée maintenant ou déférée à la formation du fond? — Gestion de l’instance d’appel — Avis d’appel déjà déposé selon l’art. 675(1)a)i) C.cr. — Demande déférée | Infractions criminelles et régle — Infractions criminelles et réglementaires — Détermination de la peine — Armes à feu et violence conjugale — Proportionnalité, dénonciation, dissuasion — Application des art. 718 à 718.2 — R. c. M.(C.A.), R. c. Friesen, R. c. Dallaire — La peine pour décharger et braquer une arme en contexte conjugal doit-elle se situer dans les fourchettes élevées? — R. c. Mignacca, R. c. Nur, art. 244.2, 87",
-"sujets_cle": "b39718103abb902a5ecca515f4"
+"sujets_cle": "b39718103a8451c5db157c5707",
+"en": {
+"questions": "Does Pierre demonstrate a palpable and overriding error regarding his convictions, notably due to reasons silent on the dangerous purpose and an erroneous assessment of the evidence by the trial judge?",
+"faits": "Pierre was convicted of several criminal offences, including one count of possession of a weapon for a dangerous purpose regarding the complainant, which the appellant challenges by alleging errors in the analysis of the evidence and insufficient reasons.",
+"motifs": "The Court of Appeal concludes that the trial judge's reasons are silent on the essential element of dangerous purpose under section 88(2) of the Criminal Code, which precludes a meaningful appellate review and prevents the application of the curative proviso. As for the remaining convictions, the appellant failed to establish that the trial judge misinterpreted the evidence to the extent of rendering the verdicts unreasonable or causing a miscarriage of justice.",
+"resultat": "The appeal is allowed on the count of possession of a weapon for a dangerous purpose and a new trial is ordered on that count, while the appeal is dismissed regarding the other convictions."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -1063,18 +1077,18 @@
 "reference": "2026 QCCA 1266",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-23",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appels (voies de fait graves). Éléments de contexte : appel de la déclaration de culpabilité; mandat d’arrestation, conditions de remise en liberté; rejet ou déclaration d’abandon.",
+"resume": "M. Malo a été déclaré coupable de voies de fait graves. Il a interjeté appel de sa déclaration de culpabilité tout en se soustrayant à la justice canadienne, omettant également de produire ses mémoires.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1266/2026qcca1266.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1266",
 "trouve_le": "2026-09-23",
 "source_resume": "Infractions criminelles et réglementaires — Appels — Voies de fait graves — Appel de la déclaration de culpabilité — Mandat d’arrestation, conditions de remise en liberté — Le rejet d’appel se justifie-t-il lorsque l’appelant se soustrait à la justice canadienne ? — El Boukhari c. R., Perez c. R. — Appels rejetés | Procédure — Appel — Rejet ou déclaration d’abandon — Pouvoir discrétionnaire — Personne qui se soustrait à la justice canadienne — Le pouvoir de rejeter un appel peut-il être exercé à toute étape de l’appel ? — Perez c. R. — Rejet des appels ordonné | Biens et propriété — Biens saisis — Restitution et destruction — Documents électroniques saisis — Ordonnance en rétention, demande de destruction de copies — Les défauts de produire les mémoires, combinés à la fuite, justifient-ils le rejet de l’appel ? — Ressources judiciaires limitées, absence de circonstance exceptionnelle — Appel rejeté | Procédure — Appel — Forclusion de plaider — Appel sur la peine — Dépôt récent de l’exposé du ministère public — La Cour devait-elle déclarer l’intimé forclos de plaider dans l’appel portant sur la peine ? — Caractère prématuré invoqué — Forclusion refusée",
-"questions": "Le rejet d’appel se justifie-t-il lorsque l’appelant se soustrait à la justice canadienne? Le pouvoir de rejeter un appel peut-il être exercé à toute étape de l’appel? Les défauts de produire les mémoires, combinés à la fuite, justifient-ils le rejet de l’appel? La Cour devait-elle déclarer l’intimé forclos de plaider dans l’appel portant sur la peine?",
-"resultat": "Appels rejetés; Rejet des appels ordonné; Appel rejeté; Forclusion refusée",
+"questions": "Le rejet de l'appel est-il justifié lorsque l'appelant se soustrait à la justice canadienne? Le pouvoir de rejeter un appel pour fuite peut-il être exercé à toute étape de la procédure? La Cour devait-elle déclarer l'intimé forclos de plaider dans l'appel sur la peine?",
+"resultat": "Les appels sont rejetés.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appels (voies de fait graves). Éléments de contexte : appel de la déclaration de culpabilité; mandat d’arrestation, conditions de remise en liberté; rejet ou déclaration d’abandon.",
-"motifs": "Ressources judiciaires limitées, absence de circonstance exceptionnelle. Jurisprudence appliquée : Boukhari c. R.",
+"faits": "M. Malo a été déclaré coupable de voies de fait graves. Il a interjeté appel de sa déclaration de culpabilité tout en se soustrayant à la justice canadienne, omettant également de produire ses mémoires.",
+"motifs": "La Cour applique le principe selon lequel une personne qui fuit la justice perd son droit d'être entendue, conformément à la jurisprudence dans El Boukhari c. R. et Perez c. R. Le pouvoir discrétionnaire de rejeter l'appel peut être exercé à toute étape, et l'absence de circonstances exceptionnelles justifie ici le rejet, tout en refusant la forclusion de l'intimé sur la peine.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1087,7 +1101,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103aa6b0e467e1d4dd34"
+"sujets_cle": "b39718103aca54140d6d03fea0",
+"en": {
+"questions": "Is the dismissal of an appeal justified when the appellant is a fugitive from Canadian justice? Can the power to dismiss an appeal for flight be exercised at any stage of the proceedings? Should the Court have declared the respondent foreclosed from pleading in the sentencing appeal?",
+"faits": "M. Malo was convicted of aggravated assault. He appealed his conviction while remaining a fugitive from Canadian justice and failing to file his factums.",
+"motifs": "The Court applies the principle that a person who flees justice forfeits their right to be heard, in accordance with the jurisprudence in El Boukhari c. R. and Perez c. R. The discretionary power to dismiss an appeal may be exercised at any stage, and the absence of exceptional circumstances justifies dismissal here, while the respondent's foreclosure on the sentencing appeal is denied.",
+"resultat": "The appeals are dismissed."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1095,18 +1116,18 @@
 "reference": "2026 QCCA 1264",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-23",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (infractions de nature sexuelle). Éléments de contexte : ordonnance limitant la publication, Code criminel, art. 486.4; deux versions contradictoires, plaignante et accusé; défense d’impossibilité, présence au domicile familial.",
+"resume": "M. Beaudoin a été reconnu coupable d'infractions de nature sexuelle à l'endroit de la plaignante. Il conteste ce verdict en invoquant notamment une défense d'impossibilité, des erreurs dans l'appréciation de la preuve et le refus du juge de première instance d'ordonner un arrêt des procédures.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1264/2026qcca1264.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1264",
 "trouve_le": "2026-09-23",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Infractions de nature sexuelle — Ordonnance limitant la publication, Code criminel, art. 486.4 — Deux versions contradictoires, plaignante et accusé — Défense d’impossibilité, présence au domicile familial — Verdict de culpabilité contesté — Moyens portant sur arrêt des procédures, appréciation de la preuve et contre-preuve — Appel rejeté | Droits et libertés — Charte — Défense pleine et entière — Destruction du dossier du DPJ, décès d’une travailleuse sociale — Absence de faute du ministère public, R. c. McNeil et R. c. La — Préjudice concret exigé — Arrêt des procédures, test de R. c. Babos — La perte d’éléments de preuve rendait-elle le procès inéquitable ? — Arrêt des procédures refusé, Appel rejeté | Preuve — Témoignage — Crédibilité et fiabilité — Témoignage d’une plaignante adulte sur des faits vécus enfant — Contradictions et incohérences, détails périphériques — R. c. W. (R.) appliqué — Le tribunal a-t-il minimisé des contradictions au point d’abaisser le fardeau de la preuve ? — Déférence à l’appréciation de la preuve — Appel rejeté | Preuve — Témoignage — Habileté à témoigner — Observation de limitations intellectuelles, troubles de mémoire allégués — Art. 16 de la Loi sur la preuve au Canada — Distinction entre admissibilité et force probante, R. c. D.A.I. — Un voir-dire était-il requis avant de commenter la capacité du témoin ? — Aucune confusion démontrée — Appel rejeté | Procédure — Contre-preuve — Pouvoir…",
-"questions": "La perte d’éléments de preuve rendait-elle le procès inéquitable? Le tribunal a-t-il minimisé des contradictions au point d’abaisser le fardeau de la preuve? Un voir-dire était-il requis avant de commenter la capacité du témoin?",
-"resultat": "Moyens portant sur arrêt des procédures; Appel rejeté; Arrêt des procédures; Arrêt des procédures refusé",
+"questions": "Le verdict de culpabilité est-il entaché par une mauvaise appréciation de la preuve ou par des erreurs de droit relatives à la crédibilité et à l'admissibilité du témoignage? L'arrêt des procédures était-il justifié en raison de la destruction de documents du DPJ et du décès d'une travailleuse sociale?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "Charte; Art. 16 de la Loi sur la preuve au Canada",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (infractions de nature sexuelle). Éléments de contexte : ordonnance limitant la publication, Code criminel, art. 486.4; deux versions contradictoires, plaignante et accusé; défense d’impossibilité, présence au domicile familial.",
-"motifs": "Crédibilité et fiabilité. Déférence à l’appréciation de la preuve. Aucune confusion démontrée. Jurisprudence appliquée : R. c. McNeil et R. c. La; R. c. Babos; R. c. W. (R.) appliqué; R. c. D.A.I.",
+"faits": "M. Beaudoin a été reconnu coupable d'infractions de nature sexuelle à l'endroit de la plaignante. Il conteste ce verdict en invoquant notamment une défense d'impossibilité, des erreurs dans l'appréciation de la preuve et le refus du juge de première instance d'ordonner un arrêt des procédures.",
+"motifs": "La Cour d'appel conclut que le juge a correctement appliqué les principes de R. c. W. (R.) et de R. c. D.A.I. en distinguant l'admissibilité de la force probante du témoignage. Concernant l'arrêt des procédures, la Cour juge qu'en l'absence de faute du ministère public et de préjudice concret, le test de R. c. Babos n'est pas satisfait, les éléments perdus ne rendant pas le procès inéquitable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1119,7 +1140,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103ad54227be16c97d4c"
+"sujets_cle": "b39718103a64fe87cd3c92a827",
+"en": {
+"questions": "Is the guilty verdict vitiated by an error in the assessment of evidence or by legal errors regarding the credibility and admissibility of the testimony? Was a stay of proceedings justified due to the destruction of DPJ records and the death of a social worker?",
+"faits": "Mr. Beaudoin was convicted of sexual offences against the complainant. He challenges this verdict, raising an impossibility defence, errors in the assessment of evidence, and the trial judge's refusal to grant a stay of proceedings.",
+"motifs": "The Court of Appeal finds that the judge correctly applied the principles from R. v. W. (D.) and R. v. D.A.I. by distinguishing between the admissibility and the probative value of the testimony. Regarding the stay of proceedings, the Court holds that in the absence of Crown misconduct and concrete prejudice, the test from R. v. Babos is not met, as the lost evidence did not render the trial unfair.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1127,18 +1155,18 @@
 "reference": "2026 QCCA 1263",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-23",
-"resume": "La Cour d'appel du Québec se prononce en matière de stupéfiants (possession en vue de faire le trafic). Éléments de contexte : saisie de stupéfiants, argent comptant; réseau de trafic, surveillance et mandat de perquisition; déclarations de culpabilité pour trois chefs.",
+"resume": "M. Giannelli a été déclaré coupable de trois chefs d'accusation liés à la possession de stupéfiants en vue d'en faire le trafic après la saisie de drogues, d'argent comptant, de matériel d'ensachage et de registres comptables dans un appartement. L'accusé conteste ces verdicts en faisant valoir que la preuve ne permet pas d'établir sa possession des lieux ou des substances.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1263/2026qcca1263.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1263",
 "trouve_le": "2026-09-23",
 "source_resume": "Infractions criminelles et réglementaires — Stupéfiants — Possession en vue de faire le trafic — Loi réglementant certaines drogues et autres substances, par. 5(2), al. 5(3)a) — Perquisition — Saisie de stupéfiants, argent comptant — Réseau de trafic, surveillance et mandat de perquisition — Déclarations de culpabilité pour trois chefs — Appel rejeté | Procédure — Appel en matière criminelle — Verdict déraisonnable — Code criminel, sous-al. 686(1)a)(i) — R. c. Biniaris, R. c. Yebes — La Cour doit-elle refaire le procès et substituer ses conclusions? — Verdicts parmi ceux qu’une juge pouvait raisonnablement rendre — Contrôle en appel, preuve essentiellement circonstancielle — Appel rejeté | Infractions criminelles et réglementaires — Possession — Possession imputée ou conjointe — Code criminel, par. 4(3) — R. c. Morelli, R. c. Terrence — Connaissance, contrôle et intention — La preuve établit-elle une possession imputée ou conjointe? — Hypothèse alternative écartée — Témoignage de la personne présente jugé non fiable et non crédible — Culpabilité confirmée | Infractions criminelles et réglementaires — Preuve circonstancielle — Inférences raisonnables — R. c. Villaroman, R. c. Vernelus — La culpabilité est-elle la seule conclusion raisonnable? — Logique et bon sens, interdiction de combler les lacunes — Présence dans l’appartement, matériel d’ensachage et registres comptables — Intention de faire le trafic retenue — Appel rejeté",
-"questions": "La Cour doit-elle refaire le procès et substituer ses conclusions? La preuve établit-elle une possession imputée ou conjointe? La culpabilité est-elle la seule conclusion raisonnable?",
-"resultat": "Appel rejeté; Culpabilité confirmée",
+"questions": "Le verdict de culpabilité pour possession de stupéfiants en vue d'en faire le trafic est-il déraisonnable? La preuve circonstancielle permet-elle d'établir la possession imputée ou conjointe ainsi que l'intention de trafic?",
+"resultat": "L'appel est rejeté et les déclarations de culpabilité sont confirmées.",
 "dispositions": "Loi réglementant certaines drogues et autres substances, par. 5(2), al. 5(3)a); Code criminel, sous-al. 686(1)a)(i); Code criminel, par. 4(3)",
-"faits": "La Cour d'appel du Québec se prononce en matière de stupéfiants (possession en vue de faire le trafic). Éléments de contexte : saisie de stupéfiants, argent comptant; réseau de trafic, surveillance et mandat de perquisition; déclarations de culpabilité pour trois chefs.",
-"motifs": "Verdicts parmi ceux qu’une juge pouvait raisonnablement rendre. Hypothèse alternative écartée. Intention de faire le trafic retenue. Jurisprudence appliquée : R. c. Biniaris; R. c. Yebes; R. c. Morelli; R. c. Terrence.",
+"faits": "M. Giannelli a été déclaré coupable de trois chefs d'accusation liés à la possession de stupéfiants en vue d'en faire le trafic après la saisie de drogues, d'argent comptant, de matériel d'ensachage et de registres comptables dans un appartement. L'accusé conteste ces verdicts en faisant valoir que la preuve ne permet pas d'établir sa possession des lieux ou des substances.",
+"motifs": "La Cour d'appel conclut que le juge de première instance a correctement appliqué les critères de la possession imputée ou conjointe et a rejeté à bon droit le témoignage non crédible d'une personne présente. En s'appuyant sur la jurisprudence, notamment R. c. Villaroman, la Cour confirme que les inférences tirées de la preuve circonstancielle étaient raisonnables et que la culpabilité était la seule conclusion logique possible.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1151,7 +1179,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a034338b9a2c4f026"
+"sujets_cle": "b39718103aba7ab94dda832fe8",
+"en": {
+"questions": "Is the verdict of guilty for possession of drugs for the purpose of trafficking unreasonable? Does the circumstantial evidence establish constructive or joint possession as well as the intent to traffic?",
+"faits": "Mr. Giannelli was convicted on three counts related to possession of drugs for the purpose of trafficking following the seizure of drugs, cash, packaging materials, and accounting records in an apartment. The accused challenges these verdicts, arguing that the evidence fails to establish his possession of the premises or the substances.",
+"motifs": "The Court of Appeal concludes that the trial judge correctly applied the criteria for constructive or joint possession and rightly rejected the unreliable testimony of a person present. Relying on case law, including R. v. Villaroman, the Court confirms that the inferences drawn from the circumstantial evidence were reasonable and that guilt was the only logical conclusion.",
+"resultat": "The appeal is dismissed and the convictions are upheld."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1159,18 +1194,18 @@
 "reference": "2026 QCCS 3629",
 "tribunal": "Cour supérieure",
 "date": "2026-09-22",
-"resume": "La Cour supérieure se prononce en matière de peine (appel de la peine). Éléments de contexte : voie de fait simple, séquestration et bris de conditions.",
+"resume": "M. De Luca a été reconnu coupable de voies de fait simple, de séquestration et de bris de conditions. Il conteste la peine imposée en appel, arguant que le juge aurait dû lui accorder une absolution conditionnelle.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs3629/2026qccs3629.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 3629",
 "trouve_le": "2026-09-22",
 "source_resume": "Infractions criminelles et réglementaires — Peine — Appel de la peine — Voie de fait simple, séquestration et bris de conditions — Norme d’intervention, erreur de principe ou peine manifestement non indiquée — Le juge a-t-il erré à l’art. 730(1) C.cr. sur l’absolution conditionnelle? — Gravité objective et subjective correctement appréciée? — Individualisation, dénonciation et dissuasion pondérées avec réinsertion — Appel rejeté",
-"questions": "Le juge a-t-il erré à l’art. 730(1) C.cr. sur l’absolution conditionnelle? Gravité objective et subjective correctement appréciée?",
-"resultat": "Appel rejeté",
+"questions": "Le juge de première instance a-t-il commis une erreur de principe ou imposé une peine manifestement non indiquée en refusant d'accorder une absolution conditionnelle à M. De Luca pour des infractions de voies de fait simple, de séquestration et de bris de conditions?",
+"resultat": "L'appel de la peine est rejeté.",
 "dispositions": "",
-"faits": "La Cour supérieure se prononce en matière de peine (appel de la peine). Éléments de contexte : voie de fait simple, séquestration et bris de conditions.",
-"motifs": "Norme d’intervention, erreur de principe ou peine manifestement non indiquée. Individualisation, dénonciation et dissuasion pondérées avec réinsertion.",
+"faits": "M. De Luca a été reconnu coupable de voies de fait simple, de séquestration et de bris de conditions. Il conteste la peine imposée en appel, arguant que le juge aurait dû lui accorder une absolution conditionnelle.",
+"motifs": "La Cour supérieure a conclu que le juge de première instance a correctement évalué la gravité objective et subjective des infractions. Le tribunal a jugé que les principes de dénonciation et de dissuasion ont été adéquatement pondérés avec les objectifs de réinsertion sociale, sans erreur de droit.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1200,7 +1235,14 @@
 ],
 "contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Absolution — Art. 730 C.cr. — Intérêt véritable et intérêt public — Démarches thérapeutiques et bénévolat appréciés — L’absolution conditionnelle devait-elle être accordée? — Gravité des gestes et séquelles de la victime considérées — Preuves documentaires examinées — Absence d’antécédents et plaidoyer de culpabilité reconnus ",
 "historique_v": 2,
-"sujets_cle": "b39718103ab3ab8fd913369b77"
+"sujets_cle": "b39718103a0561124e3948ef34",
+"en": {
+"questions": "Did the trial judge commit an error in principle or impose a demonstrably unfit sentence by refusing to grant a conditional discharge to Mr. De Luca for convictions of simple assault, forcible confinement, and breach of conditions?",
+"faits": "Mr. De Luca was convicted of simple assault, forcible confinement, and breach of conditions. He appeals the sentence, arguing that the judge should have granted a conditional discharge.",
+"motifs": "The Superior Court concluded that the trial judge correctly assessed the objective and subjective gravity of the offences. The court held that the principles of denunciation and deterrence were properly balanced with the objectives of rehabilitation, without any error of law.",
+"resultat": "The sentence appeal is dismissed."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1208,25 +1250,33 @@
 "reference": "2026 QCCQ 4693",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-22",
-"resume": "La Cour du Québec se prononce en matière de conditions de mise en liberté (bris de promesse). Éléments de contexte : consentement du poursuivant requis; déclaration de culpabilité prononcée; conditions de non-communication.",
+"resume": "M. Kontar était accusé de plusieurs bris de promesse de remise en liberté. Il lui était reproché d'avoir communiqué avec la plaignante par courriel plutôt que par l'application PlaniClic et d'avoir tenu des propos désobligeants excédant le cadre de l'exercice des droits parentaux.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4693/2026qccq4693.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4693",
 "trouve_le": "2026-09-22",
 "source_resume": "Infractions criminelles et réglementaires — Conditions de mise en liberté — Bris de promesse — Le Tribunal a-t-il un doute raisonnable sur l’élément intentionnel, du 18 juillet au 17 août 2023 ? — Témoignage de l’accusé sur une promesse déjà modifiée — Consentement du poursuivant requis — Edgar c. R., R. c. Mohiadin, R. c. Custance — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Conditions de non-communication — Exception « enfants et exercice des droits parentaux » — La présence de commentaires désobligeants fait-elle sortir la communication du cadre permis ? — Condition encadre le sujet, non la manière — R. c. Zora — R. c. Tosti — R. c. Cloutier — Communications par PlaniClic jugées permises malgré le ton — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Conditions de mise en liberté — Modalité PlaniClic — Des communications par courriel contreviennent-elles à la promesse, si le jugement exige PlaniClic ? — Courriels jugés faits en dehors de l’application — Omission de se conformer établie hors de tout doute raisonnable — Interprétation des conditions, clarté exigée — R. c. Zora — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Conditions de non-communication — Référence aux accusations pendantes — Les courriels du 16 juin 2024 excèdent-ils l’exception permise par la promesse modifiée ? — Courriel référant aux « fausses accusations » jugé étranger au sujet des…",
-"questions": "Le Tribunal a-t-il un doute raisonnable sur l’élément intentionnel, du 18 juillet au 17 août 2023? La présence de commentaires désobligeants fait-elle sortir la communication du cadre permis? Des communications par courriel contreviennent-elles à la promesse, si le jugement exige PlaniClic? Les courriels du 16 juin 2024 excèdent-ils l’exception permise par la promesse modifiée?",
-"resultat": "Témoignage de l’accusé sur une promesse déjà modifiée",
+"questions": "M. Kontar a-t-il contrevenu à ses conditions de mise en liberté en omettant de respecter les modalités de communication imposées, notamment l'usage exclusif de l'application PlaniClic et l'exception relative aux droits parentaux?",
+"resultat": "M. Kontar est déclaré coupable des infractions reprochées.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière de conditions de mise en liberté (bris de promesse). Éléments de contexte : consentement du poursuivant requis; déclaration de culpabilité prononcée; conditions de non-communication.",
-"motifs": "Omission de se conformer établie hors de tout doute raisonnable. Interprétation des conditions, clarté exigée. Jurisprudence appliquée : Edgar c. R; R. c. Mohiadin; R. c. Custance; R. c. Zora.",
+"faits": "M. Kontar était accusé de plusieurs bris de promesse de remise en liberté. Il lui était reproché d'avoir communiqué avec la plaignante par courriel plutôt que par l'application PlaniClic et d'avoir tenu des propos désobligeants excédant le cadre de l'exercice des droits parentaux.",
+"motifs": "Le tribunal a appliqué les principes de l'arrêt R. c. Zora, soulignant que les conditions doivent être interprétées avec clarté. Bien que le ton des messages ne suffise pas à exclure l'exception parentale, le recours aux courriels au lieu de l'application imposée et les références aux accusations pendantes constituent des violations claires des conditions.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Preuve vidéo et numérique",
 "Consentement"
 ],
-"sujets_cle": "b39718103ad85562a77d99ccae"
+"sujets_cle": "b39718103af63128c4ab6212e1",
+"en": {
+"questions": "Did Mr. Kontar breach his release conditions by failing to comply with the imposed communication requirements, specifically the exclusive use of the PlaniClic application and the scope of the parental rights exception?",
+"faits": "Mr. Kontar was charged with several counts of breach of undertaking. He was alleged to have communicated with the complainant via email instead of the PlaniClic application and to have made disparaging remarks exceeding the scope of exercising parental rights.",
+"motifs": "The court applied the principles from R. v. Zora, emphasizing that conditions must be interpreted with clarity. While the tone of the messages is insufficient to exclude the parental exception, the use of email instead of the mandated application and references to pending charges constitute clear breaches of the conditions.",
+"resultat": "Mr. Kontar is found guilty of the charged offenses."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1234,18 +1284,18 @@
 "reference": "2026 QCCQ 4638",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-22",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (fraude de plus de 5 000 $). Éléments de contexte : stratagème planifié, abus de confiance; comparaison des circonstances, antécédents; dossiers distincts, rôle et bénéfice des sommes.",
+"resume": "M. Lavoie a été reconnu coupable de fraude de plus de 5 000 $ au préjudice d'un établissement public de santé. Il a orchestré un stratagème planifié impliquant un abus de confiance pour obtenir des sommes importantes.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4638/2026qccq4638.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4638",
 "trouve_le": "2026-09-22",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Fraude de plus de 5 000 $ — Code criminel, al. 380(1)a) — Code criminel, art. 718, 718.1, 718.2a) — Peine proportionnelle à la gravité et à la responsabilité? — Stratagème planifié, abus de confiance — Fraude au préjudice d’un établissement public de santé — Emprisonnement ferme, Peines consécutives imposées | Infractions criminelles et réglementaires — Détermination de la peine — Parité — Code criminel, par. 718.2(b) — R. c. Parranto — Des peines avec sursis dans d’autres dossiers imposent-elles une peine similaire? — Comparaison des circonstances, antécédents — Dossiers distincts, rôle et bénéfice des sommes — Comparables jugés non pertinents — Demande de parité écartée | Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement avec sursis — Code criminel, art. 742.1 — Peine autrement imposée inférieure à deux ans? — Analyse en deux étapes, sécurité de la collectivité — Objectifs de dénonciation et de dissuasion — R. c. G.G., Monfiston c. R. — Critère d’admissibilité non satisfait — Emprisonnement avec sursis refusé | Infractions criminelles et réglementaires — Produits de la criminalité — Amende de remplacement — Code criminel, par. 462.37(3), 462.37(4)(a)(v), par. 734.8(2) — Amende de remplacement appropriée malgré un jugement civil? — Distinction avec le dédommagement, par. 741(1) — Charrière c. R. — Solde impayé, déduction des sommes déjà versées — Amende ordonnée,…",
-"questions": "Peine proportionnelle à la gravité et à la responsabilité? Des peines avec sursis dans d’autres dossiers imposent-elles une peine similaire? Peine autrement imposée inférieure à deux ans? Amende de remplacement appropriée malgré un jugement civil?",
-"resultat": "Peines consécutives imposées; Emprisonnement avec sursis; Emprisonnement avec sursis refusé",
+"questions": "La peine imposée à M. Lavoie pour fraude est-elle proportionnelle à la gravité de l'infraction et à son degré de responsabilité? La demande de parité avec d'autres dossiers ayant mené à des peines avec sursis doit-elle être accueillie? L'imposition d'une amende de remplacement est-elle justifiée malgré l'existence d'un jugement civil?",
+"resultat": "M. Lavoie est condamné à une peine d'emprisonnement ferme et à une amende de remplacement.",
 "dispositions": "Code criminel, al. 380(1)a); Code criminel, art. 718, 718.1, 718.2a); Code criminel, par. 718.2(b); Code criminel, art. 742.1; Code criminel, par. 462.37(3), 462.37(4)(a)(v), par. 734.8(2)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (fraude de plus de 5 000 $). Éléments de contexte : stratagème planifié, abus de confiance; comparaison des circonstances, antécédents; dossiers distincts, rôle et bénéfice des sommes.",
-"motifs": "Fraude au préjudice d’un établissement public de santé. Demande de parité écartée. Analyse en deux étapes, sécurité de la collectivité. Critère d’admissibilité non satisfait. Jurisprudence appliquée : R. c. Parranto; R. c. G.G.",
+"faits": "M. Lavoie a été reconnu coupable de fraude de plus de 5 000 $ au préjudice d'un établissement public de santé. Il a orchestré un stratagème planifié impliquant un abus de confiance pour obtenir des sommes importantes.",
+"motifs": "Le tribunal a conclu que la gravité de l'infraction et les objectifs de dénonciation et de dissuasion excluaient l'imposition d'une peine avec sursis, conformément aux critères de l'article 742.1 du Code criminel. La demande de parité a été rejetée, les comparables présentés par la défense étant jugés non pertinents en raison de différences marquées dans les circonstances et les rôles. Enfin, l'amende de remplacement a été ordonnée en vertu du paragraphe 462.37(3) du Code criminel, le tribunal soulignant la distinction entre cette mesure et le dédommagement civil.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1254,7 +1304,14 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103ab22d997030639681"
+"sujets_cle": "b39718103a018105bef6aa7e10",
+"en": {
+"questions": "Is the sentence imposed on Mr. Lavoie for fraud proportionate to the gravity of the offence and his degree of responsibility? Should the request for parity with other cases resulting in conditional sentences be granted? Is the imposition of a fine in lieu of forfeiture justified despite the existence of a civil judgment?",
+"faits": "Mr. Lavoie was convicted of fraud over $5,000 against a public health institution. He orchestrated a planned scheme involving a breach of trust to obtain significant sums.",
+"motifs": "The court concluded that the gravity of the offence and the objectives of denunciation and deterrence precluded a conditional sentence, in accordance with the criteria under section 742.1 of the Criminal Code. The parity argument was rejected, as the comparables submitted by the defence were deemed irrelevant due to significant differences in circumstances and roles. Finally, a fine in lieu of forfeiture was ordered under subsection 462.37(3) of the Criminal Code, with the court highlighting the distinction between this measure and civil restitution.",
+"resultat": "Mr. Lavoie is sentenced to a term of imprisonment and ordered to pay a fine in lieu of forfeiture."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1262,18 +1319,18 @@
 "reference": "2026 QCCQ 4545",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-22",
-"resume": "La Cour du Québec se prononce en matière de capacités affaiblies (arrestation, légalités des pouvoirs). Éléments de contexte : épreuves de coordination des mouvements; ECM, fiabilité sur le terrain; fiche d’observation VD-2.",
+"resume": "M. Kirouac a été soumis à des épreuves de coordination des mouvements (ECM) par les policiers dans le cadre d'une enquête pour conduite avec capacités affaiblies. Il conteste la légalité de l'intervention, la fiabilité des résultats des ECM et le respect de son droit à l'assistance d'un avocat lors de sa détention.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4545/2026qccq4545.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4545",
 "trouve_le": "2026-09-22",
 "source_resume": "Infractions criminelles et réglementaires — Capacités affaiblies — Arrestation, légalités des pouvoirs — Code criminel, al. 320.27(1)a) — ECM ordonnées sans ADA — Motifs raisonnables et probables de croire à l’infraction — L’intervention policière était-elle justifiée malgré une administration imparfaite? — Application de R. c. Storrey — Requête en exclusion de la preuve rejetée | Preuve — Valeur probante — Épreuves de coordination des mouvements — ECM, fiabilité sur le terrain — Fiche d’observation VD-2 — Témoignage d’expert contesté — Les résultats des ECM sont-ils suffisamment fiables et probants pour fonder des motifs raisonnables? — Appréciation globale des circonstances, R. c. Beaver — Opinion hypothétique écartée — Requête en exclusion rejetée | Constitution — Charte canadienne — Droit à l’avocat — Charte, al. 10b) — Attente d’un retour d’appel — Refus d’avocat de garde — Le délai d’attente de 11 minutes était-il déraisonnable et violait-il le droit à l’avocat? — Application de R. c. Willier et Catellier c. R. — Renonciation retenue — Violation écartée, requête rejetée",
-"questions": "L’intervention policière était-elle justifiée malgré une administration imparfaite? Les résultats des ECM sont-ils suffisamment fiables et probants pour fonder des motifs raisonnables? Le délai d’attente de 11 minutes était-il déraisonnable et violait-il le droit à l’avocat?",
-"resultat": "ECM ordonnées sans ADA; Requête en exclusion de la preuve rejetée; Requête en exclusion rejetée; requête rejetée",
+"questions": "L'intervention policière et l'administration des épreuves de coordination des mouvements (ECM) étaient-elles justifiées? Les résultats des ECM constituaient-ils des motifs raisonnables et probables? Le délai d'attente pour consulter un avocat a-t-il porté atteinte aux droits constitutionnels de M. Kirouac?",
+"resultat": "Les requêtes en exclusion de la preuve sont rejetées.",
 "dispositions": "Code criminel, al. 320.27(1)a); Charte canadienne; Charte, al. 10b)",
-"faits": "La Cour du Québec se prononce en matière de capacités affaiblies (arrestation, légalités des pouvoirs). Éléments de contexte : épreuves de coordination des mouvements; ECM, fiabilité sur le terrain; fiche d’observation VD-2.",
-"motifs": "Motifs raisonnables et probables de croire à l’infraction. Opinion hypothétique écartée. Jurisprudence appliquée : R. c. Storrey; R. c. Beaver; R. c. Willier et Catellier c. R.",
+"faits": "M. Kirouac a été soumis à des épreuves de coordination des mouvements (ECM) par les policiers dans le cadre d'une enquête pour conduite avec capacités affaiblies. Il conteste la légalité de l'intervention, la fiabilité des résultats des ECM et le respect de son droit à l'assistance d'un avocat lors de sa détention.",
+"motifs": "Le tribunal a conclu que les policiers disposaient de motifs raisonnables et probables pour exiger les ECM, conformément à l'arrêt R. c. Storrey. L'appréciation globale des circonstances, suivant R. c. Beaver, confirme la fiabilité des résultats, tandis que le délai d'attente pour joindre un avocat a été jugé raisonnable selon les critères des arrêts R. c. Willier et Catellier c. R.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -1287,7 +1344,14 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103aad752ad48af9f9c2"
+"sujets_cle": "b39718103a953526c10a160c45",
+"en": {
+"questions": "Were the police intervention and the administration of the physical coordination tests (PCT) justified? Did the PCT results constitute reasonable and probable grounds? Did the waiting period to consult counsel infringe Mr. Kirouac's constitutional rights?",
+"faits": "Mr. Kirouac was subjected to physical coordination tests (PCT) by police officers during an impaired driving investigation. He challenges the legality of the intervention, the reliability of the PCT results, and the respect of his right to counsel during his detention.",
+"motifs": "The court concluded that the police had reasonable and probable grounds to demand the PCT, in accordance with R. v. Storrey. The global assessment of the circumstances, following R. v. Beaver, confirms the reliability of the results, while the waiting period to reach counsel was deemed reasonable under the criteria set out in R. v. Willier and Catellier v. R.",
+"resultat": "The motions to exclude evidence are dismissed."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1295,18 +1359,18 @@
 "reference": "2026 QCCM 43",
 "tribunal": "Cour municipale",
 "date": "2026-09-22",
-"resume": "La cour municipale se prononce en matière de tabagisme (salon de cigares). Éléments de contexte : exploitante accusée d’avoir permis la présence d’un mineur; preuve documentaire et témoignage d’agent de la paix; présence du mineur et manquement reproché en contexte d’Opération Centaure.",
+"resume": "Groupe Kanapi inc., exploitante d'un salon de cigares, est accusée d'avoir permis la présence d'un mineur dans son établissement. La poursuite s'appuie sur un rapport d'infraction et le témoignage d'un agent de la paix, lequel a identifié le mineur via des banques de données lors d'une opération policière.",
 "url": "https://www.canlii.org/fr/qc/qccm/doc/2026/2026qccm43/2026qccm43.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCM 43",
 "trouve_le": "2026-09-22",
 "source_resume": "Infractions criminelles et réglementaires — Tabagisme — Salon de cigares — Loi concernant la lutte contre le tabagisme, art. 8.2 al. 2 — Exploitante accusée d’avoir permis la présence d’un mineur — Preuve documentaire et témoignage d’agent de la paix — Présence du mineur et manquement reproché en contexte d’Opération Centaure — Déclaration de culpabilité | Preuve — Fardeau de preuve — Crédibilité et fiabilité — La poursuite a-t-elle prouvé hors de tout doute raisonnable la présence d’un mineur ? — Rapport d’infraction général et témoignage de l’agent — Validation dans des banques de données (CRPQ, M-IRIS) — Absence de preuve contradictoire des témoins de la défense — Preuve jugée crédible, fiable et non contredite | Procédure — Preuve documentaire — Code de procédure pénale — Code de procédure pénale, art. 62 et art. 72 — Le constat et le rapport peuvent-ils tenir lieu de témoignage et appuyer l’identification verbale ? — Attestation de constatation personnelle au rapport — Identification verbale sur base volontaire — Défaut d’exiger la présence de l’agente rédactrice — Admissibilité et suffisance retenues | Infractions criminelles et réglementaires — Diligence raisonnable — Présomption — Loi concernant la lutte contre le tabagisme, art. 57.1.1 — La défenderesse a-t-elle établi la diligence raisonnable selon la prépondérance de preuve ? — Critères repris de Directeur des poursuites criminelles et pénales c. Sobeys Québec inc. (Sobeys Capital incorporée) et Québec (Procureur…",
-"questions": "La poursuite a-t-elle prouvé hors de tout doute raisonnable la présence d’un mineur? Le constat et le rapport peuvent-ils tenir lieu de témoignage et appuyer l’identification verbale? La défenderesse a-t-elle établi la diligence raisonnable selon la prépondérance de preuve?",
-"resultat": "",
+"questions": "La poursuite a-t-elle prouvé hors de tout doute raisonnable la présence d'un mineur dans le salon de cigares de la défenderesse, en contravention de la Loi concernant la lutte contre le tabagisme? La défenderesse a-t-elle établi, selon la prépondérance de la preuve, une défense de diligence raisonnable?",
+"resultat": "La défenderesse est déclarée coupable de l'infraction reprochée.",
 "dispositions": "Loi concernant la lutte contre le tabagisme, art. 8.2 al. 2; Code de procédure pénale; Code de procédure pénale, art. 62 et art. 72; Loi concernant la lutte contre le tabagisme, art. 57.1.1",
-"faits": "La cour municipale se prononce en matière de tabagisme (salon de cigares). Éléments de contexte : exploitante accusée d’avoir permis la présence d’un mineur; preuve documentaire et témoignage d’agent de la paix; présence du mineur et manquement reproché en contexte d’Opération Centaure.",
-"motifs": "Fardeau de preuve. Crédibilité et fiabilité. Absence de preuve contradictoire des témoins de la défense. Admissibilité et suffisance retenues.",
+"faits": "Groupe Kanapi inc., exploitante d'un salon de cigares, est accusée d'avoir permis la présence d'un mineur dans son établissement. La poursuite s'appuie sur un rapport d'infraction et le témoignage d'un agent de la paix, lequel a identifié le mineur via des banques de données lors d'une opération policière.",
+"motifs": "Le tribunal a retenu la preuve documentaire et testimoniale de la poursuite, jugeant l'identification du mineur crédible et fiable en l'absence de preuve contradictoire. Appliquant les critères de l'arrêt Sobeys, le tribunal a conclu que la défenderesse n'a pas démontré avoir exercé une diligence raisonnable pour prévenir l'infraction.",
 "domaine": "penal",
 "route": false,
 "sujets": [
@@ -1315,7 +1379,14 @@
 "Crédibilité (W.(D.))",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a53af12d2c041e06e"
+"sujets_cle": "b39718103a3f501f5218229049",
+"en": {
+"questions": "Did the prosecution prove beyond a reasonable doubt the presence of a minor in the defendant's cigar lounge, in violation of the Tobacco Control Act? Did the defendant establish a due diligence defense on a balance of probabilities?",
+"faits": "Groupe Kanapi inc., operator of a cigar lounge, is charged with permitting the presence of a minor in its establishment. The prosecution relies on an offence report and the testimony of a peace officer, who identified the minor using databases during a police operation.",
+"motifs": "The court accepted the prosecution's documentary and testimonial evidence, finding the identification of the minor credible and reliable in the absence of contradictory evidence. Applying the criteria from the Sobeys decision, the court concluded that the defendant failed to demonstrate that it exercised due diligence to prevent the offence.",
+"resultat": "The defendant is found guilty of the charged offence."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1323,18 +1394,18 @@
 "reference": "2026 QCCA 1245",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-22",
-"resume": "La Cour d'appel du Québec se prononce en matière de déclaration de culpabilité pour flâné la nuit sur la propriété d’autrui (verdict de culpabilité rendu par la Cour municipale). Éléments de contexte : mise en liberté en attendant l’appel; requête non contestée et exposé des faits conjoint (R.C.a.Q.m.c., art. 33); engagement à souscrire devant un juge de paix.",
+"resume": "Mercier a été déclaré coupable de flânage la nuit sur la propriété d'autrui par la Cour municipale, verdict confirmé par la Cour supérieure. Il conteste cette déclaration de culpabilité et demande sa mise en liberté pendant le processus d'appel.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1245/2026qcca1245.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1245",
 "trouve_le": "2026-09-22",
 "source_resume": "Infractions criminelles et réglementaires — Code criminel — art. 177 — Déclaration de culpabilité pour flâné la nuit sur la propriété d’autrui — Verdict de culpabilité rendu par la Cour municipale — Appel du verdict de culpabilité rejeté par la Cour supérieure — Peine de détention imposée à la suite d’une suggestion commune — Requête pour mise en liberté pendant l’instance d’appel accueillie | Procédure — Mise en liberté en attendant l’appel — Code criminel, art. 679(1)a) — Les exigences de l’art. 679(1)a) C.cr. sont-elles satisfaites ? — Requête non contestée et exposé des faits conjoint (R.C.a.Q.m.c., art. 33) — Conditions de remise en liberté imposées — Engagement à souscrire devant un juge de paix — Mise en liberté ordonnée | Procédure — Mise en liberté en attendant l’appel — Motifs d’appel non futiles — Les motifs d’appel semblent-ils futiles ? — Appréciation prima facie des motifs d’appel — Refus de se prononcer sur la chance de succès — Requête introduite après demande d’autorisation d’appel — Critère de l’art. 679(1)a) C.cr. satisfait — Mise en liberté ordonnée | Procédure — Mise en liberté en attendant l’appel — Risque de non-comparution — Y a-t-il une raison de croire que le requérant ne se livrera pas lorsque requis ? — Exposé des faits conjoint sur adresses, emploi, antécédents et accusations — Absence de passeport et absence de demande — Obligation d’être présent à la Cour lorsque requis — Critère de l’art. 679(1)a) C.cr. satisfait — Mise en liberté ordonnée |…",
-"questions": "Les exigences de l’art. 679(1)a) C.cr. sont-elles satisfaites? Les motifs d’appel semblent-ils futiles? Y a-t-il une raison de croire que le requérant ne se livrera pas lorsque requis?",
-"resultat": "Appel du verdict de culpabilité rejeté par la Cour supérieure; Peine de détention imposée à la suite d’une suggestion commune; Requête pour mise en liberté pendant l’instance d’appel accueillie; Conditions de remise en liberté imposées; Mise en liberté ordonnée",
+"questions": "Le requérant, Mercier, satisfait-il aux critères de l'article 679(1)a) du Code criminel pour obtenir sa mise en liberté en attendant l'appel de sa déclaration de culpabilité pour flânage la nuit?",
+"resultat": "La requête pour mise en liberté en attendant l'appel est accueillie sous conditions.",
 "dispositions": "Code criminel; art. 177; Code criminel, art. 679(1)a)",
-"faits": "La Cour d'appel du Québec se prononce en matière de déclaration de culpabilité pour flâné la nuit sur la propriété d’autrui (verdict de culpabilité rendu par la Cour municipale). Éléments de contexte : mise en liberté en attendant l’appel; requête non contestée et exposé des faits conjoint (R.C.a.Q.m.c., art. 33); engagement à souscrire devant un juge de paix.",
-"motifs": "Appréciation prima facie des motifs d’appel. Critère de l’art. 679(1)a) C.cr. satisfait. Absence de passeport et absence de demande.",
+"faits": "Mercier a été déclaré coupable de flânage la nuit sur la propriété d'autrui par la Cour municipale, verdict confirmé par la Cour supérieure. Il conteste cette déclaration de culpabilité et demande sa mise en liberté pendant le processus d'appel.",
+"motifs": "La Cour conclut que les motifs d'appel ne sont pas futiles et qu'il n'existe aucune raison de croire que le requérant ne se livrera pas aux autorités lorsque requis. En l'absence de contestation par la poursuite et compte tenu de l'exposé des faits conjoint, les critères de l'article 679(1)a) du Code criminel sont satisfaits.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1347,7 +1418,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a03705338d2394b79"
+"sujets_cle": "b39718103a22cbf4755d7557cd",
+"en": {
+"questions": "Does the applicant, Mercier, meet the criteria under section 679(1)(a) of the Criminal Code to be released pending the appeal of his conviction for loitering at night?",
+"faits": "Mercier was convicted of loitering at night on another person's property by the Municipal Court, a verdict upheld by the Superior Court. He is challenging this conviction and seeks release pending the appeal process.",
+"motifs": "The Court concludes that the grounds of appeal are not frivolous and that there is no reason to believe the applicant will fail to surrender himself into custody when required. Given the lack of opposition from the Crown and the joint statement of facts, the criteria under section 679(1)(a) of the Criminal Code are satisfied.",
+"resultat": "The application for release pending appeal is granted subject to conditions."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1355,24 +1433,31 @@
 "reference": "2026 QCCS 3475",
 "tribunal": "Cour supérieure",
 "date": "2026-09-21",
-"resume": "La Cour supérieure se prononce en matière d’accusé à haut risque (critère de probabilité marquée). Éléments de contexte : évaluation du risque sans contraintes externes; brutalité de l’acte; poignardage, victime non armée.",
+"resume": "M. Durocher a commis un poignardage contre une victime non armée. La poursuite demande que l'accusé soit déclaré à haut risque en raison de son état mental actuel et du risque de violence future.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs3475/2026qccs3475.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 3475",
 "trouve_le": "2026-09-21",
 "source_resume": "Infractions criminelles et réglementaires — Accusé à haut risque — Critère de probabilité marquée — Code criminel, art. 672.64(1)a) — Évaluation du risque sans contraintes externes — La preuve établit-elle une probabilité marquée d’usage ultérieur de violence mettant en danger la vie ou la sécurité d’autrui ? — Lebel c. R., Lafrenière c. R. — Requête accueillie | Infractions criminelles et réglementaires — Accusé à haut risque — Brutalité de l’acte — Code criminel, art. 672.64(1)b) — Poignardage, victime non armée — Le caractère brutal des gestes suffit-il, avec un risque réel, à satisfaire l’al. 672.64(1)b) ? — Lafrenière c. R., Lebel c. R. — Déclaration à haut risque prononcée | Infractions criminelles et réglementaires — Accusé à haut risque — Facteurs d’appréciation — Code criminel, art. 672.64(2) — État mental actuel, trouble délirant — Traitement antipsychotique sous contraintes légales — L’avis du psychiatre et l’absence d’autocritique justifient-ils la déclaration ? — Preuve prépondérante retenue | Infractions criminelles et réglementaires — Mesures et ordonnances — Détention hospitalière — Code criminel, art. 672.54c), 672.64(3) — Modalités de détention, sorties escortées — Le tribunal devait-il imposer une détention sans séjours à l’extérieur sauf conditions médicales et projet structuré ? — Détention ordonnée, modalités fixées",
-"questions": "La preuve établit-elle une probabilité marquée d’usage ultérieur de violence mettant en danger la vie ou la sécurité d’autrui? Le caractère brutal des gestes suffit-il, avec un risque réel, à satisfaire l’al. 672.64(1)b)? L’avis du psychiatre et l’absence d’autocritique justifient-ils la déclaration? Le tribunal devait-il imposer une détention sans séjours à l’extérieur sauf conditions médicales et projet structuré?",
-"resultat": "Requête accueillie; Détention ordonnée; modalités fixées",
+"questions": "M. Durocher doit-il être déclaré accusé à haut risque en vertu de l'art. 672.64 du Code criminel? La preuve démontre-t-elle une probabilité marquée de violence future et le caractère brutal de l'acte justifie-t-il cette déclaration?",
+"resultat": "La requête est accueillie et la déclaration à haut risque est prononcée, assortie d'une ordonnance de détention hospitalière avec modalités strictes.",
 "dispositions": "Code criminel, art. 672.64(1)a); Code criminel, art. 672.64(1)b); Code criminel, art. 672.64(2); Code criminel, art. 672.54c), 672.64(3)",
-"faits": "La Cour supérieure se prononce en matière d’accusé à haut risque (critère de probabilité marquée). Éléments de contexte : évaluation du risque sans contraintes externes; brutalité de l’acte; poignardage, victime non armée.",
-"motifs": "Critère de probabilité marquée. Preuve prépondérante retenue. Jurisprudence appliquée : Lebel c. R; Lafrenière c. R.",
+"faits": "M. Durocher a commis un poignardage contre une victime non armée. La poursuite demande que l'accusé soit déclaré à haut risque en raison de son état mental actuel et du risque de violence future.",
+"motifs": "Le tribunal conclut que la preuve établit une probabilité marquée d'usage ultérieur de violence mettant en danger la sécurité d'autrui, conformément aux critères de Lebel c. R. et Lafrenière c. R. Le caractère brutal de l'acte, combiné à l'absence d'autocritique de l'accusé et à son trouble délirant, justifie la déclaration à haut risque en vertu de l'art. 672.64(1) du Code criminel.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Détention"
 ],
-"sujets_cle": "b39718103acd7a0949253f48e8"
+"sujets_cle": "b39718103a624d056b9c749eae",
+"en": {
+"questions": "Should Mr. Durocher be designated as a high-risk accused under s. 672.64 of the Criminal Code? Does the evidence demonstrate a substantial likelihood of future violence and does the brutal nature of the act justify this designation?",
+"faits": "Mr. Durocher committed a stabbing against an unarmed victim. The Crown seeks a high-risk accused designation based on the accused's current mental state and the risk of future violence.",
+"motifs": "The court concludes that the evidence establishes a substantial likelihood of future violence endangering the safety of others, in accordance with the criteria in Lebel c. R. and Lafrenière c. R. The brutal nature of the act, combined with the accused's lack of insight and delusional disorder, justifies the high-risk designation under s. 672.64(1) of the Criminal Code.",
+"resultat": "The application is granted and the high-risk accused designation is imposed, along with a hospital detention order with strict conditions."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1380,18 +1465,18 @@
 "reference": "2026 QCCQ 5135",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-21",
-"resume": "La Cour du Québec se prononce en matière de requête préliminaire (arrestation, détention). Éléments de contexte : déclaration post-arrestation R-3; conduite policière jugée systémique; droit à l’avocat.",
+"resume": "M. Delorme a été arrêté et a fait une déclaration à la police. Il conteste l'admissibilité de cette déclaration en alléguant une violation de son droit à l'avocat, invoquant un délai déraisonnable entre l'invocation de ce droit et son exercice effectif.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5135/2026qccq5135.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5135",
 "trouve_le": "2026-09-21",
 "source_resume": "Infractions criminelles et réglementaires — Requête préliminaire — Exclusion de déclaration — Arrestation, détention — Déclaration post-arrestation R-3 — Exclusion en vertu du par. 24(2) de la Charte canadienne des droits et libertés — Application du cadre de R. c. Grant — Conduite policière jugée systémique — Requête accueillie, Déclaration exclue | Constitution — Charte canadienne des droits et libertés — Droit à l’avocat — Al. 10b) — Suspension temporaire, circonstances exceptionnelles — Délai déraisonnable entre l’invocation et l’exercice du droit à l’avocat ? — Fardeau de démonstration de la poursuite — R. c. Taylor, R. c. Dion, Bolduc c. R. — Violation constatée | Droits et libertés — Recours — Exclusion de preuve — Par. 24(2) de la Charte canadienne des droits et libertés — Conduite attentatoire de l’État, dimension institutionnelle — L’utilisation de la déclaration est-elle susceptible de déconsidérer l’administration de la justice ? — Trois facteurs de R. c. Grant — Poids de la fiabilité et des infractions sérieuses — Exclusion ordonnée, Requête accueillie",
-"questions": "Délai déraisonnable entre l’invocation et l’exercice du droit à l’avocat? L’utilisation de la déclaration est-elle susceptible de déconsidérer l’administration de la justice?",
-"resultat": "Exclusion de déclaration; Exclusion en vertu du par. 24(2) de la Charte canadienne des droits et libertés; Requête accueillie; Déclaration exclue; Exclusion de preuve; Exclusion ordonnée",
+"questions": "La déclaration post-arrestation de M. Delorme doit-elle être exclue en vertu du paragraphe 24(2) de la Charte canadienne des droits et libertés en raison d'une violation de son droit à l'avocat garanti par l'alinéa 10b)?",
+"resultat": "La requête est accueillie et la déclaration est exclue.",
 "dispositions": "Charte canadienne des droits et libertés",
-"faits": "La Cour du Québec se prononce en matière de requête préliminaire (arrestation, détention). Éléments de contexte : déclaration post-arrestation R-3; conduite policière jugée systémique; droit à l’avocat.",
-"motifs": "Fardeau de démonstration de la poursuite. Jurisprudence appliquée : R. c. Grant; R. c. Taylor; R. c. Dion.",
+"faits": "M. Delorme a été arrêté et a fait une déclaration à la police. Il conteste l'admissibilité de cette déclaration en alléguant une violation de son droit à l'avocat, invoquant un délai déraisonnable entre l'invocation de ce droit et son exercice effectif.",
+"motifs": "Le tribunal conclut à une violation de l'alinéa 10b) de la Charte, la poursuite n'ayant pas justifié le délai par des circonstances exceptionnelles. Appliquant le cadre de l'arrêt R. c. Grant, le juge détermine que la conduite policière, marquée par une dimension institutionnelle et systémique, porte atteinte à l'intégrité du système judiciaire, justifiant ainsi l'exclusion de la preuve.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1399,7 +1484,14 @@
 "Charte 11 (délais)",
 "Charte 24(2) (exclusion de la preuve)"
 ],
-"sujets_cle": "b39718103ae1972655d7bca825"
+"sujets_cle": "b39718103aee1d9708fa3c95c0",
+"en": {
+"questions": "Should the post-arrest statement of M. Delorme be excluded under subsection 24(2) of the Canadian Charter of Rights and Freedoms due to a breach of his right to counsel guaranteed by paragraph 10(b)?",
+"faits": "M. Delorme was arrested and provided a statement to the police. He challenges the admissibility of this statement, alleging a breach of his right to counsel due to an unreasonable delay between the invocation of the right and its actual exercise.",
+"motifs": "The court finds a breach of paragraph 10(b) of the Charter, as the Crown failed to justify the delay through exceptional circumstances. Applying the R. v. Grant framework, the judge determines that the police conduct, characterized by an institutional and systemic dimension, undermines the integrity of the justice system, thereby warranting the exclusion of the evidence.",
+"resultat": "The application is granted and the statement is excluded."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
@@ -1407,18 +1499,18 @@
 "reference": "2026 QCCQ 5134",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-21",
-"resume": "La Cour du Québec se prononce en matière de police (enquête). Éléments de contexte : règle des confessions; voir-dire sur des déclarations à une personne en autorité; déclarations téléphoniques en matière de harcèlement criminel, leurre et pornographie juvénile.",
+"resume": "M. Delorme est accusé de harcèlement criminel, de leurre et de pornographie juvénile. Il conteste l'admissibilité de déclarations faites à des policiers, alléguant notamment qu'une enquêtrice lui aurait promis que son dossier serait fermé sans accusation.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5134/2026qccq5134.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5134",
 "trouve_le": "2026-09-21",
 "source_resume": "Infractions criminelles et réglementaires — Police — Enquête — Règle des confessions — Voir-dire sur des déclarations à une personne en autorité — Déclarations téléphoniques en matière de harcèlement criminel, leurre et pornographie juvénile — Application contextuelle de R. c. Oickle, R. c. Tessier — Déclaration admissible, Déclaration inadmissible | Preuve — Confessions — Caractère volontaire — Absence de mise en garde — Suspect non détenu, déclaration spontanée à un policier — Le défaut de mise en garde enlève-t-il le libre choix de parler ? — Appréciation de l’ensemble des circonstances selon R. c. Tessier — Preuve prima facie réfutée par l’absence de menaces ou promesses — Déclaration admissible | Preuve — Confessions — Menaces ou promesses — Assurance donnée par une enquêtrice — Annonce du retrait de plainte, dossier fermé sans accusation — L’assurance d’absence de conséquence constitue-t-elle une promesse ? — Règle des confessions appliquée, R. c. Oickle et R. c. Tessier — Propos subséquents obtenus sous l’effet de la promesse — Déclaration inadmissible | Procédure — Gestion de l’instance — Voir-dire — Désignation d’un juge responsable, Code criminel, art. 551.1 — Demande du poursuivant d’admettre deux déclarations au procès — La cour doit-elle tenir un voir-dire et statuer sur l’admissibilité ? — Fardeau hors de tout doute raisonnable rappelé, R. c. Singh — Admission partielle ordonnée, Exclusion partielle ordonnée",
-"questions": "Le défaut de mise en garde enlève-t-il le libre choix de parler? L’assurance d’absence de conséquence constitue-t-elle une promesse? La cour doit-elle tenir un voir-dire et statuer sur l’admissibilité?",
-"resultat": "Admission partielle ordonnée; Exclusion partielle ordonnée",
+"questions": "Les déclarations faites par M. Delorme à des policiers sont-elles admissibles en preuve, compte tenu de l'absence de mise en garde et de la promesse alléguée d'une enquêtrice?",
+"resultat": "La Cour ordonne l'admission partielle et l'exclusion partielle des déclarations.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière de police (enquête). Éléments de contexte : règle des confessions; voir-dire sur des déclarations à une personne en autorité; déclarations téléphoniques en matière de harcèlement criminel, leurre et pornographie juvénile.",
-"motifs": "Absence de mise en garde. Preuve prima facie réfutée par l’absence de menaces ou promesses. Jurisprudence appliquée : R. c. Oickle; R. c. Tessier; R. c. Oickle et R. c. Tessier; R. c. Singh.",
+"faits": "M. Delorme est accusé de harcèlement criminel, de leurre et de pornographie juvénile. Il conteste l'admissibilité de déclarations faites à des policiers, alléguant notamment qu'une enquêtrice lui aurait promis que son dossier serait fermé sans accusation.",
+"motifs": "Appliquant les critères de R. c. Oickle et R. c. Tessier, la Cour conclut que la déclaration spontanée faite sans mise en garde alors que l'accusé n'était pas détenu est admissible. Toutefois, les propos subséquents sont exclus, car l'assurance donnée par l'enquêtrice quant à l'absence de conséquences constitue une promesse ayant vicié le caractère volontaire de la confession.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1428,7 +1520,14 @@
 "Infractions sexuelles envers les enfants",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103a8c0554786d2ac64d"
+"sujets_cle": "b39718103a72f3c66b1cad35f2",
+"en": {
+"questions": "Are the statements made by Mr. Delorme to police officers admissible in evidence, considering the lack of caution and the alleged promise made by an investigator?",
+"faits": "Mr. Delorme is charged with criminal harassment, luring, and child pornography. He challenges the admissibility of statements made to police, alleging that an investigator promised him that his file would be closed without charges.",
+"motifs": "Applying the criteria from R. v. Oickle and R. v. Tessier, the Court concludes that the spontaneous statement made without caution while the accused was not detained is admissible. However, subsequent statements are excluded, as the assurance given by the investigator regarding the absence of consequences constitutes a promise that vitiated the voluntariness of the confession.",
+"resultat": "The Court orders partial admission and partial exclusion of the statements."
+},
+"ia_libre": "gemini-3.1-flash-lite"
 },
 {
 "col": "decisions",
