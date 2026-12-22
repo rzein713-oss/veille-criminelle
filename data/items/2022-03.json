@@ -253,17 +253,20 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)",
+"ADN",
 "Biens saisis",
 "Biens infractionnels",
 "Appel",
 "Arrêt des procédures",
+"Remise",
 "Possession",
 "Violence conjugale",
 "Fraude",
 "Peine (principes)",
+"Crédit pour détention présentencielle",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103aa8bef58f01fc94a4",
+"sujets_cle": "b39718103a3fbc5c4d18077c4b",
 "historique": [
 {
 "ref": "2017 QCCS 1687",
@@ -299,7 +302,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca372/2020qcca372.html"
 }
 ],
-"contexte": "Droits et libertés — Charte canadienne — Délai raisonnable — R. c. Jordan, R. c. Cody — Mesure transitoire — Affaire complexe, volume de preuve, substitutions d’avocats — Le délai net dépasse-t-il le plafond de 30 mois applicable après déduction? — Effort soutenu pour accélérer l’instance exigé sous le plafond — Norme d’intervention rappelée — Requêtes en arrêt des procédures rejetées | Procédure "
+"contexte": "permission d appeler — peine — déférer — pénales — criminelles — Infractions criminelles et réglementaires — Peines — Principes de détermination — Gravité objective et subjective, proportionnalité art. 718, 718.1 — Harmonisation avec complices, rôle hiérarchique et facteurs aggravants art. 718.2 — Calcul du crédit présentenciel art. 719(3), 719(3.1) — La peine de huit ans était-elle justifiée au regard des objectifs de la peine? — Emprisonnement de 88 mois | In — Droits et libertés — Charte canadienne — Délai raisonnable — R. c. Jordan, R. c. Cody — Mesure transitoire — Affaire complexe, volume de preuve, substitutions d’avocats — Le délai net dépasse-t-il le plafond de 30 mois applicable après déduction? — Effort soutenu pour accélérer l’instance exigé sous le plafond — Norme d’intervention rappelée — Requêtes en arrêt des procédures rejetées | Procédure "
 },
 {
 "col": "decisions",
@@ -2417,12 +2420,14 @@
 "route": false,
 "sujets": [
 "Charte 24(2) (exclusion de la preuve)",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Preuve vidéo et numérique",
 "Appel",
 "Jury",
 "Non-responsabilité criminelle (troubles mentaux)",
 "Crime organisé"
 ],
-"sujets_cle": "b39718103a70a4db77b6abc22e",
+"sujets_cle": "b39718103a899e40dff1352d4b",
 "historique": [
 {
 "ref": "2017 QCCA 1908",
@@ -2437,7 +2442,8 @@
 "titre": "Sorella c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1908/2017qcca1908.html"
 }
-]
+],
+"contexte": "Infractions criminelles et réglementaires — Appel criminel — Verdict du jury annulé — Directives déficientes sur le doute raisonnable et utilisation préjudiciable d’un interrogatoire vidéo — La réponse à la question du jury a-t-elle corrigé l’erreur? — R. c. Lifchus, R. c. Starr, R. c. Villaroman — R. c. Turcotte, R. c. Singh — Verdicts annulés — Nouveau procès ordonné | Procédure — Jury — Directi"
 },
 {
 "col": "decisions",

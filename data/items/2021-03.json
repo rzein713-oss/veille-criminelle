@@ -472,7 +472,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa1c9739007a92c7c"
+"sujets_cle": "b39718103aa1c9739007a92c7c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -498,7 +500,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ab1d79466af73f376"
+"sujets_cle": "b39718103ab1d79466af73f376",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -524,7 +528,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a44118032da149f35"
+"sujets_cle": "b39718103a44118032da149f35",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -586,7 +592,9 @@
 "Charte 11 (délais)",
 "Expert"
 ],
-"sujets_cle": "b39718103a43ab06529adaa62d"
+"sujets_cle": "b39718103a43ab06529adaa62d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -614,7 +622,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103a690a12f4898ab005"
+"sujets_cle": "b39718103a690a12f4898ab005",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -642,7 +652,9 @@
 "Erreur de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aeb8f15fd669cf42d"
+"sujets_cle": "b39718103aeb8f15fd669cf42d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -826,7 +838,9 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2023/2023csc9/2023csc9.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Contrôle pour vérifier la présence d’alcool — Code criminel, al. 254(2)b), par. 254(5) — L’ordre exige-t-il l’accès à un appareil de détection approuvé à l’instant même? — Absence d’ADA au moment de l’ordre — Refus d’obtempérer sans responsabilité criminelle — Pourvoi rejeté | Infractions criminelles et réglementaires "
+"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Contrôle pour vérifier la présence d’alcool — Code criminel, al. 254(2)b), par. 254(5) — L’ordre exige-t-il l’accès à un appareil de détection approuvé à l’instant même? — Absence d’ADA au moment de l’ordre — Refus d’obtempérer sans responsabilité criminelle — Pourvoi rejeté | Infractions criminelles et réglementaires ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -853,7 +867,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103abda0f0e5121d4701"
+"sujets_cle": "b39718103abda0f0e5121d4701",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -906,7 +922,9 @@
 "Appel",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103afa853d19ae4ded51"
+"sujets_cle": "b39718103afa853d19ae4ded51",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1090,7 +1108,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a5f6583c7d387583b"
+"sujets_cle": "b39718103a5f6583c7d387583b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1149,7 +1169,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4d075b32a0acfd59"
+"sujets_cle": "b39718103a4d075b32a0acfd59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1175,7 +1197,9 @@
 "Identification",
 "Appel"
 ],
-"sujets_cle": "b39718103a7ad96147d23346fa"
+"sujets_cle": "b39718103a7ad96147d23346fa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1323,7 +1347,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad3daa86bf8f4e028"
+"sujets_cle": "b39718103ad3daa86bf8f4e028",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1350,7 +1376,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103ac2ffba486ab5bb97"
+"sujets_cle": "b39718103ac2ffba486ab5bb97",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1379,7 +1407,22 @@
 "Diligence raisonnable",
 "Défense d'Evans / bolus drinking"
 ],
-"sujets_cle": "b39718103a57da2e467f57757f"
+"sujets_cle": "b39718103a57da2e467f57757f",
+"historique": [
+{
+"ref": "2020 QCCQ 3873",
+"titre": "Directeur des poursuites criminelles et pénales c. Trépanier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq3873/2020qccq3873.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCQ 3873",
+"titre": "Directeur des poursuites criminelles et pénales c. Trépanier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq3873/2020qccq3873.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1727,12 +1770,19 @@
 "sujets_cle": "b39718103abd70d5d8d3df7ab6",
 "suites": [
 {
+"ref": "2021 QCCA 651",
+"titre": "Kafando c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca651/2021qcca651.html"
+},
+{
 "ref": "2022 QCCA 969",
 "titre": "Kafando c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca969/2022qcca969.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Déclarations sommaires de culpabilité — Autorisation d’en appeler requise — L’appelant pouvait-il interjeter appel sans autorisation en vertu de l’art. 839 C.cr.? — Portée de la compétence de la Cour d’appel — Décision de la Cour supérieure visée — Défaut de solliciter l’autorisation constaté — Appel écarté pour non‑recevabilité — Appel rejeté | Procédure — Pouvoirs "
+"contexte": "Procédure — Compétence d’appel — Annulation de décision et d’ordonnance — Charte des droits et libertés de la personne, art. 109 — La Cour peut-elle annuler des décisions relatives à des dossiers dont elle n’est pas saisie? — Dossier de prorogation clos — Exigence d’un lien avec le dossier au rôle — Kafando c. R., 2021 QCCA 518 — Requête en annulation rejetée | Procédure — Sursis d’exécution — Dos — Procédure — Appels criminels — Déclarations sommaires de culpabilité — Autorisation d’en appeler requise — L’appelant pouvait-il interjeter appel sans autorisation en vertu de l’art. 839 C.cr.? — Portée de la compétence de la Cour d’appel — Décision de la Cour supérieure visée — Défaut de solliciter l’autorisation constaté — Appel écarté pour non‑recevabilité — Appel rejeté | Procédure — Pouvoirs ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1758,7 +1808,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a22bd325749560ab0"
+"sujets_cle": "b39718103a22bd325749560ab0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1839,7 +1891,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a23f29c1286fd7627"
+"sujets_cle": "b39718103a23f29c1286fd7627",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1864,7 +1918,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac4c612641c0ca959"
+"sujets_cle": "b39718103ac4c612641c0ca959",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1889,7 +1945,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaf3bcbbebc67e7d6"
+"sujets_cle": "b39718103aaf3bcbbebc67e7d6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1914,7 +1972,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af3a824dcc3d2ee2c"
+"sujets_cle": "b39718103af3a824dcc3d2ee2c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1941,7 +2001,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103aaea652a06737e106"
+"sujets_cle": "b39718103aaea652a06737e106",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1971,7 +2033,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a804f4bfdfe98c3ea"
+"sujets_cle": "b39718103a804f4bfdfe98c3ea",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1994,17 +2058,49 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"ADN",
+"Biens saisis",
+"Confessions",
 "Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Expert",
 "Appel",
+"Croyance sincère au consentement (273.2)",
 "Consentement",
 "Drogue",
 "Agression sexuelle",
+"Participation, complot, tentative",
 "Peine (principes)",
+"Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a42de83caee1df04c"
+"sujets_cle": "b39718103ac225477668fb5dff",
+"historique": [
+{
+"ref": "2019 QCCQ 50",
+"titre": "R. c. Oum",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq50/2019qccq50.html"
+},
+{
+"ref": "2019 QCCQ 5791",
+"titre": "R. c. Oum",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq5791/2019qccq5791.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCQ 50",
+"titre": "R. c. Oum",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq50/2019qccq50.html"
+},
+{
+"ref": "2019 QCCQ 5791",
+"titre": "R. c. Oum",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq5791/2019qccq5791.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement et incapacité — Code criminel, art. 271, 273.1 — Absence de consentement établie subjectivement — La plaignante devait-elle être consciente et lucide pendant toute l’activité sexuelle? — R. c. Ewanchuk appliqué — R. c. J.A. cité pour l’exigence de conscience continue — Témoignage corroboré par comportement immédiat — Déc — Infractions criminelles et réglementaires — Peines — Agression sexuelle — Proportionnalité — Art. 718, 718.1, 718.2 C.cr. — La peine retenue reflète-t-elle la gravité de l’infraction et la culpabilité morale? — Objectifs de dénonciation et dissuasion privilégiés — Individualisation selon art. 718.3 C.cr. — R. c. C.A.M. cité — Emprisonnement de 18 mois, Probation ordonnée | Infractions criminelles "
 },
 {
 "col": "decisions",
@@ -2036,7 +2132,9 @@
 "Harcèlement criminel",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103a0c02f80ac6635c91"
+"sujets_cle": "b39718103a0c02f80ac6635c91",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2064,7 +2162,9 @@
 "Peine (principes)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103ae052b294fa3eda90"
+"sujets_cle": "b39718103ae052b294fa3eda90",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2092,7 +2192,23 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103af3a3cbfdbb1324a2"
+"sujets_cle": "b39718103ad7722b2c5724bff6",
+"historique": [
+{
+"ref": "2021 QCCA 32",
+"titre": "R. c. Fleury",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca32/2021qcca32.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2021 QCCA 32",
+"titre": "R. c. Fleury",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca32/2021qcca32.html"
+}
+],
+"contexte": "peine infligée — délai — prorogation — greffière-audiencière — facilitateur"
 },
 {
 "col": "decisions",
@@ -2118,7 +2234,17 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a920ca9fb5461ab44"
+"sujets_cle": "b39718103a920ca9fb5461ab44",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2021 QCCA 771",
+"titre": "R. c. N.L.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca771/2021qcca771.html"
+}
+],
+"contexte": "Preuve — Appel en matière de peine — Preuve nouvelle postérieure — Test de Palmer appliqué — Souplesse en matière de sentence reconnue dans Lévesque — Pertinence et incidence examinées à la lumière de Lacasse, Sipos — Faits postérieurs admissibles? — Divergences notées avec Wapass et Lis — Preuve sur récidive et consommation — Aucune incidence déterminante sur le résultat — Requête pour preuve nou"
 },
 {
 "col": "decisions",
@@ -2202,7 +2328,9 @@
 "Appel",
 "Retrait de plaidoyer"
 ],
-"sujets_cle": "b39718103a53073ec89db29ef9"
+"sujets_cle": "b39718103a53073ec89db29ef9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2256,7 +2384,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a035f0325bf99d8c8"
+"sujets_cle": "b39718103a035f0325bf99d8c8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2281,7 +2411,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103afad0db6e95b39296"
+"sujets_cle": "b39718103afad0db6e95b39296",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2510,11 +2642,41 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 12 (peine cruelle)",
 "Enquête caution",
 "Appel",
-"Peine (principes)"
+"Drogue",
+"Infractions sexuelles envers les enfants",
+"Peine (principes)",
+"Peine minimale obligatoire"
 ],
-"sujets_cle": "b39718103aae415b72736c3eb3"
+"sujets_cle": "b39718103ad3160a61d6bfd0f1",
+"historique": [
+{
+"ref": "2020 QCCA 475",
+"titre": "Fournier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca475/2020qcca475.html"
+},
+{
+"ref": "2020 QCCQ 8897",
+"titre": "R. c. Fournier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq8897/2020qccq8897.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCA 475",
+"titre": "Fournier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca475/2020qcca475.html"
+},
+{
+"ref": "2020 QCCQ 8897",
+"titre": "R. c. Fournier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2020/2020qccq8897/2020qccq8897.html"
+}
+],
+"contexte": "limitant la publication est interdit — renseignement qui permettrait d établir — diffuser — culpabilité — greffière-audiencière — Infractions criminelles et réglementaires — Peines — Détermination de la peine — Code criminel, art. 718, 718.01, 718.1 — Gravité des infractions sexuelles contre une personne mineure — Parité et proportionnalité évaluées — La peine de cinq ans pour proxénétisme est‑elle juste et appropriée? — R. c. Friesen appliqué — Facteurs aggravants retenus, facteurs atténuants limités — Peines concurrentes p"
 },
 {
 "col": "decisions",
@@ -2543,7 +2705,15 @@
 "Jury",
 "Menaces"
 ],
-"sujets_cle": "b39718103a07bc64e7a6b68290"
+"sujets_cle": "b39718103a07bc64e7a6b68290",
+"suites": [
+{
+"ref": "2021 QCCS 1573",
+"titre": "R. c. Ste-Marie",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2021/2021qccs1573/2021qccs1573.html"
+}
+],
+"contexte": "Procédure — Récusation — Partialité — Crainte raisonnable de partialité — Test de Wewaykum, référence à S. (R.D.) — Audience ex parte et menaces alléguées créent-elles une apparence de partialité? — Présomption d’intégrité judiciaire rappelée — Conduite du juge examinée de façon réaliste et pratique — Tobiass cité pour l’indépendance judiciaire — Requête en récusation rejetée | Preuve — Privilèges"
 },
 {
 "col": "decisions",
@@ -2654,7 +2824,9 @@
 "Faits similaires / preuve de caractère",
 "Appel"
 ],
-"sujets_cle": "b39718103a825f1170e91c4291"
+"sujets_cle": "b39718103a825f1170e91c4291",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2680,9 +2852,36 @@
 "Biens saisis",
 "Biens infractionnels",
 "Appel",
+"Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a89285521adc1a2f3"
+"sujets_cle": "b39718103a3d4a113123531c46",
+"historique": [
+{
+"ref": "2020 QCCA 1719",
+"titre": "Huberdeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1719/2020qcca1719.html"
+},
+{
+"ref": "2021 QCCA 287",
+"titre": "Huberdeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca287/2021qcca287.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2020 QCCA 1719",
+"titre": "Huberdeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1719/2020qcca1719.html"
+},
+{
+"ref": "2021 QCCA 287",
+"titre": "Huberdeau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca287/2021qcca287.html"
+}
+],
+"contexte": "Procédure — Appel criminel — Remise d’audience — Partie détenue non représentée — Préparation insuffisante alléguée — Critères applicables rappelés, diligence exigée — La remise à une date postérieure au recouvrement de liberté est-elle opportune? — Gestion de l’instance par la cour d’appel — Report fixé à une date rapprochée — Audience reportée | Procédure — Délais d’appel — Prolongation — Code c — Procédure — Appels criminels — Ajournement — Requête en prolongation du délai d’appel — Code criminel, art. 678(2) — L’audience doit-elle être ajournée compte tenu des observations du requérant et de sa mise en liberté prochaine? — Gestion de l’instance en appel — Temps d’argumentation réparti également — Audience fixée ultérieurement — Ajournement accordé | Infractions criminelles et réglementair"
 },
 {
 "col": "decisions",
@@ -2997,7 +3196,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103acb2ef801ef521a5c"
+"sujets_cle": "b39718103acb2ef801ef521a5c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3023,7 +3224,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a9abd440164ff4d8d"
+"sujets_cle": "b39718103a9abd440164ff4d8d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3075,12 +3278,16 @@
 "Crédibilité (W.(D.))",
 "Voir-dire",
 "Expert",
+"Communication de la preuve (Stinchcombe)",
 "Appel",
+"Récusation",
 "Légitime défense",
+"Apparence de droit",
 "Voies de fait",
-"Peine (principes)"
+"Peine (principes)",
+"Sursis"
 ],
-"sujets_cle": "b39718103a8fd5757280c41b41",
+"sujets_cle": "b39718103a06a7daecdcff01c9",
 "suites": [
 {
 "ref": "2021 QCCA 1379",
@@ -3093,7 +3300,42 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2022/2022qcca360/2022qcca360.html"
 }
 ],
-"contexte": "Procédure — Appels — Autorisation d’appel — Code criminel, art. 839 — Deuxième palier d’appel, importance pour l’administration de la justice, questions de droit seulement — Les moyens soulevés justifient-ils l’autorisation d’appel en poursuite sommaire? — Références à Kiki c. R., Blais c. R., R. v. R.R. — Autorisation refusée | Preuve — Expertise — Admissibilité — Application de R. c. Mohan — Rap — Procédure — Appels criminels — Compétence de la Cour d’appel après refus d’autorisation par un juge unique en matière sommaire — La Cour peut-elle statuer sur une requête rejetée en vertu de l’art. 675(4) C.cr.? — Schéma d’appel de la partie XXVII rappelé — Brassard c. R., R. c. Graton — Cour incompétente, Requête rejetée | Infractions criminelles et réglementaires — Appels sommaires — Applicabili"
+"contexte": "Procédure — Recours extraordinaires — Bref de prohibition — Portée et limites — Le bref de prohibition peut-il servir d’appel déguisé contre des décisions interlocutoires? — Décisions de divulgation et de gestion de l’instance visées par un désaccord au fond — Caractère inapproprié du recours souligné — Dossier renvoyé à la juridiction saisie pour la suite — Requête en prohibition rejetée | Procéd — Procédure — Sursis d’instance — Injonction interlocutoire — Critères de Metropolitan Stores — Apparence de droit, préjudice irréparable, balance des inconvénients — Le sursis devrait-il être accordé pendant l’appel d’un bref de prohibition? — C.cr., art. 784(2), 674 — Boutin c. Cour du Québec — Démonstration de faiblesse apparente du jugement absente — Sursis refusé | Procédure — Recours extraordi — Procédure — Recours extraordinaires — Bref de prohibition — Critères d’intervention en appel — Le refus d’émettre un bref de prohibition doit-il être confirmé? — Nature exceptionnelle du remède — Portée du contrôle exercé par la Cour d’appel — Référence à Cozak c. R., 2018 QCCS 5784 — Absence d’erreur démontrée par l’appelant — Appel rejeté | Procédure — Recours extraordinaires — Émission d’",
+"historique": [
+{
+"ref": "2019 QCCA 229",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca229/2019qcca229.html"
+},
+{
+"ref": "2020 QCCA 334",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca334/2020qcca334.html"
+},
+{
+"ref": "2018 QCCS 5784",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018canlii128838/2018canlii128838.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCS 5784",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018canlii128838/2018canlii128838.html"
+},
+{
+"ref": "2019 QCCA 229",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca229/2019qcca229.html"
+},
+{
+"ref": "2020 QCCA 334",
+"titre": "Cozak c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca334/2020qcca334.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3348,7 +3590,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca1917/2021qcca1917.html"
 }
 ],
-"contexte": "Procédure — Appels — Pouvoir discrétionnaire — Appel de la peine dans un dossier de trafic de drogues — Fuite de l’appelant, mandat d’arrestation pancanadien — La Cour peut-elle rejeter l’appel d’un fugitif? — Doctrine du fugitif appliquée — Dubé c. R., R. v. Ngong — Délais et remises imputables à l’appelant considérés — Protection de la Cour refusée — Appel rejeté | Infractions criminelles et rég"
+"contexte": "Procédure — Appels — Pouvoir discrétionnaire — Appel de la peine dans un dossier de trafic de drogues — Fuite de l’appelant, mandat d’arrestation pancanadien — La Cour peut-elle rejeter l’appel d’un fugitif? — Doctrine du fugitif appliquée — Dubé c. R., R. v. Ngong — Délais et remises imputables à l’appelant considérés — Protection de la Cour refusée — Appel rejeté | Infractions criminelles et rég",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3377,7 +3621,23 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a52cd9f991549a9b8"
+"sujets_cle": "b39718103a0fe3e72f4fe026c4",
+"historique": [
+{
+"ref": "2019 QCCA 372",
+"titre": "S.P. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca372/2019qcca372.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCA 372",
+"titre": "S.P. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca372/2019qcca372.html"
+}
+],
+"contexte": "requêtes — permission d appeler — entendra — hilton — dispensés"
 },
 {
 "col": "decisions",
@@ -3406,7 +3666,9 @@
 "Excès de vitesse",
 "Appel"
 ],
-"sujets_cle": "b39718103aef15b0d47e071661"
+"sujets_cle": "b39718103aef15b0d47e071661",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3450,12 +3712,29 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2025/2025qcca252/2025qcca252.html"
 }
 ],
-"contexte": "mise en liberté — interdiction — révocation du permis — conduire ainsi qu aux effets — surseoir — Infractions criminelles et réglementaires — Peine — Facteurs atténuants extrinsèques — Délai judiciaire important entre l’infraction et la sentence — Le juge pouvait-il omettre d’évaluer l’impact du délai sur la peine? — Circonstances personnelles et conséquences du processus pénal — Détermination de la peine pour conduite dangereuse causant la mort, par. 249(4) C.cr. — Questions suffisamment méri — Infractions criminelles et réglementaires — Conduite dangereuse — Actus reus — Code criminel, art. 249(4) — Circulation déviée, cônes orange, zones de non‑visibilité — R. c. Beatty, R. c. Roy, Girard c. R. — La conduite était-elle objectivement dangereuse eu égard aux circonstances? — Signalisation et configuration des lieux considérées — Analyse du juge jugée raisonnable — Appel rejeté | Infracti — Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement avec sursis — Application de l’art. 742.1 C.cr. — Conformité aux art. 718 à 718.2 C.cr. — Effet dénonciateur et dissuasif d’un sursis strict — Une peine dans la collectivité est-elle appropriée pour conduite d",
+"contexte": "Infractions criminelles et réglementaires — Conduite dangereuse — Actus reus et mens rea — Code criminel, art. 249(1), 249(4) — Application des critères de R. c. Beatty et R. c. Roy — La conduite constituait-elle un écart marqué par rapport à la norme d’un policier raisonnable? — Éléments factuels retenus, visibilité globale et vitesse évaluées — Comparaison avec Pardi et R. c. Bélanger — Acquitte — mise en liberté — interdiction — révocation du permis — conduire ainsi qu aux effets — surseoir — Infractions criminelles et réglementaires — Peine — Facteurs atténuants extrinsèques — Délai judiciaire important entre l’infraction et la sentence — Le juge pouvait-il omettre d’évaluer l’impact du délai sur la peine? — Circonstances personnelles et conséquences du processus pénal — Détermination de la peine pour conduite dangereuse causant la mort, par. 249(4) C.cr. — Questions suffisamment méri — Infractions criminelles et réglementaires — Conduite dangereuse — Actus reus — Code criminel, art. 249(4) — Circulation déviée, cônes orange, zones de non‑visibilité — R. c. Beatty, R. c. Roy, Girard c. R. — La conduite était-elle objectivement dangereuse eu égard aux circonstances? — Signalisat",
 "sujets": [
 "Conduite dangereuse",
+"Preuve vidéo et numérique",
+"Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a77a7d6ba7f24bd8f"
+"sujets_cle": "b39718103a7b87a71caf530079",
+"historique": [
+{
+"ref": "2018 QCCQ 7873",
+"titre": "R. c. Morin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq7873/2018qccq7873.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCQ 7873",
+"titre": "R. c. Morin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq7873/2018qccq7873.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3484,7 +3763,23 @@
 "Drogue",
 "Possession"
 ],
-"sujets_cle": "b39718103a7c2808af38b7a617"
+"sujets_cle": "b39718103a4586d98c1c096500",
+"historique": [
+{
+"ref": "2017 QCCS 2355",
+"titre": "R. c. Narinesingh",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs2355/2017qccs2355.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCS 2355",
+"titre": "R. c. Narinesingh",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs2355/2017qccs2355.html"
+}
+],
+"contexte": "Evidence — Confessions rule — Voluntariness — Whether the accused’s statements were voluntary and admissible — Prior statement to police, counsel-assisted initiative to meet RCMP, consent to transfer under Criminal Code, s. 527(7) — Proper cautions, no coercive atmosphere, rights respected, self-generated motives to speak — Oickle principles applied — Statements admitted | Evidence — Police induce"
 },
 {
 "col": "decisions",
@@ -3514,7 +3809,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103ae3c6ab85bd03b8c5"
+"sujets_cle": "b39718103ae3c6ab85bd03b8c5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3571,7 +3868,15 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103af5e0644f931fbc83"
+"sujets_cle": "b39718103af5e0644f931fbc83",
+"suites": [
+{
+"ref": "2021 QCCA 645",
+"titre": "Ouellette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca645/2021qcca645.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peine et appel — Gestion d’un appel de la peine — Autorisation d’appeler en vertu de l’art. 675(1)b) C.cr. — Mise en liberté durant l’appel selon l’art. 679(1)b), critères de l’art. 679(4) satisfaits — Procédure accélérée sans mémoire, art. 59 R.C.a.Q.m.c. — Le dossier justifie-t-il l’intervention en appel? — Appel autorisé, Mise en liberté ordonnée | In"
 },
 {
 "col": "decisions",
@@ -3598,7 +3903,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a43e49f186a583bf7"
+"sujets_cle": "b39718103a43e49f186a583bf7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3733,12 +4040,55 @@
 "route": false,
 "sujets": [
 "Enquête caution",
+"Détention",
+"Identification",
 "Faits similaires / preuve de caractère",
 "Appel",
+"Consentement",
+"Menaces",
+"Agression sexuelle",
 "Peine (principes)",
-"Crédit pour détention présentencielle"
+"Crédit pour détention présentencielle",
+"Délinquants dangereux",
+"Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ad94335c08cee3d1d"
+"sujets_cle": "b39718103a543f38587bcba7cf",
+"historique": [
+{
+"ref": "2019 QCCA 586",
+"titre": "Casseus c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca586/2019qcca586.html"
+},
+{
+"ref": "2017 QCCQ 20171",
+"titre": "R. c. Casseus",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq20171/2017qccq20171.html"
+},
+{
+"ref": "2018 QCCQ 9531",
+"titre": "R. c. Casseus",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq9531/2018qccq9531.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCQ 20171",
+"titre": "R. c. Casseus",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq20171/2017qccq20171.html"
+},
+{
+"ref": "2018 QCCQ 9531",
+"titre": "R. c. Casseus",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq9531/2018qccq9531.html"
+},
+{
+"ref": "2019 QCCA 586",
+"titre": "Casseus c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca586/2019qcca586.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Retrait du consentement — Contrôle, immobilisation et menaces — Le consentement a-t-il été vicié par la contrainte et le refus explicite? — Comportement de l’accusé changeant après le refus — Témoignages des plaignantes jugés crédibles — Témoignage de l’accusé non crédible — Éléments essentiels prouvés hors de tout dou — Infractions criminelles et réglementaires — Peines — Quantum global — Principes des art. 718 à 718.2 C.cr. — Gravité objective, pluralité de victimes, risque de récidive — Fourchettes dégagées dans Côté c. R. et Cloutier — La peine totale de 8 ans est-elle proportionnée? — Peines consécutives pour agression sexuelle, concurrente pour séquestration — Peine totale fixée à 8 ans | Infractions crimine — Infractions criminelles et réglementaires — Appels criminels — Autorisation d’appel de la sentence — Coordination avec appel sur la culpabilité — Le droit d’appel de la sentence peut-il être autorisé et déféré à la même formation que l’appel sur la culpabilité? — Code criminel, art. 675(1)b) — Gestion cohérente des dossiers connexes — Requête déférée à la formation saisie, Appel sur sentence"
 },
 {
 "col": "decisions",
@@ -3761,11 +4111,42 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Conduite dangereuse",
+"Causant la mort",
+"Expert",
 "Appel",
+"Arrêt des procédures",
 "Peine (principes)",
+"Sentence – conduite dangereuse",
 "Sentence – causant la mort"
 ],
-"sujets_cle": "b39718103a9c1a3bc4f51095fb"
+"sujets_cle": "b39718103a9212efc524d54aa3",
+"historique": [
+{
+"ref": "2021 QCCA 386",
+"titre": "Ouellet c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca386/2021qcca386.html"
+},
+{
+"ref": "2018 QCCQ 5055",
+"titre": "R. c. Ouellet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq5055/2018qccq5055.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCQ 5055",
+"titre": "R. c. Ouellet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq5055/2018qccq5055.html"
+},
+{
+"ref": "2021 QCCA 386",
+"titre": "Ouellet c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca386/2021qcca386.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite dangereuse — Actus reus — Évaluation objective des risques créés par la conduite — Vitesse très excessive en zone résidentielle, rattrapage de filature — Prévisibilité raisonnable des interactions à une intersection — Le comportement créait-il un danger pour le public? — Référence au Code criminel — Hundal, Beatty, Roy appliqués — Dangerosité re — Infractions criminelles et réglementaires — Conduite dangereuse causant la mort — Écart marqué — La conduite de l’appelant respectait-elle la norme du policier raisonnable? — Application de R. c. Beatty, R. c. Roy, R. c. Chung, Romano — Vitesse excessive établie par la preuve d’expert — Analyse distincte de l’actus reus et de la mens rea — Constat de causalité appréciable — Appel rejeté | Procédur"
 },
 {
 "col": "decisions",
@@ -3793,7 +4174,15 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a2c28c07603f58e2b"
+"sujets_cle": "b39718103a2c28c07603f58e2b",
+"suites": [
+{
+"ref": "2021 QCCA 624",
+"titre": "Paquin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca624/2021qcca624.html"
+}
+],
+"contexte": "Procédure — Mise en liberté en appel — Code criminel, art. 679 — Cadre analytique Oland, non-futilité, risque de fuite, intérêt public — Le tribunal a-t-il correctement appliqué le test de l’art. 679 C.cr.? — Référence à R. c. Oland, paragr. 19, 23, 29, 39, 40 — Facteurs aggravants retenus, idéologie OPCA considérée, Meads v. Meads mentionnée — Requête rejetée | Procédure — Détention — Risque de f"
 },
 {
 "col": "decisions",
@@ -3935,7 +4324,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103afaf44a52ad46d5e1"
+"sujets_cle": "b39718103afaf44a52ad46d5e1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3961,7 +4352,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a576048bedf01819e"
+"sujets_cle": "b39718103a576048bedf01819e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3990,7 +4383,30 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103aabef57ae161a7e60"
+"sujets_cle": "b39718103aa38912e608f2b46b",
+"historique": [
+{
+"ref": "2018 QCCQ 5055",
+"titre": "R. c. Ouellet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq5055/2018qccq5055.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCQ 5055",
+"titre": "R. c. Ouellet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq5055/2018qccq5055.html"
+}
+],
+"suites": [
+{
+"ref": "2021 QCCA 389",
+"titre": "Ouellet c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca389/2021qcca389.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite dangereuse — Actus reus — Évaluation objective des risques créés par la conduite — Vitesse très excessive en zone résidentielle, rattrapage de filature — Prévisibilité raisonnable des interactions à une intersection — Le comportement créait-il un danger pour le public? — Référence au Code criminel — Hundal, Beatty, Roy appliqués — Dangerosité re — Procédure — Appel criminel — Ordonnances de non-publication — Interdiction de publier visant l’identité d’un enfant décédé — Le caractère théorique justifie-t-il la levée de l’interdiction en appel? — Mention publique antérieure confirmée, absence d’opposition des parents constatée — Référence à Ouellet c. R., 2021 QCCA 386 — Interdiction rattachée à l’arrêt d’appel annulée — Interdiction annulée "
 },
 {
 "col": "decisions",
@@ -4108,7 +4524,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a03312aed58fa7175"
+"sujets_cle": "b39718103a03312aed58fa7175",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4134,7 +4552,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103ab4118997ee5482cf"
+"sujets_cle": "b39718103ab4118997ee5482cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4159,7 +4579,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0e06392e5f9e4fa7"
+"sujets_cle": "b39718103a0e06392e5f9e4fa7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4185,7 +4607,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a0707a8b8eec5315c"
+"sujets_cle": "b39718103a0707a8b8eec5315c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4212,7 +4636,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a193a9c6df5170b9e"
+"sujets_cle": "b39718103a193a9c6df5170b9e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4237,7 +4663,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a754ccc2436c75d6a"
+"sujets_cle": "b39718103a754ccc2436c75d6a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4265,7 +4693,9 @@
 "Appel",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a9b0f510d53c4beca"
+"sujets_cle": "b39718103a9b0f510d53c4beca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4498,7 +4928,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a0554e5f86029354e"
+"sujets_cle": "b39718103a0554e5f86029354e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4525,7 +4957,9 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103a20e464597212af44"
+"sujets_cle": "b39718103a20e464597212af44",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4724,7 +5158,23 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a139c5ef27de7e373"
+"sujets_cle": "b39718103a971f7df79acfcd16",
+"historique": [
+{
+"ref": "2018 QCCA 1089",
+"titre": "Côté c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1089/2018qcca1089.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCA 1089",
+"titre": "Côté c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1089/2018qcca1089.html"
+}
+],
+"contexte": "amc — permission d appeler — vauclair — premiers — verdict"
 },
 {
 "col": "decisions",
@@ -4747,13 +5197,53 @@
 "domaine": "penal",
 "route": false,
 "sujets": [
+"Charte 7 (silence, justice fondamentale)",
 "Charte 12 (peine cruelle)",
 "Code de procédure pénale",
 "Appel",
+"Diligence raisonnable",
+"Homicide / meurtre",
+"Fraude",
 "Peine (principes)",
 "Peine minimale obligatoire"
 ],
-"sujets_cle": "b39718103a4c24d392884e5dcb"
+"sujets_cle": "b39718103aebdfb0543bd85b2d",
+"historique": [
+{
+"ref": "2018 QCCA 1423",
+"titre": "Bédard c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1423/2018qcca1423.html"
+},
+{
+"ref": "2017 QCCQ 7437",
+"titre": "Directeur des poursuites criminelles et pénales c. Bédard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq7437/2017qccq7437.html"
+},
+{
+"ref": "2018 QCCS 3237",
+"titre": "Directeur des poursuites criminelles et pénales c. Bédard",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018qccs3237/2018qccs3237.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCQ 7437",
+"titre": "Directeur des poursuites criminelles et pénales c. Bédard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq7437/2017qccq7437.html"
+},
+{
+"ref": "2018 QCCA 1423",
+"titre": "Bédard c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1423/2018qcca1423.html"
+},
+{
+"ref": "2018 QCCS 3237",
+"titre": "Directeur des poursuites criminelles et pénales c. Bédard",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2018/2018qccs3237/2018qccs3237.html"
+}
+],
+"contexte": "Droits et libertés — Charte — Peines cruelles et inusitées — Peine minimale obligatoire — Proportionnalité et dignité — La déclaration d’inopérabilité en vertu de l’art. 52 peut‑elle découler d’une disproportion exagérée? — Référence à R. c. Smith, R. c. Goltz, R. c. Nur, R. c. Lloyd — Loi sur le bâtiment, art. 197.1 — Déclaration d’inopérabilité partielle | Droits et libertés — Charte — Peines cr — Procédure — Appel criminel — Permission d’appeler — Art. 291 C.p.p. — Règles de la Cour d’appel du Québec en matière criminelle, art. 70 — La permission d’appeler devait-elle être accordée? — Gestion d’instance accélérée, dépôt d’exposés et annexes ordonnés — Délais procéduraux fixés et format prescrit — Frais à suivre — Permission d’appeler accordée, Cheminement accéléré ordonné | Droits et liber — Droits et libertés — Charte canadienne — Peines minimales — Art. 12 — Loi sur le bâtiment, art. 197.1 — Analyse de la disproportion totale — La peine minimale est-elle cruelle et inusitée? — Référence à R. c. Smith, R. c. Nur, R. c. Lloyd — Objectifs de dissuasion et de dénonciation considérés — Amende monétaire au bas du spectre punitif — Disposition opérante, Avis d’intention rejeté | Preu"
 },
 {
 "col": "decisions",
@@ -4779,7 +5269,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a03f1396cda61e244"
+"sujets_cle": "b39718103a03f1396cda61e244",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4806,7 +5298,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103ad17185bcf4631ae5"
+"sujets_cle": "b39718103ad17185bcf4631ae5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4837,7 +5331,9 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a0321769b0d243d7c"
+"sujets_cle": "b39718103a0321769b0d243d7c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4929,7 +5425,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a38ffd41f43988a1c"
+"sujets_cle": "b39718103a38ffd41f43988a1c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5160,7 +5658,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8bd094a2ed378dbb"
+"sujets_cle": "b39718103a8bd094a2ed378dbb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5190,7 +5690,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103abca798efbed1662b"
+"sujets_cle": "b39718103abca798efbed1662b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5323,7 +5825,23 @@
 "Identification",
 "Appel"
 ],
-"sujets_cle": "b39718103a068d5d6738c86701"
+"sujets_cle": "b39718103a1dc7a1f695a4de32",
+"historique": [
+{
+"ref": "2019 QCCS 792",
+"titre": "Lapointe c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs792/2019qccs792.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCS 792",
+"titre": "Lapointe c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs792/2019qccs792.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Infractions hybrides — Élection sommaire — La « nature sous-jacente » permet-elle le bertillonnage après une élection sommaire? — R. c. Dudley appliqué — Partie XXVII C. cr. — Loi sur l’identification des criminels, art. 2(1)c), portée circonscrite — Art. 34(1)c) Loi d’interprétation évoqué — Pouvoir d’ordonner les empreintes écarté pour une poursuite so"
 },
 {
 "col": "decisions",
@@ -5350,7 +5868,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aad9bfdab184704e6"
+"sujets_cle": "b39718103aad9bfdab184704e6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5375,7 +5895,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5c88e9d9d532eca0"
+"sujets_cle": "b39718103a5c88e9d9d532eca0",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
