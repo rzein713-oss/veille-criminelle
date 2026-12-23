@@ -72,17 +72,17 @@
 "reference": "2026 QCCQ 7836",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-30",
-"resume": "La Cour du Québec se prononce en matière d’excès de vitesse (cinémomètre photographique, zone de 70 km/h). Éléments de contexte : photographies admissibles (art. 602.2, 519.79 CSR); déclaration de culpabilité; présomption d’exactitude (art. 606.2 CSR).",
+"resume": "M. Pislariu est poursuivi pour un excès de vitesse capté par cinémomètre photographique dans une zone de 70 km/h. Il conteste l'infraction en invoquant l'utilisation de son régulateur de vitesse, la non-conformité de la signalisation et le fait que l'installation de l'appareil à 100 mètres du début de la zone constituerait un piège.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7836/2026qccq7836.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7836",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Excès de vitesse — Cinémomètre photographique, zone de 70 km/h — Photographies admissibles (art. 602.2, 519.79 CSR) — Infraction de vitesse prouvée hors de tout doute raisonnable — Déclaration de culpabilité | Preuve — Présomptions — Preuve contraire — Présomption d’exactitude (art. 606.2 CSR) — Régulateur de vitesse invoqué, témoignage jugé imprécis — La preuve du défendeur est-elle fiable, précise et pertinente pour soulever un doute raisonnable ? — Granger c. Montréal (Ville de), Québec (Procureur général) c. Paquette — Preuve contraire écartée — Déclaration de culpabilité | Preuve — Signalisation routière — Présomption de conformité — Signalisation de 70 km/h visible, en bon état — Panneau situé avant l’appareil de détection — Le défendeur établit-il que la signalisation est non conforme ? — Directeur des poursuites criminelles et pénales c. Watters — Absence de preuve à l’appui des prétentions — Prétention rejetée — Déclaration de culpabilité | Procédure — Moyens de défense — Allégation de piège — Appareil installé à 100 m du début de la zone — Obligation de circuler à 70 km/h avant le panneau — L’installation de l’appareil constitue-t-elle un piège ? — Argument incompatible avec l’obligation de respecter la limite indiquée — Moyen rejeté — Déclaration de culpabilité",
-"questions": "La preuve du défendeur est-elle fiable, précise et pertinente pour soulever un doute raisonnable? Le défendeur établit-il que la signalisation est non conforme? L’installation de l’appareil constitue-t-elle un piège?",
-"resultat": "Prétention rejetée; Moyen rejeté",
+"questions": "La preuve présentative du défendeur permet-elle de soulever un doute raisonnable quant à la présomption d'exactitude du cinémomètre photographique? Le défendeur a-t-il établi la non-conformité de la signalisation routière? L'installation de l'appareil de détection constitue-t-elle un piège?",
+"resultat": "M. Pislariu est déclaré coupable.",
 "dispositions": "Code de la sécurité routière",
-"faits": "La Cour du Québec se prononce en matière d’excès de vitesse (cinémomètre photographique, zone de 70 km/h). Éléments de contexte : photographies admissibles (art. 602.2, 519.79 CSR); déclaration de culpabilité; présomption d’exactitude (art. 606.2 CSR).",
-"motifs": "Infraction de vitesse prouvée hors de tout doute raisonnable. Preuve contraire écartée. Absence de preuve à l’appui des prétentions. Jurisprudence appliquée : Granger c. Montréal (Ville de).",
+"faits": "M. Pislariu est poursuivi pour un excès de vitesse capté par cinémomètre photographique dans une zone de 70 km/h. Il conteste l'infraction en invoquant l'utilisation de son régulateur de vitesse, la non-conformité de la signalisation et le fait que l'installation de l'appareil à 100 mètres du début de la zone constituerait un piège.",
+"motifs": "Le tribunal retient que les photographies sont admissibles et que l'infraction est prouvée hors de tout doute raisonnable. Le témoignage de M. Pislariu sur l'utilisation du régulateur de vitesse est jugé imprécis et insuffisant pour repousser la présomption d'exactitude de l'appareil (art. 606.2 CSR), conformément à la jurisprudence (Granger, Paquette). De plus, en l'absence de preuve contraire, la signalisation visible bénéficie d'une présomption de conformité (Watters), et l'argument du piège est rejeté comme incompatible avec l'obligation légale du conducteur de respecter la limite dès le panneau.",
 "domaine": "penal",
 "route": true,
 "sujets": [
@@ -91,7 +91,14 @@
 "Excès de vitesse",
 "Provocation policière (piège)"
 ],
-"sujets_cle": "b39718103a739a88a6b4031980"
+"sujets_cle": "b39718103a349b0b6fbc833ef7",
+"en": {
+"questions": "Does the defendant's evidence raise a reasonable doubt regarding the presumption of accuracy of the photo radar? Did the defendant establish that the road signage was non-compliant? Does the installation of the detection device constitute a trap?",
+"faits": "Mr. Pislariu was prosecuted for speeding detected by a photo radar in a 70 km/h zone. He contested the charge by relying on his cruise control, challenging the compliance of the signage, and arguing that placing the device 100 meters from the start of the zone constituted a trap.",
+"motifs": "The court held that the photographs were admissible and that the offense was proven beyond a reasonable doubt. Mr. Pislariu's testimony regarding the cruise control was deemed imprecise and insufficient to rebut the presumption of accuracy of the device (s. 606.2 HCA), applying Granger and Paquette. Furthermore, in the absence of evidence to the contrary, the visible signage is presumed compliant (Watters), and the trap argument was rejected as incompatible with the driver's legal obligation to respect the speed limit starting at the sign.",
+"resultat": "Mr. Pislariu is found guilty."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -99,17 +106,17 @@
 "reference": "2026 QCCQ 7835",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-30",
-"resume": "La Cour du Québec se prononce en matière d’excès de vitesse (cinémomètre photographique, signalisation installée en vertu de l’art. 303.1). Éléments de contexte : application de l’art. 592 CSR; déclaration de culpabilité prononcée; défense du propriétaire.",
+"resume": "M. Lauzon, propriétaire inscrit d'un véhicule, est poursuivi pour un excès de vitesse décelé par un cinémomètre photographique. Il soumet avoir vendu son véhicule et invoque une possession par un tiers inconnu sans son consentement ainsi qu'un transfert de propriété tardif. La poursuite demande sa déclaration de culpabilité en vertu de l'article 592 du Code de la sécurité routière.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7835/2026qccq7835.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7835",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Excès de vitesse — Cinémomètre photographique, signalisation installée en vertu de l’art. 303.1 — Le propriétaire inscrit peut-il être déclaré coupable d’une infraction de vitesse (art. 592 CSR) ? — Application de l’art. 592 CSR — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Code de la sécurité routière — Défense du propriétaire — Possession par un tiers sans consentement — Le défendeur renverse-t-il la présomption en prouvant une possession sans consentement (art. 592 CSR) ? — Preuve en défense jugée insuffisante — Maintien de la responsabilité du propriétaire inscrit — Déclaration de culpabilité prononcée | Infractions criminelles et réglementaires — Moyens de défense — Diligence raisonnable, aveuglement volontaire — Confiance envers un acheteur inconnu, transfert de propriété tardif — L’absence de contrôle sur l’acheteur constitue-t-elle de la diligence raisonnable ? — Québec (DPCP) c. Lugassy appliqué — Aucun moyen de défense retenu — Déclaration de culpabilité prononcée",
-"questions": "Le propriétaire inscrit peut-il être déclaré coupable d’une infraction de vitesse (art. 592 CSR)? Le défendeur renverse-t-il la présomption en prouvant une possession sans consentement (art. 592 CSR)? L’absence de contrôle sur l’acheteur constitue-t-elle de la diligence raisonnable?",
-"resultat": "",
+"questions": "Le propriétaire inscrit d'un véhicule peut-il être déclaré coupable d'une infraction d'excès de vitesse captée par un cinémomètre photographique et le défendeur a-t-il renversé la présomption de responsabilité de l'article 592 du Code de la sécurité routière en établissant la possession sans consentement ou une défense de diligence raisonnable ?",
+"resultat": "M. Lauzon est déclaré coupable.",
 "dispositions": "Code de la sécurité routière",
-"faits": "La Cour du Québec se prononce en matière d’excès de vitesse (cinémomètre photographique, signalisation installée en vertu de l’art. 303.1). Éléments de contexte : application de l’art. 592 CSR; déclaration de culpabilité prononcée; défense du propriétaire.",
-"motifs": "Preuve en défense jugée insuffisante. Diligence raisonnable, aveuglement volontaire. Aucun moyen de défense retenu.",
+"faits": "M. Lauzon, propriétaire inscrit d'un véhicule, est poursuivi pour un excès de vitesse décelé par un cinémomètre photographique. Il soumet avoir vendu son véhicule et invoque une possession par un tiers inconnu sans son consentement ainsi qu'un transfert de propriété tardif. La poursuite demande sa déclaration de culpabilité en vertu de l'article 592 du Code de la sécurité routière.",
+"motifs": "La Cour applique l'article 592 du Code de la sécurité routière et juge la preuve en défense insuffisante pour démontrer une possession sans consentement ou renverser la présomption légale. En appliquant la jurisprudence Québec (DPCP) c. Lugassy, le tribunal conclut que la confiance accordée à un acheteur inconnu et l'absence de contrôle sur le transfert de propriété constituent de l'aveuglement volontaire et non de la diligence raisonnable. Aucun moyen de défense n'est donc retenu à l'encontre du propriétaire inscrit.",
 "domaine": "penal",
 "route": true,
 "sujets": [
@@ -120,7 +127,14 @@
 "Diligence raisonnable",
 "Possession"
 ],
-"sujets_cle": "b39718103a6a56d3535a98e441"
+"sujets_cle": "b39718103ad3a4b1b09a3f032b",
+"en": {
+"questions": "Can the registered owner of a vehicle be found guilty of a speeding offence detected by a photo radar, and did the defendant rebut the presumption of liability under section 592 of the Highway Safety Code by establishing possession without consent or a due diligence defence?",
+"faits": "Mr. Lauzon, the registered owner of a vehicle, was prosecuted for a speeding offence detected by a photo radar. He submitted that he had sold the vehicle and raised possession by an unknown third party without his consent as well as a delayed transfer of ownership. The prosecution sought a conviction against him pursuant to section 592 of the Highway Safety Code.",
+"motifs": "The Court applied section 592 of the Highway Safety Code and found the defence evidence insufficient to prove possession without consent or to rebut the statutory presumption. Applying the precedent Québec (DPCP) v. Lugassy, the court concluded that placing trust in an unknown buyer and failing to oversee the transfer of ownership constituted willful blindness rather than due diligence. Consequently, no defence was accepted to relieve the registered owner of liability.",
+"resultat": "Mr. Lauzon is found guilty."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -128,24 +142,31 @@
 "reference": "2026 QCCQ 7834",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-30",
-"resume": "La Cour du Québec se prononce en matière d’excès de vitesse (poursuite pénale). Éléments de contexte : signalisation de chantier installée en vertu de l’art. 303.1 CSR; vitesse de 70 km/h sur l’autoroute 20; constats issus d’un cinémomètre photographique.",
+"resume": "La défenderesse a fait l'objet d'une poursuite pénale pour excès de vitesse sur l'autoroute 20, dans une zone où une signalisation de chantier réduisait la limite à 70 km/h. L'infraction a été enregistrée au moyen d'un cinémomètre photographique. La défenderesse a contesté l'infraction en invoquant ses habitudes de conduite, sans toutefois être en mesure d'indiquer sa vitesse exacte au moment précis des faits.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7834/2026qccq7834.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7834",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Excès de vitesse — Poursuite pénale — Signalisation de chantier installée en vertu de l’art. 303.1 CSR — Vitesse de 70 km/h sur l’autoroute 20 — Constats issus d’un cinémomètre photographique — Commission de l’infraction prouvée hors de tout doute raisonnable — Déclaration de culpabilité | Preuve — Admissibilité — Cinémomètre photographique — Photographie ou série de photographies — Admissibilité en preuve selon les art. 602.2 et 519.79 CSR — Éléments visibles ou apposés, vitesse enregistrée — La preuve photographique est-elle admissible pour établir l’infraction de vitesse ? — Déclaration de culpabilité | Interprétation législative — Présomptions — Code de la sécurité routière — Art. 606.2 CSR — Présomption d’exactitude des éléments apposés aux photographies — Règlement d’application de diverses dispositions concernant les systèmes de détection, art. 3 et 4 — Portée de « en l’absence de toute preuve contraire » — Présomption appliquée — Déclaration de culpabilité | Preuve — Preuve contraire — Doute raisonnable — Exigences de fiabilité, précision et pertinence — Granger c. Montréal (Ville de) — Québec (Procureur général) c. Paquette — Habitudes de conduite invoquées, absence de vitesse exacte au moment pertinent — La preuve de la défenderesse réfute-t-elle la vitesse captée ? — Preuve contraire insuffisante — Déclaration de culpabilité",
-"questions": "La preuve photographique est-elle admissible pour établir l’infraction de vitesse? La preuve de la défenderesse réfute-t-elle la vitesse captée?",
-"resultat": "",
+"questions": "La preuve photographique issue d'un cinémomètre est-elle admissible pour établir l'infraction d'excès de vitesse et la preuve soumise par la défenderesse constitue-t-elle une « preuve contraire » suffisante pour écarter la présomption d'exactitude prévue au Code de la sécurité routière ?",
+"resultat": "Déclaration de culpabilité de la défenderesse.",
 "dispositions": "Code de la sécurité routière; Art. 606.2 CSR",
-"faits": "La Cour du Québec se prononce en matière d’excès de vitesse (poursuite pénale). Éléments de contexte : signalisation de chantier installée en vertu de l’art. 303.1 CSR; vitesse de 70 km/h sur l’autoroute 20; constats issus d’un cinémomètre photographique.",
-"motifs": "Commission de l’infraction prouvée hors de tout doute raisonnable. Portée de « en l’absence de toute preuve contraire ». Exigences de fiabilité, précision et pertinence. Habitudes de conduite invoquées, absence de vitesse exacte au moment pertinent. Jurisprudence appliquée : Granger c. Montréal (Ville de).",
+"faits": "La défenderesse a fait l'objet d'une poursuite pénale pour excès de vitesse sur l'autoroute 20, dans une zone où une signalisation de chantier réduisait la limite à 70 km/h. L'infraction a été enregistrée au moyen d'un cinémomètre photographique. La défenderesse a contesté l'infraction en invoquant ses habitudes de conduite, sans toutefois être en mesure d'indiquer sa vitesse exacte au moment précis des faits.",
+"motifs": "Le tribunal rappelle que les photographies sont admissibles en preuve en vertu des articles 602.2 et 519.79 du Code de la sécurité routière (CSR) et bénéficient d'une présomption d'exactitude quant aux éléments qui y sont apposés (art. 606.2 CSR). En s'appuyant sur la jurisprudence, notamment les arrêts Granger c. Montréal (Ville de) et Québec (Procureur général) c. Paquette, la Cour souligne que la « preuve contraire » doit répondre à des exigences de fiabilité, de précision et de pertinence pour soulever un doute raisonnable. La seule mise en preuve des habitudes de conduite de la défenderesse est insuffisante pour réfuter la vitesse captée par le système de détection.",
 "domaine": "penal",
 "route": true,
 "sujets": [
 "Cinémomètre / photo radar",
 "Excès de vitesse"
 ],
-"sujets_cle": "b39718103a507ce8e4d66fe357"
+"sujets_cle": "b39718103a7f22921e3db12089",
+"en": {
+"questions": "Is photographic evidence from a photo radar admissible to establish a speeding offence, and does the evidence submitted by the defendant constitute sufficient \"evidence to the contrary\" to rebut the presumption of accuracy under the Highway Safety Code?",
+"faits": "The defendant was prosecuted for speeding on Highway 20 in a construction zone where signage reduced the speed limit to 70 km/h. The offence was recorded using a photo radar system. The defendant challenged the offence by relying on her driving habits, without being able to state her exact speed at the precise time of the event.",
+"motifs": "The court notes that photographs are admissible in evidence under sections 602.2 and 519.79 of the Highway Safety Code (HSC) and benefit from a presumption of accuracy regarding the data affixed to them (sec. 606.2 HSC). Relying on case law, including Granger v. Montréal (Ville de) and Québec (Procureur général) v. Paquette, the Court emphasizes that \"evidence to the contrary\" must meet requirements of reliability, precision, and relevance to raise a reasonable doubt. Simply presenting evidence of the defendant's driving habits is insufficient to rebut the speed captured by the detection system.",
+"resultat": "Finding of guilt against the defendant."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
