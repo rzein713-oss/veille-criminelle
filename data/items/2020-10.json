@@ -1658,12 +1658,14 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)",
+"Enquête caution",
+"Détention",
 "Appel",
 "Crime organisé",
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103abc06f86a2676a309",
+"sujets_cle": "b39718103a05bd74ae5c2b2c9c",
 "historique": [
 {
 "ref": "2016 QCCS 4930",
@@ -1678,7 +1680,8 @@
 "titre": "R. c. Amato",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4930/2016qccs4930.html"
 }
-]
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Principes de proportionnalité — Application des art. 718 à 718.2 C.cr. — Parité des peines et rôle du délinquant — La peine reflète‑t‑elle la gravité des infractions et la culpabilité morale? — Références à R. c. Nasogaluak et R. c. Chicoine — Peine individualisée intégrant dénonciation, dissuasion et réhabilitation — Peine to"
 },
 {
 "col": "decisions",
@@ -1732,16 +1735,22 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 11 (délais)",
+"Interception (636 C.s.r. et common law)",
+"Écoute électronique",
 "Biens infractionnels",
+"Ouï-dire / déclarations antérieures (KGB)",
 "Faits similaires / preuve de caractère",
+"Voir-dire",
 "Expert",
+"Communication de la preuve (Stinchcombe)",
 "Appel",
 "Jury",
 "Crime organisé",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103accaa8f71b473a527",
+"sujets_cle": "b39718103a04e92d702f5b1de4",
 "historique": [
 {
 "ref": "2014 QCCS 4340",
@@ -1796,7 +1805,8 @@
 "titre": "Drouin c. R.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs5010/2016qccs5010.html"
 }
-]
+],
+"contexte": "Interprétation législative — Code criminel, art. 186 — Personne connue — Détermination du statut — Deux conditions de R. c. Chesson appliquées — Connaissance de l’existence et utilité anticipée des interceptions — R. c. Chesson, R. c. Chow, R. c. Bonnell, R. v. Riley cités — L’omission dans la première autorisation emporte-t-elle l’exclusion? — Statut de personne connue non retenu — Communications — Preuve — Témoignage expert — Portée — Appartenance à un groupe criminalisé — Application de R. c. Mohan — Conduite antérieure répréhensible et exceptions, Cazzetta c. R. — Pertinence des fonctions de hangaround et prospect pour établir la connaissance — Le juge devait-il réviser la décision antérieure sur la portée du témoignage? — Requête rejetée | Preuve — Admissibilité — Pertinence et effet pré"
 },
 {
 "col": "decisions",
