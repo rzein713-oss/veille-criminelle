@@ -4,12 +4,51 @@
 {
 "col": "presse",
 "categorie": "Crimes et procès",
+"titre": "Un raëlien poursuivi pour agressions sexuelles",
+"date": "2026-12-22",
+"resume": "La victime alléguée des agressions sexuelles dont est accusé un membre du mouvement raëlien a raconté l’état de grande vulnérabilité dont l’accusé aurait profité dès ses premiers pas dans la secte, en 1982, à l’âge de 17 ans.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-22/un-raelien-poursuivi-pour-agressions-sexuelles.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:un raëlien poursuivi pour agressions sexuelles",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Un million de dollars de drogues saisis : 26 accusations contre un Torontois",
+"date": "2026-12-22",
+"resume": "La police régionale de Peel a saisi du fentanyl, de la cocaïne, de l'ecstasy et des méthamphétamines.",
+"url": "https://ici.radio-canada.ca/article/info/2309167/peel-drogues-armes-un-million",
+"source": "Radio-Canada",
+"id": "presse:un million de dollars de drogues saisis 26 accusations contre un torontois",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
 "titre": "Six personnes ont été arrêtées en lien avec le meurtre de deux Américaines au Panama",
 "date": "2026-12-22",
 "resume": "Lyn Bishop, 62 ans, et Desirée Wells, 60 ans, ont été tuées le 14 novembre à Bugaba, dans la province de Chiriquí.",
 "url": "https://www.ledevoir.com/actualites/1034357/six-personnes-ont-ete-arretees-lien-meurtre-deux-americaines-panama",
 "source": "Le Devoir",
 "id": "presse:six personnes ont été arrêtées en lien avec le meurtre de deux américaines au panama",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Six ans et demi de pénitencier pour quatre agressions sexuelles",
+"date": "2026-12-22",
+"resume": "James Douglas Escamilla plaide coupable à plusieurs entrées par effraction et à quatre agressions sexuelles.",
+"url": "https://ici.radio-canada.ca/article/info/2309127/escamilla-agressions-sexuelles-effraction",
+"source": "Radio-Canada",
+"id": "presse:six ans et demi de pénitencier pour quatre agressions sexuelles",
 "trouve_le": "2026-12-22",
 "domaine": "criminel",
 "route": false
@@ -29,6 +68,19 @@
 },
 {
 "col": "presse",
+"categorie": "Système carcéral",
+"titre": "Semi-liberté permise après cinq ans d’emprisonnement pour un chauffard qui a fait quatre morts d’une même famille",
+"date": "2026-12-22",
+"resume": "Éric Légaré a convaincu la Commission des libérations conditionnelles malgré la contestation des proches des quatre victimes",
+"url": "https://www.journaldequebec.com/2026/12/22/semi-liberte-permise-apres-cinq-ans-demprisonnement-pour-un-chauffard-qui-a-fait-quatre-morts-dune-meme-famille",
+"source": "Journal de Québec",
+"id": "presse:semi liberté permise après cinq ans d emprisonnement pour un chauffard qui a fait quatre m",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
 "categorie": "Sécurité routière et procédure pénale",
 "titre": "Réforme du Code de procédure pénale : les désaccords qui ont empêché le vote malgré les concessions de Moussa Sarr",
 "date": "2026-12-22",
@@ -38,6 +90,32 @@
 "id": "presse:réforme du code de procédure pénale les désaccords qui ont empêché le vote malgré les conc",
 "trouve_le": "2026-12-22",
 "domaine": "penal",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Revolver et drogues | Un individu que la police relie au crime organisé irlandais condamné à six ans",
+"date": "2026-12-22",
+"resume": "Jason Eugene Bober, un individu que la police relie au crime organisé de souche irlandaise de Montréal, a été condamné à six ans d’emprisonnement pour possession d’une arme à feu et possession de drogues dans un but de trafic, vendredi dernier.",
+"url": "https://www.lapresse.ca/actualites/2026-12-22/revolver-et-drogues/un-individu-que-la-police-relie-au-crime-organise-irlandais-condamne-a-six-ans.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites",
+"source": "La Presse",
+"id": "presse:revolver et drogues un individu que la police relie au crime organisé irlandais condamné à",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Nouvelle accusation pour le présumé tireur au centre-ville de Trois-Rivières",
+"date": "2026-12-22",
+"resume": "Philippe Alarie Dubé est maintenant accusé de tentative de meurtre par arme à feu.",
+"url": "https://ici.radio-canada.ca/article/info/2309159/accusation-tentative-meurtre-coup-feu",
+"source": "Radio-Canada",
+"id": "presse:nouvelle accusation pour le présumé tireur au centre ville de trois rivières",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
 "route": false
 },
 {
@@ -69,12 +147,38 @@
 {
 "col": "presse",
 "categorie": "Crimes et procès",
+"titre": "Les soignants tous reconnus coupables de la mort de Maradona, jusqu’à dix ans de prison prononcés",
+"date": "2026-12-22",
+"resume": "Ils ont été jugés pour des négligences ayant potentiellement contribué à la mort de la légende du soccer.",
+"url": "https://www.ledevoir.com/actualites/justice/1034321/justice-rend-verdict-responsabilites-mort-maradona",
+"source": "Le Devoir",
+"id": "presse:les soignants tous reconnus coupables de la mort de maradona jusqu à dix ans de prison pro",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
 "titre": "La condamnation de Luis Rubiales pour agression sexuelle confirmée",
 "date": "2026-12-22",
 "resume": "La plus haute juridiction espagnole rend ainsi définitif le jugement en première instance, confirmé en appel.",
 "url": "https://ici.radio-canada.ca/article/sports/2308991/condamnation-ex-president-federation-soccer-espagnole-confirmee",
 "source": "Radio-Canada",
 "id": "presse:la condamnation de luis rubiales pour agression sexuelle confirmée",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Deux personnes arrêtées en lien avec le trafic de stupéfiants",
+"date": "2026-12-22",
+"resume": "Un homme de 42 ans et une femme de 64 ans épinglés par la SQ.",
+"url": "https://ici.radio-canada.ca/article/info/2309156/sq-perquisitions-trafic-drogue-abitibi",
+"source": "Radio-Canada",
+"id": "presse:deux personnes arrêtées en lien avec le trafic de stupéfiants",
 "trouve_le": "2026-12-22",
 "domaine": "criminel",
 "route": false
@@ -91,6 +195,19 @@
 "trouve_le": "2026-12-22",
 "domaine": "criminel",
 "route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Cinq questions sur l’alcool au volant",
+"date": "2026-12-22",
+"resume": "Des milliers d’automobilistes perdent chaque année le droit de conduire parce qu’ils ont été pris au volant en état d’ébriété. Pourtant, les conséquences sont graves.",
+"url": "https://www.lapresse.ca/actualites/2026-12-22/cinq-questions-sur-l-alcool-au-volant.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites",
+"source": "La Presse",
+"id": "presse:cinq questions sur l alcool au volant",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
+"route": true
 },
 {
 "col": "juridique",
@@ -134,6 +251,19 @@
 {
 "col": "presse",
 "categorie": "Sécurité routière et procédure pénale",
+"titre": "Code de procédure pénale : Le Pastef renvoie le texte en commission, ce qui va changer",
+"date": "2026-12-21",
+"resume": "Il s’est fondé sur l’article 84 du règlement intérieur de l’Assemblée nationale pour solliciter le renvoi en commission du projet de loi, examiné hier en séance plénière.",
+"url": "https://www.senenews.com/actualites/code-de-procedure-penale-le-pastef-renvoie-le-texte-en-commission-ce-qui-va-changer_610240.html",
+"source": "Senenews",
+"id": "presse:code de procédure pénale le pastef renvoie le texte en commission ce qui va changer",
+"trouve_le": "2026-12-22",
+"domaine": "penal",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
 "titre": "Code de procédure pénale et affaire Bara Ndiaye : les explications de Me Moussa Sarr devant la Commission des lois",
 "date": "2026-12-21",
 "resume": "L’interpellation du député Bara Ndiaye à l’aéroport et son transfert dans les locaux de la Section de recherches de Colobane ont été au cœur des échanges ...",
@@ -142,6 +272,19 @@
 "id": "presse:code de procédure pénale et affaire bara ndiaye les explications de me moussa sarr devant ",
 "trouve_le": "2026-12-22",
 "domaine": "penal",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Accusée d'avoir tué son enfant de 5 ans : elle sortait d'une « séparation douloureuse »",
+"date": "2026-12-21",
+"resume": "Une femme soupçonnée d’être impliquée dans la mort de son fils de 5 ans à Saint-Constant s’était récemment séparée de son conjoint.",
+"url": "https://www.journaldemontreal.com/2026/12/21/meurtre-suspect-dun-enfant-de-5-ans-a-saint-constant",
+"source": "Journal de Montréal",
+"id": "presse:accusée d avoir tué son enfant de 5 ans elle sortait d une séparation douloureuse ",
+"trouve_le": "2026-12-22",
+"domaine": "criminel",
 "route": false
 },
 {
@@ -629,6 +772,168 @@
 },
 {
 "col": "decisions",
+"titre": "Audette c. R.",
+"reference": "2026 QCCA 1695",
+"tribunal": "Cour d'appel du Québec",
+"date": "2026-12-15",
+"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (appel criminel). Éléments de contexte : intérêt public, confiance du public; force exécutoire des jugements, caractère révisable; mise en liberté sous caution.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1695/2026qcca1695.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCA 1695",
+"trouve_le": "2026-12-22",
+"historique": [
+{
+"ref": "2026 QCCA 1010",
+"titre": "Audette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1010/2026qcca1010.html"
+},
+{
+"ref": "1999 CanLII 10424 (QC CQ)",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/1999/1999canlii10424/1999canlii10424.html"
+},
+{
+"ref": "2026 QCCQ 2478",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq2478/2026qccq2478.html"
+},
+{
+"ref": "2026 QCCQ 677",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq677/2026qccq677.html"
+},
+{
+"ref": "2026 QCCQ 676",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq676/2026qccq676.html"
+},
+{
+"ref": "2026 QCCQ 678",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq678/2026qccq678.html"
+},
+{
+"ref": "2026 QCCQ 154",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq154/2026qccq154.html"
+}
+],
+"historique_v": 2,
+"source_resume": "Procédure — Mise en liberté provisoire — Appel criminel — Code criminel, art. 679(3) — Intérêt public, confiance du public — La détention est-elle nécessaire pour maintenir la confiance du public envers l’administration de la justice ? — Analyse de Oland, Edwards et Leboeuf — Force exécutoire des jugements, caractère révisable — Requête rejetée | Infractions criminelles et réglementaires — Mise en liberté sous caution — Sécurité du public — Code criminel, al. 515(10)b) — Risque marqué de récidive — L’appelant démontre-t-il l’absence d’un risque marqué pour la sécurité du public pendant l’appel ? — Application du cadre de Edwards — Antécédents de violence, statut de délinquant dangereux — Requête rejetée | Preuve — Appel — Norme d’intervention — Preuve de faits similaires — Mise en garde de type Vetrovec, déclarations extrajudiciaires — Les moyens d’appel liés à l’appréciation de la preuve sont-ils suffisamment sérieux et solides ? — Déférence en appel, R. c. Kruk — Motifs détaillés, décision distincte sur les faits similaires — Requête rejetée",
+"questions": "La détention est-elle nécessaire pour maintenir la confiance du public envers l’administration de la justice? L’appelant démontre-t-il l’absence d’un risque marqué pour la sécurité du public pendant l’appel? Les moyens d’appel liés à l’appréciation de la preuve sont-ils suffisamment sérieux et solides?",
+"resultat": "Requête rejetée",
+"dispositions": "Code criminel, art. 679(3); Code criminel, al. 515(10)b)",
+"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (appel criminel). Éléments de contexte : intérêt public, confiance du public; force exécutoire des jugements, caractère révisable; mise en liberté sous caution.",
+"motifs": "Analyse de Oland, Edwards et Leboeuf. Jurisprudence appliquée : R. c. Kruk.",
+"domaine": "criminel",
+"route": false,
+"chaine": [
+{
+"ref": "1999 CanLII 10424 (QC CQ)",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/1999/1999canlii10424/1999canlii10424.html"
+},
+{
+"ref": "2026 QCCA 1010",
+"titre": "Audette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1010/2026qcca1010.html"
+},
+{
+"ref": "2026 QCCQ 154",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq154/2026qccq154.html"
+},
+{
+"ref": "2026 QCCQ 2478",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq2478/2026qccq2478.html"
+},
+{
+"ref": "2026 QCCQ 676",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq676/2026qccq676.html"
+},
+{
+"ref": "2026 QCCQ 677",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq677/2026qccq677.html"
+},
+{
+"ref": "2026 QCCQ 678",
+"titre": "R. c. Audette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq678/2026qccq678.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Gestion de l’instance — Requête en autorisation d’appel fondée sur l’art. 675(1)a)(ii) C.cr. — La Cour peut-elle déférer la requête à la formation saisie du fond? — Absence de contestation, parties dispensées — Juge unique statuant sur la conduite de l’appel — Coordination judiciaire annoncée sans trancher le fond — Requête déférée à la formation du fond | Procédure  — Procédure — Abus de procédure — Arrêt des procédures — R. c. Babos — Conduites policières et correctionnelles alléguées, collaboration SPVM–SCC — L’arrêt des procédures s’impose‑t‑il pour préserver l’intégrité du système? — Charte, art. 24(1) — Pouvoir résiduel exceptionnel rappelé — Mise en balance des intérêts publics et de l’équité — Conduite oppressive non démontrée — Requête en arrêt rejetée  — Infractions criminelles et réglementaires — Homicide involontaire coupable — Éléments de l’infraction — Code criminel, arts. 234, 236(b) — Identité de l’auteur, aveux rapportés, note mensongère — Déclarations contradictoires appréciées — La preuve circonstancielle établit-elle l’actus reus et la mens rea? — Références à R. c. Villaroman et à la conscience coupable — Déclaration de culpabilit",
+"sujets": [
+"Identification",
+"Facultés affaiblies (symptômes)",
+"Confessions",
+"Déclarations",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Faits similaires / preuve de caractère",
+"Voir-dire",
+"Preuve vidéo et numérique",
+"Appel",
+"Arrêt des procédures",
+"Intoxication / intoxication extrême",
+"Drogue",
+"Violence conjugale",
+"Homicide / meurtre",
+"Délinquants dangereux"
+],
+"sujets_cle": "b39718103ae39c0fc40403f67f"
+},
+{
+"col": "decisions",
+"titre": "Belle-Isle c. R.",
+"reference": "2026 QCCA 1698",
+"tribunal": "Cour d'appel du Québec",
+"date": "2026-12-11",
+"resume": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (déclarations de culpabilité). Éléments de contexte : proxénétisme, art. 286.3 C.cr; agression sexuelle, art. 271a) et 272(1)a) et (2)b) C.cr; voies de fait, art. 266a) C.cr.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1698/2026qcca1698.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCA 1698",
+"trouve_le": "2026-12-22",
+"historique": [
+{
+"ref": "2024 QCCQ 2818",
+"titre": "R. c. Belle-Isle",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq2818/2024qccq2818.html"
+}
+],
+"historique_v": 2,
+"source_resume": "Infractions criminelles et réglementaires — Appel en matière criminelle — Déclarations de culpabilité — Proxénétisme, art. 286.3 C.cr. — Agression sexuelle, art. 271a) et 272(1)a) et (2)b) C.cr. — Voies de fait, art. 266a) C.cr. — L’appel cherchait-il une révision de l’appréciation de la preuve? — Appel rejeté | Preuve — Témoignage — Témoin profane — Témoignage policier sur l’état de l’appelant — Inférences tirées de constatations personnelles — Admissibilité non contestée en première instance — La juge pouvait-elle inférer une condition compatible avec l’usage de stimulants? — Recevabilité confirmée, moyen d’appel rejeté | Preuve — Crédibilité — Corroboration — Vetrovec c. R. — R. c. Khela — Témoignage unique de la plaignante, suffisant s’il est cru — Appréciation du caractère corroborant laissée au juge du procès — Erreur de droit dans l’appréciation de la crédibilité écartée — Appel rejeté | Procédure — Motifs — Insuffisance des motifs — R. c. Sheppard — R. c. G.F. — Analyse fonctionnelle et contextuelle du jugement — Lien rationnel motifs-conclusion établi par la preuve et les observations — Les motifs étaient-ils insuffisants sur les plans juridique ou factuel? — Moyen rejeté | Procédure — Équité procédurale — Crainte raisonnable de partialité — Bande indienne de Wewaykum c. Canada — Brouillard dit Chatel c. R. — Défense d’alibi soulevée d’office, R. c. Tran — Questions de clarification en fin de contre-interrogatoire — Crainte raisonnable de partialité non établie —…",
+"questions": "L’appel cherchait-il une révision de l’appréciation de la preuve? La juge pouvait-elle inférer une condition compatible avec l’usage de stimulants? Les motifs étaient-ils insuffisants sur les plans juridique ou factuel?",
+"resultat": "Appel rejeté; Recevabilité confirmée; moyen d’appel rejeté; Moyen rejeté",
+"dispositions": "",
+"faits": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (déclarations de culpabilité). Éléments de contexte : proxénétisme, art. 286.3 C.cr; agression sexuelle, art. 271a) et 272(1)a) et (2)b) C.cr; voies de fait, art. 266a) C.cr.",
+"motifs": "Témoignage unique de la plaignante, suffisant s’il est cru. Appréciation du caractère corroborant laissée au juge du procès. Erreur de droit dans l’appréciation de la crédibilité écartée. Insuffisance des motifs. Jurisprudence appliquée : R. c. Khela; R. c. Sheppard; R. c. G.F; Wewaykum c. Canada.",
+"domaine": "criminel",
+"route": false,
+"chaine": [
+{
+"ref": "2024 QCCQ 2818",
+"titre": "R. c. Belle-Isle",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2024/2024qccq2818/2024qccq2818.html"
+}
+],
+"contexte": "Preuve — Crédibilité — Témoignages contradictoires — Application de R. c. W.(D.) — Le juge pouvait-il rejeter le témoignage de l’accusé tout en respectant le doute raisonnable? — R. c. C.L.Y. et R. c. Szczerbaniwicz cités sur l’évaluation globale de la preuve — Méfiance envers les stéréotypes et la « victime parfaite » — Doute raisonnable écarté pour certains chefs, retenu pour d’autres | Preuve —",
+"sujets": [
+"Cellulaire au volant",
+"Crédibilité (W.(D.))",
+"Communication de la preuve (Stinchcombe)",
+"Appel",
+"Remise",
+"Récusation",
+"Alibi",
+"Voies de fait",
+"Agression sexuelle"
+],
+"sujets_cle": "b39718103a92c0188c6857536d"
+},
+{
+"col": "decisions",
 "titre": "R. c. Djema",
 "reference": "2026 QCCQ 7825",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
@@ -739,6 +1044,86 @@
 },
 {
 "col": "decisions",
+"titre": "R. c. G.P.",
+"reference": "2026 QCCQ 7533",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-12-04",
+"resume": "La Cour du Québec se prononce en matière d’harcèlement criminel (communications répétées envers des ex-belles-filles). Éléments de contexte : crainte pour la sécurité psychologique et émotionnelle; communications répétées par télécommunication; absence d’excuse légitime et intention spécifique.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7533/2026qccq7533.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7533",
+"trouve_le": "2026-12-22",
+"source_resume": "Infractions criminelles et réglementaires — Harcèlement criminel — C. cr., art. 264 — Communications répétées envers des ex-belles-filles — Crainte pour la sécurité psychologique et émotionnelle — La crainte était-elle objectivement raisonnable dans les circonstances ? — Lamontagne, J.A. c. R. appliqués — Doute raisonnable sur les éléments de l’infraction — Acquittement | Infractions criminelles et réglementaires — Communications harcelantes — C. cr., art. 372(3) — Communications répétées par télécommunication — Absence d’excuse légitime et intention spécifique — L’absence d’excuse légitime et l’intention de harceler sont-elles prouvées ? — Manrique c. R. considéré — Doute raisonnable sur l’intention et la justification — Acquittement | Preuve — Appréciation — Crédibilité et fiabilité — R. c. W.(D.) — Témoignage de l’accusé, versions contradictoires — Le témoignage de l’accusé soulève-t-il un doute raisonnable ? — Lemire-Tousignant c. R., R. c. Dinardo cités — Ouï-dire écarté quant à la véracité — Acquittement | Infractions criminelles et réglementaires — Voies de fait — Versions contradictoires — Plainte d’une poussée dans le dos — La poursuite a-t-elle prouvé les voies de fait hors de tout doute raisonnable ? — Négation maintenue, contre-interrogatoire non significatif — Doute raisonnable sur le geste reproché — Acquittement",
+"questions": "La crainte était-elle objectivement raisonnable dans les circonstances? L’absence d’excuse légitime et l’intention de harceler sont-elles prouvées? Le témoignage de l’accusé soulève-t-il un doute raisonnable? La poursuite a-t-elle prouvé les voies de fait hors de tout doute raisonnable?",
+"resultat": "Acquittement; Négation maintenue",
+"dispositions": "C. cr., art. 264; C. cr., art. 372(3)",
+"faits": "La Cour du Québec se prononce en matière d’harcèlement criminel (communications répétées envers des ex-belles-filles). Éléments de contexte : crainte pour la sécurité psychologique et émotionnelle; communications répétées par télécommunication; absence d’excuse légitime et intention spécifique.",
+"motifs": "Doute raisonnable sur les éléments de l’infraction. Doute raisonnable sur l’intention et la justification. Crédibilité et fiabilité. Doute raisonnable sur le geste reproché. Jurisprudence appliquée : J.A. c. R. appliqués; Manrique c. R. considéré; R. c. W.(D.); Lemire-Tousignant c. R.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
+"Voies de fait",
+"Harcèlement criminel"
+],
+"sujets_cle": "b39718103ac597b16bf492d366"
+},
+{
+"col": "decisions",
+"titre": "R. c. J.B.",
+"reference": "2026 QCCQ 7519",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-11-24",
+"resume": "La Cour du Québec se prononce en matière de communication de la preuve (scission de la preuve). Éléments de contexte : contre-interrogatoire de l’accusé avec des textos non divulgués; droit de connaître la preuve avant d’y répondre; reply or rebuttal evidence, mesure exceptionnelle.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7519/2026qccq7519.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7519",
+"trouve_le": "2026-12-22",
+"source_resume": "Procédure — Communication de la preuve — Scission de la preuve — Contre-interrogatoire de l’accusé avec des textos non divulgués — Droit de connaître la preuve avant d’y répondre — R. c. Stinchcombe — R. c. G. (S.G.) — Le poursuivant peut-il utiliser ces textos après le début de la défense ? — Objection accueillie, Contre-interrogatoire interdit | Preuve — Contre-preuve — Question incidente — Reply or rebuttal evidence, mesure exceptionnelle — R. c. Krause — R. c. Aalders — R. v. MacIsaac — La preuve matérielle sert-elle à renforcer ou corroborer une preuve déjà présentée ? — Le poursuivant est-il lié par la réponse sur une question périphérique ? — Demande de contre-preuve rejetée | Droits et libertés — Charte canadienne des droits et libertés — Procès équitable — Charte, art. 7 — Charte, art. 11d) — Défense pleine et entière — Droit de ne pas être mobilisé contre soi-même — L’utilisation tardive des textos compromet-elle l’équité du procès ? — Préjudice réel, surprise et effet préjudiciable excédant la valeur probante — Objection accueillie, Usage des textos interdit",
+"questions": "Le poursuivant peut-il utiliser ces textos après le début de la défense? La preuve matérielle sert-elle à renforcer ou corroborer une preuve déjà présentée? Le poursuivant est-il lié par la réponse sur une question périphérique? L’utilisation tardive des textos compromet-elle l’équité du procès?",
+"resultat": "Objection accueillie; Demande de contre-preuve rejetée",
+"dispositions": "Charte canadienne des droits et libertés; Charte, art. 7; Charte, art. 11d)",
+"faits": "La Cour du Québec se prononce en matière de communication de la preuve (scission de la preuve). Éléments de contexte : contre-interrogatoire de l’accusé avec des textos non divulgués; droit de connaître la preuve avant d’y répondre; reply or rebuttal evidence, mesure exceptionnelle.",
+"motifs": "Jurisprudence appliquée : R. c. Stinchcombe; R. c. G. (S.G.); R. c. Krause; R. c. Aalders.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Charte 7 (silence, justice fondamentale)",
+"Preuve vidéo et numérique",
+"Communication de la preuve (Stinchcombe)"
+],
+"sujets_cle": "b39718103a560c2d4780ca85db"
+},
+{
+"col": "decisions",
+"titre": "R. c. Mc Greevy-Purdy",
+"reference": "2026 QCCQ 7520",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-11-23",
+"resume": "La Cour du Québec se prononce en matière de fraude (tentative). Éléments de contexte : risque de préjudice financier au moment de l’implication des accusés; déclaration extrajudiciaire écrite du plaignant décédé; nécessité admise, décès du déclarant.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7520/2026qccq7520.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7520",
+"trouve_le": "2026-12-22",
+"source_resume": "Infractions criminelles et réglementaires — Fraude — Tentative — Code criminel, art. 380(1)b)(ii) — Risque de préjudice financier au moment de l’implication des accusés — Connaissance de l’acte prohibé et inférence raisonnable — Fraude consommée ou seulement tentative de fraude? — Application de Lezoka c. R. et Landry c. R. — Culpabilité retenue, Tentative de fraude déclarée | Preuve — Ouï-dire — Exception raisonnée — Déclaration extrajudiciaire écrite du plaignant décédé — Nécessité admise, décès du déclarant — Fiabilité substantive et corroboration des éléments importants — La déclaration présente-t-elle des garanties suffisantes de fiabilité substantive? — Analyse de R. c. Bradshaw, R. c. Charles, R. c. Khelawon et R. c. Khan — Déclaration admissible en preuve, Admission confirmée",
+"questions": "Fraude consommée ou seulement tentative de fraude? La déclaration présente-t-elle des garanties suffisantes de fiabilité substantive?",
+"resultat": "Admission confirmée",
+"dispositions": "Code criminel, art. 380(1)b)(ii)",
+"faits": "La Cour du Québec se prononce en matière de fraude (tentative). Éléments de contexte : risque de préjudice financier au moment de l’implication des accusés; déclaration extrajudiciaire écrite du plaignant décédé; nécessité admise, décès du déclarant.",
+"motifs": "Connaissance de l’acte prohibé et inférence raisonnable. Culpabilité retenue, Tentative de fraude déclarée. Jurisprudence appliquée : Lezoka c. R. et Landry c. R; R. c. Bradshaw; R. c. Charles; R. c. Khelawon et R. c. Khan.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Déclarations",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Fraude",
+"Participation, complot, tentative"
+],
+"sujets_cle": "b39718103ac9f65c101cc768ad"
+},
+{
+"col": "decisions",
 "titre": "R. c. Ojo Carby",
 "reference": "2026 QCCM 57",
 "tribunal": "Cour municipale",
@@ -765,6 +1150,93 @@
 "Participation, complot, tentative"
 ],
 "sujets_cle": "b39718103a116c70a9b45589b6"
+},
+{
+"col": "decisions",
+"titre": "R. c. Thomas",
+"reference": "2026 QCCQ 7409",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-11-13",
+"resume": "La Cour du Québec se prononce en matière de détermination de la peine (violence conjugale). Éléments de contexte : série d’actes de violence, étranglement répété et séquestration; blessures physiques et conséquences psychologiques; confiance du public et dissuasion générale.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7409/2026qccq7409.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7409",
+"trouve_le": "2026-12-22",
+"source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Violence conjugale — Code criminel, al. 267c), al. 279(2)b) — Série d’actes de violence, étranglement répété et séquestration — Blessures physiques et conséquences psychologiques — Facteurs aggravants (art. 718.2a)(ii), art. 718.201) — Peine proportionnelle, dénonciation et dissuasion — Emprisonnement imposé, Probation ordonnée | Infractions criminelles et réglementaires — Absolution — Intérêt public — Code criminel, art. 730 — Une absolution conditionnelle serait-elle contraire à l’intérêt public ? — Violence conjugale, brutalité et tort considérable — Confiance du public et dissuasion générale — Harbour c. R., Sadak c. R., R. c. Moreau, R. c. Laurendeau — Demande d’absolution rejetée | Infractions criminelles et réglementaires — Emprisonnement — Proportionnalité — Code criminel, art. 718.1, art. 718 — L’emprisonnement avec sursis peut-il répondre à la dénonciation ? — Gravité de l’étranglement, séquestration et risque de récidive modéré — R. c. Proulx, R. c. M. (C.A.) — Peine concurrente et fourchette examinées — Emprisonnement ferme ordonné | Procédure — Probation — Conditions — Code criminel, al. 731(1)b), art. 732.1 — Quelles conditions particulières encadrent la protection de la victime ? — Interdiction de communication et de se trouver à proximité — Participation à des traitements spécialisés, preuve de participation — Ordonnance de probation structurée — Probation imposée | Procédure —…",
+"questions": "Une absolution conditionnelle serait-elle contraire à l’intérêt public? L’emprisonnement avec sursis peut-il répondre à la dénonciation? Quelles conditions particulières encadrent la protection de la victime?",
+"resultat": "Emprisonnement imposé; Probation ordonnée; Demande d’absolution rejetée; Emprisonnement ferme ordonné; Probation imposée",
+"dispositions": "Code criminel, al. 267c), al. 279(2)b); Code criminel, art. 730; Code criminel, art. 718.1, art. 718; Code criminel, al. 731(1)b), art. 732.1",
+"faits": "La Cour du Québec se prononce en matière de détermination de la peine (violence conjugale). Éléments de contexte : série d’actes de violence, étranglement répété et séquestration; blessures physiques et conséquences psychologiques; confiance du public et dissuasion générale.",
+"motifs": "Facteurs aggravants (art. 718.2a)(ii), art. 718.201). Peine proportionnelle, dénonciation et dissuasion. Violence conjugale, brutalité et tort considérable. Gravité de l’étranglement, séquestration et risque de récidive modéré. Jurisprudence appliquée : Harbour c. R; Sadak c. R; R. c. Moreau; R. c. Laurendeau.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Violence conjugale",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Absolution",
+"Sursis",
+"Ordonnances accessoires",
+"Sentence – violence conjugale"
+],
+"sujets_cle": "b39718103a995a710b328307e8"
+},
+{
+"col": "decisions",
+"titre": "R. c. Pronovost",
+"reference": "2026 QCCQ 7513",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-09-02",
+"resume": "La Cour du Québec se prononce en matière de droits et libertés (fouilles, perquisitions ou saisies abusives). Éléments de contexte : perquisition d’une résidence privée; garantie de l’art. 8, vie privée; mandat de perquisition.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7513/2026qccq7513.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7513",
+"trouve_le": "2026-12-22",
+"source_resume": "Droits et libertés — Charte canadienne des droits et libertés — Fouilles, perquisitions ou saisies abusives — Perquisition d’une résidence privée — Garantie de l’art. 8, vie privée — La perquisition en exécution d’un mandat est-elle abusive au regard de l’art. 8 ? — Telemandat annulé après révision — Violation constatée — Preuve exclue, Mandat annulé | Preuve — Mandat de perquisition — Motifs raisonnables de croire — Source codée nouvellement utilisée — Corroboration insuffisante — Les renseignements de la source et les surveillances établissent-ils des motifs raisonnables? — Télémandat délivré en vertu de la Loi sur le cannabis — Critère de la probabilité raisonnable — R. c. Debot, R. c. Garofoli — Mandat invalidé | Constitution — Charte canadienne des droits et libertés — Art. 8 — Attente raisonnable de vie privée — Intrusion dans une maison d’habitation — La perquisition doit-elle être déclarée contraire à l’art. 8? — Autorisation présumée valide, révision de la suffisance — Hunter et autres c. Southam Inc., R. c. Silveira — Perquisition déclarée illégale | Constitution — Charte canadienne des droits et libertés — Par. 24(2) — Exclusion de la preuve — Mise en balance des facteurs de Grant — Bonne foi policière, intrusion envahissante — La preuve saisie doit-elle être exclue suivant le par. 24(2) ? — R. c. Grant, R. c. Harrison, R. c. Morelli — Exclusion ordonnée, Preuve exclue",
+"questions": "La perquisition en exécution d’un mandat est-elle abusive au regard de l’art. 8? Les renseignements de la source et les surveillances établissent-ils des motifs raisonnables? La perquisition doit-elle être déclarée contraire à l’art. 8? La preuve saisie doit-elle être exclue suivant le par. 24(2)?",
+"resultat": "Telemandat annulé après révision; Preuve exclue; Mandat annulé; Exclusion de la preuve; Exclusion ordonnée",
+"dispositions": "Charte canadienne des droits et libertés; Art. 8",
+"faits": "La Cour du Québec se prononce en matière de droits et libertés (fouilles, perquisitions ou saisies abusives). Éléments de contexte : perquisition d’une résidence privée; garantie de l’art. 8, vie privée; mandat de perquisition.",
+"motifs": "Motifs raisonnables de croire. Critère de la probabilité raisonnable. Attente raisonnable de vie privée. Autorisation présumée valide, révision de la suffisance. Jurisprudence appliquée : R. c. Debot; R. c. Garofoli; R. c. Silveira; R. c. Grant.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
+"Charte 24(2) (exclusion de la preuve)",
+"Drogue"
+],
+"sujets_cle": "b39718103a41a2eeb907458806"
+},
+{
+"col": "decisions",
+"titre": "R. c. Chevrefils Brousseau",
+"reference": "2026 QCCQ 7518",
+"tribunal": "Cour du Québec – chambre criminelle et pénale",
+"date": "2026-07-10",
+"resume": "La Cour du Québec se prononce en matière de peine (détermination de la peine). Éléments de contexte : peine juste et appropriée selon le portrait global de la preuve; dénonciation, dissuasion et protection du public privilégiées; infractions distinctes liées aux armes à feu.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7518/2026qccq7518.html",
+"source": "CanLII",
+"id": "decisions:2026 QCCQ 7518",
+"trouve_le": "2026-12-22",
+"source_resume": "Infractions criminelles et réglementaires — Peine — Détermination de la peine — Code criminel, art. 718 et 718.1 — Facteurs aggravants et atténuants — Peine juste et appropriée selon le portrait global de la preuve — Dénonciation, dissuasion et protection du public privilégiées — R. c. Nur, R. c. M. (C.A.), Ringimbakke c. R. considérés — Peine totale fixée, Détention imposée | Infractions criminelles et réglementaires — Peines consécutives — Principe de la totalité — Code criminel, al. 718.2c) — Infractions distinctes liées aux armes à feu — Bris de conditions de mise en liberté — Les peines doivent-elles être consécutives malgré le risque d’excès? — Dallaire c. R. mentionné — Réduction pour respecter la totalité — Peine globale réduite | Infractions criminelles et réglementaires — Considérations sentencielles — Autres infractions — Code criminel, al. 725(1)c) — Prise en compte d’un complot pour enlèvement dans l’évaluation de la peine — La Cour peut-elle considérer les faits d’une autre infraction non visée par la déclaration de culpabilité? — Lien avec l’objectif de l’introduction par effraction analysé — Discrétion reconnue — Considération admise, Peine ajustée | Infractions criminelles et réglementaires — Organisation criminelle — Facteur aggravant — Code criminel, art. 718.2a)(iv) et 467.1 — Conversations Signal et références à des groupes criminalisés — Le lien requis avec une organisation criminelle est-il prouvé hors de tout doute raisonnable? — Définition de l’art.…",
+"questions": "Les peines doivent-elles être consécutives malgré le risque d’excès? La Cour peut-elle considérer les faits d’une autre infraction non visée par la déclaration de culpabilité? Le lien requis avec une organisation criminelle est-il prouvé hors de tout doute raisonnable?",
+"resultat": "Peine totale fixée; Détention imposée; Peine globale réduite",
+"dispositions": "Code criminel, art. 718 et 718.1; Code criminel, al. 718.2c); Code criminel, al. 725(1)c); Code criminel, art. 718.2a)(iv) et 467.1",
+"faits": "La Cour du Québec se prononce en matière de peine (détermination de la peine). Éléments de contexte : peine juste et appropriée selon le portrait global de la preuve; dénonciation, dissuasion et protection du public privilégiées; infractions distinctes liées aux armes à feu.",
+"motifs": "Facteurs aggravants et atténuants. Principe de la totalité. Lien avec l’objectif de l’introduction par effraction analysé. Considération admise, Peine ajustée. Jurisprudence appliquée : R. c. Nur; R. c. M. (C.A.); Ringimbakke c. R. considérés; Dallaire c. R. mentionné.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Bris de conditions (145)",
+"Armes à feu",
+"Crime organisé",
+"Introduction par effraction",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Sentence – armes"
+],
+"sujets_cle": "b39718103ae5aeefb4cced3394"
 },
 {
 "col": "presse",
