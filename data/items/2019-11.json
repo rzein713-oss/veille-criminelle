@@ -322,7 +322,9 @@
 "Appel",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103af72a7836adbc3350"
+"sujets_cle": "b39718103af72a7836adbc3350",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -347,7 +349,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a331a573dac7c6557"
+"sujets_cle": "b39718103a331a573dac7c6557",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -376,7 +380,23 @@
 "Arrêt des procédures",
 "Remise"
 ],
-"sujets_cle": "b39718103a262df334c956347e"
+"sujets_cle": "b39718103ab724f6421e07bf4b",
+"historique": [
+{
+"ref": "2019 QCCQ 1185",
+"titre": "Papadopoulos c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq1185/2019qccq1185.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCQ 1185",
+"titre": "Papadopoulos c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2019/2019qccq1185/2019qccq1185.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Délais — Charte, art. 11b) — Plafond Jordan de 18 mois — Calcul du délai de la signification à la fin anticipée — Le délai net excède-t-il 18 mois selon R. c. Jordan et R. c. Cody? — Dossier pénal régi par le Code de procédure pénale — Dépassement non justifié — Arrêt des procédures ordonné | Droits et libertés — Charte — Délais déraisonnables — Imputabi"
 },
 {
 "col": "decisions",
@@ -580,7 +600,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103af95970bcec1592dc"
+"sujets_cle": "b39718103af95970bcec1592dc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -606,7 +628,9 @@
 "Biens saisis",
 "Appel"
 ],
-"sujets_cle": "b39718103a68ad951831e88ced"
+"sujets_cle": "b39718103a68ad951831e88ced",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -629,12 +653,56 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"ADN",
+"Déclarations",
+"Crédibilité (W.(D.))",
+"Voir-dire",
 "Appel",
+"LSJPA (adolescents)",
 "Autrefois acquit / convict, Kienapple",
+"Crime organisé",
 "Participation, complot, tentative",
-"Peine (principes)"
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a13a474349c583792"
+"sujets_cle": "b39718103a84fca0c3487e8136",
+"historique": [
+{
+"ref": "2017 QCCQ 11427",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq11427/2017qccq11427.html"
+},
+{
+"ref": "2017 QCCQ 6948",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq6948/2017qccq6948.html"
+},
+{
+"ref": "2017 QCCQ 1581",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq1581/2017qccq1581.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCQ 11427",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq11427/2017qccq11427.html"
+},
+{
+"ref": "2017 QCCQ 1581",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq1581/2017qccq1581.html"
+},
+{
+"ref": "2017 QCCQ 6948",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq6948/2017qccq6948.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peine — Terrorisme — Application des art. 83.181, 718, 718.2a)(v) du Code criminel — Quelle peine proportionnelle pour une tentative de quitter le Canada afin de participer aux activités d’un groupe terroriste? — Référence à Khawaja, Khalid, Hersi, Larmond — Dénonciation et dissuasion privilégiées — 8 ans sur le chef terrorisme, 1 an sur le passeport — P — Preuve — Opérations Monsieur Big — Qualification de la technique d’enquête — Méthode structurée, organisation criminelle fictive et rencontre avec le « patron » — La technique employée répond‑elle aux attributs de Monsieur Big selon R. c. Hart? — Absence de coercition, raffinement méthodologique — Contexte criminel allégué lié à l’art. 83.181 — R. c. Hart appliqué — Opération qualifiée de type Mon — Infractions criminelles et réglementaires — Terrorisme — Tentative de quitter le Canada — Code criminel, art. 83.181, 83.18(1) — Éléments matériels et intentionnels établis — L’intention spécifique de participer à une activité d’un groupe terroriste est-elle prouvée hors de tout doute raisonnable? — Déclarations répétées d’adhésion à l’EI et démarches concrètes — Preuves électroniques corrob"
 },
 {
 "col": "decisions",
@@ -658,15 +726,45 @@
 "route": false,
 "sujets": [
 "Provocation policière",
+"Déclarations",
 "Crédibilité (W.(D.))",
+"Voir-dire",
 "Appel",
 "Arrêt des procédures",
+"LSJPA (adolescents)",
 "Provocation policière (piège)",
+"Crime organisé",
 "Menaces",
 "Violence conjugale",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a1c11a25e61edcdf2"
+"sujets_cle": "b39718103ac353a807aa7bcee9",
+"historique": [
+{
+"ref": "2017 QCCQ 1581",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq1581/2017qccq1581.html"
+},
+{
+"ref": "2017 QCCQ 6948",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq6948/2017qccq6948.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCQ 1581",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq1581/2017qccq1581.html"
+},
+{
+"ref": "2017 QCCQ 6948",
+"titre": "R. c. Habib",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq6948/2017qccq6948.html"
+}
+],
+"contexte": "Preuve — Opérations Monsieur Big — Qualification de la technique d’enquête — Méthode structurée, organisation criminelle fictive et rencontre avec le « patron » — La technique employée répond‑elle aux attributs de Monsieur Big selon R. c. Hart? — Absence de coercition, raffinement méthodologique — Contexte criminel allégué lié à l’art. 83.181 — R. c. Hart appliqué — Opération qualifiée de type Mon — Infractions criminelles et réglementaires — Terrorisme — Tentative de quitter le Canada — Code criminel, art. 83.181, 83.18(1) — Éléments matériels et intentionnels établis — L’intention spécifique de participer à une activité d’un groupe terroriste est-elle prouvée hors de tout doute raisonnable? — Déclarations répétées d’adhésion à l’EI et démarches concrètes — Preuves électroniques corroborante"
 },
 {
 "col": "decisions",
@@ -861,7 +959,33 @@
 "Appel",
 "Retrait de plaidoyer"
 ],
-"sujets_cle": "b39718103afdf7ee35f8573649"
+"sujets_cle": "b39718103a6846d1b5a52d87d1",
+"historique": [
+{
+"ref": "2019 QCCA 1050",
+"titre": "Hébert c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1050/2019qcca1050.html"
+},
+{
+"ref": "2019 QCCA 888",
+"titre": "Hébert c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca888/2019qcca888.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCA 1050",
+"titre": "Hébert c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1050/2019qcca1050.html"
+},
+{
+"ref": "2019 QCCA 888",
+"titre": "Hébert c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca888/2019qcca888.html"
+}
+],
+"contexte": "plaidoyer — retrait — permission d appeler — indues — influencer — Procédure — Appels criminels — Compétence du juge unique — La permission d’appeler pour retrait d’un plaidoyer relève-t-elle d’une formation? — Application de Code criminel, art. 675(1)a)(iii) — Distinction avec art. 675(1)a)(ii) — Rôle limité du juge siégeant seul précisé — Cadre décisionnel confirmé — Requête pour permission d’appeler mal dirigée — Requête rejetée, Droit de présenter une nouvell"
 },
 {
 "col": "decisions",
@@ -1082,7 +1206,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a5624214bdf0e6ed6"
+"sujets_cle": "b39718103a5624214bdf0e6ed6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1108,7 +1234,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103a8d466dd8ce52c7ac"
+"sujets_cle": "b39718103a8d466dd8ce52c7ac",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1139,7 +1267,9 @@
 "Crime organisé",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a05495f73fecda815"
+"sujets_cle": "b39718103a05495f73fecda815",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1165,7 +1295,9 @@
 "Appel",
 "Récusation"
 ],
-"sujets_cle": "b39718103ab9886e0c742c80eb"
+"sujets_cle": "b39718103ab9886e0c742c80eb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1225,7 +1357,9 @@
 "Appel",
 "Fraude"
 ],
-"sujets_cle": "b39718103a98d954a31a811944"
+"sujets_cle": "b39718103a98d954a31a811944",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1252,7 +1386,9 @@
 "Excès de vitesse",
 "Appel"
 ],
-"sujets_cle": "b39718103af37132811e8585c6"
+"sujets_cle": "b39718103af37132811e8585c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1390,7 +1526,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a96668a77e5f4f7c0"
+"sujets_cle": "b39718103a96668a77e5f4f7c0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1413,9 +1551,26 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ab2b158def720dc49"
+"sujets_cle": "b39718103a331f80ea348e6370",
+"historique": [
+{
+"ref": "2019 QCCA 1988",
+"titre": "Paquet c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1988/2019qcca1988.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2019 QCCA 1988",
+"titre": "Paquet c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1988/2019qcca1988.html"
+}
+],
+"contexte": "Procédure — Appels — Prorogation du délai d’appel — Code criminel, art. 678(1) — R. c. Roberge appliqué, Hudon c. R. rappelé — Quels critères guident l’exercice discrétionnaire et le sérieux des moyens? — Intention d’appeler, diligence, durée du retard, préjudice, caractère soutenable — Moyens jugés insoutenables au regard du dossier — Requête rejetée, Prorogation refusée | Infractions criminelles"
 },
 {
 "col": "decisions",
@@ -1448,7 +1603,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca616/2021qcca616.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Agressions sexuelles sur mineure — C.cr., art. 151, 152, 271a), 486.4 — Un nouveau procès devait-il être ordonné après des motifs insuffisants et une preuve nouvelle admise? — Aveu judiciaire partiel, portée sur les chefs — Remède discuté par les parties — Verdicts cassés — Nouveau procès ordonné | Preuve — Preuve nouvelle en appel — R"
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Agressions sexuelles sur mineure — C.cr., art. 151, 152, 271a), 486.4 — Un nouveau procès devait-il être ordonné après des motifs insuffisants et une preuve nouvelle admise? — Aveu judiciaire partiel, portée sur les chefs — Remède discuté par les parties — Verdicts cassés — Nouveau procès ordonné | Preuve — Preuve nouvelle en appel — R",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1474,7 +1631,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a91d7a79069f82e23"
+"sujets_cle": "b39718103a91d7a79069f82e23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1499,7 +1658,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4a25689998575cf6"
+"sujets_cle": "b39718103a4a25689998575cf6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1527,7 +1688,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3bc4372fe41d6b5e"
+"sujets_cle": "b39718103a3bc4372fe41d6b5e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1552,7 +1715,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a12efecd01ce144d8"
+"sujets_cle": "b39718103a12efecd01ce144d8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3522,6 +3687,11 @@
 "route": false,
 "suites": [
 {
+"ref": "2019 QCCA 2229",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2229/2019qcca2229.html"
+},
+{
 "ref": "2020 QCCA 1738",
 "titre": "Yombo c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1738/2020qcca1738.html"
@@ -3562,7 +3732,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel — Délinquant à contrôler — Code criminel, art. 753.1(1), 753.1(3) — Ordre procédural, peine minimale et surveillance de longue durée — Peut-on confirmer la déclaration malgré des peines individuelles sous deux ans? — Wust, Sipos, Hall et H.P.W. appliqués — Totalité des peines retenue — Requête pour preuve nouvelle rejetée — Permission d’appeler des — Procédure — Appel criminel — Gestion de l’instance — Désignation sous l’art. 684 C.cr. — Avocat assigné plutôt qu’amicus — Un juge seul peut-il nommer un amicus curiae? — R. c. Hart évoquée, portée écartée — R. c. Yombo, R. c. Fox appliqués — Confusion des rôles dissipée — Conseil agit pour l’appelant — Requête accordée | Procédure — Appel — Représentation — Art. 684 C.cr. — Avocat assigné ou amic — Procédure — Appels criminels — Suspension d’ordonnance en appel — Compétence de la Cour d’appel pour surseoir en vertu de l’art. 683(3) C.cr. ? — Pouvoirs statutaires, absence de juridiction inhérente — Portée des pouvoirs supplétifs précisée — R. c. Diabo cité — Kourtessis c. Canada rappelé — Requête pour sursis à une déclaration de délinquant à contrôler — Requête rejetée | Interprétation ",
+"contexte": "Procédure — Mise en liberté en appel — Critères de l’art. 679 C.cr. — La mise en liberté en attendant l’appel devait-elle être accordée? — Fardeau de l’appelant non rencontré — Intérêt public et conformité à l’ordonnance non démontrés — Arguments déjà plaidés et écartés — Référence aux analyses antérieures retenues — Application de l’art. 679 C.cr. confirmée — Demande de mise en liberté rejetée |  — Infractions criminelles et réglementaires — Appel — Délinquant à contrôler — Code criminel, art. 753.1(1), 753.1(3) — Ordre procédural, peine minimale et surveillance de longue durée — Peut-on confirmer la déclaration malgré des peines individuelles sous deux ans? — Wust, Sipos, Hall et H.P.W. appliqués — Totalité des peines retenue — Requête pour preuve nouvelle rejetée — Permission d’appeler des — Procédure — Appel criminel — Gestion de l’instance — Désignation sous l’art. 684 C.cr. — Avocat assigné plutôt qu’amicus — Un juge seul peut-il nommer un amicus curiae? — R. c. Hart évoquée, portée écartée — R. c. Yombo, R. c. Fox appliqués — Confusion des rôles dissipée — Conseil agit pour l’appelant — Requête accordée | Procédure — Appel — Représentation — Art. 684 C.cr. — Avocat assigné o",
 "sujets": [
 "Appel"
 ],

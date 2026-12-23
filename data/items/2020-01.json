@@ -4574,7 +4574,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5c09e1bf058e39f7"
+"sujets_cle": "b39718103a5c09e1bf058e39f7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4599,7 +4601,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9166e0e1ee5a5f67"
+"sujets_cle": "b39718103a9166e0e1ee5a5f67",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4625,7 +4629,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a7a76cadcd5dd528a"
+"sujets_cle": "b39718103a7a76cadcd5dd528a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4650,7 +4656,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8e3a72b76bc3ab65"
+"sujets_cle": "b39718103a8e3a72b76bc3ab65",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4676,7 +4684,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a451c6bbcbf3e1950"
+"sujets_cle": "b39718103a451c6bbcbf3e1950",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4860,7 +4870,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1397/2020qcca1397.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Produits de la criminalité — Amende de remplacement — Lien entre appel des verdicts et exécution d’une peine consécutive — Code criminel, art. 462.37(3), 462.37(4)b) — Mise en liberté pendant appel et cohérence d’exécution — Le défaut de paiement peut-il mener à l’emprisonnement malgré l’appel? — R. c. Oland cité — Suspension confirmée | Procédure — Appe"
+"contexte": "Infractions criminelles et réglementaires — Produits de la criminalité — Amende de remplacement — Lien entre appel des verdicts et exécution d’une peine consécutive — Code criminel, art. 462.37(3), 462.37(4)b) — Mise en liberté pendant appel et cohérence d’exécution — Le défaut de paiement peut-il mener à l’emprisonnement malgré l’appel? — R. c. Oland cité — Suspension confirmée | Procédure — Appe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4886,7 +4898,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a99da25dc5dceedef"
+"sujets_cle": "b39718103a99da25dc5dceedef",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4913,7 +4927,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aff1c6712e7dab986"
+"sujets_cle": "b39718103aff1c6712e7dab986",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4941,7 +4957,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103add3df9017161230d"
+"sujets_cle": "b39718103add3df9017161230d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4974,7 +4992,9 @@
 "Peine minimale obligatoire",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a22910ed803889141"
+"sujets_cle": "b39718103a22910ed803889141",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5032,7 +5052,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a64b148a1734bae1d"
+"sujets_cle": "b39718103a64b148a1734bae1d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5057,7 +5079,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac141f823da759012"
+"sujets_cle": "b39718103ac141f823da759012",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5082,12 +5106,31 @@
 "sujets": [
 "Conduite dangereuse",
 "Négligence criminelle",
+"Causant la mort",
 "Déclarations",
+"Crédibilité (W.(D.))",
 "Voir-dire",
 "Expert",
-"Appel"
+"Appel",
+"Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103a9cfb9060abbe1943"
+"sujets_cle": "b39718103a929b1819d418481e",
+"historique": [
+{
+"ref": "2017 QCCQ 1275",
+"titre": "R. c. Girard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq1275/2017qccq1275.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCQ 1275",
+"titre": "R. c. Girard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq1275/2017qccq1275.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite dangereuse d’une embarcation — Code criminel, art. 249(4) — Critère objectif modifié, écart marqué — Risque pour le public sur voie navigable achalandée — La conduite était-elle dangereuse eu égard aux circonstances? — Beatty, Roy, Hundal appliqués — Causalité de l’infraction de conduite dangereuse analysée — Kienapple c. La Reine mentionné — Cu"
 },
 {
 "col": "decisions",
@@ -5112,7 +5155,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a7679791b0e49a943"
+"sujets_cle": "b39718103a7679791b0e49a943",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5172,7 +5217,9 @@
 "Appel",
 "Possession"
 ],
-"sujets_cle": "b39718103ab1d1be0fea3a03b8"
+"sujets_cle": "b39718103ab1d1be0fea3a03b8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5251,7 +5298,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa7454bfc82a7be9c"
+"sujets_cle": "b39718103aa7454bfc82a7be9c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5275,10 +5324,58 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)",
+"Charte 24(2) (exclusion de la preuve)",
+"Cellulaire au volant",
+"Déclarations",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
+"Voir-dire",
+"Preuve vidéo et numérique",
+"Communication de la preuve (Stinchcombe)",
 "Appel",
-"Jury"
+"Arrêt des procédures",
+"Jury",
+"Entrave",
+"Langue du procès (530)",
+"Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a532d62dcd6b93897"
+"sujets_cle": "b39718103a60bfae6523013c44",
+"historique": [
+{
+"ref": "2016 QCCS 6294",
+"titre": "R. c. Boulachanis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs6294/2016qccs6294.html"
+},
+{
+"ref": "2016 QCCS 6867",
+"titre": "R. c. Boulachanis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs6867/2016qccs6867.html"
+},
+{
+"ref": "2016 QCCS 6876",
+"titre": "R. c. Boulachanis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs6876/2016qccs6876.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCS 6294",
+"titre": "R. c. Boulachanis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs6294/2016qccs6294.html"
+},
+{
+"ref": "2016 QCCS 6867",
+"titre": "R. c. Boulachanis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs6867/2016qccs6867.html"
+},
+{
+"ref": "2016 QCCS 6876",
+"titre": "R. c. Boulachanis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs6876/2016qccs6876.html"
+}
+],
+"contexte": "Preuve — Comportements post‑délictuels — Preuve circonstancielle et identité — Pertinence de la fuite, intimidation et subornation — Application de R c. White, [1998] 2 SCR 72, et R c. White, [2011] 1 R.C.S. 433 — Peut-on inférer l’identité du tueur des conduites postérieures à l’infraction? — Mises en garde au jury requises — Requête accueillie en partie | Preuve — Admissibilité — Effet préjudici — Droits et libertés — Charte des droits — Droit d’être jugé dans un délai raisonnable — Charte, art. 11(b) — R. c. Jordan, R. c. Morin — Dépassement du plafond de 30 mois, circonstances exceptionnelles invoquées — Comportements post-délictuels, complexité, gestion d’instance — La présomption de délai déraisonnable a‑t‑elle été repoussée? — Godin, Askov considérés — Requête en arrêt rejetée | Droits — Preuve — Ouï-dire — Admissibilité pour la vérité — Déclaration extrajudiciaire d’un témoin de la Couronne — Nécessité et fiabilité examinées — Application de R. c. Khelawon, R. c. B. (K.G.), R. c. Youvarajah — La déclaration peut-elle être admise comme preuve de fond? — Indices de fiabilité insuffisants — Absence d’enregistrement, contexte incertain, délai de divulgation — Requête rejetée | "
 },
 {
 "col": "decisions",
@@ -5333,7 +5430,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a666c590bd02cf158"
+"sujets_cle": "b39718103a666c590bd02cf158",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5404,7 +5503,9 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a1db9cd24170ff8fd"
+"sujets_cle": "b39718103a1db9cd24170ff8fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5430,7 +5531,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a68ed0f9ad4882af6"
+"sujets_cle": "b39718103a68ed0f9ad4882af6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5457,7 +5560,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103af3d8d27fd9f11db8"
+"sujets_cle": "b39718103af3d8d27fd9f11db8",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
