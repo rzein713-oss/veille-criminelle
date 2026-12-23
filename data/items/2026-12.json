@@ -776,7 +776,7 @@
 "reference": "2026 QCCA 1695",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-15",
-"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (appel criminel). Éléments de contexte : intérêt public, confiance du public; force exécutoire des jugements, caractère révisable; mise en liberté sous caution.",
+"resume": "M. Audette a présenté une requête en mise en liberté provisoire pendant son appel criminel. Il présente des antécédents de violence et est visé par des éléments relatifs au statut de délinquant dangereux, tout en soulevant des moyens d'appel portant sur la preuve de faits similaires, une mise en garde de type Vetrovec et des déclarations extrajudiciaires.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1695/2026qcca1695.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1695",
@@ -820,11 +820,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Procédure — Mise en liberté provisoire — Appel criminel — Code criminel, art. 679(3) — Intérêt public, confiance du public — La détention est-elle nécessaire pour maintenir la confiance du public envers l’administration de la justice ? — Analyse de Oland, Edwards et Leboeuf — Force exécutoire des jugements, caractère révisable — Requête rejetée | Infractions criminelles et réglementaires — Mise en liberté sous caution — Sécurité du public — Code criminel, al. 515(10)b) — Risque marqué de récidive — L’appelant démontre-t-il l’absence d’un risque marqué pour la sécurité du public pendant l’appel ? — Application du cadre de Edwards — Antécédents de violence, statut de délinquant dangereux — Requête rejetée | Preuve — Appel — Norme d’intervention — Preuve de faits similaires — Mise en garde de type Vetrovec, déclarations extrajudiciaires — Les moyens d’appel liés à l’appréciation de la preuve sont-ils suffisamment sérieux et solides ? — Déférence en appel, R. c. Kruk — Motifs détaillés, décision distincte sur les faits similaires — Requête rejetée",
-"questions": "La détention est-elle nécessaire pour maintenir la confiance du public envers l’administration de la justice? L’appelant démontre-t-il l’absence d’un risque marqué pour la sécurité du public pendant l’appel? Les moyens d’appel liés à l’appréciation de la preuve sont-ils suffisamment sérieux et solides?",
-"resultat": "Requête rejetée",
+"questions": "La détention de M. Audette est-elle nécessaire pour assurer la sécurité du public et maintenir la confiance du public envers l'administration de la justice? Les moyens d'appel liés à l'appréciation de la preuve sont-ils suffisamment sérieux et solides pour justifier sa mise en liberté provisoire en vertu de l'article 679(3) du Code criminel?",
+"resultat": "La requête pour mise en liberté provisoire pendant l'appel est rejetée.",
 "dispositions": "Code criminel, art. 679(3); Code criminel, al. 515(10)b)",
-"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté provisoire (appel criminel). Éléments de contexte : intérêt public, confiance du public; force exécutoire des jugements, caractère révisable; mise en liberté sous caution.",
-"motifs": "Analyse de Oland, Edwards et Leboeuf. Jurisprudence appliquée : R. c. Kruk.",
+"faits": "M. Audette a présenté une requête en mise en liberté provisoire pendant son appel criminel. Il présente des antécédents de violence et est visé par des éléments relatifs au statut de délinquant dangereux, tout en soulevant des moyens d'appel portant sur la preuve de faits similaires, une mise en garde de type Vetrovec et des déclarations extrajudiciaires.",
+"motifs": "Appliquant les enseignements des arrêts Oland, Edwards, Leboeuf et R. c. Kruk, la Cour rappelle la déférence due à l'appréciation de la preuve par le juge du procès. L'appelant n'a pas démontré l'absence d'un risque marqué pour la sécurité du public au sens de l'alinéa 515(10)b) du Code criminel, compte tenu de ses antécédents violent et de son statut. Dès lors, ses moyens d'appel n'apparaissent pas suffisamment solides pour surmonter le besoin de maintenir la confiance du public et la force exécutoire des jugements.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -882,7 +882,14 @@
 "Homicide / meurtre",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103ae39c0fc40403f67f"
+"sujets_cle": "b39718103afbcef48ff71c0de2",
+"en": {
+"questions": "Is Mr. Audette's detention necessary to ensure public safety and maintain public confidence in the administration of justice? Are the grounds of appeal regarding the assessment of evidence sufficiently serious and arguable to justify his release pending appeal under subsection 679(3) of the Criminal Code?",
+"faits": "Mr. Audette applied for interim release pending his criminal appeal. He has a history of violence and is subject to proceedings concerning dangerous offender status, while raising grounds of appeal involving similar fact evidence, a Vetrovec caution, and out-of-court statements.",
+"motifs": "Applying the principles from Oland, Edwards, Leboeuf, and R. v. Kruk, the Court highlights the deference owed to the trial judge's assessment of the evidence. The appellant failed to demonstrate the absence of a marked risk to public safety under paragraph 515(10)(b) of the Criminal Code, given his violent background and status. Consequently, the proposed grounds of appeal are not sufficiently strong to outweigh the necessity of maintaining public confidence and the enforceability of judgments.",
+"resultat": "The application for release pending appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -890,7 +897,7 @@
 "reference": "2026 QCCA 1698",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-12-11",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (déclarations de culpabilité). Éléments de contexte : proxénétisme, art. 286.3 C.cr; agression sexuelle, art. 271a) et 272(1)a) et (2)b) C.cr; voies de fait, art. 266a) C.cr.",
+"resume": "M. Belle-Isle a été déclaré coupable d'infractions de proxénétisme, d'agression sexuelle et de voies de fait. Il a interjeté appel de ses déclarations de culpabilité en contestant l'appréciation de la preuve, l'admissibilité du témoignage d'un policier, la crédibilité de la plaignante, la suffisance des motifs ainsi que l'impartialité de la juge.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1698/2026qcca1698.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCA 1698",
@@ -904,11 +911,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Infractions criminelles et réglementaires — Appel en matière criminelle — Déclarations de culpabilité — Proxénétisme, art. 286.3 C.cr. — Agression sexuelle, art. 271a) et 272(1)a) et (2)b) C.cr. — Voies de fait, art. 266a) C.cr. — L’appel cherchait-il une révision de l’appréciation de la preuve? — Appel rejeté | Preuve — Témoignage — Témoin profane — Témoignage policier sur l’état de l’appelant — Inférences tirées de constatations personnelles — Admissibilité non contestée en première instance — La juge pouvait-elle inférer une condition compatible avec l’usage de stimulants? — Recevabilité confirmée, moyen d’appel rejeté | Preuve — Crédibilité — Corroboration — Vetrovec c. R. — R. c. Khela — Témoignage unique de la plaignante, suffisant s’il est cru — Appréciation du caractère corroborant laissée au juge du procès — Erreur de droit dans l’appréciation de la crédibilité écartée — Appel rejeté | Procédure — Motifs — Insuffisance des motifs — R. c. Sheppard — R. c. G.F. — Analyse fonctionnelle et contextuelle du jugement — Lien rationnel motifs-conclusion établi par la preuve et les observations — Les motifs étaient-ils insuffisants sur les plans juridique ou factuel? — Moyen rejeté | Procédure — Équité procédurale — Crainte raisonnable de partialité — Bande indienne de Wewaykum c. Canada — Brouillard dit Chatel c. R. — Défense d’alibi soulevée d’office, R. c. Tran — Questions de clarification en fin de contre-interrogatoire — Crainte raisonnable de partialité non établie —…",
-"questions": "L’appel cherchait-il une révision de l’appréciation de la preuve? La juge pouvait-elle inférer une condition compatible avec l’usage de stimulants? Les motifs étaient-ils insuffisants sur les plans juridique ou factuel?",
-"resultat": "Appel rejeté; Recevabilité confirmée; moyen d’appel rejeté; Moyen rejeté",
+"questions": "La juge de première instance a-t-elle commis une erreur dans l'appréciation de la preuve et de la crédibilité, la recevabilité du témoignage policier, la suffisance des motifs ou en suscitant une crainte raisonnable de partialité?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel en matière criminelle (déclarations de culpabilité). Éléments de contexte : proxénétisme, art. 286.3 C.cr; agression sexuelle, art. 271a) et 272(1)a) et (2)b) C.cr; voies de fait, art. 266a) C.cr.",
-"motifs": "Témoignage unique de la plaignante, suffisant s’il est cru. Appréciation du caractère corroborant laissée au juge du procès. Erreur de droit dans l’appréciation de la crédibilité écartée. Insuffisance des motifs. Jurisprudence appliquée : R. c. Khela; R. c. Sheppard; R. c. G.F; Wewaykum c. Canada.",
+"faits": "M. Belle-Isle a été déclaré coupable d'infractions de proxénétisme, d'agression sexuelle et de voies de fait. Il a interjeté appel de ses déclarations de culpabilité en contestant l'appréciation de la preuve, l'admissibilité du témoignage d'un policier, la crédibilité de la plaignante, la suffisance des motifs ainsi que l'impartialité de la juge.",
+"motifs": "La Cour d'appel conclut que la juge de première instance pouvait inférer une condition compatible avec l'usage de stimulants à partir du témoignage du policier et qu'elle pouvait se fonder sur le témoignage unique de la plaignante si elle le croyait. En se référant aux arrêt R. c. Sheppard et R. c. G.F., l'analyse fonctionnelle et contextuelle du jugement montre un lien rationnel entre les motifs et la conclusion. Enfin, les questions de clarification posées par la juge ne démontrent aucune crainte raisonnable de partialité.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -930,7 +937,14 @@
 "Voies de fait",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a92c0188c6857536d"
+"sujets_cle": "b39718103a491e8b1b420727d7",
+"en": {
+"questions": "Did the trial judge err in assessing the evidence and credibility, the admissibility of police testimony, the sufficiency of reasons, or by giving rise to a reasonable apprehension of bias?",
+"faits": "Mr. Belle-Isle was convicted of pimping, sexual assault, and assault. He appealed his convictions, challenging the assessment of evidence, the admissibility of a police officer's testimony, the complainant's credibility, the sufficiency of reasons, and the judge's impartiality.",
+"motifs": "The Court of Appeal concludes that the trial judge could infer a condition consistent with the use of stimulants from the police officer's testimony and could rely on the single testimony of the complainant if believed. Referring to R. v. Sheppard and R. v. G.F., a functional and contextual analysis of the judgment demonstrates a rational connection between the reasons and the outcome. Finally, the clarifying questions asked by the judge do not establish a reasonable apprehension of bias.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -938,17 +952,17 @@
 "reference": "2026 QCCQ 7825",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-10",
-"resume": "La Cour du Québec se prononce en matière d’agression sexuelle (consentement). Éléments de contexte : absence d’ADN de l’accusé, preuve de biologie judiciaire; témoignage de l’expert sur le transfert d’ADN.",
+"resume": "M. Djema est accusé d'agression sexuelle par pénétration vaginale (art. 271a) C.cr.). L'affaire repose sur des versions contradictoires quant au consentement et à la pénétration, accompagnées d'une preuve de biologie judiciaire révélant l'absence d'ADN de l'accusé, du témoignage d'un ancien amoureux et de contestations liées aux notes consignées dans le rapport policier.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7825/2026qccq7825.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7825",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Code criminel, art. 271a) — La poursuite a-t-elle établi l’absence de consentement hors de tout doute raisonnable ? — R. c. Ewanchuk — R. c. Kirkpatrick — R. c. G.F. — Application de R. c. W.(D.) — Crédibilité et fiabilité des versions contradictoires, Verdict de culpabilité | Infractions criminelles et réglementaires — Agression sexuelle — Pénétration vaginale — La poursuite a-t-elle démontré la pénétration hors de tout doute raisonnable ? — Absence d’ADN de l’accusé, preuve de biologie judiciaire — Témoignage de l’expert sur le transfert d’ADN — Appréciation du témoignage de l’ancien amoureux, Verdict de culpabilité | Preuve — Contradiction — Rapport policier — Loi sur la preuve au Canada, art. 11 — R. c. Mandeville — La note au rapport policier pouvait-elle contredire le témoignage de la plaignante ? — Portée d’un résumé policier non sténographique — Témoignage du policier sur la prise de notes, Contradiction écartée sans effet déterminant",
-"questions": "La poursuite a-t-elle établi l’absence de consentement hors de tout doute raisonnable? La poursuite a-t-elle démontré la pénétration hors de tout doute raisonnable? La note au rapport policier pouvait-elle contredire le témoignage de la plaignante?",
-"resultat": "",
+"questions": "La poursuite a-t-elle établi l’absence de consentement et la pénétration vaginale hors de tout doute raisonnable ? La note au rapport policier pouvait-elle contredire le témoignage de la plaignante ?",
+"resultat": "Verdict de culpabilité.",
 "dispositions": "Code criminel, art. 271a); Loi sur la preuve au Canada, art. 11",
-"faits": "La Cour du Québec se prononce en matière d’agression sexuelle (consentement). Éléments de contexte : absence d’ADN de l’accusé, preuve de biologie judiciaire; témoignage de l’expert sur le transfert d’ADN.",
-"motifs": "Crédibilité et fiabilité des versions contradictoires, Verdict de culpabilité. Appréciation du témoignage de l’ancien amoureux, Verdict de culpabilité. Portée d’un résumé policier non sténographique. Témoignage du policier sur la prise de notes, Contradiction écartée sans effet déterminant. Jurisprudence appliquée : R. c. Ewanchuk; R. c. Kirkpatrick; R. c. G.F; R. c. W.(D.).",
+"faits": "M. Djema est accusé d'agression sexuelle par pénétration vaginale (art. 271a) C.cr.). L'affaire repose sur des versions contradictoires quant au consentement et à la pénétration, accompagnées d'une preuve de biologie judiciaire révélant l'absence d'ADN de l'accusé, du témoignage d'un ancien amoureux et de contestations liées aux notes consignées dans le rapport policier.",
+"motifs": "Le tribunal applique la grille d'analyse de R. c. W.(D.) ainsi que les principes issus des arrêts R. c. Ewanchuk, R. c. Kirkpatrick et R. c. G.F. pour évaluer la crédibilité et la fiabilité des témoignages. L'absence d'ADN de M. Djema est appréciée à la lumière du témoignage de l'expert sur le transfert d'ADN. Enfin, en vertu de l'article 11 de la Loi sur la preuve au Canada et de l'arrêt R. c. Mandeville, le tribunal conclut que la portée du résumé policier non sténographique et les explications du policier permettent d'écarter la contradiction alléguée sans effet déterminant.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -958,7 +972,14 @@
 "Consentement",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ac7be93bf92c87bd4"
+"sujets_cle": "b39718103aad32db0a243cdfe0",
+"en": {
+"questions": "Did the Crown establish the absence of consent and vaginal penetration beyond a reasonable doubt? Could the note in the police report contradict the complainant's testimony?",
+"faits": "Mr. Djema was charged with sexual assault involving vaginal penetration under s. 271(a) Cr.C. The case involved conflicting accounts regarding consent and penetration, together with forensic biology evidence showing an absence of the accused's DNA, testimony from a former lover, and challenges regarding notes written in a police report.",
+"motifs": "The court applied the framework from R. v. W.(D.) and the principles in R. v. Ewanchuk, R. v. Kirkpatrick, and R. v. G.F. to assess the credibility and reliability of the conflicting versions. The absence of Mr. Djema's DNA was evaluated taking into account expert testimony on DNA transfer. Furthermore, pursuant to section 11 of the Canada Evidence Act and R. v. Mandeville, the court found that the non-stenographic police summary and the officer's explanation allowed the alleged contradiction to be set aside without decisive effect.",
+"resultat": "Verdict of guilt."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -966,17 +987,17 @@
 "reference": "2026 QCCQ 7791",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-07",
-"resume": "La Cour du Québec se prononce en matière de procès criminel (documents de candidatures trouvés sur ordinateurs de travail). Éléments de contexte : expertise en économie de la RPC, programmes de talents; inférences réservées au Tribunal; témoignage admis sous réserve.",
+"resume": "M. Wang, chercheur au sein d'une société d'État, fait face à des accusations d'abus de confiance, d'utilisation non autorisée d'ordinateur et d'infractions prévues aux articles 19 et 22 de la Loi sur la protection de l'information. Des documents de candidatures ont été découverts sur ses ordinateurs de travail. Il lui est reproché d'avoir accompli des actes manquant d'autorisation et d'honnêteté dans le cadre de ses fonctions.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7791/2026qccq7791.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7791",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Procès criminel — Loi sur la protection de l’information — Art. 19 et 22 L.p.i. invoqués avec le Code criminel — Documents de candidatures trouvés sur ordinateurs de travail — Le poursuivant a-t-il prouvé l’actus reus et la mens rea hors de tout doute raisonnable? — Doute raisonnable retenu — Acquittement sur tous les chefs | Preuve — Preuve d’expert — Admissibilité — R. c. Mohan, White Burgess Langille Inman c. Abbott and Haliburton Co. — Expertise en économie de la RPC, programmes de talents — L’opinion est-elle pertinente et nécessaire, avec risques limités? — Passages écartés, valeur probante réduite — Inférences réservées au Tribunal — Témoignage admis sous réserve — Accusé acquitté | Infractions criminelles et réglementaires — Infractions contre l’administration publique — Abus de confiance — Code criminel, art. 122 — R. c. Boulanger, R. c. Sheets, C.L. c. R. — Chercheur d’une société d’État est-il un fonctionnaire, avec poste de confiance public? — Lien avec l’exercice des fonctions et écart grave et marqué non prouvés — Intention malhonnête écartée — Acquittement | Communications et technologie — Criminalité informatique — Utilisation non autorisée d’ordinateur — Code criminel, al. 342.1(1)a) — R. c. Parent, Thibodeau c. R. — Activité objectivement malhonnête vu le volume de documents — Le poursuivant a-t-il réfuté la croyance honnête d’une tolérance de l’employeur et l’apparence de droit? — Mens rea non établie —…",
-"questions": "Le poursuivant a-t-il prouvé l’actus reus et la mens rea hors de tout doute raisonnable? L’opinion est-elle pertinente et nécessaire, avec risques limités? Chercheur d’une société d’État est-il un fonctionnaire, avec poste de confiance public? Le poursuivant a-t-il réfuté la croyance honnête d’une tolérance de l’employeur et l’apparence de droit?",
-"resultat": "Acquittement sur tous les chefs; valeur probante réduite; Accusé acquitté; Acquittement; Utilisation non autorisée d’ordinateur",
+"questions": "Le poursuivant a-t-il prouvé hors de tout doute raisonnable l'actus reus et la mens rea de M. Wang pour les chefs d'abus de confiance, d'utilisation non autorisée d'un ordinateur et d'infractions à la Loi sur la protection de l'information? La preuve d'expert portant sur l'économie de la RPC et les programmes de talents est-elle admissible?",
+"resultat": "M. Wang est acquitté sur tous les chefs d'accusation.",
 "dispositions": "Loi sur la protection de l’information; Art. 19 et 22 L.p.i. invoqués avec le Code criminel; Code criminel, art. 122; Code criminel, al. 342.1(1)a)",
-"faits": "La Cour du Québec se prononce en matière de procès criminel (documents de candidatures trouvés sur ordinateurs de travail). Éléments de contexte : expertise en économie de la RPC, programmes de talents; inférences réservées au Tribunal; témoignage admis sous réserve.",
-"motifs": "Doute raisonnable retenu. Lien avec l’exercice des fonctions et écart grave et marqué non prouvés. Intention malhonnête écartée. Activité objectivement malhonnête vu le volume de documents. Jurisprudence appliquée : R. c. Mohan; Inman c. Abbott and Haliburton Co; R. c. Boulanger; R. c. Sheets.",
+"faits": "M. Wang, chercheur au sein d'une société d'État, fait face à des accusations d'abus de confiance, d'utilisation non autorisée d'ordinateur et d'infractions prévues aux articles 19 et 22 de la Loi sur la protection de l'information. Des documents de candidatures ont été découverts sur ses ordinateurs de travail. Il lui est reproché d'avoir accompli des actes manquant d'autorisation et d'honnêteté dans le cadre de ses fonctions.",
+"motifs": "En se fondant sur les arrêtés Mohan et White Burgess, le Tribunal admet l'expertise sous réserve, tout en écartant certains passages et en réduisant sa valeur probante pour se réserver les inférences. Pour le chef d'abus de confiance (art. 122 C.cr.), le poursuivant n'a pas prouvé d'intention malhonnête, d'écart grave et marqué ni de lien suffisant avec l'exercice des fonctions. Concernant l'utilisation non autorisée d'ordinateur (al. 342.1(1)a) C.cr.), la poursuite n'a pas réfuté la croyance honnête de l'accusé quant à la tolérance de son employeur et à l'apparence de droit, ne prouvant pas la mens rea. Un doute raisonnable bénéficie à l'accusé sur tous les chefs.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -984,7 +1005,14 @@
 "Expert",
 "Apparence de droit"
 ],
-"sujets_cle": "b39718103ac0dad723d63ff546"
+"sujets_cle": "b39718103aeb158eae58ea1127",
+"en": {
+"questions": "Did the Crown prove the actus reus and mens rea of Mr. Wang beyond a reasonable doubt regarding the counts of breach of trust, unauthorized use of a computer, and offences under the Security of Information Act? Is the expert evidence regarding the PRC economy and talent programs admissible?",
+"faits": "Mr. Wang, a researcher for a Crown corporation, was charged with breach of trust, unauthorized use of a computer, and offences under sections 19 and 22 of the Security of Information Act. Application documents were found on his work computers. He was accused of committing unauthorized and dishonest acts in the performance of his duties.",
+"motifs": "Applying the Mohan and White Burgess frameworks, the Court admits the expert evidence subject to reservation, excluding certain passages and reducing its probative value while reserving inferences to the trier of fact. For the breach of trust charge (s. 122 Cr. C.), the Crown failed to prove dishonest intent, a marked and substantial departure, or a connection to the exercise of duties. Regarding the unauthorized use of a computer charge (para. 342.1(1)(a) Cr. C.), the prosecution failed to disprove the accused's honest belief in employer tolerance and color of right, thereby failing to establish mens rea. Reasonable doubt applies to all counts.",
+"resultat": "Mr. Wang is acquitted on all counts."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -992,17 +1020,17 @@
 "reference": "2026 QCCQ 7680",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-07",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (voie de fait armée). Éléments de contexte : accusé absous inconditionnellement; emprisonnement et mesures substitutives; provocation, réaction spontanée et courte durée.",
+"resume": "M. Estime fait face à la détermination de sa peine pour une infraction de voie de fait armée. L'évènement consistait en une réaction spontanée et de courte durée survenue dans un contexte de provocation, sans causer de blessures. M. Estime est un délinquant primaire sans antécédents judiciaires.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7680/2026qccq7680.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7680",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Voie de fait armée — Code criminel, art. 718, art. 718.1, art. 718.2(b) — Pondération dénonciation, dissuasion et réinsertion sociale — « Pour cette infraction, commise par ce délinquant, quelle est la sanction appropriée? » (R. c. Parranto; R. c. Ipeelee) — Accusé absous inconditionnellement | Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement et mesures substitutives — La peine doit-elle inclure un emprisonnement malgré la provocation et l’absence de blessures ? — Provocation, réaction spontanée et courte durée — Délinquant primaire sans antécédents — Dissuasion atteinte par le processus judiciaire (Léonard c. R.; V.L. c. R.) — Emprisonnement non nécessaire | Infractions criminelles et réglementaires — Détermination de la peine — Absolution — Code criminel, art. 730 — L’absolution inconditionnelle est-elle dans l’intérêt véritable de l’accusé et sans atteinte à l’intérêt public ? — Confiance du public et personne raisonnable bien renseignée (Hudon c. R.) — Équilibre société, accusé (Corbeil-Richard c. R.; R. c. Abouabdellah) — Absolution inconditionnelle prononcée | Infractions criminelles et réglementaires — Ordonnances accessoires — ADN et interdiction d’armes — Code criminel, art. 487.051, art. 110(1) — Les ordonnances doivent-elles être imposées malgré l’absolution inconditionnelle ? — Prélèvement d’échantillon d’ADN obligatoire — Interdiction de possession…",
-"questions": "« Pour cette infraction, commise par ce délinquant, quelle est la sanction appropriée? » (R. c. Parranto; R. c. Ipeelee) La peine doit-elle inclure un emprisonnement malgré la provocation et l’absence de blessures? L’absolution inconditionnelle est-elle dans l’intérêt véritable de l’accusé et sans atteinte à l’intérêt public? Les ordonnances doivent-elles être imposées malgré l’absolution inconditionnelle?",
-"resultat": "",
+"questions": "Quelle est la peine appropriée pour une infraction de voie de fait armée commise dans un contexte de provocation par un délinquant primaire? L'octroi d'une absolution inconditionnelle en vertu de l'article 730 du Code criminel est-il dans l'intérêt véritable de M. Estime et non contraire à l'intérêt public?",
+"resultat": "M. Estime bénéficie d'une absolution inconditionnelle, assortie d'ordonnances accessoires de prélèvement d'ADN et d'interdiction d'armes.",
 "dispositions": "Code criminel, art. 718, art. 718.1, art. 718.2(b); Code criminel, art. 730; Code criminel, art. 487.051, art. 110(1)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (voie de fait armée). Éléments de contexte : accusé absous inconditionnellement; emprisonnement et mesures substitutives; provocation, réaction spontanée et courte durée.",
-"motifs": "Pondération dénonciation, dissuasion et réinsertion sociale. Emprisonnement non nécessaire. Jurisprudence appliquée : V.L. c. R.); R. c. Abouabdellah).",
+"faits": "M. Estime fait face à la détermination de sa peine pour une infraction de voie de fait armée. L'évènement consistait en une réaction spontanée et de courte durée survenue dans un contexte de provocation, sans causer de blessures. M. Estime est un délinquant primaire sans antécédents judiciaires.",
+"motifs": "Le tribunal pondère la dénonciation, la dissuasion et la réinsertion sociale selon les articles 718, 718.1 et 718.2b) du Code criminel. La dissuasion ayant été atteinte par le simple processus judiciaire en raison de la provocation, de l'absence de blessures et de l'absence d'antécédents, l'emprisonnement n'est pas nécessaire. L'absolution inconditionnelle est accordée puisqu'elle sert l'intérêt véritable de l'accusé sans nuire à l'intérêt public ni ébranler la confiance d'une personne raisonnable bien renseignée. Les ordonnances accessoires relatives au prélèvement d'ADN et à l'interdiction d'armes sont également imposées.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1014,7 +1042,14 @@
 "Absolution",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a726c34c765ad4eb4"
+"sujets_cle": "b39718103a4abebe920e84e62d",
+"en": {
+"questions": "What is the fit sentence for assault with a weapon committed in the context of provocation by a first-time offender? Is granting an absolute discharge under section 730 of the Criminal Code in the best interest of Mr. Estime and not contrary to the public interest?",
+"faits": "Mr. Estime is undergoing sentencing for assault with a weapon. The incident was a spontaneous, short-duration reaction following provocation and resulted in no injuries. Mr. Estime is a first-time offender with no prior criminal record.",
+"motifs": "The court balances denunciation, deterrence, and rehabilitation pursuant to sections 718, 718.1, and 718.2(b) of the Criminal Code. Deterrence having been achieved through the judicial process itself given the provocation, lack of injuries, and clean record, imprisonment is not required. An absolute discharge is granted as it is in the accused's best interest without harming the public interest or undermining the confidence of a reasonable, informed person. Mandatory ancillary orders regarding DNA sampling and a weapons prohibition are also imposed.",
+"resultat": "Mr. Estime is granted an absolute discharge, subject to ancillary orders for DNA sampling and a weapons prohibition."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1022,17 +1057,17 @@
 "reference": "2026 QCCQ 7831",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-04",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (fraude). Éléments de contexte : abus de confiance envers victime vulnérable; maltraitance financière envers des personnes âgées; antécédents judiciaires absents.",
+"resume": "M. Noundjeu Nchuidjiang a commis une fraude répétée à l'endroit de deux victimes âgées et vulnérables, caractérisée par une maltraitance financière et un abus de confiance. L'accusé n'a pas d'antécédents judiciaires, exprime des remords et présente un faible risque de récidive. Le tribunal doit fixer la peine et statuer sur l'octroi d'une ordonnance de dédommagement pour le montant total éludé.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7831/2026qccq7831.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7831",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Fraude — Abus de confiance envers victime vulnérable — Maltraitance financière envers des personnes âgées — Quelle est la peine appropriée pour une fraude répétée envers deux victimes ? — Antécédents judiciaires absents — Remords et risque de récidive faible — Emprisonnement avec sursis imposé | Procédure — Emprisonnement avec sursis — Admissibilité — Code criminel, art. 742.1 — Analyse de R. c. Proulx — La peine dans la collectivité met-elle en danger la sécurité de la collectivité ? — Risque de récidive et gravité du préjudice examinés — Conditions d’assignation à résidence et couvre-feu — Emprisonnement avec sursis accordé | Infractions criminelles et réglementaires — Principes de la peine — Proportionnalité — Code criminel, art. 718 à 718.2 — Dénonciation, dissuasion et réinsertion sociale — Comment pondérer les objectifs de la peine pour une fraude d’importance modérée ? — Circonstances aggravantes et atténuantes retenues — Harmonisation discutée, Harbour c. R. — Peine de 18 mois retenue | Infractions criminelles et réglementaires — Réparation aux victimes — Dédommagement — Code criminel, art. 738(1)a) — Ordonnance de dédommagement jointe au sursis — L’ordonnance de dédommagement est-elle indiquée pour le montant total éludé ? — Modalités de paiement fixées — Service communautaire ordonné — Réparation des torts privilégiée, dédommagement ordonné",
-"questions": "Quelle est la peine appropriée pour une fraude répétée envers deux victimes? La peine dans la collectivité met-elle en danger la sécurité de la collectivité? Comment pondérer les objectifs de la peine pour une fraude d’importance modérée? L’ordonnance de dédommagement est-elle indiquée pour le montant total éludé?",
-"resultat": "Emprisonnement avec sursis imposé; Emprisonnement avec sursis; Emprisonnement avec sursis accordé; Ordonnance de dédommagement jointe au sursis; Modalités de paiement fixées; Service communautaire ordonné; dédommagement ordonné",
+"questions": "Quelle est la peine appropriée pour M. Noundjeu Nchuidjiang, sans antécédents judiciaires, à la suite d'une fraude répétée commise avec abus de confiance envers deux personnes âgées vulnérables ? Une peine d'emprisonnement avec sursis assortie d'une ordonnance de dédommagement est-elle indiquée ?",
+"resultat": "M. Noundjeu Nchuidjiang est condamné à une peine d'emprisonnement avec sursis de 18 mois, assortie de travaux communautaires et d'une ordonnance de dédommagement.",
 "dispositions": "Code criminel, art. 742.1; Code criminel, art. 718 à 718.2; Code criminel, art. 738(1)a)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (fraude). Éléments de contexte : abus de confiance envers victime vulnérable; maltraitance financière envers des personnes âgées; antécédents judiciaires absents.",
-"motifs": "Risque de récidive et gravité du préjudice examinés. Principes de la peine. Circonstances aggravantes et atténuantes retenues. Peine de 18 mois retenue. Jurisprudence appliquée : R. c. Proulx.",
+"faits": "M. Noundjeu Nchuidjiang a commis une fraude répétée à l'endroit de deux victimes âgées et vulnérables, caractérisée par une maltraitance financière et un abus de confiance. L'accusé n'a pas d'antécédents judiciaires, exprime des remords et présente un faible risque de récidive. Le tribunal doit fixer la peine et statuer sur l'octroi d'une ordonnance de dédommagement pour le montant total éludé.",
+"motifs": "En vertu des articles 718 à 718.2 et 742.1 du Code criminel, et appliquant les enseignements des arrêts R. c. Proulx et Harbour c. R., le tribunal doit pondérer la dénonciation, la dissuasion et la réinsertion sociale. Malgré la gravité des circonstances aggravantes, l'absence d'antécédents et l'absence de danger pour la collectivité permettent un emprisonnement dans la collectivité. Une peine de 18 mois d'emprisonnement avec sursis, assortie d'une assignation à résidence, d'un couvre-feu, de travaux communautaires et d'une ordonnance de dédommagement selon l'article 738(1)a) C.cr., est estimée proportionnée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1040,7 +1075,14 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a7873cb6cebca72b7"
+"sujets_cle": "b39718103a2a4cb9f3b50c75ab",
+"en": {
+"questions": "What is the appropriate sentence for Mr. Noundjeu Nchuidjiang, who has no prior criminal record, following repeated fraud involving a breach of trust against two vulnerable elderly victims? Is a conditional sentence of imprisonment accompanied by a restitution order appropriate?",
+"faits": "Mr. Noundjeu Nchuidjiang committed repeated fraud against two vulnerable elderly victims, constituting financial abuse and a breach of trust. The accused has no prior criminal record, expresses remorse, and presents a low risk of reoffending. The Court must determine the sentence and decide whether to issue a restitution order for the full amount defrauded.",
+"motifs": "Pursuant to sections 718 to 718.2 and 742.1 of the Criminal Code, and applying the principles from R. v. Proulx and Harbour v. R., the court must balance denunciation, deterrence, and rehabilitation. Despite aggravating circumstances, the absence of a criminal record and the lack of danger to public safety justify serving the sentence in the community. An 18-month conditional sentence of imprisonment, including house arrest, a curfew, community service, and a restitution order under section 738(1)(a) Cr.C., is considered proportionate.",
+"resultat": "Mr. Noundjeu Nchuidjiang is sentenced to an 18-month conditional sentence of imprisonment, accompanied by community service and a restitution order."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
