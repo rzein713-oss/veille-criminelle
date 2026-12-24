@@ -3,6 +3,45 @@
 "items": [
 {
 "col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Possible fraude | Des imitations écoulées comme de l’or véritable",
+"date": "2026-12-24",
+"resume": "Avez-vous prévu d’offrir de l’or en cadeau pour Noël ? Si c’est le cas, il se pourrait que le lingot qui vous a été vendu ne soit pas authentique. D’après le Service de police de l’agglomération de Longueuil (SPAL), plusieurs bijoutiers pourraient avoir été victimes au cours des derniers mois d’une fraude impliquant de faux lingots d’or.",
+"url": "https://www.lapresse.ca/actualites/2026-12-24/possible-fraude/des-imitations-ecoulees-comme-de-l-or-veritable.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites",
+"source": "La Presse",
+"id": "presse:possible fraude des imitations écoulées comme de l or véritable",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Le SPAL lance un appel aux victimes d’une fraude impliquant des lingots d’or",
+"date": "2026-12-24",
+"resume": "Deux suspects ont été arrêtés le 24 mars dernier à la suite du signalement d’un bijoutier de Brossard.",
+"url": "https://www.ledevoir.com/actualites/justice/1034828/spal-lance-appel-victimes-fraude-impliquant-lingots-or",
+"source": "Le Devoir",
+"id": "presse:le spal lance un appel aux victimes d une fraude impliquant des lingots d or",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Quatre piétons de moins de 20 ans happés par une conductrice",
+"date": "2026-12-21",
+"resume": "Quatre piétons, dont trois adolescents, ont été happés lundi après-midi par une conductrice, dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cote-des-neiges-notre-dame-de-grace/quatre-pietons-de-moins-de-20-ans-happes-par-une-conductrice.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:côte des neiges notre dame de grâce quatre piétons de moins de 20 ans happés par une condu",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
 "categorie": "Crimes et procès",
 "titre": "Première comparution de Remy Meya, accusé du meurtre de son fils",
 "date": "2026-12-24",
@@ -155,32 +194,6 @@
 "id": "presse:code de procédure pénale le projet renvoyé en commission",
 "trouve_le": "2026-12-23",
 "domaine": "penal",
-"route": false
-},
-{
-"col": "presse",
-"categorie": "Tendances et société",
-"titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Quatre piétons de moins de 20 ans happés par une conductrice",
-"date": "2026-12-21",
-"resume": "Quatre piétons, dont trois adolescents, ont été happés lundi après-midi par une conductrice, dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce.",
-"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cote-des-neiges-notre-dame-de-grace/quatre-pietons-de-moins-de-20-ans-happes-par-une-conductrice.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-"source": "La Presse",
-"id": "presse:côte des neiges notre dame de grâce quatre piétons de moins de 20 ans happés par une condu",
-"trouve_le": "2026-12-23",
-"domaine": "criminel",
-"route": true
-},
-{
-"col": "presse",
-"categorie": "Tendances et société",
-"titre": "Trois-Rivières | Un homme dans un état critique après avoir été atteint par balle",
-"date": "2026-12-20",
-"resume": "Un homme dans la vingtaine se trouve dans un état critique après avoir été atteint par balle à Trois-Rivières, en Mauricie, dimanche matin.",
-"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-20/trois-rivieres/un-homme-dans-un-etat-critique-apres-avoir-ete-atteint-par-balle.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-"source": "La Presse",
-"id": "presse:trois rivières un homme dans un état critique après avoir été atteint par balle",
-"trouve_le": "2026-12-23",
-"domaine": "criminel",
 "route": false
 },
 {
