@@ -189,17 +189,17 @@
 "reference": "2026 QCCQ 7947",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-11",
-"resume": "La Cour du Québec se prononce en matière de poursuite sommaire (menaces de mort, agression sexuelle). Éléments de contexte : harcèlement et voies de fait envers l’ex-conjointe; plafond de 18 mois dépassé malgré la gestion du dossier; acceptation des dates de procès au-delà du plafond.",
+"resume": "M. Marcil est accusé de menaces de mort, d'agression sexuelle, de harcèlement et de voies de fait envers son ex-conjointe dans le cadre d'une poursuite sommaire. Il présente une requête en arrêt des procédures pour dépassement du délai raisonnable, alors qu'un complément de preuve comprenant une déclaration de la plaignante et des captures d'écran de messages texte lui a été remis deux jours avant le procès.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7947/2026qccq7947.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7947",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Poursuite sommaire — Requête en arrêt des procédures — Menaces de mort, agression sexuelle — Harcèlement et voies de fait envers l’ex-conjointe — Requête en arrêt pour délais déraisonnables au dossier criminel? — Plafond de 18 mois dépassé malgré la gestion du dossier — Arrêt des procédures ordonné | Procédure — Délais — Renonciation implicite — R. c. Jordan, par. 61 — R c. Cody, par. 27 — L’accusé renonce-t-il implicitement à invoquer 13 jours de délais? — Acceptation des dates de procès au-delà du plafond — Courriel de la poursuite sans retour — Renonciation implicite retenue | Preuve — Divulgation — Complément de preuve — Déclaration de la plaignante — Captures d’écran de messages texte — La remise deux jours avant le procès est-elle une circonstance exceptionnelle? — R. c. Jordan, par. 68 à 81 — Manque de diligence et cheminement chaotique du complément — Circonstance exceptionnelle écartée | Constitution — Charte canadienne — Délai raisonnable — Art. 11b) — Art. 24(1) — Le dépassement du plafond de 18 mois impose-t-il un arrêt des procédures? — Délai net comparé au plafond Jordan, présomption de déraisonnabilité — Absence de circonstances exceptionnelles reconnue — Arrêt des procédures prononcé",
-"questions": "Requête en arrêt pour délais déraisonnables au dossier criminel? L’accusé renonce-t-il implicitement à invoquer 13 jours de délais? La remise deux jours avant le procès est-elle une circonstance exceptionnelle? Le dépassement du plafond de 18 mois impose-t-il un arrêt des procédures?",
-"resultat": "Requête en arrêt des procédures; Arrêt des procédures ordonné; Arrêt des procédures prononcé",
+"questions": "L'accusé a-t-il renoncé implicitement à 13 jours de délai? La communication d'un complément de preuve deux jours avant le procès constitue-t-elle une circonstance exceptionnelle? Le dépassement du plafond de 18 mois justifie-t-il un arrêt des procédures en vertu de l'article 11b) de la Charte canadienne des droits et libertés?",
+"resultat": "La requête est accueillie et l'arrêt des procédures est ordonné.",
 "dispositions": "Charte canadienne; Art. 11b); Art. 24(1)",
-"faits": "La Cour du Québec se prononce en matière de poursuite sommaire (menaces de mort, agression sexuelle). Éléments de contexte : harcèlement et voies de fait envers l’ex-conjointe; plafond de 18 mois dépassé malgré la gestion du dossier; acceptation des dates de procès au-delà du plafond.",
-"motifs": "Renonciation implicite retenue. Circonstance exceptionnelle écartée. Absence de circonstances exceptionnelles reconnue. Jurisprudence appliquée : R. c. Jordan.",
+"faits": "M. Marcil est accusé de menaces de mort, d'agression sexuelle, de harcèlement et de voies de fait envers son ex-conjointe dans le cadre d'une poursuite sommaire. Il présente une requête en arrêt des procédures pour dépassement du délai raisonnable, alors qu'un complément de preuve comprenant une déclaration de la plaignante et des captures d'écran de messages texte lui a été remis deux jours avant le procès.",
+"motifs": "Le tribunal conclut à une renonciation implicite de 13 jours de délai en raison de l'acceptation de dates de procès au-delà du plafond et de l'absence de réponse à un courriel de la poursuite, en application des principes de l'arrêt R. c. Jordan et de l'arrêt R. c. Cody. En revanche, le tribunal écarte la qualification de circonstance exceptionnelle pour la transmission tardive du complément de preuve, constatant un manque de diligence et un cheminement chaotique. Le délai net dépassant le plafond de 18 mois sans circonstance exceptionnelle justificative, une atteinte au droit d'être jugé dans un délai raisonnable est établie.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -213,7 +213,14 @@
 "Agression sexuelle",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a6f4e302684a93ef8"
+"sujets_cle": "b39718103acca4abb8e4f0a8be",
+"en": {
+"questions": "Did the accused implicitly waive 13 days of delay? Does the disclosure of supplementary evidence two days before trial constitute an exceptional circumstance? Does exceeding the 18-month ceiling justify a stay of proceedings under section 11(b) of the Canadian Charter of Rights and Freedoms?",
+"faits": "Mr. Marcil was charged in summary conviction proceedings with uttering threats, sexual assault, criminal harassment, and assault against his former spouse. He filed an application for a stay of proceedings for unreasonable delay, while supplementary evidence consisting of a statement from the complainant and text message screenshots was disclosed to him two days before trial.",
+"motifs": "The court held that there was an implicit waiver of 13 days of delay due to the acceptance of trial dates beyond the ceiling and the lack of response to an email from the Crown, applying the principles from R. v. Jordan and R. v. Cody. However, the court rejected the characterization of exceptional circumstances for the late disclosure of supplementary evidence, noting a lack of diligence and a chaotic process. As the net delay exceeded the 18-month ceiling without any justifying exceptional circumstances, an infringement of the right to be tried within a reasonable time was established.",
+"resultat": "The application is granted and a stay of proceedings is ordered."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -221,17 +228,17 @@
 "reference": "2026 QCCQ 7946",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-11",
-"resume": "La Cour du Québec se prononce en matière de conduite avec les capacités affaiblies (échantillons d’haleine). Éléments de contexte : attente de la remorqueuse et déplacement au poste; chaîne complète des événements examinée; protection contre les fouilles et saisies abusives.",
+"resume": "M. Spapperi a fait l'objet d'une arrestation pour conduite avec les capacités affaiblies, nécessitant l'attente d'une remorqueuse et son transport au poste de police dans des conditions météorologiques et de sécurité routière particulières. Des échantillons d'haleine ont par la suite été prélevés en vertu de l'article 320.28(1)a)(i) du Code criminel. M. Spapperi a présenté une requête en exclusion de la preuve en contestant le respect des meilleurs délais ainsi que la fiabilité de la procédure de l'alcootest.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7946/2026qccq7946.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7946",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Conduite avec les capacités affaiblies — Échantillons d’haleine — Code criminel, art. 320.28(1)a)(i) — Attente de la remorqueuse et déplacement au poste — Les échantillons d’haleine sont-ils prélevés dans les meilleurs délais ? — Chaîne complète des événements examinée — Comportement proactif des policiers retenu — Requête rejetée | Constitution — Charte canadienne — Protection contre les fouilles et saisies abusives — Charte canadienne, art. 8 et 9 — Organisation policière créant un délai déraisonnable — La preuve révèle-t-elle une politique ou une organisation déficiente ? — Analyse du contexte de sécurité routière et de la météo — Référence à R. c. Gallant et Directeur des poursuites criminelles et pénales c. Godin — Conclusion non tranchée | Preuve — Alcootest — Fiabilité — Période d’observation de 15 minutes — ENPQ, procédure enseignée — La période d’observation avant le premier souffle est-elle requise ? — Risques de consommation, régurgitation, éructation ou vomissement — Témoignage du technicien qualifié retenu — Contre-interrogatoire sans effet — Requête rejetée | Procédure — Requête en exclusion de la preuve — Fardeau de preuve — Charte canadienne, art. 24(2) — Accusé, charge finale de persuasion — Poursuite, fardeau d’établir les meilleurs délais — La poursuite a-t-elle établi de manière prépondérante le caractère raisonnable des délais ? — Référence à R. c. Lecompte — Requête rejetée",
-"questions": "Les échantillons d’haleine sont-ils prélevés dans les meilleurs délais? La preuve révèle-t-elle une politique ou une organisation déficiente? La période d’observation avant le premier souffle est-elle requise? La poursuite a-t-elle établi de manière prépondérante le caractère raisonnable des délais?",
-"resultat": "Requête rejetée; Requête en exclusion de la preuve",
+"questions": "Les échantillons d’haleine prélevés sur M. Spapperi l'ont-ils été dans les meilleurs délais au sens du Code criminel? La preuve révèle-t-elle une organisation déficiente des policiers constituant une violation des droits de l'accusé garantis par la Charte canadienne? La fiabilité de l'alcootest est-elle mise en doute en l'absence d'une période d'observation de 15 minutes avant le premier souffle?",
+"resultat": "La requête en exclusion de la preuve est rejetée.",
 "dispositions": "Code criminel, art. 320.28(1)a)(i); Charte canadienne; Charte canadienne, art. 8 et 9; Charte canadienne, art. 24(2)",
-"faits": "La Cour du Québec se prononce en matière de conduite avec les capacités affaiblies (échantillons d’haleine). Éléments de contexte : attente de la remorqueuse et déplacement au poste; chaîne complète des événements examinée; protection contre les fouilles et saisies abusives.",
-"motifs": "Comportement proactif des policiers retenu. Organisation policière créant un délai déraisonnable. Analyse du contexte de sécurité routière et de la météo. Conclusion non tranchée. Jurisprudence appliquée : R. c. Lecompte.",
+"faits": "M. Spapperi a fait l'objet d'une arrestation pour conduite avec les capacités affaiblies, nécessitant l'attente d'une remorqueuse et son transport au poste de police dans des conditions météorologiques et de sécurité routière particulières. Des échantillons d'haleine ont par la suite été prélevés en vertu de l'article 320.28(1)a)(i) du Code criminel. M. Spapperi a présenté une requête en exclusion de la preuve en contestant le respect des meilleurs délais ainsi que la fiabilité de la procédure de l'alcootest.",
+"motifs": "La Cour conclut que les échantillons d'haleine ont été prélevés dans les meilleurs délais après avoir examiné la chaîne complète des événements et retenu le comportement proactif des policiers, conformément aux principes de l'arrêt R. c. Lecompte. Quant à la fiabilité de l'alcootest et au respect de la procédure enseignée par l'ENPQ (période d'observation de 15 minutes), la Cour retient le témoignage du technicien qualifié dont la crédibilité n'a pas été ébranlée en contre-interrogatoire. L'accusé ne s'étant pas acquitté de son fardeau de prouver une atteinte à ses droits protégés par les articles 8 et 9 de la Charte canadienne, l'exclusion de la preuve au sens de l'article 24(2) n'est pas justifiée.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -241,9 +248,17 @@
 "Délais remorqueuse (saisie du véhicule)",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
-"Dépistage obligatoire (320.27-320.28)"
+"Dépistage obligatoire (320.27-320.28)",
+"Crédibilité (W.(D.))"
 ],
-"sujets_cle": "b39718103ac755ffaa742cac19"
+"sujets_cle": "b39718103a513b8a6a54edab60",
+"en": {
+"questions": "Were the breath samples taken from Mr. Spapperi provided as soon as practicable within the meaning of the Criminal Code? Does the evidence reveal systemic or organizational police deficiencies constituting a violation of the accused's rights under the Canadian Charter? Is the reliability of the breathalyzer test undermined by the absence of a 15-minute observation period before the first breath sample?",
+"faits": "Mr. Spapperi was arrested for impaired driving, which required waiting for a tow truck and transport to the police station under specific weather and road safety conditions. Breath samples were subsequently taken pursuant to section 320.28(1)(a)(i) of the Criminal Code. Mr. Spapperi filed an application to exclude evidence, challenging whether the samples were taken as soon as practicable as well as the reliability of the breathalyzer procedure.",
+"motifs": "The Court concluded that the breath samples were taken as soon as practicable upon reviewing the entire timeline of events and noting the proactive conduct of the police officers, in accordance with R. v. Lecompte. Regarding the reliability of the breathalyzer and the 15-minute observation period taught at the ENPQ, the Court accepted the testimony of the qualified technician, which remained unshaken on cross-examination. As the accused failed to discharge his burden of proving a violation of his rights under sections 8 and 9 of the Canadian Charter, exclusion of evidence under section 24(2) is not warranted.",
+"resultat": "The application to exclude evidence is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -251,24 +266,31 @@
 "reference": "2026 QCCQ 7943",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-11",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (proxénétisme, art. 286.3(1) C.cr). Éléments de contexte : avantage matériel, art. 286.2(1) C.cr; publicité de services sexuels, art. 286.4 a) C.cr; sécurité de la collectivité.",
+"resume": "M. Tellier est soumis à la détermination de sa peine pour des infractions de proxénétisme (art. 286.3(1) C.cr.), d'avantage matériel provenant de la prestation de services sexuels (art. 286.2(1) C.cr.) et de publicité de services sexuels (art. 286.4 a) C.cr.). Ne possédant aucun antécédent judiciaire, son risque de récidive et sa capacité à respecter des conditions ont été évalués dans un rapport présentenciel. La couverture médiatique de l'affaire est également invoquée à titre de circonstance atténuante.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7943/2026qccq7943.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7943",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement avec sursis — Proxénétisme, art. 286.3(1) C.cr. — Avantage matériel, art. 286.2(1) C.cr. — Publicité de services sexuels, art. 286.4 a) C.cr. — Le Tribunal doit-il imposer l’incarcération ou un sursis? — Analyse guidée par R. c. Proulx et art. 718 à 718.2 C.cr. — Emprisonnement avec sursis ordonné, Probation imposée | Infractions criminelles et réglementaires — Emprisonnement avec sursis — Sécurité de la collectivité — Code criminel, art. 742.1 — Risque de récidive évalué selon le rapport présentenciel — Capacité à respecter des conditions, absence d’antécédents — Une peine dans la collectivité met-elle en danger la sécurité de la collectivité? — Conditions liées à abstinence, emploi, suivis psychologiques — Emprisonnement avec sursis maintenu | Infractions criminelles et réglementaires — Principes de détermination de la peine — Proportionnalité et harmonisation — Code criminel, art. 718 à 718.2 — Dénonciation, dissuasion, réinsertion sociale — Pondération selon R. c. Proulx et Harbour c. R. — La durée du sursis respecte-t-elle la proportionnalité? — Peines concurrentes, opération criminelle selon Laguerre c. R. — Peine ajustée, Suris prolongé | Infractions criminelles et réglementaires — Circonstances aggravantes et atténuantes — Médiatisation — Couverture médiatique invoquée comme atténuante — Pouvoir discrétionnaire, critères d’excès — Paulhus c. R. appliqué — La médiatisation…",
-"questions": "Le Tribunal doit-il imposer l’incarcération ou un sursis? Une peine dans la collectivité met-elle en danger la sécurité de la collectivité? La durée du sursis respecte-t-elle la proportionnalité?",
-"resultat": "Emprisonnement avec sursis; Emprisonnement avec sursis ordonné; Probation imposée; Emprisonnement avec sursis maintenu",
+"questions": "Le Tribunal doit-il imposer l'incarcération ou un emprisonnement avec sursis à M. Tellier pour des infractions de proxénétisme, d'avantage matériel et de publicité de services sexuels? Une peine purgée dans la collectivité mettrait-elle la sécurité du public en danger et la couverture médiatique constitue-t-elle une circonstance atténuante?",
+"resultat": "Un emprisonnement avec sursis est ordonné et une peine de probation est imposée à M. Tellier.",
 "dispositions": "Code criminel, art. 742.1; Code criminel, art. 718 à 718.2",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (proxénétisme, art. 286.3(1) C.cr). Éléments de contexte : avantage matériel, art. 286.2(1) C.cr; publicité de services sexuels, art. 286.4 a) C.cr; sécurité de la collectivité.",
-"motifs": "Principes de détermination de la peine. Proportionnalité et harmonisation. Pouvoir discrétionnaire, critères d’excès. Jurisprudence appliquée : R. c. Proulx et art. 718 à 718.2 C.cr; R. c. Proulx et Harbour c. R; Paulhus c. R. appliqué.",
+"faits": "M. Tellier est soumis à la détermination de sa peine pour des infractions de proxénétisme (art. 286.3(1) C.cr.), d'avantage matériel provenant de la prestation de services sexuels (art. 286.2(1) C.cr.) et de publicité de services sexuels (art. 286.4 a) C.cr.). Ne possédant aucun antécédent judiciaire, son risque de récidive et sa capacité à respecter des conditions ont été évalués dans un rapport présentenciel. La couverture médiatique de l'affaire est également invoquée à titre de circonstance atténuante.",
+"motifs": "Guidé par les principes des articles 718 à 718.2 et 742.1 du Code criminel ainsi que par la jurisprudence (R. c. Proulx, Harbour c. R., Laguerre c. R. et Paulhus c. R.), le Tribunal pondère les objectifs de dénonciation, de dissuasion et de réinsertion sociale. Compte tenu de l'absence d'antécédents de M. Tellier et de son aptitude à observer des conditions strictes (abstinence, emploi, suivis psychologiques), une peine au sein de la collectivité ne compromet pas la sécurité du public. Le Tribunal ordonne des peines concurrentes adaptées à l'opération criminelle et exerce son pouvoir discrétionnaire quant à l'impact de la médiatisation.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103ac065a852b2eb87e6"
+"sujets_cle": "b39718103a8b8ceb8b3f2693b3",
+"en": {
+"questions": "Should the Court impose actual imprisonment or a conditional sentence of imprisonment on Mr. Tellier for offences of procuring, material benefit, and advertising sexual services? Would a sentence served in the community endanger public safety, and does media coverage constitute a mitigating factor?",
+"faits": "Mr. Tellier is facing sentencing for offences of procuring (s. 286.3(1) Cr.C.), material benefit derived from sexual services (s. 286.2(1) Cr.C.), and advertising sexual services (s. 286.4(a) Cr.C.). Having no prior criminal record, his risk of reoffending and ability to abide by conditions were evaluated in a pre-sentence report. The media coverage of the case is also raised as a mitigating circumstance.",
+"motifs": "Guided by the principles under sections 718 to 718.2 and 742.1 of the Criminal Code and case law (R. v. Proulx, Harbour v. R., Laguerre v. R., and Paulhus v. R.), the Court balances the objectives of denunciation, deterrence, and rehabilitation. Given Mr. Tellier's lack of a criminal record and his capacity to comply with strict conditions (abstinence, employment, psychological follow-ups), a sentence served in the community does not endanger public safety. The Court orders concurrent sentences tailored to the criminal operation and exercises its discretion regarding the impact of media coverage.",
+"resultat": "A conditional sentence of imprisonment and a period of probation are imposed on Mr. Tellier."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -276,17 +298,17 @@
 "reference": "2026 QCCQ 7940",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-11",
-"resume": "La Cour du Québec se prononce en matière d’ordonnance art. 161(1) C.cr. et probation (présence dans une piscine et un spa en hôtel). Éléments de contexte : bris d’interdiction en présence d’enfants; ordonnance de probation, bonne conduite et ne pas troubler la paix; notion de « zone publique ».",
+"resume": "M. Marcoux était soumis à une ordonnance découlant de l'article 161(1) du Code criminel et à une ordonnance de probation lui imposant de garder la paix et d'avoir une bonne conduite. Il lui est reproché de s'être trouvé dans la zone de la piscine et du spa d'un hôtel en présence d'enfants. Sa conjointe, bien qu'informée de la situation, se trouvait alors sur un balcon ou dans sa chambre et non dans l'espace piscine.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7940/2026qccq7940.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7940",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Code criminel — Ordonnance art. 161(1) C.cr. et probation — Présence dans une piscine et un spa en hôtel — Bris d’interdiction en présence d’enfants — Le bris de l’art. 161(1) C.cr. entraîne-t-il un bris de probation? — Ordonnance de probation, bonne conduite et ne pas troubler la paix — Accusé déclaré coupable | Interprétation législative — Définitions — Notion de « zone publique » — Code criminel, art. 161(1) — Art. 150 « endroit public » utilisé par analogie — Piscine et spa d’un hôtel fréquenté par des personnes qui y séjournent — Lieu auquel le public a accès sur invitation implicite — L’hôtel constitue-t-il une zone publique? — Zone publique retenue | Interprétation législative — Exception — Sens de « en compagnie » — Code criminel, art. 161(1) — Conjointe informée sur un balcon ou dans sa chambre — Absence d’un adulte informé dans l’espace piscine et spa — L’accusé était-il en compagnie d’une personne adulte informée? — Appréciation de la vidéo et des photographies — Exception non établie | Interprétation législative — Interprétation stricte — Portée de l’exception — Art. 161(1) C.cr. et objectif de protection — J.L. c. R. et R. c. K.R.J. cités sur le risque pour les enfants — L’exception doit-elle être interprétée strictement? — Présence continue « avec » exigée, supervision visuelle insuffisante — Interprétation stricte appliquée",
-"questions": "Le bris de l’art. 161(1) C.cr. entraîne-t-il un bris de probation? L’hôtel constitue-t-il une zone publique? L’accusé était-il en compagnie d’une personne adulte informée? L’exception doit-elle être interprétée strictement?",
-"resultat": "Accusé déclaré coupable",
+"questions": "La piscine et le spa d'un hôtel constituent-ils une « zone publique » au sens de l'article 161(1) du Code criminel? M. Marcoux bénéficiait-il de l'exception tirée de la présence d'une personne adulte informée? Le bris de l'ordonnance rendue en vertu de l'article 161(1) C.cr. entraîne-t-il également un bris de probation?",
+"resultat": "M. Marcoux est déclaré coupable.",
 "dispositions": "Code criminel; Code criminel, art. 161(1); Art. 150 « endroit public » utilisé par analogie; Art. 161(1) C.cr. et objectif de protection",
-"faits": "La Cour du Québec se prononce en matière d’ordonnance art. 161(1) C.cr. et probation (présence dans une piscine et un spa en hôtel). Éléments de contexte : bris d’interdiction en présence d’enfants; ordonnance de probation, bonne conduite et ne pas troubler la paix; notion de « zone publique ».",
-"motifs": "Zone publique retenue. Appréciation de la vidéo et des photographies. Exception non établie. Portée de l’exception. Jurisprudence appliquée : J.L. c. R. et R. c. K.R.J. cités sur le risque pour les enfants.",
+"faits": "M. Marcoux était soumis à une ordonnance découlant de l'article 161(1) du Code criminel et à une ordonnance de probation lui imposant de garder la paix et d'avoir une bonne conduite. Il lui est reproché de s'être trouvé dans la zone de la piscine et du spa d'un hôtel en présence d'enfants. Sa conjointe, bien qu'informée de la situation, se trouvait alors sur un balcon ou dans sa chambre et non dans l'espace piscine.",
+"motifs": "Le tribunal conclut que la piscine et le spa d'un hôtel représentent une zone publique à laquelle les clients ont accès par invitation implicite, par analogie avec la notion d'« endroit public » de l'article 150 du Code criminel. S'appuyant notamment sur la jurisprudence J.L. c. R. et R. c. K.R.J., la cour applique une interprétation stricte de l'exception pour servir l'objectif de protection des enfants; la notion d'être « en compagnie » exige une présence continue avec l'adulte informé, ce qu'une simple supervision visuelle à distance ne satisfait pas. L'exception n'étant pas établie, la perpétration de cette infraction constitue également un bris d'obligation de garder la paix de l'ordonnance de probation.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -296,7 +318,14 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a99a158e67b4055e2"
+"sujets_cle": "b39718103ad77b1d5e9d95168f",
+"en": {
+"questions": "Do a hotel pool and spa constitute a \"public area\" within the meaning of section 161(1) of the Criminal Code? Did Mr. Marcoux benefit from the exception of being accompanied by an informed adult? Does a breach of a section 161(1) Cr. C. order also constitute a breach of probation?",
+"faits": "Mr. Marcoux was subject to an order under section 161(1) of the Criminal Code as well as a probation order requiring him to keep the peace and be of good behaviour. He was accused of being in a hotel pool and spa area in the presence of children. Although informed of his situation, his spouse was on a balcony or in her room rather than in the pool area with him.",
+"motifs": "The court held that the hotel pool and spa constitute a public area to which guests have access by implied invitation, by analogy with the definition of \"public place\" under section 150 of the Criminal Code. Relying on decisions such as J.L. v. R. and R. v. K.R.J., the court strictly interpreted the exception to fulfill the objective of child protection; being \"in the company of\" an informed adult requires continuous physical presence with that adult, which mere visual supervision from a distance does not satisfy. As the exception was not established, committing this offense also constitutes a breach of the probation order's requirement to keep the peace.",
+"resultat": "Mr. Marcoux is found guilty."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -304,17 +333,17 @@
 "reference": "2026 QCCQ 7839",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-09",
-"resume": "La Cour du Québec se prononce en matière d’agression sexuelle (consentement). Éléments de contexte : aveuglement volontaire, insouciance; versions opposées sur les gestes sexuels; preuve d’état « chaude » et « feeling ».",
+"resume": "M. Bélanger est accusé d'agression sexuelle en vertu de l'article 272(1)d) (2)b) du Code criminel. La poursuite et l'accusé présentent des versions opposées quant aux gestes sexuels posés, au refus allégué et au consentement, dans un contexte où la plaignante présentait un état d'intoxication (« chaude » et avec un « feeling »). Un enregistrement audio a également été réalisé à l'insu de M. Bélanger et a fait l'objet d'un voir-dire sur son admissibilité et sa force probante.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7839/2026qccq7839.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7839",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Code criminel, art. 272(1)d) (2)b) — Absence de consentement prouvée hors de tout doute raisonnable ? — Aveuglement volontaire, insouciance — Versions opposées sur les gestes sexuels — Intention coupable et refus allégué — Acquittement | Infractions criminelles et réglementaires — Agression sexuelle — Intoxication — R. c. Rioux — Capacité de consentir affectée par l’alcool ? — Facteurs de compréhension de l’acte sexuel — Preuve d’état « chaude » et « feeling » — Intoxication jugée non déterminante — Acquittement | Procédure — Procès criminel — Versions contradictoires — R. c. W. (D.) — Application en trois étapes du cadre d’analyse ? — Crédibilité et fiabilité des témoins — Doute raisonnable devant des récits incompatibles — Impossibilité de choisir une version préférée — Acquittement | Preuve — Admissibilité — Enregistrement à l’insu — Voir-dire sur l’enregistrement audio — Propos de l’accusé recevables pour leur contenu ? — Usage limité aux propos retenus — Éléments confirmant et infirmant la version du poursuivant — Force probante affectée par l’ensemble du contenu — Acquittement",
-"questions": "Absence de consentement prouvée hors de tout doute raisonnable? Capacité de consentir affectée par l’alcool? Application en trois étapes du cadre d’analyse? Propos de l’accusé recevables pour leur contenu?",
-"resultat": "Intention coupable et refus allégué; Acquittement",
+"questions": "L'absence de consentement et l'intention coupable ont-elles été prouvées hors de tout doute raisonnable à l'égard de M. Bélanger? La capacité de consentir de la plaignante a-t-elle été affectée par l'intoxication par l'alcool? Comment s'applique le cadre d'analyse de l'arrêt R. c. W. (D.) en présence de versions contradictoires et quelle est la force probante d'un enregistrement audio réalisé à l'insu de l'accusé?",
+"resultat": "M. Bélanger est acquitté.",
 "dispositions": "Code criminel, art. 272(1)d) (2)b)",
-"faits": "La Cour du Québec se prononce en matière d’agression sexuelle (consentement). Éléments de contexte : aveuglement volontaire, insouciance; versions opposées sur les gestes sexuels; preuve d’état « chaude » et « feeling ».",
-"motifs": "Facteurs de compréhension de l’acte sexuel. Crédibilité et fiabilité des témoins. Doute raisonnable devant des récits incompatibles. Usage limité aux propos retenus. Jurisprudence appliquée : R. c. Rioux; R. c. W. (D.).",
+"faits": "M. Bélanger est accusé d'agression sexuelle en vertu de l'article 272(1)d) (2)b) du Code criminel. La poursuite et l'accusé présentent des versions opposées quant aux gestes sexuels posés, au refus allégué et au consentement, dans un contexte où la plaignante présentait un état d'intoxication (« chaude » et avec un « feeling »). Un enregistrement audio a également été réalisé à l'insu de M. Bélanger et a fait l'objet d'un voir-dire sur son admissibilité et sa force probante.",
+"motifs": "Le tribunal applique le cadre d'analyse en trois étapes de l'arrêt R. c. W. (D.) concernant la crédibilité des témoins et conclut qu'il est impossible de choisir une version préférée devant des récits incompatibles, ce qui soulevait un doute raisonnable. En se référant à l'arrêt R. c. Rioux, le tribunal juge que l'intoxication par l'alcool de la plaignante n'était pas déterminante sur sa capacité à consentir. Enfin, bien que les propos de M. Bélanger issus de l'enregistrement à son insu soient recevables, l'ensemble de son contenu comporte des éléments qui confirment et infirment à la fois la thèse de la poursuite, réduisant ainsi sa force probante.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -326,7 +355,14 @@
 "Intoxication / intoxication extrême",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a09840981c1ecaf41"
+"sujets_cle": "b39718103a5b03494817eecd01",
+"en": {
+"questions": "Was the absence of consent and mens rea proven beyond a reasonable doubt with respect to Mr. Bélanger? Was the complainant's capacity to consent affected by alcohol intoxication? How does the analytical framework from R. v. W. (D.) apply in the presence of contradictory versions, and what is the probative value of an audio recording made without the accused's knowledge?",
+"faits": "Mr. Bélanger is charged with sexual assault under section 272(1)(d) (2)(b) of the Criminal Code. The Crown and the accused present opposing versions regarding the sexual acts performed, the alleged refusal, and consent, in a context where the complainant exhibited a state of intoxication. An audio recording made without Mr. Bélanger's knowledge was also subject to a voir dire regarding its admissibility and probative value.",
+"motifs": "The court applies the three-step framework from R. v. W. (D.) regarding witness credibility and concludes that it is impossible to prefer one version over the other faced with incompatible accounts, raising a reasonable doubt. Referring to R. v. Rioux, the court finds that the complainant's alcohol intoxication was not decisive regarding her capacity to consent. Finally, although Mr. Bélanger's statements from the secret recording are admissible, the overall content includes elements that both confirm and undermine the Crown's theory, thereby diminishing its probative value.",
+"resultat": "Mr. Bélanger is acquitted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -334,24 +370,31 @@
 "reference": "2026 QCCQ 7938",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-03",
-"resume": "La Cour du Québec se prononce en matière de droits et libertés (droit à l’avocat). Éléments de contexte : défaut allégué d’informer des services de l’Aide juridique et du Barreau du Québec; omission des numéros de téléphone contestée; version policière opposée à celle de l’accusé.",
+"resume": "M. Paradis a présenté une requête contestant le respect de son droit à l'avocat, prétendant que les policiers avaient omis de lui fournir les numéros de téléphone permettant de joindre des services juridiques. Sa version des faits s'oppose à celle des policiers et M. Paradis a notamment admis avoir menti sur sa dernière consommation d'alcool. Plusieurs éléments du témoignage policier ont été corroborés lors de l'instance.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7938/2026qccq7938.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7938",
 "trouve_le": "2026-12-23",
 "source_resume": "Droits et libertés — Charte canadienne des droits et libertés — Droit à l’avocat — Défaut allégué d’informer des services de l’Aide juridique et du Barreau du Québec — Omission des numéros de téléphone contestée — L’accusé a-t-il prouvé l’omission par prépondérance des probabilités ? — R. c. Bartle invoqué — Requête rejetée | Preuve — Crédibilité — Témoignages contradictoires — Version policière opposée à celle de l’accusé — Mensonge admis sur la dernière consommation d’alcool — Corroboration de plusieurs éléments du témoignage policier — L’issue dépend-elle uniquement d’une question de crédibilité ? — Crédibilité de l’accusé écartée — Requête rejetée | Preuve — Fardeau de preuve — Prépondérance des probabilités — Requête présentée par l’accusé — R. c. Tran, R. c. White, R. c. Singh cités — La preuve est-elle suffisante pour démontrer les allégations ? — Témoignages policiers catégoriques — Échec à établir les prétentions — Requête rejetée | Constitution — Loi constitutionnelle de 1982 — Partie I — Charte canadienne des droits et libertés — Application de R. c. Bartle à l’information sur les services gratuits — La violation alléguée du droit à l’avocat est-elle établie ? — Constat d’absence de preuve prépondérante — Requête rejetée",
-"questions": "L’accusé a-t-il prouvé l’omission par prépondérance des probabilités? L’issue dépend-elle uniquement d’une question de crédibilité? La preuve est-elle suffisante pour démontrer les allégations? La violation alléguée du droit à l’avocat est-elle établie?",
-"resultat": "Requête rejetée",
+"questions": "M. Paradis a-t-il démontré, selon la prépondérance des probabilités, que les policiers ont omis de l'informer des numéros de téléphone de l'Aide juridique et du Barreau du Québec, établissant ainsi une atteinte à son droit à l'avocat?",
+"resultat": "La requête de M. Paradis est rejetée.",
 "dispositions": "Charte canadienne des droits et libertés; Loi constitutionnelle de 1982",
-"faits": "La Cour du Québec se prononce en matière de droits et libertés (droit à l’avocat). Éléments de contexte : défaut allégué d’informer des services de l’Aide juridique et du Barreau du Québec; omission des numéros de téléphone contestée; version policière opposée à celle de l’accusé.",
-"motifs": "Crédibilité de l’accusé écartée. Fardeau de preuve. Prépondérance des probabilités. Échec à établir les prétentions. Jurisprudence appliquée : R. c. Bartle invoqué; R. c. Tran; R. c. White; R. c. Singh.",
+"faits": "M. Paradis a présenté une requête contestant le respect de son droit à l'avocat, prétendant que les policiers avaient omis de lui fournir les numéros de téléphone permettant de joindre des services juridiques. Sa version des faits s'oppose à celle des policiers et M. Paradis a notamment admis avoir menti sur sa dernière consommation d'alcool. Plusieurs éléments du témoignage policier ont été corroborés lors de l'instance.",
+"motifs": "S'appuyant sur la jurisprudence issue notamment des arrêts R. c. Bartle, R. c. Tran, R. c. White et R. c. Singh, la Cour rappelle qu'il incombe à l'accusé de prouver une violation constitutionnelle selon la prépondérance des probabilités. En présence de versions contradictoires, l'issue repose sur la crédibilité des témoins. Le tribunal écarte la crédibilité de M. Paradis en raison de son mensonge admis, alors que les témoignages policiers sont catégoriques et corroborés, concluant ainsi à l'absence de preuve d'une violation.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Charte 10b) (droit à l'avocat)",
 "Crédibilité (W.(D.))"
 ],
-"sujets_cle": "b39718103aae597ae92976f031"
+"sujets_cle": "b39718103a954f44235d912832",
+"en": {
+"questions": "Did Mr. Paradis establish, on a balance of probabilities, that the police officers failed to inform him of the telephone numbers for Legal Aid and the Barreau du Québec, thereby proving a violation of his right to counsel?",
+"faits": "Mr. Paradis filed an application alleging a violation of his right to counsel, claiming that police officers failed to provide him with telephone numbers to access legal services. His version of events conflicted with that of the police officers, and Mr. Paradis notably admitted to lying about his last alcohol consumption. Several elements of the police testimony were corroborated during the proceedings.",
+"motifs": "Relying on case law including R. v. Bartle, R. v. Tran, R. v. White, and R. v. Singh, the Court recalls that the accused bears the burden of proving a constitutional breach on a balance of probabilities. In the presence of contradictory accounts, the outcome turns on witness credibility. The court rejects Mr. Paradis's credibility due to his admitted lie, whereas the categorical police testimony was corroborated, leading to a finding that no violation was established.",
+"resultat": "Mr. Paradis's application is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -359,17 +402,17 @@
 "reference": "2026 QCCQ 7939",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-30",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (conduite avec alcoolémie supérieure à 80 mg). Éléments de contexte : témérité, vitesse élevée; acceptation d’une suggestion commune; suggestion commune acceptée.",
+"resume": "Mme Piga-Savard était accusée de conduite avec une alcoolémie supérieure à la limite légale, de conduite causant la mort et de conduite causant des lésions corporelles, impliquant le décès d'une victime et des blessures à une autre dans un contexte de vitesse élevée et d'alcoolémie très élevée; l'accusée a formulé un plaidoyer de culpabilité rapide.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7939/2026qccq7939.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7939",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Conduite avec alcoolémie supérieure à 80 mg — Code criminel, art. 320.14(1)b), art. 320.14(3), art. 320.21 — Facteurs aggravants, alcoolémie élevée — Témérité, vitesse élevée — Le plaidoyer de culpabilité rapide atténue-t-il la peine? — Peines concurrentes d’emprisonnement imposées | Procédure — Recommandation conjointe — Détermination de la peine — R. c. Anthony-Cook — Acceptation d’une suggestion commune — Pondération des facteurs aggravants et atténuants — Un juge doit-il s’écarter de la recommandation conjointe sauf exception? — Suggestion commune acceptée | Infractions criminelles et réglementaires — Peine — Conduite causant la mort, lésions corporelles — Code criminel, art. 320.14(2), art. 320.14(3) — Décès d’une victime, blessures à une autre — Dénonciation et dissuasion — Les fourchettes de peines en la matière sont-elles respectées? — Peines concurrentes infligées | Infractions criminelles et réglementaires — Ordonnances accessoires — Interdiction de conduire — Confiscation du permis de conduire — Interdiction de conduire de plusieurs années — Mesures imposées à la suite d’une déclaration de culpabilité — Ordonnance d’ADN — Ordonnances accessoires prononcées | Infractions criminelles et réglementaires — Suramende compensatoire — Dispense — Dispense de la suramende compensatoire — Le Tribunal peut-il dispenser l’accusée de la suramende compensatoire? — Dispense accordée — Peine d’emprisonnement…",
-"questions": "Le plaidoyer de culpabilité rapide atténue-t-il la peine? Un juge doit-il s’écarter de la recommandation conjointe sauf exception? Les fourchettes de peines en la matière sont-elles respectées? Le Tribunal peut-il dispenser l’accusée de la suramende compensatoire?",
-"resultat": "Peines concurrentes d’emprisonnement imposées; Mesures imposées à la suite d’une déclaration de culpabilité; Dispense accordée",
+"questions": "Le tribunal doit-il accepter la suggestion commune sur la peine présentée par les parties à la suite d'un plaidoyer de culpabilité rapide pour des infractions de conduite avec les capacités affaiblies causant la mort et des lésions, tout en prononçant les ordonnances accessoires requises et en dispensant l'accusée de la suramende compensatoire?",
+"resultat": "La suggestion commune a été acceptée, l'accusée a été condamnée à des peines d'emprisonnement concurrentes assorties d'ordonnances accessoires d'interdiction de conduire et d'ADN, et une dispense de la suramende compensatoire a été accordée.",
 "dispositions": "Code criminel, art. 320.14(1)b), art. 320.14(3), art. 320.21; Code criminel, art. 320.14(2), art. 320.14(3)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (conduite avec alcoolémie supérieure à 80 mg). Éléments de contexte : témérité, vitesse élevée; acceptation d’une suggestion commune; suggestion commune acceptée.",
-"motifs": "Facteurs aggravants, alcoolémie élevée. Pondération des facteurs aggravants et atténuants. Jurisprudence appliquée : R. c. Anthony-Cook.",
+"faits": "Mme Piga-Savard était accusée de conduite avec une alcoolémie supérieure à la limite légale, de conduite causant la mort et de conduite causant des lésions corporelles, impliquant le décès d'une victime et des blessures à une autre dans un contexte de vitesse élevée et d'alcoolémie très élevée; l'accusée a formulé un plaidoyer de culpabilité rapide.",
+"motifs": "Le Tribunal a appliqué les principes régissant l'acceptation d'une suggestion commune selon l'arrêt R. c. Anthony-Cook, en pondérant les facteurs aggravants liés à la témérité, à la vitesse et à l'alcoolémie élevée avec le facteur atténuant du plaidoyer de culpabilité rapide, tout en respectant les fourchettes de peines applicables et en prononçant les peines d'emprisonnement concurrentes ainsi que les ordonnances accessoires et la dispense de suramende compensatoire.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -388,7 +431,14 @@
 "Sentence – causant la mort",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103aadce233b5d4d8205"
+"sujets_cle": "b39718103a5ee577d7014abbd2",
+"en": {
+"questions": "Should the court accept the joint submission on sentence presented by the parties following a prompt guilty plea for offences of impaired driving causing death and bodily harm, while imposing the required ancillary orders and granting a victim surcharge waiver?",
+"faits": "Mme Piga-Savard was charged with driving with a blood alcohol concentration exceeding the legal limit, driving causing death, and driving causing bodily harm, involving the death of one victim and injuries to another in a context of high speed and very high blood alcohol concentration; the accused entered a prompt guilty plea.",
+"motifs": "The court applied the principles governing the acceptance of joint submissions under R. v. Anthony-Cook, weighing the aggravating factors related to recklessness, high speed, and elevated blood alcohol against the mitigating factor of the prompt guilty plea, while respecting applicable sentencing ranges and imposing concurrent imprisonment sentences along with ancillary orders and a victim surcharge waiver.",
+"resultat": "The joint submission was accepted, the accused was sentenced to concurrent terms of imprisonment along with ancillary driving prohibition and DNA orders, and a victim surcharge waiver was granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -396,27 +446,36 @@
 "reference": "2026 QCCQ 7837",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-30",
-"resume": "La Cour du Québec se prononce en matière d’alcool, permis probatoire (personne visée à l’art. 202.2 CSR). Éléments de contexte : résultat « caution » à l’appareil de détection approuvé; pouvoir d’intervention policière; fouille, saisie et détention.",
+"resume": "L'accusé Decoste faisait face à des accusations en matière d'alcool au volant et de permis probatoire en vertu du Code de la sécurité routière. La poursuite a présenté un résultat « caution » obtenu à la suite d'un ordre de fournir un échantillon d'haleine rendu par une policière. L'accusé a contesté la légalité de cet ordre et a présenté une requête en exclusion de la preuve fondée sur la Charte canadienne.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7837/2026qccq7837.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7837",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Alcool, permis probatoire — Personne visée à l’art. 202.2 CSR — Résultat « caution » à l’appareil de détection approuvé — Le résultat à l’ADA démontre-t-il hors de tout doute la commission de l’infraction ? — Déclaration de culpabilité prononcée, Requête en exclusion rejetée | Interprétation législative — Pouvoir d’intervention policière — Art. 202.3 CSR — Distinction entre « raisons de soupçonner » et « motifs raisonnables de soupçonner » — Appréciation de toutes les circonstances connues de la policière — La policière avait-elle des raisons de soupçonner la présence d’alcool ? — Ordre de fournir un échantillon jugé légal, Requête rejetée | Constitution — Charte canadienne — Fouille, saisie et détention — Charte canadienne, art. 8 et 9 — Ordre de souffler dans l’ADA fondé sur l’art. 202.3 CSR — L’ordre a-t-il violé les droits protégés par la Charte canadienne ? — R. c. Kang-Brown cité sur la notion de soupçon — Aucune violation retenue, Requête rejetée | Constitution — Charte canadienne — Exclusion de la preuve — Charte canadienne, art. 24(2) — Demande d’exclure le résultat de l’ADA — L’exclusion du résultat de l’ADA était-elle justifiée ? — Absence de violation conclue quant à l’ordre et aux droits invoqués — Preuve maintenue au dossier, Requête rejetée",
-"questions": "Le résultat à l’ADA démontre-t-il hors de tout doute la commission de l’infraction? La policière avait-elle des raisons de soupçonner la présence d’alcool? L’ordre a-t-il violé les droits protégés par la Charte canadienne? L’exclusion du résultat de l’ADA était-elle justifiée?",
-"resultat": "Requête en exclusion rejetée; Requête rejetée; Aucune violation retenue; Exclusion de la preuve; Preuve maintenue au dossier",
+"questions": "Le résultat « caution » à l'appareil de détection approuvé démontre-t-il hors de tout doute la commission de l'infraction? La policière avait-elle des raisons de soupçonner la présence d'alcool pour ordonner un échantillon en vertu de l'article 202.3 du Code de la sécurité routière? L'ordre de souffler a-t-il violé les articles 8 et 9 de la Charte canadienne et l'exclusion de la preuve était-elle justifiée?",
+"resultat": "La requête en exclusion a été rejetée et une déclaration de culpabilité a été prononcée à l'encontre de l'accusé.",
 "dispositions": "Code de la sécurité routière; Art. 202.3 CSR; Charte canadienne; Charte canadienne, art. 8 et 9; Charte canadienne, art. 24(2)",
-"faits": "La Cour du Québec se prononce en matière d’alcool, permis probatoire (personne visée à l’art. 202.2 CSR). Éléments de contexte : résultat « caution » à l’appareil de détection approuvé; pouvoir d’intervention policière; fouille, saisie et détention.",
-"motifs": "Distinction entre « raisons de soupçonner » et « motifs raisonnables de soupçonner ». Appréciation de toutes les circonstances connues de la policière. Absence de violation conclue quant à l’ordre et aux droits invoqués. Jurisprudence appliquée : R. c. Kang-Brown cité sur la notion de soupçon.",
+"faits": "L'accusé Decoste faisait face à des accusations en matière d'alcool au volant et de permis probatoire en vertu du Code de la sécurité routière. La poursuite a présenté un résultat « caution » obtenu à la suite d'un ordre de fournir un échantillon d'haleine rendu par une policière. L'accusé a contesté la légalité de cet ordre et a présenté une requête en exclusion de la preuve fondée sur la Charte canadienne.",
+"motifs": "Le tribunal a appliqué les dispositions du Code de la sécurité routière, notamment les articles 202.2 et 202.3, en s'appuyant sur l'arrêt R. c. Kang-Brown concernant la notion de soupçon. Il a conclu que la policière disposait des raisons nécessaires pour soupçonner la présence d'alcool en appréciant l'ensemble des circonstances connues. Aucune violation des droits garantis par les articles 8 et 9 de la Charte canadienne n'ayant été retenue, la requête en exclusion de la preuve a été rejetée.",
 "domaine": "penal",
 "route": true,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 9 (détention arbitraire, motifs)",
 "Charte 24(2) (exclusion de la preuve)",
+"Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
+"Échantillons d'haleine",
 "Dépistage obligatoire (320.27-320.28)"
 ],
-"sujets_cle": "b39718103af997256600bf5f6f"
+"sujets_cle": "b39718103a761feb5fcd585c74",
+"en": {
+"questions": "Does the « caution » result on an approved screening device prove the commission of the offence beyond a reasonable doubt? Did the police officer have reasons to suspect the presence of alcohol to order a breath sample pursuant to section 202.3 of the Highway Safety Act? Did the screening order violate sections 8 and 9 of the Canadian Charter and was the exclusion of the evidence justified?",
+"faits": "The accused Decoste faced regulatory and criminal charges related to driving with alcohol and a probationary licence under the Highway Safety Act. The Crown submitted a « caution » result obtained following a breath sample order issued by a police officer. The accused challenged the legality of the order and filed an application for the exclusion of evidence based on the Canadian Charter.",
+"motifs": "The court applied the provisions of the Highway Safety Act, specifically sections 202.2 and 202.3, relying on R. c. Kang-Brown regarding the concept of suspicion. It concluded that the police officer had the necessary reasons to suspect the presence of alcohol after assessing all known circumstances. Since no violation of the rights guaranteed by sections 8 and 9 of the Canadian Charter was found, the application for exclusion of evidence was dismissed.",
+"resultat": "The exclusion application was dismissed and a finding of guilt was entered against the accused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -526,24 +585,31 @@
 "reference": "2026 QCCQ 7833",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-30",
-"resume": "La Cour du Québec se prononce en matière d’excès de vitesse (signalisation installée en vertu de l’art. 303.1). Éléments de contexte : vitesse permise à 70 km/h, vitesse captée à 100 km/h; déclaration de culpabilité; CSR, art. 602.2 et 519.79.",
+"resume": "Mme Poulin était accusée d'un excès de vitesse en vertu du Code de la sécurité routière, sa vitesse ayant été captée à 100 km/h dans une zone de 70 km/h. La poursuite a produit des photographies provenant d'un cinémomètre photographique, tandis que la défenderesse a invoqué l'utilisation d'un régulateur de vitesse pour contester la contravention.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7833/2026qccq7833.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7833",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Excès de vitesse — Signalisation installée en vertu de l’art. 303.1 — Vitesse permise à 70 km/h, vitesse captée à 100 km/h — Le panneau de limite de vitesse était-il visible et en bon état? — Infraction prouvée hors de tout doute raisonnable — Déclaration de culpabilité | Preuve — Admissibilité — Cinémomètre photographique — CSR, art. 602.2 et 519.79 — Photographie ou série de photographies admissible en poursuite pénale — Les photographies prises par le système de détection sont-elles admissibles en preuve? — Règlement d’application de diverses dispositions concernant les systèmes de détection, art. 3 et 4 — Admissibilité retenue | Preuve — Présomption — Preuve contraire — CSR, art. 606.2 — Présomption d’exactitude des éléments apposés ou visibles — La défenderesse démontre-t-elle une preuve de vitesse contraire? — Régulateur de vitesse invoqué, vitesse exacte non indiquée — Hypothèses ou probabilités non vérifiables — Présomption non renversée | Preuve — Doute raisonnable — Fiabilité et précision — Granger c. Montréal (Ville de) — Québec (Procureur général) c. Paquette — La preuve contraire est-elle fiable, précise et pertinente pour soulever un doute raisonnable? — Témoignage insuffisamment détaillé — Absence de faits exacts — Doute raisonnable non soulevé",
 "questions": "Le panneau de limite de vitesse était-il visible et en bon état? Les photographies prises par le système de détection sont-elles admissibles en preuve? La défenderesse démontre-t-elle une preuve de vitesse contraire? La preuve contraire est-elle fiable, précise et pertinente pour soulever un doute raisonnable?",
-"resultat": "",
+"resultat": "Déclaration de culpabilité prononcée contre l'accusée.",
 "dispositions": "Code de la sécurité routière",
-"faits": "La Cour du Québec se prononce en matière d’excès de vitesse (signalisation installée en vertu de l’art. 303.1). Éléments de contexte : vitesse permise à 70 km/h, vitesse captée à 100 km/h; déclaration de culpabilité; CSR, art. 602.2 et 519.79.",
-"motifs": "Infraction prouvée hors de tout doute raisonnable. Absence de faits exacts. Doute raisonnable non soulevé. Jurisprudence appliquée : Granger c. Montréal (Ville de).",
+"faits": "Mme Poulin était accusée d'un excès de vitesse en vertu du Code de la sécurité routière, sa vitesse ayant été captée à 100 km/h dans une zone de 70 km/h. La poursuite a produit des photographies provenant d'un cinémomètre photographique, tandis que la défenderesse a invoqué l'utilisation d'un régulateur de vitesse pour contester la contravention.",
+"motifs": "Le tribunal a conclu que l'infraction était prouvée hors de tout doute raisonnable, que les photographies étaient admissibles selon le Code de la sécurité routière et les règlements applicables, et que la présomption d'exactitude n'avait pas été renversée. Le témoignage de la défenderesse concernant le régulateur de vitesse était insuffisamment détaillé et fondé sur des hypothèses non vérifiables, ne permettant pas de soulever un doute raisonnable.",
 "domaine": "penal",
 "route": true,
 "sujets": [
 "Cinémomètre / photo radar",
 "Excès de vitesse"
 ],
-"sujets_cle": "b39718103a7cffb65c42940143"
+"sujets_cle": "b39718103a7e9d4adbd87a19da",
+"en": {
+"questions": "Was the speed limit sign visible and in good condition? Are the photographs taken by the detection system admissible in evidence? Did the defendant establish proof of a contrary speed? Is the contrary evidence reliable, precise, and relevant to raise a reasonable doubt?",
+"faits": "Mme Poulin was charged with speeding under the Highway Safety Code after her speed was recorded at 100 km/h in a 70 km/h zone. The Crown produced photographs from a photo radar device, while the defendant relied on the use of cruise control to contest the ticket.",
+"motifs": "The court concluded that the offense was proven beyond a reasonable doubt, that the photographs were admissible under the Highway Safety Code and applicable regulations, and that the presumption of accuracy was not rebutted. The defendant's testimony regarding the cruise control lacked sufficient detail and was based on unverifiable assumptions, failing to raise a reasonable doubt.",
+"resultat": "A finding of guilt was entered against the accused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
