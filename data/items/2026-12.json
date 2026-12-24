@@ -630,17 +630,17 @@
 "reference": "2026 QCCQ 7937",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-24",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (proportionnalité). Éléments de contexte : armes à feu; conditions de probation interdisant armes et munitions; biens et propriété.",
+"resume": "Dans le cadre de la détermination de la peine de M. Lallier, la Cour s'est appuyée sur plusieurs éléments de preuve, dont un rapport présentenciel, un rapport neuropsychologique et une évaluation psychiatrique. La Poursuite et la défense s'opposaient notamment sur l'imposition d'une peine d'emprisonnement, l'interdiction de posséder des armes à feu et le sort des biens saisis.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7937/2026qccq7937.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7937",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Proportionnalité — Code criminel, art. 718, 718.1, 718.2 — Emprisonnement et détention dans la collectivité écartés, R. c. Proulx — La gravité et la responsabilité morale justifiaient-elles une peine d’emprisonnement? — Articulation dénonciation et dissuasion générale, R. c. Colangelo — Sentence suspendue, Probation ordonnée | Infractions criminelles et réglementaires — Ordonnance d’interdiction — Armes à feu — Code criminel, art. 110 — Le Tribunal devait-il exercer son pouvoir discrétionnaire d’interdire la possession d’armes à feu? — Risques pour la sécurité publique non exclus — Conditions de probation interdisant armes et munitions — Demande de remise d’armes rejetée — Interdiction prononcée | Biens et propriété — Confiscation — Biens saisis — Code criminel, par. 491(1) et (2) — Confiscation des armes et munitions saisies — La confiscation devait-elle être ordonnée plutôt que la remise au propriétaire? — Intégration à la peine et principe de totalité — Remise limitée à d’autres objets et documents — Armes et munitions confisquées | Preuve — Évaluation de la preuve — Rapports présentenciels et expertise — Rapport présentenciel, Rapport neuropsychologique, Rapport d’évaluation psychiatrique — Poids du témoignage de l’expert, connaissance incomplète des faits — Les preuves excluaient-elles l’existence de risques pour la sécurité publique? — Divergence entre expert et agente de probation appréciée —…",
-"questions": "La gravité et la responsabilité morale justifiaient-elles une peine d’emprisonnement? Le Tribunal devait-il exercer son pouvoir discrétionnaire d’interdire la possession d’armes à feu? La confiscation devait-elle être ordonnée plutôt que la remise au propriétaire? Les preuves excluaient-elles l’existence de risques pour la sécurité publique?",
-"resultat": "Sentence suspendue; Probation ordonnée; Risques pour la sécurité publique non exclus; Demande de remise d’armes rejetée",
+"questions": "Quelle peine devait être imposée à M. Lallier et le Tribunal devait-il prononcer une ordonnance d'interdiction d'armes à feu ainsi que la confiscation des armes et munitions saisies?",
+"resultat": "Le Tribunal ordonne le sursis du prononcé de la peine avec probation, prononce une ordonnance d'interdiction d'armes à feu et ordonne la confiscation des armes et munitions saisies.",
 "dispositions": "Code criminel, art. 718, 718.1, 718.2; Code criminel, art. 110; Code criminel, par. 491(1) et (2)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (proportionnalité). Éléments de contexte : armes à feu; conditions de probation interdisant armes et munitions; biens et propriété.",
-"motifs": "Intégration à la peine et principe de totalité. Jurisprudence appliquée : R. c. Proulx; R. c. Colangelo.",
+"faits": "Dans le cadre de la détermination de la peine de M. Lallier, la Cour s'est appuyée sur plusieurs éléments de preuve, dont un rapport présentenciel, un rapport neuropsychologique et une évaluation psychiatrique. La Poursuite et la défense s'opposaient notamment sur l'imposition d'une peine d'emprisonnement, l'interdiction de posséder des armes à feu et le sort des biens saisis.",
+"motifs": "Le Tribunal écarte l'emprisonnement et la détention dans la collectivité (R. c. Proulx), estimant qu'une peine suspendue assortie d'une probation répond adéquatement aux objectifs de dénonciation et de dissuasion générale (R. c. Colangelo). Évaluant le témoignage de l'expert, le Tribunal note sa connaissance incomplète des faits et conclut que les risques pour la sécurité publique ne sont pas exclus. En application des articles 110 et 491 du Code criminel, et respectant le principe de totalité, le Tribunal ordonne l'interdiction de posséder des armes à feu ainsi que la confiscation des armes et munitions, ne limitant la remise au propriétaire qu'aux autres objets et documents saisis.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -651,10 +651,18 @@
 "Armes à feu",
 "Possession",
 "Peine (principes)",
+"Sursis",
 "Ordonnances accessoires",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103ad45c49889a097640"
+"sujets_cle": "b39718103aaceb30f7e8dbca10",
+"en": {
+"questions": "What sentence should be imposed on Mr. Lallier, and should the Court issue a firearms prohibition order and order the forfeiture of the seized weapons and ammunition?",
+"faits": "In determining the sentence for Mr. Lallier, the Court relied on several evidentiary items, including a pre-sentence report, a neuropsychological report, and a psychiatric assessment. The Crown and the defence disagreed notably on the imposition of a term of imprisonment, a firearms prohibition, and the disposition of seized property.",
+"motifs": "The Court rules out actual imprisonment and a conditional sentence of imprisonment (R. v. Proulx), finding that a suspended sentence with probation adequately satisfies the objectives of denunciation and general deterrence (R. v. Colangelo). In assessing the expert testimony, the Court notes the expert's incomplete knowledge of the facts and concludes that public safety risks are not excluded. Pursuant to sections 110 and 491 of the Criminal Code and adhering to the principle of totality, the Court orders a firearms prohibition as well as the forfeiture of the seized weapons and ammunition, limiting return to the owner to other seized items and documents.",
+"resultat": "The Court grants a suspended sentence with probation, issues a firearms prohibition order, and orders the forfeiture of the seized weapons and ammunition."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -662,17 +670,17 @@
 "reference": "2026 QCCQ 7942",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-23",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (contact sexuel). Éléments de contexte : peine minimale obligatoire et demande de déclaration d’inopérabilité; rejet sommaire demandé par le PGQ; droits et libertés.",
+"resume": "M. Lord était accusé de contact sexuel en vertu de l'art. 151b) du Code criminel, entraînant une peine minimale obligatoire contestée sous l'angle de l'art. 12 de la Charte. La poursuite et le Procureur général du Québec ont demandé le rejet sommaire de la requête en inopérabilité en invoquant l'application immédiate de l'art. 718.4 C.cr.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7942/2026qccq7942.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7942",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Contact sexuel — Art. 151b) C.cr., culpabilité par voie sommaire — Peine minimale obligatoire et demande de déclaration d’inopérabilité — L’entrée en vigueur de l’art. 718.4 C.cr. rend-elle la requête fondée sur l’art. 12 de la Charte sans objet ? — Rejet sommaire demandé par le PGQ — Requête en rejet sommaire accueillie | Droits et libertés — Charte canadienne — Peines cruelles et inusitées — Art. 12 de la Charte, peine minimale obligatoire — Requête limitée à l’effet sur le délinquant — Scénarios hypothétiques raisonnablement prévisibles non soulevés — La requête permet-elle une déclaration d’inopérabilité malgré l’art. 718.4 C.cr. ? — Requête devenue sans objet, aucune chance de succès | Infractions criminelles et réglementaires — Application de la loi pénale — Instance pendante — Art. 718.4 C.cr., absence de disposition transitoire expresse — Application immédiate alléguée par le PGQ et la poursuite — L’art. 718.4 C.cr. est-il applicable rétroactivement au cas du délinquant ? — Projet de loi C-16, art. 87 invoqué — Application rétroactive retenue | Constitution — Charte canadienne — Peine la moins sévère — Al. 11i) de la Charte, exercice comparatif de sévérité — R. c. Shepard, R. c. Friesen cités — Une peine d’emprisonnement avec sursis peut-elle découler de l’al. 11i) malgré l’art. 718.4 C.cr. ? — Peine la plus douce limitée à la peine prévue par le législateur — Prétention rejetée | Constitution —…",
-"questions": "L’entrée en vigueur de l’art. 718.4 C.cr. rend-elle la requête fondée sur l’art. 12 de la Charte sans objet? La requête permet-elle une déclaration d’inopérabilité malgré l’art. 718.4 C.cr.? L’art. 718.4 C.cr. est-il applicable rétroactivement au cas du délinquant? Une peine d’emprisonnement avec sursis peut-elle découler de l’al. 11i) malgré l’art. 718.4 C.cr.?",
-"resultat": "Requête en rejet sommaire accueillie; Prétention rejetée",
+"questions": "L'entrée en vigueur de l'art. 718.4 C.cr. rend-elle sans objet la requête fondée sur l'art. 12 de la Charte concernant la peine minimale obligatoire pour contact sexuel ? L'art. 718.4 C.cr. s'applique-t-il immédiatement au cas du délinquant ?",
+"resultat": "La requête en rejet sommaire présentée par le PGQ a été accueillie.",
 "dispositions": "Art. 151b) C.cr., culpabilité par voie sommaire; Charte canadienne; Art. 12 de la Charte, peine minimale obligatoire; Art. 718.4 C.cr., absence de disposition transitoire expresse",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (contact sexuel). Éléments de contexte : peine minimale obligatoire et demande de déclaration d’inopérabilité; rejet sommaire demandé par le PGQ; droits et libertés.",
-"motifs": "Scénarios hypothétiques raisonnablement prévisibles non soulevés. Application rétroactive retenue. Jurisprudence appliquée : R. c. Shepard; R. c. Friesen.",
+"faits": "M. Lord était accusé de contact sexuel en vertu de l'art. 151b) du Code criminel, entraînant une peine minimale obligatoire contestée sous l'angle de l'art. 12 de la Charte. La poursuite et le Procureur général du Québec ont demandé le rejet sommaire de la requête en inopérabilité en invoquant l'application immédiate de l'art. 718.4 C.cr.",
+"motifs": "Le tribunal a accueilli la requête en rejet sommaire présentée par le PGQ en concluant que la modification législative rendait la contestation fondée sur l'art. 12 de la Charte sans objet et dépourvue de toute chance de succès. S'appuyant notamment sur R. c. Shepard et R. c. Friesen, le tribunal a retenu l'application rétroactive de l'art. 718.4 C.cr. en l'absence de disposition transitoire expresse, tout en rejetant la prétention voulant qu'une peine d'emprisonnement avec sursis puisse découler de l'al. 11i) de la Charte.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -681,7 +689,14 @@
 "Sursis",
 "Peine minimale obligatoire"
 ],
-"sujets_cle": "b39718103aad3e128c966c49bd"
+"sujets_cle": "b39718103adce806f98889062b",
+"en": {
+"questions": "Does the entry into force of s. 718.4 of the Criminal Code render moot the application based on s. 12 of the Charter regarding the mandatory minimum sentence for sexual interference? Does s. 718.4 of the Criminal Code apply immediately to the offender's case?",
+"faits": "Mr. Lord was charged with sexual interference under s. 151(b) of the Criminal Code, carrying a mandatory minimum sentence challenged under s. 12 of the Charter. The Crown and the Attorney General of Quebec sought the summary dismissal of the application for inoperability, invoking the immediate application of s. 718.4 of the Criminal Code.",
+"motifs": "The court granted the Attorney General of Quebec's application for summary dismissal, concluding that the legislative amendment rendered the challenge under s. 12 of the Charter moot and without any chance of success. Relying notably on R. v. Shepard and R. v. Friesen, the court held that s. 718.4 of the Criminal Code applied retroactively in the absence of an express transitional provision, while rejecting the argument that a conditional sentence could flow from s. 11(i) of the Charter.",
+"resultat": "The application for summary dismissal brought by the AGQ was granted."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -689,21 +704,28 @@
 "reference": "2026 QCCQ 7838",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-04",
-"resume": "La Cour du Québec se prononce en matière d’immobilisation sur chemin à accès limité (absence de lave-glace, cas de nécessité écarté). Éléments de contexte : déclaration de culpabilité prononcée.",
+"resume": "M. Balde était accusé d'avoir immobilisé son véhicule sur un chemin à accès limité en violation de l'article 386 du Code de la sécurité routière, dans une affaire où il invoquait l'absence de lave-glace et l'absence de pancarte d'interdiction.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7838/2026qccq7838.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7838",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Immobilisation sur chemin à accès limité — Code de la sécurité routière, art. 386 — Code de la sécurité routière, art. 288 — L’immobilisation dans une bretelle de sortie viole-t-elle l’art. 386? — Absence de lave-glace, cas de nécessité écarté — Absence de pancarte, interdiction applicable — Infraction prouvée hors de tout doute raisonnable — Déclaration de culpabilité prononcée",
-"questions": "L’immobilisation dans une bretelle de sortie viole-t-elle l’art. 386?",
-"resultat": "",
+"questions": "L'immobilisation d'un véhicule dans une bretelle de sortie constitue-t-elle une infraction à l'article 386 du Code de la sécurité routière, et le cas de nécessité fondé sur l'absence de lave-glace peut-il être retenu?",
+"resultat": "Une déclaration de culpabilité a été prononcée à l'encontre de l'accusé.",
 "dispositions": "Code de la sécurité routière; Code de la sécurité routière, art. 386; Code de la sécurité routière, art. 288",
-"faits": "La Cour du Québec se prononce en matière d’immobilisation sur chemin à accès limité (absence de lave-glace, cas de nécessité écarté). Éléments de contexte : déclaration de culpabilité prononcée.",
-"motifs": "Absence de lave-glace, cas de nécessité écarté. Absence de pancarte, interdiction applicable. Infraction prouvée hors de tout doute raisonnable.",
+"faits": "M. Balde était accusé d'avoir immobilisé son véhicule sur un chemin à accès limité en violation de l'article 386 du Code de la sécurité routière, dans une affaire où il invoquait l'absence de lave-glace et l'absence de pancarte d'interdiction.",
+"motifs": "Le tribunal a écarté le cas de nécessité fondé sur l'absence de lave-glace et a conclu que l'interdiction prévue à l'article 386 s'appliquait malgré l'absence de pancarte. La poursuite a ainsi prouvé l'infraction hors de tout doute raisonnable au regard des dispositions du Code de la sécurité routière.",
 "domaine": "penal",
 "route": true,
 "sujets": [],
-"sujets_cle": "b39718103a7bb2cc1fca0f478e"
+"sujets_cle": "b39718103ac28e7b3060bea488",
+"en": {
+"questions": "Does the stopping of a vehicle on a limited access highway violate section 386 of the Highway Safety Code, and can the defense of necessity based on a lack of windshield washer fluid be accepted?",
+"faits": "Mr. Balde was charged with stopping his vehicle on a limited access highway in violation of section 386 of the Highway Safety Code, in a case where he raised the absence of windshield washer fluid and the lack of a prohibitive sign.",
+"motifs": "The court dismissed the defense of necessity based on the lack of windshield washer fluid and concluded that the prohibition under section 386 applied despite the absence of a sign. The prosecution thus proved the offense beyond a reasonable doubt under the provisions of the Highway Safety Code.",
+"resultat": "A finding of guilt was entered against the accused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -711,17 +733,17 @@
 "reference": "2026 QCCQ 7832",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-03",
-"resume": "La Cour du Québec se prononce en matière de fiscalité (infractions fiscales). Éléments de contexte : obtention ou tentative d’obtenir un remboursement de TVQ sans droit; aveuglement volontaire, rôle de « mule »; dissuasion générale et spécifique privilégiée.",
+"resume": "M. Calderon Ardila est accusé d'avoir obtenu ou tenté d'obtenir sans droit des remboursements de TVQ et de TPS en agissant comme « mule » par aveuglement volontaire, en violation de la Loi sur l'administration fiscale et de la Loi sur la taxe d'accise.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7832/2026qccq7832.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7832",
 "trouve_le": "2026-12-23",
 "source_resume": "Fiscalité — Infractions fiscales — Sentence — Loi sur l’administration fiscale, art. 62(1)f) et 63 — Obtention ou tentative d’obtenir un remboursement de TVQ sans droit — Aveuglement volontaire, rôle de « mule » — Peine proportionnelle à la gravité et à la responsabilité? — Dissuasion générale et spécifique privilégiée — Incarcération imposée | Fiscalité — Taxe fédérale — Sentence — Loi sur la taxe d’accise, art. 327(1)d) — Obtention ou tentative d’obtenir un remboursement de TPS sans droit — Amende calculée sur le montant éludé — L’amende devait-elle être fixée à 100 % plutôt qu’au minimum? — Harmonisation avec Agence du revenu du Québec c. Hamza — Amende imposée | Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement — Code criminel, art. 718 — Distinction infraction pénale et infraction criminelle — Ste-Marie c. Autorité des marchés financiers — Fraude fiscale de grande importance, facteurs aggravants dominants — L’emprisonnement ferme s’imposait-il en l’absence de circonstances particulières? — Emprisonnement imposé | Fiscalité — Peines et amendes — Concurrence — Agence du revenu du Québec c. Hamza — Drouin c. Agence du revenu du Québec — Montant remboursé ou éludé, caractère répété — Peines concurrentes entre dossier provincial et dossier fédéral? — Amendes minimales et pourcentage retenus — Peines concurrentes ordonnées",
-"questions": "Peine proportionnelle à la gravité et à la responsabilité? L’amende devait-elle être fixée à 100 % plutôt qu’au minimum? L’emprisonnement ferme s’imposait-il en l’absence de circonstances particulières? Peines concurrentes entre dossier provincial et dossier fédéral?",
-"resultat": "Incarcération imposée; Amende imposée; Emprisonnement imposé; Peines concurrentes ordonnées",
+"questions": "Quelle peine, incluant l'emprisonnement et le calcul des amendes, doit être imposée pour des infractions d'obtention sans droit de remboursements de TVQ et de TPS commises par aveuglement volontaire dans le cadre d'une fraude fiscale de grande importance?",
+"resultat": "Une peine d'emprisonnement et des amendes concurrentes ont été imposées à l'accusé.",
 "dispositions": "Loi sur l’administration fiscale, art. 62(1)f) et 63; Loi sur la taxe d’accise, art. 327(1)d); Code criminel, art. 718",
-"faits": "La Cour du Québec se prononce en matière de fiscalité (infractions fiscales). Éléments de contexte : obtention ou tentative d’obtenir un remboursement de TVQ sans droit; aveuglement volontaire, rôle de « mule »; dissuasion générale et spécifique privilégiée.",
-"motifs": "Fraude fiscale de grande importance, facteurs aggravants dominants. Amendes minimales et pourcentage retenus. Jurisprudence appliquée : Québec c. Hamza; Ste-Marie c. Autorité des marchés financiers; Drouin c. Agence du revenu du Québec.",
+"faits": "M. Calderon Ardila est accusé d'avoir obtenu ou tenté d'obtenir sans droit des remboursements de TVQ et de TPS en agissant comme « mule » par aveuglement volontaire, en violation de la Loi sur l'administration fiscale et de la Loi sur la taxe d'accise.",
+"motifs": "Le tribunal applique les principes de détermination de la peine de l'article 718 du Code criminel en privilégiant la dissuasion générale et spécifique, tout en tenant compte de la gravité objective, de la responsabilité, des facteurs aggravants dominants et de la jurisprudence pertinente pour fixer l'emprisonnement ferme et les amendes.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -730,7 +752,8 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa766543aa7236594"
+"sujets_cle": "b39718103afb56c9315d4408f0",
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -738,17 +761,17 @@
 "reference": "2026 QCCQ 7944",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-21",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (proportionnalité). Éléments de contexte : utilisation d’un couteau; danger pour la sécurité de la communauté; risque de récidive, rapport présentenciel mitigé.",
+"resume": "M. Da Costa a comparu pour des accusations criminelles incluant des voies de fait graves et une agression armée commises à l'aide d'un couteau. Lors de l'audience sur la peine, le Tribunal a examiné un exposé conjoint des faits, un enregistrement vidéo et un appel 911, en contraste avec les contradictions du délinquant sur sentence.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7944/2026qccq7944.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7944",
 "trouve_le": "2026-12-23",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Proportionnalité — Code criminel, art. 268, art. 267a), art. 718.1 — Gravité subjective, culpabilité morale élevée — Utilisation d’un couteau — Facteurs aggravants et atténuants — Quelle peine juste et proportionnée pour des voies de fait graves et une agression armée ? — Emprisonnement ferme, probation ordonnée | Procédure — Peine — Emprisonnement avec sursis — Code criminel, art. 742.1 — Danger pour la sécurité de la communauté — Risque de récidive, rapport présentenciel mitigé — Bélanger-Vermette c. R., Caron c. R. — L’emprisonnement avec sursis répond-il aux objectifs de dénonciation et de dissuasion ? — Emprisonnement avec sursis écarté | Preuve — Audience sur la peine — Appréciation de la preuve — Exposé conjoint des faits — Enregistrement vidéo, appel 911 — Contradictions du délinquant sur sentence — Le Tribunal peut-il retenir la version de l’exposé conjoint plutôt que le témoignage du délinquant ? — Faits déterminants retenus, version du délinquant non retenue | Procédure — Peine — Concours des peines et ordonnances — Code criminel, art. 718.3 — Peines concurrentes, même incident — Probation, interdits de contact et de possession d’armes — Code criminel, art. 487.051(1), art. 743.21(1), art. 109(1) — La peine sur l’agression armée doit-elle être concurrente ? — Peines concurrentes, ordonnances imposées",
-"questions": "Quelle peine juste et proportionnée pour des voies de fait graves et une agression armée? L’emprisonnement avec sursis répond-il aux objectifs de dénonciation et de dissuasion? Le Tribunal peut-il retenir la version de l’exposé conjoint plutôt que le témoignage du délinquant? La peine sur l’agression armée doit-elle être concurrente?",
-"resultat": "probation ordonnée; Emprisonnement avec sursis; Emprisonnement avec sursis écarté; ordonnances imposées",
+"questions": "Quelle peine juste et proportionnée convient pour des voies de fait graves et une agression armée? L'emprisonnement avec sursis répond-il aux objectifs de dénonciation et de dissuasion? Le Tribunal peut-il retenir la version de l'exposé conjoint plutôt que le témoignage du délinquant? La peine sur l'agression armée doit-elle être concurrente?",
+"resultat": "Emprisonnement ferme et probation ordonnée, peines concurrentes et ordonnances imposées.",
 "dispositions": "Code criminel, art. 268, art. 267a), art. 718.1; Code criminel, art. 742.1; Code criminel, art. 718.3; Code criminel, art. 487.051(1), art. 743.21(1), art. 109(1)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (proportionnalité). Éléments de contexte : utilisation d’un couteau; danger pour la sécurité de la communauté; risque de récidive, rapport présentenciel mitigé.",
-"motifs": "Gravité subjective, culpabilité morale élevée. Facteurs aggravants et atténuants. Appréciation de la preuve. Faits déterminants retenus, version du délinquant non retenue. Jurisprudence appliquée : Bélanger-Vermette c. R.",
+"faits": "M. Da Costa a comparu pour des accusations criminelles incluant des voies de fait graves et une agression armée commises à l'aide d'un couteau. Lors de l'audience sur la peine, le Tribunal a examiné un exposé conjoint des faits, un enregistrement vidéo et un appel 911, en contraste avec les contradictions du délinquant sur sentence.",
+"motifs": "Le Tribunal a évalué la gravité subjective et la culpabilité morale élevée de l'accusé, ainsi que les facteurs aggravants et atténuants conformément aux articles 268, 267 a) et 718.1 du Code criminel. L'emprisonnement avec sursis, régi par l'article 742.1, a été écarté en raison du danger pour la sécurité de la communauté et du risque de récidive appuyé par un rapport présentenciel mitigé, en application de la jurisprudence. Le Tribunal a préféré l'exposé conjoint des faits au témoignage de l'accusé et a ordonné des peines concurrentes en vertu de l'article 718.3.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -763,7 +786,14 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a3922f32af8bb44d1"
+"sujets_cle": "b39718103a1c2a38ef31474bc6",
+"en": {
+"questions": "What is a just and proportionate sentence for aggravated assault and armed assault? Does a conditional sentence meet the objectives of denunciation and deterrence? Can the Court accept the version in the joint statement of facts rather than the offender's testimony? Should the sentence for armed assault be concurrent?",
+"faits": "Mr. Da Costa faced criminal charges including aggravated assault and armed assault committed using a knife. During the sentencing hearing, the Court examined a joint statement of facts, a video recording, and a 911 call, alongside the offender's contradictory testimony on sentence.",
+"motifs": "The Court assessed the subjective gravity and high moral culpability of the accused, as well as aggravating and mitigating factors pursuant to sections 268, 267(a), and 718.1 of the Criminal Code. A conditional sentence under section 742.1 was rejected due to the danger to the community and the risk of recidivism supported by a mixed pre-sentence report, applying the relevant jurisprudence. The Court relied on the joint statement of facts instead of the offender's testimony and ordered concurrent sentences pursuant to section 718.3.",
+"resultat": "Custodial sentence and probation ordered, concurrent sentences and ancillary orders imposed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "presse",
@@ -1815,17 +1845,17 @@
 "reference": "2026 QCCQ 7533",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-12-04",
-"resume": "La Cour du Québec se prononce en matière d’harcèlement criminel (communications répétées envers des ex-belles-filles). Éléments de contexte : crainte pour la sécurité psychologique et émotionnelle; communications répétées par télécommunication; absence d’excuse légitime et intention spécifique.",
+"resume": "L'accusé était accusé de harcèlement criminel, de communications harcelantes par télécommunication et de voies de fait pour avoir poussé la plaignante dans le dos et avoir eu des communications répétées envers ses ex-belles-filles, provoquant une crainte pour leur sécurité psychologique et émotionnelle. L'accusé a nié les gestes reprochés et a présenté une version contradictoire lors de son témoignage, tandis que la poursuite s'est appuyée sur les plaintes des victimes.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7533/2026qccq7533.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7533",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Harcèlement criminel — C. cr., art. 264 — Communications répétées envers des ex-belles-filles — Crainte pour la sécurité psychologique et émotionnelle — La crainte était-elle objectivement raisonnable dans les circonstances ? — Lamontagne, J.A. c. R. appliqués — Doute raisonnable sur les éléments de l’infraction — Acquittement | Infractions criminelles et réglementaires — Communications harcelantes — C. cr., art. 372(3) — Communications répétées par télécommunication — Absence d’excuse légitime et intention spécifique — L’absence d’excuse légitime et l’intention de harceler sont-elles prouvées ? — Manrique c. R. considéré — Doute raisonnable sur l’intention et la justification — Acquittement | Preuve — Appréciation — Crédibilité et fiabilité — R. c. W.(D.) — Témoignage de l’accusé, versions contradictoires — Le témoignage de l’accusé soulève-t-il un doute raisonnable ? — Lemire-Tousignant c. R., R. c. Dinardo cités — Ouï-dire écarté quant à la véracité — Acquittement | Infractions criminelles et réglementaires — Voies de fait — Versions contradictoires — Plainte d’une poussée dans le dos — La poursuite a-t-elle prouvé les voies de fait hors de tout doute raisonnable ? — Négation maintenue, contre-interrogatoire non significatif — Doute raisonnable sur le geste reproché — Acquittement",
-"questions": "La crainte était-elle objectivement raisonnable dans les circonstances? L’absence d’excuse légitime et l’intention de harceler sont-elles prouvées? Le témoignage de l’accusé soulève-t-il un doute raisonnable? La poursuite a-t-elle prouvé les voies de fait hors de tout doute raisonnable?",
-"resultat": "Acquittement; Négation maintenue",
+"questions": "L'accusé a-t-il commis un harcèlement criminel et des communications harcelantes par des communications répétées envers ses ex-belles-filles en inspirant une crainte raisonnable pour leur sécurité, et a-t-il commis des voies de fait en poussant la plaignante dans le dos, compte tenu des versions contradictoires et de la preuve présentée ?",
+"resultat": "L'accusé a été acquitté de l'ensemble des chefs d'accusation.",
 "dispositions": "C. cr., art. 264; C. cr., art. 372(3)",
-"faits": "La Cour du Québec se prononce en matière d’harcèlement criminel (communications répétées envers des ex-belles-filles). Éléments de contexte : crainte pour la sécurité psychologique et émotionnelle; communications répétées par télécommunication; absence d’excuse légitime et intention spécifique.",
-"motifs": "Doute raisonnable sur les éléments de l’infraction. Doute raisonnable sur l’intention et la justification. Crédibilité et fiabilité. Doute raisonnable sur le geste reproché. Jurisprudence appliquée : J.A. c. R. appliqués; Manrique c. R. considéré; R. c. W.(D.); Lemire-Tousignant c. R.",
+"faits": "L'accusé était accusé de harcèlement criminel, de communications harcelantes par télécommunication et de voies de fait pour avoir poussé la plaignante dans le dos et avoir eu des communications répétées envers ses ex-belles-filles, provoquant une crainte pour leur sécurité psychologique et émotionnelle. L'accusé a nié les gestes reprochés et a présenté une version contradictoire lors de son témoignage, tandis que la poursuite s'est appuyée sur les plaintes des victimes.",
+"motifs": "Le tribunal a analysé la crédibilité et la fiabilité des témoignages selon les principes de l'arrêt R. c. W.(D.) et a écarté le ouï-dire quant à la véracité, tout en appliquant les critères jurisprudentiels relatifs à l'absence d'excuse légitime, à l'intention spécifique et au caractère objectivement raisonnable de la crainte. Jugeant que les versions contradictoires et le témoignage de l'accusé soulevaient un doute raisonnable quant aux éléments essentiels des infractions et au geste reproché, le tribunal a conclu que la poursuite n'avait pas acquitté son fardeau de preuve hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1834,7 +1864,14 @@
 "Voies de fait",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103ac597b16bf492d366"
+"sujets_cle": "b39718103a206e139da38633d7",
+"en": {
+"questions": "Did the accused commit criminal harassment and harassing communications through repeated communications towards his former stepdaughters instilling a reasonable fear for their safety, and did he commit an assault by pushing the complainant in the back, given the contradictory versions and the evidence presented?",
+"faits": "The accused was charged with criminal harassment, harassing communications by telecommunication, and assault for pushing the complainant in the back and engaging in repeated communications towards his former stepdaughters, causing fear for their psychological and emotional safety. The accused denied the alleged acts and presented a contradictory version during his testimony, while the Crown relied on the complaints of the victims.",
+"motifs": "The court analyzed the credibility and reliability of the testimony in accordance with the principles in R. v. W.(D.) and excluded hearsay as to truth, while applying the jurisprudential criteria concerning the absence of lawful excuse, specific intent, and the objectively reasonable nature of the fear. Concluding that the contradictory versions and the accused's testimony raised a reasonable doubt regarding the essential elements of the offenses and the alleged act, the court held that the Crown failed to discharge its burden of proof beyond a reasonable doubt.",
+"resultat": "The accused was acquitted on all counts."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -1842,17 +1879,17 @@
 "reference": "2026 QCCQ 7519",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-24",
-"resume": "La Cour du Québec se prononce en matière de communication de la preuve (scission de la preuve). Éléments de contexte : contre-interrogatoire de l’accusé avec des textos non divulgués; droit de connaître la preuve avant d’y répondre; reply or rebuttal evidence, mesure exceptionnelle.",
+"resume": "L'accusé fait face à des accusations criminelles dans une instance où la poursuite a tenté d'utiliser des textos non divulgués lors du contre-interrogatoire, ce qui a soulevé des objections quant au droit de connaître la preuve et à l'équité du procès.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7519/2026qccq7519.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7519",
 "trouve_le": "2026-12-22",
 "source_resume": "Procédure — Communication de la preuve — Scission de la preuve — Contre-interrogatoire de l’accusé avec des textos non divulgués — Droit de connaître la preuve avant d’y répondre — R. c. Stinchcombe — R. c. G. (S.G.) — Le poursuivant peut-il utiliser ces textos après le début de la défense ? — Objection accueillie, Contre-interrogatoire interdit | Preuve — Contre-preuve — Question incidente — Reply or rebuttal evidence, mesure exceptionnelle — R. c. Krause — R. c. Aalders — R. v. MacIsaac — La preuve matérielle sert-elle à renforcer ou corroborer une preuve déjà présentée ? — Le poursuivant est-il lié par la réponse sur une question périphérique ? — Demande de contre-preuve rejetée | Droits et libertés — Charte canadienne des droits et libertés — Procès équitable — Charte, art. 7 — Charte, art. 11d) — Défense pleine et entière — Droit de ne pas être mobilisé contre soi-même — L’utilisation tardive des textos compromet-elle l’équité du procès ? — Préjudice réel, surprise et effet préjudiciable excédant la valeur probante — Objection accueillie, Usage des textos interdit",
-"questions": "Le poursuivant peut-il utiliser ces textos après le début de la défense? La preuve matérielle sert-elle à renforcer ou corroborer une preuve déjà présentée? Le poursuivant est-il lié par la réponse sur une question périphérique? L’utilisation tardive des textos compromet-elle l’équité du procès?",
-"resultat": "Objection accueillie; Demande de contre-preuve rejetée",
+"questions": "Le poursuivant peut-il utiliser des textos non divulgués pour contre-interroger l'accusé après le début de la défense, et une contre-preuve est-elle admissible pour renforcer une preuve déjà présentée ?",
+"resultat": "L'objection à l'utilisation des textos a été accueillie, le contre-interrogatoire à cet égard a été interdit et la demande de contre-preuve a été rejetée.",
 "dispositions": "Charte canadienne des droits et libertés; Charte, art. 7; Charte, art. 11d)",
-"faits": "La Cour du Québec se prononce en matière de communication de la preuve (scission de la preuve). Éléments de contexte : contre-interrogatoire de l’accusé avec des textos non divulgués; droit de connaître la preuve avant d’y répondre; reply or rebuttal evidence, mesure exceptionnelle.",
-"motifs": "Jurisprudence appliquée : R. c. Stinchcombe; R. c. G. (S.G.); R. c. Krause; R. c. Aalders.",
+"faits": "L'accusé fait face à des accusations criminelles dans une instance où la poursuite a tenté d'utiliser des textos non divulgués lors du contre-interrogatoire, ce qui a soulevé des objections quant au droit de connaître la preuve et à l'équité du procès.",
+"motifs": "Le tribunal a appliqué les principes de la communication de la preuve découlant de R. c. Stinchcombe, l'interdiction de la scission irrégulière de la preuve et les critères stricts régissant la contre-preuve selon R. c. Krause. L'utilisation tardive des textos compromet le droit à une défense pleine et entière et l'équité procédurale garantie par les articles 7 et 11 d) de la Charte canadienne des droits et libertés.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1860,7 +1897,14 @@
 "Preuve vidéo et numérique",
 "Communication de la preuve (Stinchcombe)"
 ],
-"sujets_cle": "b39718103a560c2d4780ca85db"
+"sujets_cle": "b39718103ac02fa80ccf207423",
+"en": {
+"questions": "Can the prosecutor use non-disclosed text messages to cross-examine the accused after the defence has begun, and is reply or rebuttal evidence admissible to bolster previously presented evidence?",
+"faits": "The accused is facing criminal charges in a proceeding where the Crown attempted to use non-disclosed text messages during cross-examination, raising objections regarding disclosure rights and trial fairness.",
+"motifs": "The court applied the disclosure principles from R. v. Stinchcombe, the prohibition against improper splitting of the case, and the strict criteria governing rebuttal evidence under R. v. Krause. The late use of text messages compromises the right to make a full answer and defence and trial fairness guaranteed by sections 7 and 11(d) of the Canadian Charter of Rights and Freedoms.",
+"resultat": "The objection to the use of the text messages was sustained, the cross-examination regarding them was prohibited, and the application for rebuttal evidence was dismissed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -1868,17 +1912,17 @@
 "reference": "2026 QCCQ 7520",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-11-23",
-"resume": "La Cour du Québec se prononce en matière de fraude (tentative). Éléments de contexte : risque de préjudice financier au moment de l’implication des accusés; déclaration extrajudiciaire écrite du plaignant décédé; nécessité admise, décès du déclarant.",
+"resume": "M. Mc Greevy-Purdy était accusé de fraude et de tentative de fraude envers le plaignant, lequel est décédé avant le procès. La poursuite a cherché à introduire une déclaration extrajudiciaire écrite du plaignant décédé, tandis que la défense a contesté la nature de l'infraction quant au risque de préjudice financier et au moment de l'implication des accusés.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq7520/2026qccq7520.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCQ 7520",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Fraude — Tentative — Code criminel, art. 380(1)b)(ii) — Risque de préjudice financier au moment de l’implication des accusés — Connaissance de l’acte prohibé et inférence raisonnable — Fraude consommée ou seulement tentative de fraude? — Application de Lezoka c. R. et Landry c. R. — Culpabilité retenue, Tentative de fraude déclarée | Preuve — Ouï-dire — Exception raisonnée — Déclaration extrajudiciaire écrite du plaignant décédé — Nécessité admise, décès du déclarant — Fiabilité substantive et corroboration des éléments importants — La déclaration présente-t-elle des garanties suffisantes de fiabilité substantive? — Analyse de R. c. Bradshaw, R. c. Charles, R. c. Khelawon et R. c. Khan — Déclaration admissible en preuve, Admission confirmée",
-"questions": "Fraude consommée ou seulement tentative de fraude? La déclaration présente-t-elle des garanties suffisantes de fiabilité substantive?",
-"resultat": "Admission confirmée",
+"questions": "La déclaration extrajudiciaire écrite du plaignant décédé est-elle admissible en preuve selon l'exception raisonnée du ouï-dire? L'accusé s'est-il rendu coupable d'une fraude consommée ou d'une tentative de fraude au sens de l'article 380(1)b)(ii) du Code criminel?",
+"resultat": "La déclaration extrajudiciaire a été déclarée admissible et la culpabilité de l'accusé a été retenue pour une tentative de fraude.",
 "dispositions": "Code criminel, art. 380(1)b)(ii)",
-"faits": "La Cour du Québec se prononce en matière de fraude (tentative). Éléments de contexte : risque de préjudice financier au moment de l’implication des accusés; déclaration extrajudiciaire écrite du plaignant décédé; nécessité admise, décès du déclarant.",
-"motifs": "Connaissance de l’acte prohibé et inférence raisonnable. Culpabilité retenue, Tentative de fraude déclarée. Jurisprudence appliquée : Lezoka c. R. et Landry c. R; R. c. Bradshaw; R. c. Charles; R. c. Khelawon et R. c. Khan.",
+"faits": "M. Mc Greevy-Purdy était accusé de fraude et de tentative de fraude envers le plaignant, lequel est décédé avant le procès. La poursuite a cherché à introduire une déclaration extrajudiciaire écrite du plaignant décédé, tandis que la défense a contesté la nature de l'infraction quant au risque de préjudice financier et au moment de l'implication des accusés.",
+"motifs": "Le tribunal a appliqué la jurisprudence relative à l'exception raisonnée du ouï-dire (notamment R. c. Bradshaw, R. c. Charles, R. c. Khelawon et R. c. Khan) en concluant que la nécessité était admise vu le décès du déclarant et que la déclaration présentait des garanties suffisantes de fiabilité substantive ainsi qu'une corroboration des éléments importants, ce qui a permis son admission. Par la suite, appliquant les principes de Lezoka c. R. et Landry c. R. sur la connaissance de l'acte prohibé et l'inférence raisonnable, le tribunal a retenu la culpabilité pour tentative de fraude.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1887,7 +1931,14 @@
 "Fraude",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ac9f65c101cc768ad"
+"sujets_cle": "b39718103ab0f7bef484878de0",
+"en": {
+"questions": "Is the deceased complainant's written out-of-court statement admissible into evidence under the principled exception to the hearsay rule? Is the accused guilty of a completed fraud or an attempted fraud under section 380(1)(b)(ii) of the Criminal Code?",
+"faits": "M. Mc Greevy-Purdy was charged with fraud and attempted fraud against the complainant, who passed away prior to the trial. The Crown sought to introduce a written out-of-court statement made by the deceased complainant, while the defense challenged the nature of the offense regarding the risk of financial prejudice and the timing of the accused's involvement.",
+"motifs": "The court applied the case law governing the principled exception to hearsay (notably R. v. Bradshaw, R. v. Charles, R. v. Khelawon, and R. v. Khan), concluding that necessity was established given the declarant's death and that the statement possessed sufficient guarantees of substantive reliability alongside corroboration of material elements, thereby rendering it admissible. Subsequently, applying the principles from Lezoka v. R. and Landry v. R. concerning knowledge of the prohibited act and reasonable inference, the court found the accused guilty of attempted fraud.",
+"resultat": "The out-of-court statement was ruled admissible and the accused was found guilty of attempted fraud."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
@@ -1895,17 +1946,17 @@
 "reference": "2026 QCCM 57",
 "tribunal": "Cour municipale",
 "date": "2026-11-17",
-"resume": "La cour municipale se prononce en matière d’omission de se conformer (ordre en vertu de l’art. 320.27). Éléments de contexte : cinq tentatives à l’ADA, souffle inadéquat; déclaration de culpabilité; pertinence de la preuve technique.",
+"resume": "Mme Ojo Carby était accusée d'omission de se conformer à un ordre de fournir des échantillons d'haleine en vertu de l'article 320.15(1) du Code criminel, après avoir effectué cinq tentatives inadéquates à l'appareil de détection approuvé. Elle a invoqué une excuse médicale en raison d'une pneumonie.",
 "url": "https://www.canlii.org/fr/qc/qccm/doc/2026/2026qccm57/2026qccm57.html",
 "source": "CanLII",
 "id": "decisions:2026 QCCM 57",
 "trouve_le": "2026-12-22",
 "source_resume": "Infractions criminelles et réglementaires — Code criminel, art. 320.15(1) — Omission de se conformer — Ordre en vertu de l’art. 320.27 — Cinq tentatives à l’ADA, souffle inadéquat — L’omission était-elle non équivoque malgré l’absence de refus verbal? — Analyse des circonstances, inférence de refus — Références à Turcotte c. R. et Huppé c. R. — Déclaration de culpabilité | Preuve — ADA — Pertinence de la preuve technique — Code « RCL », réinitialisation — Messages « FLOW LOW » et « FLOW INS » — La preuve du bon fonctionnement et de l’utilisation de l’ADA était-elle requise? — Distinction avec l’éthylomètre, absence de présomption — Appui sur Turcotte c. R. et Huppé c. R. — Preuve jugée non pertinente, Argument rejeté | Interprétation législative — Mens rea — Code criminel, art. 320.15(1) — « Sachant que l’ordre a été donné » — La mens rea exige-t-elle l’intention de refuser ou seulement la connaissance? — Analyse du texte et de l’objet après la Loi modifiant le Code — Références à R. c. Zora, Duchesne c. R. et R. v. Emereuwa — Mens rea établie, Thèse de la connaissance retenue | Procédure — Fardeau de preuve — Excuse raisonnable — Air de vraisemblance — Après l’abrogation de l’art. 794(2), qui doit réfuter l’excuse raisonnable et selon quelle norme? — Application de Bourbonnais-Rougeau c. R. et R. c. Cinous — Excuse médicale (pneumonie) écartée, crédibilité non retenue — Excuse réfutée hors de tout doute raisonnable, Défense rejetée",
-"questions": "L’omission était-elle non équivoque malgré l’absence de refus verbal? La preuve du bon fonctionnement et de l’utilisation de l’ADA était-elle requise? La mens rea exige-t-elle l’intention de refuser ou seulement la connaissance? Après l’abrogation de l’art. 794(2), qui doit réfuter l’excuse raisonnable et selon quelle norme?",
-"resultat": "Argument rejeté; Défense rejetée",
+"questions": "L'omission de se conformer à l'ordre en vertu de l'article 320.27 était-elle non équivoque malgré l'absence de refus verbal? La preuve du bon fonctionnement et de l'utilisation de l'appareil de détection approuvé (ADA) était-elle requise? La mens rea de l'infraction exige-t-elle l'intention de refuser ou seulement la connaissance? L'accusée a-t-elle soulevé un air de vraisemblance quant à une excuse raisonnable?",
+"resultat": "Déclaration de culpabilité prononcée à l'encontre de l'accusée.",
 "dispositions": "Code criminel, art. 320.15(1); Code « RCL », réinitialisation",
-"faits": "La cour municipale se prononce en matière d’omission de se conformer (ordre en vertu de l’art. 320.27). Éléments de contexte : cinq tentatives à l’ADA, souffle inadéquat; déclaration de culpabilité; pertinence de la preuve technique.",
-"motifs": "Analyse des circonstances, inférence de refus. Distinction avec l’éthylomètre, absence de présomption. Analyse du texte et de l’objet après la Loi modifiant le Code. Mens rea établie, Thèse de la connaissance retenue. Jurisprudence appliquée : Turcotte c. R. et Huppé c. R; R. c. Zora; Duchesne c. R. et R. v. Emereuwa; Bourbonnais-Rougeau c. R. et R. c. Cinous.",
+"faits": "Mme Ojo Carby était accusée d'omission de se conformer à un ordre de fournir des échantillons d'haleine en vertu de l'article 320.15(1) du Code criminel, après avoir effectué cinq tentatives inadéquates à l'appareil de détection approuvé. Elle a invoqué une excuse médicale en raison d'une pneumonie.",
+"motifs": "Le tribunal a conclu que l'omission était non équivoque et équivalait à un refus en analysant les circonstances globales, s'appuyant sur les arrêts Turcotte c. R. et Huppé c. R. Il a jugé non pertinente la preuve technique sur le fonctionnement de l'ADA en l'absence de présomption similaire à celle de l'éthylomètre. Se fondant sur R. c. Zora, le tribunal a établi que la mens rea requise est la connaissance et non l'intention spécifique de refuser. Enfin, appliquant R. c. Cinous et Bourbonnais-Rougeau c. R., la poursuite a réfuté hors de tout doute raisonnable l'excuse médicale invoquée, dont la crédibilité a été rejetée.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -1916,7 +1967,14 @@
 "Crédibilité (W.(D.))",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a116c70a9b45589b6"
+"sujets_cle": "b39718103adf148527d261f6ca",
+"en": {
+"questions": "Was the failure to comply with the order under section 320.27 unequivocal despite the absence of a verbal refusal? Was proof of the proper functioning and use of the approved screening device (ASD) required? Does the mens rea for the offense require an intent to refuse or merely knowledge? Did the accused raise an air of reality regarding a reasonable excuse?",
+"faits": "Mme Ojo Carby was charged with failing to comply with an order to provide breath samples under section 320.15(1) of the Criminal Code after making five inadequate breath attempts into an approved screening device. She raised a medical excuse of pneumonia.",
+"motifs": "The court concluded that the failure was unequivocal and amounted to a refusal based on the surrounding circumstances, relying on Turcotte v. R. and Huppé v. R. It held that technical evidence regarding the operation of the ASD was not required, distinguishing it from the breathalyzer presumption. Following R. v. Zora, the court established that the required mens rea is knowledge rather than a specific intent to refuse. Finally, applying R. v. Cinous and Bourbonnais-Rougeau v. R., the prosecution disproved the medical excuse beyond a reasonable doubt after the defense's credibility was rejected.",
+"resultat": "A finding of guilt was entered against the accused."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
