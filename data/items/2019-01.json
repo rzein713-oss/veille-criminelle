@@ -449,7 +449,15 @@
 "Charte 11 (délais)",
 "Appel"
 ],
-"sujets_cle": "b39718103aa3e8171a68f4ceba"
+"sujets_cle": "b39718103aa3e8171a68f4ceba",
+"suites": [
+{
+"ref": "2019 QCCA 1069",
+"titre": "Javanmardi c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2019/2019qcca1069/2019qcca1069.html"
+}
+],
+"contexte": "Procedure — Stays — Sentencing pending appeal — Motion for a stay pending the Supreme Court’s judgment — Whether sentencing hearing should proceed before appeal determination — Supreme Court Act, s. 65 referenced — Possibility of acquittal or new trial considered — Sentencing would be a waste of time if appeal allowed — Stay of sentencing hearing granted | Procedure — Interlocutory orders — Variat"
 },
 {
 "col": "decisions",
@@ -828,12 +836,17 @@
 "sujets_cle": "b39718103a7b693909cc1d2af3",
 "suites": [
 {
+"ref": "2019 QCCA 1119",
+"titre": "Badaro c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1119/2019qcca1119.html"
+},
+{
 "ref": "2020 QCCA 164",
 "titre": "Badaro c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca164/2020qcca164.html"
 }
 ],
-"contexte": "Procédure — Appel criminel — Gestion de l’instance — Requête en modification des conditions de mise en liberté — Règles de la Cour d’appel du Québec en matière criminelle, art. 47 et suiv. — Informations manquantes, requête modifiée annoncée — La Cour peut-elle remettre la requête en attendant une version complète? — Renvois aux décisions antérieures sur la même mise en liberté — Requête remise | "
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Modification des conditions — Art. 679 C.cr. — Respect des conditions antérieures — La modification demandée respecte-t-elle l’art. 679 C.cr.? — Équilibre des conditions préservé — Sécurité du public et confiance en l’administration de la justice non compromises — Requête non contestée par la poursuivante — Requête accueillie,  — Procédure — Appel criminel — Gestion de l’instance — Requête en modification des conditions de mise en liberté — Règles de la Cour d’appel du Québec en matière criminelle, art. 47 et suiv. — Informations manquantes, requête modifiée annoncée — La Cour peut-elle remettre la requête en attendant une version complète? — Renvois aux décisions antérieures sur la même mise en liberté — Requête remise | "
 },
 {
 "col": "decisions",
@@ -856,6 +869,11 @@
 "domaine": "criminel",
 "route": false,
 "suites": [
+{
+"ref": "2019 QCCA 1447",
+"titre": "Yombo c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1447/2019qcca1447.html"
+},
 {
 "ref": "2019 QCCA 1934",
 "titre": "Yombo c. R.",
@@ -907,7 +925,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca850/2026qcca850.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Désignation d’avocat — Compétence — La Cour d’appel peut‑elle désigner un avocat pour des démarches à la Cour suprême? — Portée respective des art. 684 C.cr. et 694.1 C.cr. — Procédure préliminaire ou accessoire à un appel devant la Cour suprême — Demande devant l’instance compétente rappelée — Requête dirigée au mauvais forum — Requête rejetée | Infractions criminel — Procédure — Mise en liberté en appel — Critères de l’art. 679 C.cr. — La mise en liberté en attendant l’appel devait-elle être accordée? — Fardeau de l’appelant non rencontré — Intérêt public et conformité à l’ordonnance non démontrés — Arguments déjà plaidés et écartés — Référence aux analyses antérieures retenues — Application de l’art. 679 C.cr. confirmée — Demande de mise en liberté rejetée |  — Infractions criminelles et réglementaires — Appel — Délinquant à contrôler — Code criminel, art. 753.1(1), 753.1(3) — Ordre procédural, peine minimale et surveillance de longue durée — Peut-on confirmer la déclaration malgré des peines individuelles sous deux ans? — Wust, Sipos, Hall et H.P.W. appliqués — Totalité des peines retenue — Requête pour preuve nouvelle rejetée — Permission d’appel",
+"contexte": "Procédure — Appel criminel — Assistance d’un avocat — Code criminel, art. 684(1) — Nomination d’un avocat pour une demande de révision de la mise en liberté — L’assistance est-elle justifiée pour mener la révision? — Indigence reconnue, détention en cours — Complexité accrue par l’ordonnance préalable de la juge en chef — Références à Yombo c. R. — Requête accueillie | Infractions criminelles et r — Procédure — Appels criminels — Désignation d’avocat — Compétence — La Cour d’appel peut‑elle désigner un avocat pour des démarches à la Cour suprême? — Portée respective des art. 684 C.cr. et 694.1 C.cr. — Procédure préliminaire ou accessoire à un appel devant la Cour suprême — Demande devant l’instance compétente rappelée — Requête dirigée au mauvais forum — Requête rejetée | Infractions criminel — Procédure — Mise en liberté en appel — Critères de l’art. 679 C.cr. — La mise en liberté en attendant l’appel devait-elle être accordée? — Fardeau de l’appelant non rencontré — Intérêt public et conformité à l’ordonnance non démontrés — Arguments déjà plaidés et écartés — Référence aux analyses antérieures retenues — Application de l’art. 679 C.cr. confirmée — Demande de mise en liberté reje",
 "sujets": [
 "Appel",
 "Violence conjugale",
@@ -2192,7 +2210,15 @@
 "Violence conjugale",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103a2c3f2f7e27b39562"
+"sujets_cle": "b39718103a2c3f2f7e27b39562",
+"suites": [
+{
+"ref": "2019 QCCA 1123",
+"titre": "Y.Z. c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2019/2019qcca1123/2019qcca1123.html"
+}
+],
+"contexte": "Procedure — Criminal appeals — Extension of time — Criminal Code, s. 678(2) — Whether to extend the 30‑day time limit under s. 23 of the Rules — Three cumulative conditions intention diligence arguable grounds applied with flexibility — Factors from R. v. Roberge considered — Intention and diligence met but arguable grounds absent — Extension refused | Procedure — Criminal appeals — Leave to appea"
 },
 {
 "col": "decisions",
@@ -2392,7 +2418,15 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ab64e65954806975f"
+"sujets_cle": "b39718103ab64e65954806975f",
+"suites": [
+{
+"ref": "2019 QCCS 4404",
+"titre": "Ville de Blainville c. Faucher",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2019/2019qccs4404/2019qccs4404.html"
+}
+],
+"contexte": "Droits et libertés — Détention et information — Art. 10 a) — Début de la détention lors de la demande de sortir du véhicule — Devoir d’informer des motifs dès la formation des soupçons — R. c. Suberu, R. c. Grant cités — Les policiers devaient-ils informer immédiatement des motifs de la détention? — Obligation d’information non respectée — Appel rejeté | Droits et libertés — Droit à l’avocat — Art"
 },
 {
 "col": "decisions",
@@ -2726,7 +2760,15 @@
 "Dossiers de tiers (O'Connor/Mills)",
 "Appel"
 ],
-"sujets_cle": "b39718103aeac25ad5e96ae11d"
+"sujets_cle": "b39718103aeac25ad5e96ae11d",
+"suites": [
+{
+"ref": "2019 CSC 23",
+"titre": "R. c. D'Amico",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2019/2019csc23/2019csc23.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Droit criminel — Appels — Rejet unanime en Cour d’appel — Avis d’appel de plein droit invoqué — Requête en cassation par la Couronne — La Cour suprême peut-elle casser l’avis d’appel de plein droit? — Code criminel, art. 691(1)a) — Requête accueillie | Procédure — Cour suprême du Canada — Requête en cassation — Appel de plein droit — Cassation de l’avis "
 },
 {
 "col": "decisions",
