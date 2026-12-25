@@ -1652,18 +1652,18 @@
 "reference": "2026 QCCQ 4547",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-21",
-"resume": "La Cour du Québec se prononce en matière de peine (emprisonnement dans la collectivité). Éléments de contexte : possession simple en cellule; stupéfiants trouvés lors d’une fouille; positions divergentes du ministère public et de la défense.",
+"resume": "M. Côté a été trouvé en possession simple de stupéfiants lors d'une fouille de sa cellule alors qu'il était incarcéré. Le ministère public et la défense ont présenté des positions divergentes sur la peine, la poursuite réclamant l'incarcération en institution et la défense invoquant le cheminement positif de l'accusé.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4547/2026qccq4547.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4547",
 "trouve_le": "2026-09-21",
 "source_resume": "Infractions criminelles et réglementaires — Peine — Emprisonnement dans la collectivité — Possession simple en cellule — Stupéfiants trouvés lors d’une fouille — La peine doit-elle être purgée en institution plutôt que dans la collectivité? — Positions divergentes du ministère public et de la défense — Message de dissuasion en milieu carcéral — Emprisonnement dans la collectivité imposé | Infractions criminelles et réglementaires — Peine — Sursis — Peine à purger en institution ou dans la collectivité — Risque pour le personnel et les détenus — Le tribunal devait-il privilégier une peine en cellule malgré un cheminement positif? — Réhabilitation invoquée, pari du respect des conditions — Incarcération en cas de bris — Peine dans la collectivité ordonnée | Infractions criminelles et réglementaires — Détermination de la peine — Dissuasion et réhabilitation — Présence de stupéfiants en prison — Conséquences négatives, violence en établissement — La gravité de la consommation en prison commande-t-elle un accent particulier sur la dissuasion? — Objectifs du droit criminel rappelés — Message envoyé aux personnes qui s’y impliquent — Dissuasion affirmée, peine dans la collectivité retenue | Infractions criminelles et réglementaires — Détermination de la peine — Facteurs personnels — Rapport présentenciel positif — Progrès, mobilisation, désir de changement — Le rapport présentenciel et le suivi en libération conditionnelle justifient-ils d’éviter une nouvelle incarcération? —…",
-"questions": "La peine doit-elle être purgée en institution plutôt que dans la collectivité? Le tribunal devait-il privilégier une peine en cellule malgré un cheminement positif? La gravité de la consommation en prison commande-t-elle un accent particulier sur la dissuasion?",
-"resultat": "Emprisonnement dans la collectivité imposé; Sursis; Peine dans la collectivité ordonnée",
+"questions": "La peine pour la possession simple de stupéfiants trouvés en cellule doit-elle être purgée en institution plutôt que dans la collectivité, eu égard aux objectifs de dissuasion et à la réhabilitation de l'accusé?",
+"resultat": "Le tribunal ordonne une peine d'emprisonnement à purger dans la collectivité.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière de peine (emprisonnement dans la collectivité). Éléments de contexte : possession simple en cellule; stupéfiants trouvés lors d’une fouille; positions divergentes du ministère public et de la défense.",
-"motifs": "Conséquences négatives, violence en établissement. Dissuasion affirmée, peine dans la collectivité retenue.",
+"faits": "M. Côté a été trouvé en possession simple de stupéfiants lors d'une fouille de sa cellule alors qu'il était incarcéré. Le ministère public et la défense ont présenté des positions divergentes sur la peine, la poursuite réclamant l'incarcération en institution et la défense invoquant le cheminement positif de l'accusé.",
+"motifs": "Bien que la présence de stupéfiants en milieu carcéral engendre de la violence et des risques pour le personnel et les détenus, justifiant un message clair de dissuasion, le tribunal prend en considération le rapport présentenciel positif de M. Côté. Constatant ses progrès, sa mobilisation et son désir de changement, le tribunal fait le pari de sa réhabilitation. Il conclut qu'une peine d'emprisonnement avec sursis à purger dans la collectivité est appropriée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1674,7 +1674,14 @@
 "Sursis",
 "Sentence – possession de stupéfiants"
 ],
-"sujets_cle": "b39718103a59b8d4bbe38950fc"
+"sujets_cle": "b39718103aa768f3c946e80b5a",
+"en": {
+"questions": "Should the sentence for simple possession of drugs found in a prison cell be served in an institution rather than in the community, having regard to deterrence objectives and the accused's rehabilitation?",
+"faits": "Mr. Côté was found in simple possession of drugs during a search of his cell while incarcerated. The Crown and the defense took divergent positions on sentencing, with the prosecution seeking institutional imprisonment and the defense relying on the accused's positive progress.",
+"motifs": "Although the presence of drugs in a correctional environment creates violence and risks for staff and inmates, justifying a clear deterrent message, the court takes into account Mr. Côté's positive pre-sentence report. Noting his progress, engagement, and desire for change, the court prioritizes his rehabilitation. It concludes that a conditional sentence of imprisonment to be served in the community is appropriate.",
+"resultat": "The court orders a sentence of imprisonment to be served in the community."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1682,25 +1689,32 @@
 "reference": "2026 QCCQ 5317",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-18",
-"resume": "La Cour du Québec se prononce en matière de cannabis (production illégale). Éléments de contexte : certificat de Santé Canada, conditions de production; nombre de plants excédant l’autorisation; déclaration de culpabilité.",
+"resume": "M. Villafana est accusé de production illégale de cannabis et de possession de cannabis en vue de la vente. Bien qu'il soit titulaire d'un certificat médical de Santé Canada, la preuve établit qu'il exerçait un contrôle exclusif sur une production dont le nombre de plants excédait son autorisation, incluant des « bébés plants » sans racines, et qu'une quantité de cannabis emballée dans des sacs « Ziploc » d'une demi-livre a été saisie.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5317/2026qccq5317.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5317",
 "trouve_le": "2026-09-18",
 "source_resume": "Infractions criminelles et réglementaires — Cannabis — Production illégale — Loi sur le cannabis, art. 12(6) — Certificat de Santé Canada, conditions de production — La poursuite a-t-elle prouvé une production illégale malgré le certificat médical ? — Contrôle exclusif de la production retenu — Nombre de plants excédant l’autorisation — Déclaration de culpabilité | Interprétation législative — Cannabis — Définition de « plant de cannabis » — Loi sur le cannabis, art. 12(6)a) — LRCDAS — R. c. Machula — R. c. Blackwood — Les « bébés plants » sans racines sont-ils des « plants de cannabis » à comptabiliser ? — Rejet de l’approche R. c. Li — Déclaration de culpabilité | Infractions criminelles et réglementaires — Cannabis — Possession en vue de la vente — Preuve circonstancielle — R. c. Villaroman — Cases c. R. — Quantité incompatible avec usage médical personnel — Emballage en sacs « Ziploc » d’une demi-livre — La preuve établit-elle l’intention de vendre ? — Déclaration de culpabilité | Interprétation législative — Cannabis — Choix de l’infraction — Loi sur le cannabis, art. 12(6) — Loi sur le cannabis, art. 44 — Un titulaire de certificat peut-il être déclaré coupable sous le par. 12(6) si la production excède l’autorisation ? — L’art. 44 non créateur d’infraction — Chef d’accusation confirmé — Déclaration de culpabilité",
-"questions": "La poursuite a-t-elle prouvé une production illégale malgré le certificat médical? Les « bébés plants » sans racines sont-ils des « plants de cannabis » à comptabiliser? La preuve établit-elle l’intention de vendre? Un titulaire de certificat peut-il être déclaré coupable sous le par. 12(6) si la production excède l’autorisation?",
-"resultat": "Chef d’accusation confirmé",
+"questions": "La poursuite a-t-elle prouvé une production illégale de cannabis sous l'article 12(6) de la Loi sur le cannabis et la possession en vue de la vente, malgré le certificat médical de Santé Canada détenu par M. Villafana ? Les « bébés plants » sans racines constituent-ils des « plants de cannabis » devant être comptabilisés ?",
+"resultat": "Déclaration de culpabilité sur les chefs de production illégale et de possession de cannabis en vue de la vente.",
 "dispositions": "Loi sur le cannabis, art. 12(6); Loi sur le cannabis, art. 12(6)a); Loi sur le cannabis, art. 44",
-"faits": "La Cour du Québec se prononce en matière de cannabis (production illégale). Éléments de contexte : certificat de Santé Canada, conditions de production; nombre de plants excédant l’autorisation; déclaration de culpabilité.",
-"motifs": "Contrôle exclusif de la production retenu. Jurisprudence appliquée : R. c. Machula; R. c. Blackwood; R. c. Li; R. c. Villaroman.",
+"faits": "M. Villafana est accusé de production illégale de cannabis et de possession de cannabis en vue de la vente. Bien qu'il soit titulaire d'un certificat médical de Santé Canada, la preuve établit qu'il exerçait un contrôle exclusif sur une production dont le nombre de plants excédait son autorisation, incluant des « bébés plants » sans racines, et qu'une quantité de cannabis emballée dans des sacs « Ziploc » d'une demi-livre a été saisie.",
+"motifs": "La Cour conclut que les « bébés plants » sans racines sont des « plants de cannabis » au sens de l'alinéa 12(6)a) de la Loi sur le cannabis, rejetant l'approche de R. c. Li au profit des enseignements de R. c. Machula et R. c. Blackwood. L'article 44 ne créant pas d'infraction, un titulaire de certificat peut être déclaré coupable sous le paragraphe 12(6) lorsque la production dépasse l'autorisation. De plus, selon l'analyse de la preuve circonstancielle (R. c. Villaroman et Cases c. R.), la quantité saisie et son conditionnement en sacs d'une demi-livre sont incompatibles avec un usage médical personnel et démontrent l'intention de vendre.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Drogue",
 "Possession"
 ],
-"sujets_cle": "b39718103a795f5188d434cfba"
+"sujets_cle": "b39718103a1f9634f2cf80a054",
+"en": {
+"questions": "Has the Crown proven illegal cannabis production under subsection 12(6) of the Cannabis Act and possession for the purpose of selling, despite the Health Canada medical certificate held by Mr. Villafana? Are rootless 'baby plants' considered 'cannabis plants' that must be counted?",
+"faits": "Mr. Villafana was charged with illegal production of cannabis and possession of cannabis for the purpose of selling. Although he held a Health Canada medical certificate, the evidence established that he exercised exclusive control over a production exceeding his authorized number of plants, including rootless 'baby plants', and a quantity of cannabis packaged in half-pound 'Ziploc' bags was seized.",
+"motifs": "The Court concluded that rootless 'baby plants' are 'cannabis plants' within the meaning of paragraph 12(6)(a) of the Cannabis Act, rejecting the approach in R. v. Li in favor of R. v. Machula and R. v. Blackwood. Since section 44 does not create an offence, a certificate holder can be convicted under subsection 12(6) when production exceeds authorization. Furthermore, applying circumstantial evidence principles (R. v. Villaroman and Cases v. R.), the quantity seized and its packaging in half-pound bags were incompatible with personal medical use and demonstrated the intention to sell.",
+"resultat": "Finding of guilt on the counts of illegal cannabis production and possession for the purpose of selling."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1708,18 +1722,18 @@
 "reference": "2026 QCCQ 5185",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-18",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (absolution conditionnelle). Éléments de contexte : agression sexuelle et voies de fait; dénonciation et dissuasion priorisées; réhabilitation, trouble du spectre de l’autisme.",
+"resume": "M. St-Denis-Lisée a été déclaré coupable d'agression sexuelle et de voies de fait. Lors de la détermination de la peine, des évaluations spécialisées contenant des éléments sur ses activités sexuelles antérieures ont été déposées au dossier. L'accusé demandait une absolution conditionnelle ainsi qu'une dispense d'inscription au Registre des délinquants sexuels.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5185/2026qccq5185.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5185",
 "trouve_le": "2026-09-18",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Absolution conditionnelle — Code criminel, art. 730 — Agression sexuelle et voies de fait — Intérêt véritable du délinquant démontré, intérêt public examiné — Une absolution conditionnelle nuirait-elle à l’intérêt public? — Dénonciation et dissuasion priorisées — Absolution conditionnelle refusée | Infractions criminelles et réglementaires — Détermination de la peine — Emprisonnement avec sursis — Code criminel, art. 742.1, art. 718 à 718.2 — Critères d’application dans la collectivité — Réhabilitation, trouble du spectre de l’autisme — L’emprisonnement avec sursis est-il approprié et pour quelle durée? — R. c. Proulx, R. c. Londono — Emprisonnement avec sursis imposé | Infractions criminelles et réglementaires — Ordonnances — Registre des délinquants sexuels — Code criminel, art. 490.012(3) — LERDS — Faible risque de récidive, facteurs de protection — L’ordonnance aurait-elle un effet nettement démesuré sur la vie privée ou la liberté? — Preuve d’évaluations spécialisées retenue — Dispense accordée | Preuve — Détermination de la peine — Irrecevabilité — Activités sexuelles antérieures — Obligation indépendante du Tribunal — Évaluations « truffées d’informations » provenant du délinquant — Le Tribunal doit-il écarter une preuve irrecevable même sans opposition? — Hubert c. R., Saintilus c. R. — Éléments irrecevables écartés",
-"questions": "Une absolution conditionnelle nuirait-elle à l’intérêt public? L’emprisonnement avec sursis est-il approprié et pour quelle durée? L’ordonnance aurait-elle un effet nettement démesuré sur la vie privée ou la liberté? Le Tribunal doit-il écarter une preuve irrecevable même sans opposition?",
-"resultat": "Absolution conditionnelle refusée; Emprisonnement avec sursis; Emprisonnement avec sursis imposé; Dispense accordée; Éléments irrecevables écartés",
+"questions": "Une absolution conditionnelle nuirait-elle à l'intérêt public dans le cadre d'une peine pour agression sexuelle et voies de fait? Une peine d'emprisonnement avec sursis est-elle appropriée pour M. St-Denis-Lisée? L'inscription au Registre des délinquants sexuels doit-elle être dispensée, et le tribunal doit-il écarter d'office les éléments de preuve irrecevables relatifs aux activités sexuelles antérieures?",
+"resultat": "Le tribunal refuse l'absolution conditionnelle, impose une peine d'emprisonnement avec sursis et accorde une dispense d'inscription au Registre des délinquants sexuels après avoir écarté la preuve irrecevable.",
 "dispositions": "Code criminel, art. 730; Code criminel, art. 742.1, art. 718 à 718.2; Code criminel, art. 490.012(3)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (absolution conditionnelle). Éléments de contexte : agression sexuelle et voies de fait; dénonciation et dissuasion priorisées; réhabilitation, trouble du spectre de l’autisme.",
-"motifs": "Intérêt véritable du délinquant démontré, intérêt public examiné. Critères d’application dans la collectivité. Faible risque de récidive, facteurs de protection. Preuve d’évaluations spécialisées retenue. Jurisprudence appliquée : R. c. Proulx; R. c. Londono; Hubert c. R.",
+"faits": "M. St-Denis-Lisée a été déclaré coupable d'agression sexuelle et de voies de fait. Lors de la détermination de la peine, des évaluations spécialisées contenant des éléments sur ses activités sexuelles antérieures ont été déposées au dossier. L'accusé demandait une absolution conditionnelle ainsi qu'une dispense d'inscription au Registre des délinquants sexuels.",
+"motifs": "Bien que l'intérêt véritable de M. St-Denis-Lisée soit démontré, l'absolution conditionnelle est refusée afin de prioriser la dénonciation et la dissuasion. Tenant compte de sa réhabilitation et de son trouble du spectre de l'autisme, le tribunal impose un emprisonnement avec sursis conformément aux principes développés dans R. c. Proulx et R. c. Londono. Enfin, le tribunal écarte d'office la preuve irrecevable d'activités sexuelles antérieures (Hubert c. R., Saintilus c. R.) et accorde une dispense d'inscription au registre (art. 490.012(3) C.cr.), concluant que l'ordonnance aurait un effet nettement démesuré au regard du faible risque de récidive.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1731,7 +1745,14 @@
 "Sursis",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a6d2c1dfed80d07d6"
+"sujets_cle": "b39718103a03f27bd744776e58",
+"en": {
+"questions": "Would a conditional discharge be contrary to the public interest for sexual assault and assault charges? Is a conditional sentence appropriate for Mr. St-Denis-Lisée? Should an exemption from registration on the sex offender registry be granted, and must the court ex officio exclude inadmissible evidence regarding past sexual activity?",
+"faits": "Mr. St-Denis-Lisée was convicted of sexual assault and assault. During sentencing proceedings, expert evaluations containing details about his past sexual activity were submitted to the court. The accused sought a conditional discharge and an exemption from the Sex Offender Information Registration Act order.",
+"motifs": "Although the best interest of Mr. St-Denis-Lisée was established, a conditional discharge was refused to prioritize denunciation and deterrence. Taking into account his rehabilitation and autism spectrum disorder, the court imposed a conditional sentence in accordance with R. v. Proulx and R. v. Londono. Lastly, the court ex officio excluded the inadmissible evidence regarding past sexual activity (Hubert v. R., Saintilus v. R.) and granted an exemption from registration on the sex offender registry (s. 490.012(3) Cr.C.), finding the order would have a grossly disproportionate effect given his low risk of reoffending.",
+"resultat": "The court refuses a conditional discharge, imposes a conditional sentence of imprisonment, and grants an exemption from the sex offender registry after excluding inadmissible evidence."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1739,18 +1760,18 @@
 "reference": "2026 QCCQ 4667",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-18",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (infractions de violence). Éléments de contexte : agression sexuelle, voies de fait et séquestration; ordonnance de probation, dédommagement et conditions protectrices; emprisonnement au sein de la collectivité.",
+"resume": "M. Jelassi-Cohen a été déclaré coupable d'agression sexuelle, de voies de fait et de séquestration. Lors de la détermination de la peine, la question des conséquences indirectes quant à son statut d'immigration (résident permanent allégué apatride) et l'imposition d'ordonnances accessoires ont été soulevées.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4667/2026qccq4667.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4667",
 "trouve_le": "2026-09-18",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Infractions de violence — Code criminel, art. 718, 718.1, 718.2 — Agression sexuelle, voies de fait et séquestration — Proportionnalité et culpabilité morale — Facteurs aggravants et atténuants — Ordonnance de probation, dédommagement et conditions protectrices — Emprisonnement au sein de la collectivité imposé | Procédure — Emprisonnement au sein de la collectivité — Ordonnances de surveillance — Code criminel, art. 742.1 — R. c. Proulx — Emprisonnement ferme ou sursis conforme à la dénonciation et à la dissuasion? — Harmonisation des peines, fourchette et parité — Assignation à domicile, couvre-feu et interdictions de contact — Sursis prononcé | Citoyenneté et immigration — Conséquences indirectes — Statut d’immigration — Loi sur l’immigration et la protection des réfugiés, art. 36 — Diawara c. R. — Monfiston c. R. — Une peine de six mois ou plus entraîne-t-elle des conséquences auprès des autorités fédérales? — Statut de résident permanent, « apatride » allégué — Individualisation sans déroger à la proportionnalité — Conséquences considérées | Infractions criminelles et réglementaires — Registre des délinquants sexuels — Ordonnances accessoires — Code criminel, par. 490.012(3)(4) — Loi sur l’enregistrement de renseignements sur les délinquants sexuels — R. c. Ndhlovu — Thériault c. R. — R. v. Eldon — L’ordonnance a-t-elle un lien avec l’objectif d’enquête ou un effet nettement démesuré? — Inscription…",
-"questions": "Emprisonnement ferme ou sursis conforme à la dénonciation et à la dissuasion? Une peine de six mois ou plus entraîne-t-elle des conséquences auprès des autorités fédérales? L’ordonnance a-t-elle un lien avec l’objectif d’enquête ou un effet nettement démesuré?",
-"resultat": "Emprisonnement au sein de la collectivité imposé; Sursis prononcé",
+"questions": "Quelle peine convient-il d'imposer à M. Jelassi-Cohen pour des infractions d'agression sexuelle, de voies de fait et de séquestration, et un emprisonnement avec sursis satisfait-il aux objectifs de dénonciation et de dissuasion tout en considérant les conséquences indirectes sur son statut d'immigration et l'ordonnance d'inscription au registre des délinquants sexuels?",
+"resultat": "Un emprisonnement avec sursis (au sein de la collectivité) est ordonné, assorti d'une ordonnance de probation, de dédommagement et de conditions protectrices.",
 "dispositions": "Code criminel, art. 718, 718.1, 718.2; Code criminel, art. 742.1; Loi sur l’immigration et la protection des réfugiés, art. 36; Code criminel, par. 490.012(3)(4); Loi sur l’enregistrement de renseignements sur les délinquants sexuels",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (infractions de violence). Éléments de contexte : agression sexuelle, voies de fait et séquestration; ordonnance de probation, dédommagement et conditions protectrices; emprisonnement au sein de la collectivité.",
-"motifs": "Proportionnalité et culpabilité morale. Facteurs aggravants et atténuants. Harmonisation des peines, fourchette et parité. Individualisation sans déroger à la proportionnalité. Jurisprudence appliquée : R. c. Proulx; R. c. Ndhlovu; R. v. Eldon.",
+"faits": "M. Jelassi-Cohen a été déclaré coupable d'agression sexuelle, de voies de fait et de séquestration. Lors de la détermination de la peine, la question des conséquences indirectes quant à son statut d'immigration (résident permanent allégué apatride) et l'imposition d'ordonnances accessoires ont été soulevées.",
+"motifs": "Le tribunal analyse la proportionnalité de la peine, la culpabilité morale ainsi que l'harmonisation des peines au sens des articles 718 à 718.2 du Code criminel et de l'arrêt R. c. Proulx. Il prend en considération les conséquences indirectes sur le statut d'immigration prévues à la Loi sur l'immigration et la protection des réfugiés (affaires Diawara et Monfiston), ce qui permet une individualisation sans déroger à la proportionnalité. Il évalue également l'opportunité d'une ordonnance d’inscription au Registre des délinquants sexuels à la lumière de l'arrêt R. c. Ndhlovu.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1763,7 +1784,14 @@
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103af745b4a3c3676c42"
+"sujets_cle": "b39718103a4d67942a3cef8944",
+"en": {
+"questions": "What sentence should be imposed on Mr. Jelassi-Cohen for offences of sexual assault, assault, and forcible confinement, and does a conditional sentence meet the objectives of denunciation and deterrence while considering indirect consequences on his immigration status and sex offender registration?",
+"faits": "Mr. Jelassi-Cohen was convicted of sexual assault, assault, and forcible confinement. At sentencing, the issue of indirect collateral consequences on his immigration status (alleged stateless permanent resident) and the imposition of accessory orders were raised.",
+"motifs": "The court analyzed sentence proportionality, moral blameworthiness, and parity under sections 718 to 718.2 of the Criminal Code and R. v. Proulx. It took into account indirect immigration consequences under the Immigration and Refugee Protection Act (citing Diawara and Monfiston), allowing for individualization without departing from proportionality. The court also evaluated the appropriateness of a sex offender registration order in light of R. v. Ndhlovu.",
+"resultat": "A conditional sentence of imprisonment (served in the community) is imposed, accompanied by a probation order, restitution, and protective conditions."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1771,27 +1799,35 @@
 "reference": "2026 QCCQ 4546",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-18",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine, fraude (fraude « grands-parents » envers personnes vulnérables). Éléments de contexte : absolution conditionnelle prononcée; absolution conditionnelle, intérêt public; dissuasion générale pour fraude envers personnes âgées.",
+"resume": "M. Hinds a été déclaré coupable de fraude en vertu de l'article 380(1)b) du Code criminel dans le cadre d'une fraude de type « grands-parents » commise au préjudice de personnes âgées et vulnérables. De l'argent comptant a été saisi sur lui au moment de son arrestation. La poursuite et le Procureur général du Québec demandent une peine appropriée, l'imposition de conditions de probation ainsi que la confiscation de la somme saisie.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4546/2026qccq4546.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4546",
 "trouve_le": "2026-09-18",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine, fraude — Code criminel, art. 380(1)b) — Code criminel, art. 730 — Quelle est la peine appropriée, emprisonnement ou absolution conditionnelle ? — Fraude « grands-parents » envers personnes vulnérables — Facteurs aggravants et atténuants — Proportionnalité, harmonisation des peines — Absolution conditionnelle prononcée | Infractions criminelles et réglementaires — Absolution conditionnelle, intérêt public — Code criminel, art. 718 — Code criminel, art. 718.04 — Une absolution conditionnelle nuirait-elle à l’intérêt public malgré la dénonciation ? — Dissuasion générale pour fraude envers personnes âgées — Réhabilitation, incident isolé et faible risque — Ivanov c. R., Harbour — Absolution conditionnelle maintenue | Infractions criminelles et réglementaires — Probation, conditions — Code criminel, par. 732.1(2) — Les modalités de probation reflètent-elles dénonciation et dissuasion sans nuire à la réhabilitation ? — Supervision par agent de probation — Interdictions de contact et de lieux — Service communautaire et directives thérapeutiques — Probation imposée | Biens et propriété — Confiscation, produit de la criminalité — Code criminel, art. 462.37 — La somme saisie constitue-t-elle un produit de la criminalité ? — Conviction hors de tout doute raisonnable quant à l’origine criminelle — Confiscation demandée par le Procureur général du Québec — Argent comptant saisi lors de l’arrestation — Confiscation…",
-"questions": "Quelle est la peine appropriée, emprisonnement ou absolution conditionnelle? Une absolution conditionnelle nuirait-elle à l’intérêt public malgré la dénonciation? Les modalités de probation reflètent-elles dénonciation et dissuasion sans nuire à la réhabilitation? La somme saisie constitue-t-elle un produit de la criminalité?",
-"resultat": "Absolution conditionnelle maintenue; Probation imposée",
+"questions": "Quelle est la peine appropriée (emprisonnement ou absolution conditionnelle) à imposer à M. Hinds pour une fraude de type « grands-parents » ciblant des personnes vulnérables? L'octroi d'une absolution conditionnelle nuirait-il à l'intérêt public malgré les impératifs de dénonciation et de dissuasion générale? La somme d'argent comptant saisie lors de l'arrestation constitue-t-elle un produit de la criminalité devant être confisqué?",
+"resultat": "Le tribunal prononce une absolution conditionnelle assortie d'une ordonnance de probation et ordonne la confiscation de l'argent comptant saisi.",
 "dispositions": "Code criminel, art. 380(1)b); Code criminel, art. 730; Code criminel, art. 718; Code criminel, art. 718.04; Code criminel, par. 732.1(2); Code criminel, art. 462.37",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine, fraude (fraude « grands-parents » envers personnes vulnérables). Éléments de contexte : absolution conditionnelle prononcée; absolution conditionnelle, intérêt public; dissuasion générale pour fraude envers personnes âgées.",
-"motifs": "Facteurs aggravants et atténuants. Proportionnalité, harmonisation des peines. Conviction hors de tout doute raisonnable quant à l’origine criminelle. Jurisprudence appliquée : Ivanov c. R.",
+"faits": "M. Hinds a été déclaré coupable de fraude en vertu de l'article 380(1)b) du Code criminel dans le cadre d'une fraude de type « grands-parents » commise au préjudice de personnes âgées et vulnérables. De l'argent comptant a été saisi sur lui au moment de son arrestation. La poursuite et le Procureur général du Québec demandent une peine appropriée, l'imposition de conditions de probation ainsi que la confiscation de la somme saisie.",
+"motifs": "S'appuyant sur les articles 718, 718.04 et 730 du Code criminel ainsi que sur la jurisprudence (Ivanov c. R., Harbour), le tribunal estime qu'une absolution conditionnelle ne nuit pas à l'intérêt public. Même si la fraude envers les personnes âgées exige une dénonciation et une dissuasion générale accrues, il s'agit d'un incident isolé et M. Hinds présente un faible risque de récidive, ce qui favorise sa réhabilitation. Le tribunal impose une ordonnance de probation comprenant un suivi par un agent, des interdictions de contact, des travaux communautaires et des directives thérapeutiques, et ordonne la confiscation de l'argent comptant saisi à titre de produit de la criminalité selon l'article 462.37 du Code criminel.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Biens infractionnels",
 "Fraude",
 "Peine (principes)",
-"Absolution"
+"Absolution",
+"Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a5ddbe2fd5b6eeb93"
+"sujets_cle": "b39718103a746773f76c0d961b",
+"en": {
+"questions": "What is the appropriate sentence (imprisonment or conditional discharge) to impose on Mr. Hinds for a \"grandparent\" fraud scheme targeting vulnerable individuals? Would granting a conditional discharge be contrary to the public interest despite the objectives of denunciation and general deterrence? Does the cash seized upon arrest constitute proceeds of crime subject to forfeiture?",
+"faits": "Mr. Hinds was convicted of fraud under section 380(1)(b) of the Criminal Code involving a \"grandparent\" fraud scheme targeting vulnerable elderly persons. Sums of cash were seized from him upon his arrest. The court must determine the fit sentence, probation terms, and rule on the Attorney General of Quebec's application for forfeiture of the seized funds.",
+"motifs": "Relying on sections 718, 718.04, and 730 of the Criminal Code as well as case law (Ivanov v. R., Harbour), the court concludes that a conditional discharge would not be contrary to the public interest. Although fraud against the elderly demands heightened denunciation and general deterrence, this was an isolated incident and Mr. Hinds poses a low risk of reoffending, favoring his rehabilitation. The court imposes a probation order including supervision, contact prohibitions, community service, and therapeutic directions, and orders the forfeiture of the seized cash as proceeds of crime under section 462.37 of the Criminal Code.",
+"resultat": "The court grants a conditional discharge with a probation order and orders the forfeiture of the seized cash."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1799,18 +1835,18 @@
 "reference": "2026 QCCA 1252",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-18",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel criminel (requête en autorisation d’appel). Éléments de contexte : déclaration de culpabilité, questions de fait; consentement des parties, parties dispensées de se présenter; requête déférée à la formation qui entendra le fond.",
+"resume": "M. Legault a présenté une requête en autorisation d'appel à l'encontre d'une déclaration de culpabilité sur des questions de fait, en vertu de l'article 675(1)a)(iii) du Code criminel. Les parties ont consenti à la procédure et ont été dispensées de se présenter.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1252/2026qcca1252.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1252",
 "trouve_le": "2026-09-18",
 "source_resume": "Procédure — Appel criminel — Requête en autorisation d’appel — Déclaration de culpabilité, questions de fait — Art. 675(1) a) (iii) C. cr. — La requête en autorisation d’appel doit-elle être déférée à la formation qui entendra le fond ? — Consentement des parties, parties dispensées de se présenter — Requête déférée à la formation qui entendra le fond",
-"questions": "La requête en autorisation d’appel doit-elle être déférée à la formation qui entendra le fond?",
-"resultat": "",
+"questions": "La requête en autorisation d'appel présentée par M. Legault relativement à une déclaration de culpabilité portant sur des questions de fait doit-elle être déférée à la formation qui entendra le fond ?",
+"resultat": "La requête en autorisation d'appel est déférée à la formation qui entendra le fond.",
 "dispositions": "Art. 675(1) a) (iii) C. cr",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel criminel (requête en autorisation d’appel). Éléments de contexte : déclaration de culpabilité, questions de fait; consentement des parties, parties dispensées de se présenter; requête déférée à la formation qui entendra le fond.",
-"motifs": "",
+"faits": "M. Legault a présenté une requête en autorisation d'appel à l'encontre d'une déclaration de culpabilité sur des questions de fait, en vertu de l'article 675(1)a)(iii) du Code criminel. Les parties ont consenti à la procédure et ont été dispensées de se présenter.",
+"motifs": "La Cour d'appel prend acte du consentement des parties et du fait qu'elles ont été dispensées de comparaître. Dans ce contexte, la décision quant à l'autorisation d'appel est déférée au banc qui sera saisi du dossier au fond.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1819,7 +1855,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103aebde073cedfbddb8"
+"sujets_cle": "b39718103a4d9d33a67383dcd5",
+"en": {
+"questions": "Should Mr. Legault's application for leave to appeal a conviction involving questions of fact be referred to the panel hearing the merits?",
+"faits": "Mr. Legault filed an application for leave to appeal a conviction on questions of fact under section 675(1)(a)(iii) of the Criminal Code. The parties consented to the procedure and were excused from appearing.",
+"motifs": "The Court of Appeal takes note of the consent of the parties, who were excused from attending. In this context, the decision regarding leave to appeal is referred to the panel that will hear the appeal on the merits.",
+"resultat": "The application for leave to appeal is referred to the panel that will hear the merits."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1827,18 +1870,18 @@
 "reference": "2026 QCCA 1237",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-18",
-"resume": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (consentement). Éléments de contexte : activité sexuelle contestée entre un oncle et une nièce; preuve favorable à la défense; photos érotiques produites en preuve.",
+"resume": "L'accusé a été déclaré coupable d'agression sexuelle concernant une activité sexuelle contestée avec sa nièce, l'absence de consentement de la plaignante étant au cœur du litige. En défense, des photos érotiques ont été produites pour contredire l'affirmation de la plaignante selon laquelle elle avait figé, et la preuve a révélé une demande de l'accusé de récupérer son téléphone cellulaire après son arrestation. L'accusé a interjeté appel de sa déclaration de culpabilité.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1237/2026qcca1237.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1237",
 "trouve_le": "2026-09-18",
 "source_resume": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Activité sexuelle contestée entre un oncle et une nièce — Absence de consentement au cœur du litige — La Cour d’appel devait-elle intervenir sur l’appréciation des faits déférée? — Déclaration de culpabilité annulée — Nouveau procès ordonné | Preuve — Appréciation de la preuve — Preuve favorable à la défense — Photos érotiques produites en preuve — Contradiction alléguée entre « figer » et poser — Le juge a-t-il omis de considérer un argument important fondé sur une preuve matérielle? — R. c. Walle, R. c. J.M.H., Côté c. R. — Nouveau procès ordonné | Preuve — Comportement postérieur à l’infraction — Inférences — Demande de récupérer un téléphone cellulaire après l’arrestation — Inférence de suppression de photos jugée conjecturale — Le juge pouvait-il tirer une inférence défavorable sans base probante ni contre-interrogatoire? — R. v. Townsend, R. v. Merritt — Déclaration de culpabilité annulée | Preuve — Pertinence — Caractère équivoque — Comportement postérieur invoqué pour discréditer le témoignage — Photos non incriminantes quant au consentement — La preuve de comportement postérieur résolvait-elle, selon l’expérience humaine et la logique, la question du consentement? — R. c. White, R. v. Peavoy — Nouveau procès ordonné",
-"questions": "La Cour d’appel devait-elle intervenir sur l’appréciation des faits déférée? Le juge a-t-il omis de considérer un argument important fondé sur une preuve matérielle? Le juge pouvait-il tirer une inférence défavorable sans base probante ni contre-interrogatoire? La preuve de comportement postérieur résolvait-elle, selon l’expérience humaine et la logique, la question du consentement?",
-"resultat": "Déclaration de culpabilité annulée; Nouveau procès ordonné",
+"questions": "Le juge de première instance a-t-il omis de considérer une preuve matérielle importante favorable à la défense et tiré une inférence défavorable conjecturale du comportement postérieur à l'infraction de l'accusé?",
+"resultat": "L'appel est accueilli, la déclaration de culpabilité est annulée et un nouveau procès est ordonné.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière d’agression sexuelle (consentement). Éléments de contexte : activité sexuelle contestée entre un oncle et une nièce; preuve favorable à la défense; photos érotiques produites en preuve.",
-"motifs": "Absence de consentement au cœur du litige. Appréciation de la preuve. Jurisprudence appliquée : R. c. Walle; R. c. J.M.H; R. v. Townsend; R. v. Merritt.",
+"faits": "L'accusé a été déclaré coupable d'agression sexuelle concernant une activité sexuelle contestée avec sa nièce, l'absence de consentement de la plaignante étant au cœur du litige. En défense, des photos érotiques ont été produites pour contredire l'affirmation de la plaignante selon laquelle elle avait figé, et la preuve a révélé une demande de l'accusé de récupérer son téléphone cellulaire après son arrestation. L'accusé a interjeté appel de sa déclaration de culpabilité.",
+"motifs": "La Cour d'appel conclut que le juge a omis de considérer un argument majeur de la défense fondé sur une preuve matérielle. De plus, le juge a commis une erreur en tirant, sans base probante ni contre-interrogatoire, une inférence conjecturale de suppression de photos de la demande de l'accusé de récupérer son téléphone. S'appuyant sur la jurisprudence (notamment R. c. Walle et R. c. White), la Cour souligne que cette preuve de comportement postérieur était équivoque et ne pouvait résoudre la question du consentement.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1866,7 +1909,14 @@
 ],
 "contexte": "Preuve — Ouï-dire — Res gestae — Messages textes et appel 9-1-1 — Spontanéité et contemporanéité établies — Admission à titre de res gestae ou « narratif » circonstanciel — L’appel 9-1-1 survenu peu après l’événement est-il admissible pour son contenu? — Analyse fondée sur R. c. Khan, R. c. K.H. — Utilisation pour crédibilité et contexte — Déclarations admises | Preuve — Crédibilité — W.(D.) — Ver",
 "historique_v": 2,
-"sujets_cle": "b39718103a2a170a86c97b3eb5"
+"sujets_cle": "b39718103a035e27f12ffc361c",
+"en": {
+"questions": "Did the trial judge fail to consider significant physical evidence favorable to the defense and draw a speculative adverse inference from the accused's post-offence conduct?",
+"faits": "The accused was convicted of sexual assault concerning contested sexual activity with his niece, with the complainant's lack of consent being the central issue. Erotic photos were introduced to contradict the complainant's claim that she froze, and evidence was presented regarding the accused's request to retrieve his cell phone following his arrest. The accused appealed his conviction.",
+"motifs": "The Court of Appeal found that the trial judge failed to consider a major defense argument based on physical evidence. Furthermore, the judge erred by drawing a speculative adverse inference of photo deletion from the accused's request to retrieve his phone without proper evidentiary foundation or cross-examination. Applying jurisprudence (including R. c. Walle and R. c. White), the Court held that this equivocal post-offence conduct could not resolve the issue of consent.",
+"resultat": "The appeal is allowed, the conviction is set aside, and a new trial is ordered."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1874,18 +1924,18 @@
 "reference": "2026 QCCS 3458",
 "tribunal": "Cour supérieure",
 "date": "2026-09-17",
-"resume": "La Cour supérieure se prononce en matière d’assurance maladie (double rémunération). Éléments de contexte : confusion avec l’art. 22 al. 9; infraction de responsabilité stricte; lecture combinée des pièces P-3, P-4 et P-11.",
+"resume": "Mme Valois-Gomez s'est vu reprocher une infraction d'assurance maladie concernant une double rémunération en vertu de l'article 22 alinéa 4 de la Loi sur l'assurance maladie. Ayant été acquittée en première instance, la décision a fait l'objet d'un appel par le Directeur des poursuites criminelles et pénales.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs3458/2026qccs3458.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 3458",
 "trouve_le": "2026-09-17",
 "source_resume": "Infractions criminelles et réglementaires — Assurance maladie — Double rémunération — Loi sur l’assurance maladie, art. 22 al. 4 — Le juge d’instance a-t-il exigé une preuve de facturation aux patients? — Confusion avec l’art. 22 al. 9 — Fardeau de preuve indûment alourdi — Infraction de responsabilité stricte — Appel accueilli, Culpabilité déclarée | Infractions criminelles et réglementaires — Services assurés — Lien avec paiement excédentaire — Loi sur l’assurance maladie, art. 22 al. 4 — Les sommes reçues de la clinique étaient-elles en lien avec un service assuré? — Lecture combinée des pièces P-3, P-4 et P-11 — Concordance des patients et actes — « Accessoires » indiqués à la pièce P-11 — Culpabilité déclarée | Procédure — Appel en matière pénale réglementaire — Substitution du verdict — Code de procédure pénale, art. 286 — Critères d’intervention sur acquittement — R. c. Dubé — Ville de Laval c. Rosembert — Ordre des chimistes du Québec c. Bonnardeaux — Le tribunal pouvait-il annuler l’acquittement et déclarer la culpabilité? — Acquittement infirmé, Culpabilité substituée | Infractions criminelles et réglementaires — Moyens de défense — Erreur et diligence — Erreur induite par une personne en autorité — Défense de diligence — Directeur des poursuites criminelles et pénales c. Municipalité de Val-Brillant — Céré c. Directeur des poursuites criminelles et pénales — Les démarches de l’intimée suffisaient-elles pour éviter l’infraction? — Défenses écartées, Culpabilité…",
-"questions": "Le juge d’instance a-t-il exigé une preuve de facturation aux patients? Les sommes reçues de la clinique étaient-elles en lien avec un service assuré? Le tribunal pouvait-il annuler l’acquittement et déclarer la culpabilité? Les démarches de l’intimée suffisaient-elles pour éviter l’infraction?",
-"resultat": "Appel accueilli; Critères d’intervention sur acquittement; Acquittement infirmé; Culpabilité substituée",
+"questions": "Le juge d'instance a-t-il exigé à tort une preuve de facturation aux patients en confondant les alinéas 4 et 9 de l'article 22 de la Loi sur l'assurance maladie? Les sommes reçues de la clinique étaient-elles en lien avec un service assuré? La Cour supérieure pouvait-elle annuler l'acquittement et substituer un verdict de culpabilité?",
+"resultat": "L'appel est accueilli, l'acquittement est infirmé et un verdict de culpabilité est substitué.",
 "dispositions": "Loi sur l’assurance maladie, art. 22 al. 4; Code de procédure pénale, art. 286",
-"faits": "La Cour supérieure se prononce en matière d’assurance maladie (double rémunération). Éléments de contexte : confusion avec l’art. 22 al. 9; infraction de responsabilité stricte; lecture combinée des pièces P-3, P-4 et P-11.",
-"motifs": "Fardeau de preuve indûment alourdi. Lien avec paiement excédentaire. Erreur et diligence. Erreur induite par une personne en autorité. Jurisprudence appliquée : R. c. Dubé; Laval c. Rosembert; Québec c. Bonnardeaux; Céré c. Directeur des poursuites criminelles et pénales.",
+"faits": "Mme Valois-Gomez s'est vu reprocher une infraction d'assurance maladie concernant une double rémunération en vertu de l'article 22 alinéa 4 de la Loi sur l'assurance maladie. Ayant été acquittée en première instance, la décision a fait l'objet d'un appel par le Directeur des poursuites criminelles et pénales.",
+"motifs": "La Cour supérieure conclut que le juge d'instance a indûment alourdi le fardeau de la preuve en confondant les alinéas 4 et 9 de l'article 22 de la loi et en exigeant une preuve de facturation aux patients pour une infraction de responsabilité stricte. La lecture combinée de la preuve documentaire établit la concordance des patients, des actes et le lien avec des services assurés. Les moyens de défense d'erreur induite par une personne en autorité et de diligence ayant été écartés, les critères de l'article 286 du Code de procédure pénale permettent d'infirmer l'acquittement et de déclarer la culpabilité.",
 "domaine": "penal",
 "route": false,
 "sujets": [
@@ -1895,7 +1945,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a30698fee967abe98"
+"sujets_cle": "b39718103a27c988999da862da",
+"en": {
+"questions": "Did the trial judge err in requiring proof of patient billing by confusing paragraphs 4 and 9 of section 22 of the Health Insurance Act? Were the sums received from the clinic related to an insured service? Could the Superior Court set aside the acquittal and substitute a verdict of guilt?",
+"faits": "Ms. Valois-Gomez was accused of a health insurance offence relating to double remuneration under section 22, paragraph 4 of the Health Insurance Act. Having been acquitted at trial, the decision was appealed by the Director of Criminal and Penal Prosecutions.",
+"motifs": "The Superior Court held that the trial judge improperly increased the burden of proof by confusing paragraphs 4 and 9 of section 22 of the Act and requiring proof of patient billing for a strict liability offence. A combined reading of the documentary evidence established the concordance of patients, acts, and the connection to insured services. With the defenses of officially induced error and due diligence rejected, the criteria under article 286 of the Code of Penal Procedure allowed the court to set aside the acquittal and substitute a conviction.",
+"resultat": "The appeal is allowed, the acquittal is set aside, and a verdict of guilt is substituted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1903,27 +1960,38 @@
 "reference": "2026 QCCQ 4775",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-17",
-"resume": "La Cour du Québec se prononce en matière de criminal and statutory offences (cannabis offences). Éléments de contexte : possession for the purpose of selling; possession of cannabis with the intent to sell charged offence; plain view cannabis and subsequent seizure in vehicle.",
+"resume": "M. Kotar-Matthews a été intercepté par la police en raison d'un feu de freinage arrière défectueux. Après avoir aperçu un sac Ziploc contenant du cannabis à la vue de tous dans l'habitacle, les policiers l'ont arrêté et menotté, puis la fouille du véhicule et du coffre a permis d'y trouver du matériel et des comestibles au cannabis, menant à une accusation de possession de cannabis aux fins de vente. L'accusé a présenté une demande d'arrêt des procédures en invoquant notamment du profilage racial et des fouilles abusives.",
 "url": "https://www.canlii.org/en/qc/qccq/doc/2026/2026qccq4775/2026qccq4775.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4775",
 "trouve_le": "2026-09-17",
 "source_resume": "Criminal and statutory offences — Cannabis offences — Possession for the purpose of selling — Possession of cannabis with the intent to sell charged offence — Plain view cannabis and subsequent seizure in vehicle — Second arrest following duffel bag search and paraphernalia — Cannabis found in trunk as edibles — Application to stay proceedings dismissed | Rights and freedoms — Charter, s. 9 — Vehicle stop — Did the police have legal grounds to stop the vehicle — Stop for Highway Safety Code (Québec) offence, defective rear brake light — No awareness of driver’s race before interception found — No arbitrary detention established — Application dismissed | Rights and freedoms — Charter, ss. 8 and 9 — Warrantless arrest — Did the police have reasonable grounds to arrest for possession of illicit cannabis — Ziploc bag containing cannabis found in plain view — Reasonable grounds under Criminal Code, s. 495(1) assessed — Racial profiling under Charter, s. 15 not established — Application dismissed | Rights and freedoms — Charter, s. 9 — Handcuffing — Whether handcuffing was unnecessary and abusive — Handcuffing after lawful arrest, tied to evidence preservation and safety — Handcuffing not systematic required, reasonably necessary found — No racial stereotype motivation established — Application dismissed | Rights and freedoms — Charter, s. 8 — Search incident to arrest — Whether trunk search was justified incident to second arrest — Common law search incident to arrest applied,…",
-"questions": "",
-"resultat": "",
+"questions": "L'interception du véhicule, l'arrestation sans mandat, le menottage et la fouille incidente de M. Kotar-Matthews violaient-ils ses droits garantis par les articles 8, 9 et 15 de la Charte canadienne des droits et libertés, justifiant un arrêt des procédures?",
+"resultat": "La demande d'arrêt des procédures de M. Kotar-Matthews ainsi que ses requêtes fondées sur la Charte sont rejetées.",
 "dispositions": "Charter, s. 9; Charter, ss. 8 and 9; Charter, s. 8",
-"faits": "La Cour du Québec se prononce en matière de criminal and statutory offences (cannabis offences). Éléments de contexte : possession for the purpose of selling; possession of cannabis with the intent to sell charged offence; plain view cannabis and subsequent seizure in vehicle.",
-"motifs": "Whether trunk search was justified incident to second arrest.",
+"faits": "M. Kotar-Matthews a été intercepté par la police en raison d'un feu de freinage arrière défectueux. Après avoir aperçu un sac Ziploc contenant du cannabis à la vue de tous dans l'habitacle, les policiers l'ont arrêté et menotté, puis la fouille du véhicule et du coffre a permis d'y trouver du matériel et des comestibles au cannabis, menant à une accusation de possession de cannabis aux fins de vente. L'accusé a présenté une demande d'arrêt des procédures en invoquant notamment du profilage racial et des fouilles abusives.",
+"motifs": "Le tribunal conclut que les policiers avaient le pouvoir légal d'intercepter le véhicule en vertu du Code de la sécurité routière et qu'aucun profilage racial ni détention arbitraire n'a été établi, la race du conducteur n'étant pas connue avant l'interception. La présence de cannabis à la vue de tous fournissait des motifs raisonnables d'arrestation sous l'article 495(1) du Code criminel, et le menottage ainsi que la fouille accessoire du véhicule (incluant le sac de sport et le coffre) étaient raisonnablement nécessaires pour assurer la sécurité et préserver la preuve.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
 "Interception (636 C.s.r. et common law)",
+"Fouille incidente à l'arrestation",
 "Plain view / plain smell",
+"Arrêt des procédures",
 "Drogue",
 "Possession"
 ],
-"sujets_cle": "b39718103adb3aed081ca4813a"
+"sujets_cle": "b39718103ab00e9c278e1e37c2",
+"en": {
+"questions": "Did the vehicle stop, warrantless arrest, handcuffing, and search incident to arrest of Mr. Kotar-Matthews violate his rights under sections 8, 9, and 15 of the Charter, warranting a stay of proceedings?",
+"faits": "Mr. Kotar-Matthews was stopped by police due to a defective rear brake light on his vehicle. After a Ziploc bag containing cannabis was observed in plain view inside the vehicle, the accused was arrested and handcuffed, and subsequent searches of a duffel bag and the trunk revealed additional cannabis edibles, leading to charges of possession of cannabis for the purpose of selling. Mr. Kotar-Matthews applied for a stay of proceedings alleging, among other things, racial profiling and illegal searches.",
+"motifs": "The court found that the police had legal grounds to stop the vehicle under the Highway Safety Code and that racial profiling and arbitrary detention were not established, as the driver's race was unknown prior to the stop. The plain view cannabis provided reasonable grounds for arrest under section 495(1) of the Criminal Code, and both the handcuffing and the searches incident to arrest (including the duffel bag and trunk) were reasonably necessary to preserve evidence and ensure safety.",
+"resultat": "Mr. Kotar-Matthews's Charter applications, including the application for a stay of proceedings, are dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1931,27 +1999,35 @@
 "reference": "2026 QCCQ 4542",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-17",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (trafic et distribution en milieu carcéral). Éléments de contexte : objectifs des art. 718 et ss. du Code criminel.",
+"resume": "M. Turcotte fait face à la détermination de sa peine pour des infractions liées au trafic et à la distribution de drogue en milieu carcéral, en vertu de la Loi sur le cannabis et du Code criminel. Les parties s'entendent sur la nécessité d'une peine de détention, mais l'accusé demande de pouvoir la purger avec sursis dans la collectivité.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4542/2026qccq4542.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4542",
 "trouve_le": "2026-09-17",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Trafic et distribution en milieu carcéral — Loi sur le cannabis, art. 9(1)a)i)(5)a)i), art. 9(2)(5)a)i) — Code criminel, art. 121.1(4)a), art. 430(1)c)(4)a) — La détention ferme est-elle justifiée malgré l’absence d’antécédents ? — Principe de parité des peines, jurisprudence R. c. Ducharme — Dénonciation et dissuasion retenues — Emprisonnement imposé, Probation ordonnée | Procédure — Peine — Emprisonnement avec sursis — Tous conviennent qu’une peine de détention est nécessaire — Une peine peut-elle être purgée dans la collectivité malgré la livraison de drogue dans un pénitencier ? — Objectifs des art. 718 et ss. du Code criminel — Dénonciation et dissuasion jugées prépondérantes — Peine dans la collectivité écartée — Emprisonnement ordonné, Demande de sursis rejetée",
-"questions": "La détention ferme est-elle justifiée malgré l’absence d’antécédents? Une peine peut-elle être purgée dans la collectivité malgré la livraison de drogue dans un pénitencier?",
-"resultat": "Emprisonnement imposé; Probation ordonnée; Emprisonnement avec sursis; Emprisonnement ordonné; Demande de sursis rejetée",
+"questions": "La détention ferme de M. Turcotte est-elle justifiée malgré l'absence d'antécédents judiciaires? Une peine d'emprisonnement peut-elle être purgée dans la collectivité malgré la livraison de drogue dans un milieu carcéral?",
+"resultat": "La demande d'emprisonnement avec sursis est rejetée, et une peine d'emprisonnement ferme assortie d'une probation est ordonnée contre M. Turcotte.",
 "dispositions": "Loi sur le cannabis, art. 9(1)a)i)(5)a)i), art. 9(2)(5)a)i); Code criminel, art. 121.1(4)a), art. 430(1)c)(4)a)",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (trafic et distribution en milieu carcéral). Éléments de contexte : objectifs des art. 718 et ss. du Code criminel.",
-"motifs": "Dénonciation et dissuasion retenues. Tous conviennent qu’une peine de détention est nécessaire. Dénonciation et dissuasion jugées prépondérantes. Peine dans la collectivité écartée. Jurisprudence appliquée : R. c. Ducharme.",
+"faits": "M. Turcotte fait face à la détermination de sa peine pour des infractions liées au trafic et à la distribution de drogue en milieu carcéral, en vertu de la Loi sur le cannabis et du Code criminel. Les parties s'entendent sur la nécessité d'une peine de détention, mais l'accusé demande de pouvoir la purger avec sursis dans la collectivité.",
+"motifs": "Le tribunal estime que les objectifs de dénonciation et de dissuasion sont prépondérants en matière de livraison de drogue en milieu carcéral. En vertu des articles 718 et suivants du Code criminel et du principe de parité des peines issu notamment de l'affaire R. c. Ducharme, l'octroi d'une peine à purger dans la collectivité est écarté malgré l'absence d'antécédents judiciaires. La détention ferme s'impose et une ordonnance de probation doit également être imposée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Drogue",
 "Peine (principes)",
 "Sursis",
+"Ordonnances accessoires",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a453ce88e3c0f1503"
+"sujets_cle": "b39718103a90056bf27e3c3ca5",
+"en": {
+"questions": "Is real custody justified for Mr. Turcotte despite his lack of a prior criminal record? Can a sentence be served in the community despite the delivery of drugs into a correctional facility?",
+"faits": "Mr. Turcotte is being sentenced for offenses related to drug trafficking and distribution within a correctional facility under the Cannabis Act and the Criminal Code. While all parties agree that a sentence of imprisonment is necessary, the accused requests to serve a conditional sentence in the community.",
+"motifs": "The court finds that the objectives of denunciation and deterrence are paramount regarding drug delivery in a correctional environment. Applying sections 718 et seq. of the Criminal Code and the principle of sentence parity from R. v. Ducharme, a community-based sentence is rejected despite the accused's lack of prior criminal record. Real imprisonment is warranted, accompanied by a probation order.",
+"resultat": "The request for a conditional sentence is rejected, and real imprisonment along with probation is ordered against Mr. Turcotte."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1959,18 +2035,18 @@
 "reference": "2026 QCCQ 5013",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-16",
-"resume": "La Cour du Québec se prononce en matière d’articles 8 et 24(2) de la Charte (démarches policières auprès de Tesla). Éléments de contexte : mandat général transmis à une boite automatisée; droits et libertés; images vidéo captées à l’extérieur du véhicule.",
+"resume": "M. Giguère a présenté une requête en exclusion de la preuve fondée sur les articles 8 et 24(2) de la Charte canadienne des droits et libertés, invoquant une fouille et une saisie sans mandat. Les policiers ont effectué des démarches auprès de Tesla en lui transmettant un mandat général dans une boîte automatisée afin d'obtenir des images vidéo. Ces données avaient été captées à l'extérieur du véhicule et transmises automatiquement sur un serveur extérieur lors d'un événement critique de sécurité.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5013/2026qccq5013.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5013",
 "trouve_le": "2026-09-16",
 "source_resume": "Procédure — Requête en exclusion de la preuve — Articles 8 et 24(2) de la Charte — Démarches policières auprès de Tesla — Mandat général transmis à une boite automatisée — Les policiers ont-ils obtenu des images vidéo provenant d’un serveur extérieur? — Requête en exclusion fondée sur une prétendue fouille et saisie sans mandat — Requête rejetée | Droits et libertés — Charte canadienne des droits et libertés, art. 8 — Attente raisonnable de vie privée — Images vidéo captées à l’extérieur du véhicule — Données transmises automatiquement lors d’un événement critique de sécurité — Le requérant-accusé avait-il une attente raisonnable quant au respect de sa vie privée? — Hunter c. Southam inc., R. c. Campbell, R. c. Singer, R. c. Bykovets — Absence de violation constatée | Preuve — Exclusion de preuve — Charte canadienne des droits et libertés, par. 24(2) — Déconsidération de l’administration de la justice — La preuve obtenue à la suite d’une violation doit-elle être exclue? — Question présentée comme subsidiaire après l’analyse de l’art. 8 — Le Tribunal juge inutile de trancher — Requête rejetée",
-"questions": "Les policiers ont-ils obtenu des images vidéo provenant d’un serveur extérieur? Le requérant-accusé avait-il une attente raisonnable quant au respect de sa vie privée? La preuve obtenue à la suite d’une violation doit-elle être exclue?",
-"resultat": "Requête en exclusion de la preuve; Requête en exclusion fondée sur une prétendue fouille et saisie sans mandat; Requête rejetée; Exclusion de preuve",
+"questions": "M. Giguère avait-il une attente raisonnable de vie privée à l'égard d'images vidéo captées à l'extérieur d'un véhicule et transmises automatiquement à un serveur lors d'un événement critique de sécurité? Les policiers ont-ils porté atteinte à l'article 8 de la Charte canadienne des droits et libertés lors de leurs démarches auprès de Tesla, et la preuve doit-elle être exclue en vertu du paragraphe 24(2)?",
+"resultat": "La requête en exclusion de la preuve est rejetée.",
 "dispositions": "Charte canadienne des droits et libertés, art. 8; Charte canadienne des droits et libertés, par. 24(2)",
-"faits": "La Cour du Québec se prononce en matière d’articles 8 et 24(2) de la Charte (démarches policières auprès de Tesla). Éléments de contexte : mandat général transmis à une boite automatisée; droits et libertés; images vidéo captées à l’extérieur du véhicule.",
-"motifs": "Attente raisonnable de vie privée. Absence de violation constatée. Déconsidération de l’administration de la justice. Question présentée comme subsidiaire après l’analyse de l’art. 8. Jurisprudence appliquée : Hunter c. Southam inc; R. c. Campbell; R. c. Singer; R. c. Bykovets.",
+"faits": "M. Giguère a présenté une requête en exclusion de la preuve fondée sur les articles 8 et 24(2) de la Charte canadienne des droits et libertés, invoquant une fouille et une saisie sans mandat. Les policiers ont effectué des démarches auprès de Tesla en lui transmettant un mandat général dans une boîte automatisée afin d'obtenir des images vidéo. Ces données avaient été captées à l'extérieur du véhicule et transmises automatiquement sur un serveur extérieur lors d'un événement critique de sécurité.",
+"motifs": "Le Tribunal conclut à l'absence de violation de l'article 8 de la Charte, jugeant que M. Giguère n'avait pas d'attente raisonnable de vie privée quant aux images vidéo captées à l'extérieur du véhicule. En s'appuyant sur les principes énoncés notamment dans les arrêts Hunter c. Southam inc., R. c. Campbell, R. c. Singer et R. c. Bykovets, la Cour constate l'absence de fouille ou de saisie abusive. Ayant déterminé l'absence de violation des droits constitutionnels de l'accusé, le Tribunal estime inutile de trancher la question subsidiaire de l'exclusion de la preuve au titre du paragraphe 24(2).",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1978,7 +2054,14 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Preuve vidéo et numérique"
 ],
-"sujets_cle": "b39718103a4571dceb7f3c2762"
+"sujets_cle": "b39718103ae258d0c186f11ee9",
+"en": {
+"questions": "Did Mr. Giguère have a reasonable expectation of privacy regarding video footage captured outside a vehicle and automatically transmitted to a server during a critical safety event? Did the police violate section 8 of the Canadian Charter of Rights and Freedoms in their dealings with Tesla, and should the evidence be excluded under section 24(2)?",
+"faits": "Mr. Giguère filed an application for the exclusion of evidence under sections 8 and 24(2) of the Canadian Charter of Rights and Freedoms, alleging a warrantless search and seizure. The police took steps with Tesla by sending a general warrant to an automated inbox to obtain video footage. These images had been captured outside the vehicle and automatically transmitted to an external server during a critical safety event.",
+"motifs": "The Court concluded that there was no breach of section 8 of the Charter, holding that Mr. Giguère had no reasonable expectation of privacy regarding video footage captured outside the vehicle. Relying on the principles set out notably in Hunter v. Southam Inc., R. v. Campbell, R. v. Singer, and R. v. Bykovets, the Court found no unreasonable search or seizure. Having determined that the accused's constitutional rights were not violated, the Court deemed it unnecessary to address the subsidiary issue of excluding evidence under section 24(2).",
+"resultat": "The application for exclusion of evidence is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
