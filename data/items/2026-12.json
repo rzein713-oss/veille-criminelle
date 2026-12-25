@@ -3,6 +3,45 @@
 "items": [
 {
 "col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Braquage de domicile à Etobicoke : un adolescent accusé, trois suspects recherchés",
+"date": "2026-12-25",
+"resume": "La voiture des suspects est entrée en collision avec une autopatrouille, selon les policiers.",
+"url": "https://ici.radio-canada.ca/article/info/2309542/braquage-domicile-etobicoke-adolescent-accuse-suspects-recherches",
+"source": "Radio-Canada",
+"id": "presse:braquage de domicile à etobicoke un adolescent accusé trois suspects recherchés",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Vente de faux lingots d’or: des victimes potentielles d’une fraude recherchées par la police de Longueuil",
+"date": "2026-12-24",
+"resume": "Le SPAL a lancé jeudi un appel aux victimes potentielles d’un stratagème de fraude lié à la vente de faux lingots d’or à Brossard, en Montérégie.",
+"url": "https://www.journaldemontreal.com/2026/12/24/vente-de-faux-lingots-dor-des-victimes-potentielles-dune-fraude-recherchees-par-la-police-de-longueuil",
+"source": "Journal de Montréal",
+"id": "presse:vente de faux lingots d or des victimes potentielles d une fraude recherchées par la polic",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Une personne abattue lors d’une intervention de la SQ, le BEI enquête",
+"date": "2026-12-24",
+"resume": "L’homme a été abattu lors d'une intervention de la SQ à Sainte-Sophie-de-Lévrard, dans le Centre-du-Québec.",
+"url": "https://ici.radio-canada.ca/article/info/2309533/homme-abattu-intervention-sq-bei-enquete",
+"source": "Radio-Canada",
+"id": "presse:une personne abattue lors d une intervention de la sq le bei enquête",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
 "categorie": "Police et enquêtes",
 "titre": "Possible fraude | Des imitations écoulées comme de l’or véritable",
 "date": "2026-12-24",
@@ -26,6 +65,45 @@
 "trouve_le": "2026-12-24",
 "domaine": "criminel",
 "route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "La police de Saguenay agit pour freiner les surdoses",
+"date": "2026-12-24",
+"resume": "26 surdoses, dont sept mortelles, ont été répertoriées depuis le mois de septembre sur le territoire.",
+"url": "https://ici.radio-canada.ca/article/info/2309504/surdose-cocaine-fentanyl-sps",
+"source": "Radio-Canada",
+"id": "presse:la police de saguenay agit pour freiner les surdoses",
+"trouve_le": "2026-12-24",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "Fausses contraventions: la SAAQ met en garde contre une vague de textos frauduleux",
+"date": "2026-12-24",
+"resume": "La SAAQ met en garde le public contre une vague de messages textes frauduleux qui circulent actuellement au Québec.",
+"url": "https://www.journaldemontreal.com/2026/12/24/fausses-contraventions-la-saaq-met-en-garde-contre-une-vague-de-textos-frauduleux",
+"source": "Journal de Montréal",
+"id": "presse:fausses contraventions la saaq met en garde contre une vague de textos frauduleux",
+"trouve_le": "2026-12-24",
+"domaine": "penal",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "De faux textos au nom de la SAAQ circulent",
+"date": "2026-12-24",
+"resume": "VIGILANCE. Des fraudeurs usurperaient l'identité de la Société de l'assurance automobile du Québec (SAAQ) pour réclamer le paiement d'une fausse infraction au Code de la sécurité routière. La société ...",
+"url": "https://www.journalleguide.com/actualites/de-faux-textos-au-nom-de-la-saaq-circulent/",
+"source": "Le Guide de Cowansville",
+"id": "presse:de faux textos au nom de la saaq circulent",
+"trouve_le": "2026-12-24",
+"domaine": "penal",
+"route": true
 },
 {
 "col": "presse",
