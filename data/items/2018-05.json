@@ -4604,7 +4604,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae6fb33d043e12b3d"
+"sujets_cle": "b39718103ae6fb33d043e12b3d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4630,7 +4632,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aacb38ee28efe3ea5"
+"sujets_cle": "b39718103aacb38ee28efe3ea5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4655,7 +4659,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4f18aaace3a67b6f"
+"sujets_cle": "b39718103a4f18aaace3a67b6f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4698,7 +4704,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a524e7236ed12b304"
+"sujets_cle": "b39718103a524e7236ed12b304",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4737,7 +4745,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0560828fdaf308cf"
+"sujets_cle": "b39718103a0560828fdaf308cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4988,7 +4998,9 @@
 "Agression sexuelle",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103ad7d7d463894995cd"
+"sujets_cle": "b39718103ad7d7d463894995cd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5014,7 +5026,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103aa13e6c4d0c848593"
+"sujets_cle": "b39718103aa13e6c4d0c848593",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5057,7 +5071,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1d4b20a91970a6e1"
+"sujets_cle": "b39718103a1d4b20a91970a6e1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5086,7 +5102,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a4c9b88c4bf804aa3"
+"sujets_cle": "b39718103a4c9b88c4bf804aa3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5109,11 +5127,43 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 12 (peine cruelle)",
 "Preuve vidéo et numérique",
 "Appel",
-"Crime organisé"
+"Armes à feu",
+"Possession",
+"Crime organisé",
+"Peine (principes)",
+"Peine minimale obligatoire",
+"Sentence – armes"
 ],
-"sujets_cle": "b39718103a2da26a725852516c"
+"sujets_cle": "b39718103ad1d889780adda54f",
+"historique": [
+{
+"ref": "2016 QCCQ 11995",
+"titre": "R. c. Vézina",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq11995/2016qccq11995.html"
+},
+{
+"ref": "2017 QCCQ 7785",
+"titre": "R. c. Vézina",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq7785/2017qccq7785.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCQ 11995",
+"titre": "R. c. Vézina",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq11995/2016qccq11995.html"
+},
+{
+"ref": "2017 QCCQ 7785",
+"titre": "R. c. Vézina",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq7785/2017qccq7785.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Armes à feu — Décharger une arme à feu — Art. 244.2(1)a) C.cr. — Connaissance de la présence d’autrui ou insouciance démontrée — Tirs multiples dans une résidence occupée — L’actus reus et la mens rea sont-ils établis hors de tout doute raisonnable? — Déclarations admissibles, contexte d’ébriété non exculpatoire — Distinction factuelle avec Goupil — Décl — Constitution — Charte canadienne — Peines cruelles et inusitées — Code criminel, art. 244.2(3)b) — Test en deux étapes de Goltz et de Nur — La peine minimale est‑elle exagérément disproportionnée pour l’accusé? — Référence à R. c. Smith, R. c. Nur, R. c. Lloyd — Facteurs personnels, effet réel de l’incarcération — Disproportion totale retenue — Déclaration d’inconstitutionnalité partielle, Peine m"
 },
 {
 "col": "decisions",
@@ -5168,7 +5218,23 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aa5dd9e1644f75359"
+"sujets_cle": "b39718103a1232a8ca5fd9c7c8",
+"historique": [
+{
+"ref": "2017 QCCM 39",
+"titre": "R. c. Forand",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2017/2017qccm39/2017qccm39.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCM 39",
+"titre": "R. c. Forand",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2017/2017qccm39/2017qccm39.html"
+}
+],
+"contexte": "Criminal and statutory offences — Probation orders — Breach by adult — Whether an adult may be charged under Criminal Code, s. 733.1 for breaching a Youth Criminal Justice Act probation order — Application of adult jurisdiction for post‑majority conduct conceded — Elements of offence admitted — Charge under s. 733.1 permitted — Guilty verdicts entered | Criminal and statutory offences — Multiple o"
 },
 {
 "col": "decisions",
@@ -5197,7 +5263,9 @@
 "Intoxication / intoxication extrême",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a8df0d1900084f333"
+"sujets_cle": "b39718103a8df0d1900084f333",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5224,7 +5292,9 @@
 "Appel",
 "Erreur de fait"
 ],
-"sujets_cle": "b39718103a905ec7679489b4d6"
+"sujets_cle": "b39718103a905ec7679489b4d6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5253,7 +5323,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103af90e04ed6a46327a"
+"sujets_cle": "b39718103af90e04ed6a46327a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5340,7 +5412,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a227526a32d5c1f3d"
+"sujets_cle": "b39718103a227526a32d5c1f3d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5365,7 +5439,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8a988ca06458f0f1"
+"sujets_cle": "b39718103a8a988ca06458f0f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5390,7 +5466,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a61cf43910bfe6446"
+"sujets_cle": "b39718103a61cf43910bfe6446",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5418,7 +5496,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0535cdc6a1d62222"
+"sujets_cle": "b39718103a0535cdc6a1d62222",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5445,7 +5525,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a19948de59aa2dd56"
+"sujets_cle": "b39718103a19948de59aa2dd56",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5470,7 +5552,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aacd909a65a6340ff"
+"sujets_cle": "b39718103aacd909a65a6340ff",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5498,7 +5582,9 @@
 "Introduction par effraction",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a8d8567522a14c760"
+"sujets_cle": "b39718103a8d8567522a14c760",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5595,7 +5681,9 @@
 "Appel",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103a90527054f9f54bed"
+"sujets_cle": "b39718103a90527054f9f54bed",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5622,7 +5710,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a854911417d68dab2"
+"sujets_cle": "b39718103a854911417d68dab2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5651,7 +5741,9 @@
 "Voies de fait",
 "Absolution"
 ],
-"sujets_cle": "b39718103aa42a1fbbcbb88f29"
+"sujets_cle": "b39718103aa42a1fbbcbb88f29",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6402,7 +6494,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a47afc1b34fb26556"
+"sujets_cle": "b39718103a47afc1b34fb26556",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6691,7 +6785,9 @@
 "Armes à feu",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103acbdbd13950f9df26"
+"sujets_cle": "b39718103acbdbd13950f9df26",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6717,7 +6813,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103aa5c46b2856a3de8d"
+"sujets_cle": "b39718103aa5c46b2856a3de8d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6746,7 +6844,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103ae05c19e5ebd80d2a"
+"sujets_cle": "b39718103ae05c19e5ebd80d2a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6802,7 +6902,9 @@
 "Nécessité",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a699fa75cc730a73a"
+"sujets_cle": "b39718103a699fa75cc730a73a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6920,7 +7022,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103aba94abf5637a406c"
+"sujets_cle": "b39718103aba94abf5637a406c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -6947,7 +7051,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103ae977878687e1a231"
+"sujets_cle": "b39718103ae977878687e1a231",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -7063,7 +7169,9 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103aa2189151530a08bc"
+"sujets_cle": "b39718103aa2189151530a08bc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -7097,7 +7205,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103ad6b1dd128d15238b"
+"sujets_cle": "b39718103ad6b1dd128d15238b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -7126,7 +7236,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abd1a10dd9e7d0954"
+"sujets_cle": "b39718103abd1a10dd9e7d0954",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
