@@ -4037,7 +4037,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a052d3d72f5df37fd"
+"sujets_cle": "b39718103a052d3d72f5df37fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4124,7 +4126,9 @@
 "Remise",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a3b769acf62cd3339"
+"sujets_cle": "b39718103a3b769acf62cd3339",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4210,7 +4214,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ada123e62ea0769f0"
+"sujets_cle": "b39718103ada123e62ea0769f0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4238,7 +4244,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a7ba474b9bd20cc10"
+"sujets_cle": "b39718103a7ba474b9bd20cc10",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4263,7 +4271,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a84ab8a11e6976efd"
+"sujets_cle": "b39718103a84ab8a11e6976efd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4291,7 +4301,9 @@
 "Consentement",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103ae05ccacdec2e5c7b"
+"sujets_cle": "b39718103ae05ccacdec2e5c7b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4314,9 +4326,46 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 24(2) (exclusion de la preuve)",
 "Appel"
 ],
-"sujets_cle": "b39718103adb3b5534c0eea0b5"
+"sujets_cle": "b39718103a04d77e22adb0c2eb",
+"historique": [
+{
+"ref": "2010 QCCA 847",
+"titre": "Light c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca847/2010qcca847.html"
+},
+{
+"ref": "2018 QCCA 1609",
+"titre": "Light c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1609/2018qcca1609.html"
+},
+{
+"ref": "2018 QCCA 1701",
+"titre": "Light c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1701/2018qcca1701.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCA 847",
+"titre": "Light c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca847/2010qcca847.html"
+},
+{
+"ref": "2018 QCCA 1609",
+"titre": "Light c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1609/2018qcca1609.html"
+},
+{
+"ref": "2018 QCCA 1701",
+"titre": "Light c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1701/2018qcca1701.html"
+}
+],
+"contexte": "Procedure — Appeals — Judge in chambers — Jurisdiction of a judge in chambers limited by law — Whether a judge in chambers can grant leave that another judge has refused — Prior judgment not susceptible of leave to appeal in this Court — No jurisdiction to revisit refusal to extend time to appeal — Motion dismissed | Procedure — Revocation — Revocation of judgment — Whether grounds disclosed to re — Procedure — Appeals — Review of prior appellate decision — Whether the Court should review and overturn a colleague’s dismissal of a similar motion to reopen an appeal — Prior refusal of extension of time to appeal referenced — Standard for intervention not met — Finality of appellate orders emphasized — Motion dismissed | Procedure — Appeals — Reopening based on alleged misconduct — Whether alleg"
 },
 {
 "col": "decisions",
@@ -4384,7 +4433,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2021/2021qcca166/2021qcca166.html"
 }
 ],
-"contexte": "Procédure — Appels en matière sommaire — Autorisation d’appel — Code criminel, art. 839(1) — Critère applicable à la permission d’appeler — La question soulevée mérite-t-elle l’attention de la Cour? — Lien avec une question de droit identifiée — Portée discrétionnaire du juge — Décision d’autoriser l’appel malgré le caractère convaincant du jugement attaqué — Autorisation accordée | Accès à l’info — Infractions criminelles et réglementaires — Appels criminels — Portée du contrôle — Art. 839 C.cr., art. 686(1) C.cr. — La disposition sur les appels de déclarations de culpabilité s’applique-t‑elle à un appel d’acquittement? — Référence à R. c. Graveline, R. c. Sutton, R. c. George — Erreur de droit de la juridiction d’appel intermédiaire — Appel accueilli, Verdict d’acquittement rétabli | Procéd"
+"contexte": "Procédure — Appels en matière sommaire — Autorisation d’appel — Code criminel, art. 839(1) — Critère applicable à la permission d’appeler — La question soulevée mérite-t-elle l’attention de la Cour? — Lien avec une question de droit identifiée — Portée discrétionnaire du juge — Décision d’autoriser l’appel malgré le caractère convaincant du jugement attaqué — Autorisation accordée | Accès à l’info — Infractions criminelles et réglementaires — Appels criminels — Portée du contrôle — Art. 839 C.cr., art. 686(1) C.cr. — La disposition sur les appels de déclarations de culpabilité s’applique-t‑elle à un appel d’acquittement? — Référence à R. c. Graveline, R. c. Sutton, R. c. George — Erreur de droit de la juridiction d’appel intermédiaire — Appel accueilli, Verdict d’acquittement rétabli | Procéd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4637,11 +4688,49 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Écoute électronique",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
+"Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a779fe8fefdd9cd54"
+"sujets_cle": "b39718103ae9c96112a61dc2be",
+"historique": [
+{
+"ref": "2017 QCCA 1033",
+"titre": "Cyr-Langlois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1033/2017qcca1033.html"
+},
+{
+"ref": "2015 QCCA 1745",
+"titre": "Cyr-Langlois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1745/2015qcca1745.html"
+},
+{
+"ref": "2016 QCCA 726",
+"titre": "Cyr-Langlois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca726/2016qcca726.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 1745",
+"titre": "Cyr-Langlois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1745/2015qcca1745.html"
+},
+{
+"ref": "2016 QCCA 726",
+"titre": "Cyr-Langlois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca726/2016qcca726.html"
+},
+{
+"ref": "2017 QCCA 1033",
+"titre": "Cyr-Langlois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1033/2017qcca1033.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Ordonnance de nouveau procès — Portée du contrôle en autorisation — Questions de droit importantes pour l’administration de la justice — L’autorisation doit-elle être accordée devant des questions reliées? — Référence à St-Onge Lamoureux c. R. — Conciliation des enjeux soulevés par les parties — Permission accordée | Preuve — Alcootests — Opéra — Procédure — Intervenant — Appel criminel — Admission d’une intervention — Critères d’utilité et de pertinence — Les conditions des art. 185, 187 C.p.c. et de l’art. 97 des Règles de la Cour d’appel en matière criminelle justifiaient-elles l’autorisation? — Jurisprudence divisée et enjeu d’intérêt public reconnus — Requête en intervention accueillie | Procédure — Gestion de l’instance — Paramètres  — Infractions criminelles et réglementaires — Conduite avec alcoolémie supérieure — Présomptions légales — Code criminel, art. 258(1)c) — L’omission d’observer l’accusé pendant vingt minutes avant le test écarte-t-elle les présomptions? — R. c. St-Onge Lamoureux appliqué — R. v. So discuté — Témoignage du technicien qualifié retenu — Cour supérieure intervenue à tort — Appel accueilli — Verdic"
 },
 {
 "col": "decisions",
@@ -4703,7 +4792,9 @@
 "Arrêt des procédures",
 "Remise"
 ],
-"sujets_cle": "b39718103ae1bb2a56fc11a6fd"
+"sujets_cle": "b39718103ae1bb2a56fc11a6fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4871,7 +4962,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ab3166a3f9e0dc865"
+"sujets_cle": "b39718103ab3166a3f9e0dc865",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4898,7 +4991,9 @@
 "Crime organisé",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103acbd22bbcf1760ebb"
+"sujets_cle": "b39718103acbd22bbcf1760ebb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4923,7 +5018,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2caf9597319e052a"
+"sujets_cle": "b39718103a2caf9597319e052a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4950,7 +5047,9 @@
 "Plaidoyers",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a38f78a5a7d6e9d30"
+"sujets_cle": "b39718103a38f78a5a7d6e9d30",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5010,7 +5109,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a7c879e661c5231fd"
+"sujets_cle": "b39718103a7c879e661c5231fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5043,7 +5144,9 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a270b2ed313741dca"
+"sujets_cle": "b39718103a270b2ed313741dca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5149,7 +5252,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a225f903b5cdd93d6"
+"sujets_cle": "b39718103a225f903b5cdd93d6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5175,7 +5280,23 @@
 "Identification",
 "Appel"
 ],
-"sujets_cle": "b39718103a665f1cdbc6477a12"
+"sujets_cle": "b39718103a3a20e32366fde336",
+"historique": [
+{
+"ref": "2018 QCCA 1512",
+"titre": "Lessard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1512/2018qcca1512.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCA 1512",
+"titre": "Lessard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1512/2018qcca1512.html"
+}
+],
+"contexte": "permission d appeler — constituera — entendra — audience — questions"
 },
 {
 "col": "decisions",
@@ -5202,7 +5323,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a742fa5acbf0652bc"
+"sujets_cle": "b39718103a742fa5acbf0652bc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5229,7 +5352,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a427b6785494889cb"
+"sujets_cle": "b39718103a427b6785494889cb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5254,15 +5379,34 @@
 "sujets": [
 "Charte 7 (silence, justice fondamentale)",
 "Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",
+"Plain view / plain smell",
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
 "Refus (ADA, échantillons)",
+"Échantillons d'haleine",
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a833d334d560ef950"
+"sujets_cle": "b39718103a416f4071430a602b",
+"historique": [
+{
+"ref": "2018 QCCQ 7246",
+"titre": "R. c. Nyisztor",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq7246/2018qccq7246.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCQ 7246",
+"titre": "R. c. Nyisztor",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq7246/2018qccq7246.html"
+}
+],
+"contexte": "Criminal and statutory offences — Conduite avec facultés affaiblies — Demande d’ADA — Validité de la sommation au par. 254(2) C. cr. — Motifs raisonnables de soupçonner la présence d’alcool — Observations d’odeur d’alcool et d’équilibre précaire — La sommation de fournir un échantillon d’haleine était-elle valide? — Sommation valide confirmée | Criminal and statutory offences — Refus d’ADA — Actus"
 },
 {
 "col": "decisions",
@@ -5408,7 +5552,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5342074ba45d983c"
+"sujets_cle": "b39718103a5342074ba45d983c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5433,7 +5579,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8e43d3eb475072a0"
+"sujets_cle": "b39718103a8e43d3eb475072a0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5460,7 +5608,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ab9502d62b1ef7156"
+"sujets_cle": "b39718103ab9502d62b1ef7156",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5484,13 +5634,41 @@
 "route": false,
 "sujets": [
 "Charte 11 (délais)",
+"Crédibilité (W.(D.))",
 "Expert",
+"Communication de la preuve (Stinchcombe)",
 "Appel",
 "Arrêt des procédures",
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103ac341e12f6bb0c0d9"
+"sujets_cle": "b39718103a98a7d376fa6ee085",
+"historique": [
+{
+"ref": "2017 QCCA 1214",
+"titre": "Doudou-Traore c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1214/2017qcca1214.html"
+},
+{
+"ref": "2017 QCCQ 3368",
+"titre": "R. c. Doudou-Traoré",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq3368/2017qccq3368.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCA 1214",
+"titre": "Doudou-Traore c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1214/2017qcca1214.html"
+},
+{
+"ref": "2017 QCCQ 3368",
+"titre": "R. c. Doudou-Traoré",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2017/2017qccq3368/2017qccq3368.html"
+}
+],
+"contexte": "Droits et libertés — Délais raisonnables — Droit à un procès dans un délai raisonnable en cause — Le délai de traitement du dossier respecte-t-il les exigences de justice fondamentale? — Examen sommaire des facteurs pertinents et de la portée de l’appel — Autorisation accordée uniquement sur ce moyen, autres moyens exclus — Permission d’appeler accordée en partie | Procédure — Appel criminel — Per — Infractions criminelles et réglementaires — Délais — Calcul Jordan — Délai total, retranchements — Méthode de calcul du délai net — Le plafond de 30 mois est-il dépassé après retranchements? — Application de R. c. Jordan pour soustraire le délai imputable à la défense — Prise en compte d’un renvoi aux termes des assises — Délai net établi à 33 mois — Arrêt des procédures refusé | Droits et liberté"
 }
 ]
 }
