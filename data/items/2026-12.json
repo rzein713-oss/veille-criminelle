@@ -3,6 +3,45 @@
 "items": [
 {
 "col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Quebec police watchdog investigates fatal police shooting",
+"date": "2026-12-26",
+"resume": "Quebec's independent police watchdog is investigating a fatal police shooting that took place early Thursday in Sainte-Sophie-de-Lévrard.",
+"url": "https://globalnews.ca/news/12207247/quebec-police-watchdog-fatal-shooting/",
+"source": "Global News",
+"id": "presse:quebec police watchdog investigates fatal police shooting",
+"trouve_le": "2026-12-26",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Lanaudière | Un adolescent meurt à la suite d’une sortie de route à Sainte-Julienne",
+"date": "2026-12-25",
+"resume": "Un adolescent 17 ans a perdu la vie au petit matin vendredi à la suite d’une sortie de route à Sainte-Julienne, dans la région de Lanaudière.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-a-la-suite-d-une-sortie-de-route-a-sainte-julienne.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:lanaudière un adolescent meurt à la suite d une sortie de route à sainte julienne",
+"trouve_le": "2026-12-26",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Quatre piétons de moins de 20 ans happés par une conductrice",
+"date": "2026-12-21",
+"resume": "Quatre piétons, dont trois adolescents, ont été happés lundi après-midi par une conductrice, dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cote-des-neiges-notre-dame-de-grace/quatre-pietons-de-moins-de-20-ans-happes-par-une-conductrice.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:côte des neiges notre dame de grâce quatre piétons de moins de 20 ans happés par une condu",
+"trouve_le": "2026-12-26",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
 "categorie": "Crimes et procès",
 "titre": "Un homme tué à l’arme blanche dans les rues de Montréal le soir de Noël",
 "date": "2026-12-25",
@@ -26,32 +65,6 @@
 "trouve_le": "2026-12-25",
 "domaine": "criminel",
 "route": false
-},
-{
-"col": "presse",
-"categorie": "Tendances et société",
-"titre": "Lanaudière | Un adolescent meurt à la suite d’une sortie de route à Sainte-Julienne",
-"date": "2026-12-25",
-"resume": "Un adolescent 17 ans a perdu la vie au petit matin vendredi à la suite d’une sortie de route à Sainte-Julienne, dans la région de Lanaudière.",
-"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-a-la-suite-d-une-sortie-de-route-a-sainte-julienne.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-"source": "La Presse",
-"id": "presse:lanaudière un adolescent meurt à la suite d une sortie de route à sainte julienne",
-"trouve_le": "2026-12-25",
-"domaine": "criminel",
-"route": false
-},
-{
-"col": "presse",
-"categorie": "Tendances et société",
-"titre": "Côte-des-Neiges–Notre-Dame-de-Grâce | Quatre piétons de moins de 20 ans happés par une conductrice",
-"date": "2026-12-21",
-"resume": "Quatre piétons, dont trois adolescents, ont été happés lundi après-midi par une conductrice, dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce.",
-"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-21/cote-des-neiges-notre-dame-de-grace/quatre-pietons-de-moins-de-20-ans-happes-par-une-conductrice.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-"source": "La Presse",
-"id": "presse:côte des neiges notre dame de grâce quatre piétons de moins de 20 ans happés par une condu",
-"trouve_le": "2026-12-25",
-"domaine": "criminel",
-"route": true
 },
 {
 "col": "presse",

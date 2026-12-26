@@ -526,7 +526,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a8066d8869a6664b3"
+"sujets_cle": "b39718103a8066d8869a6664b3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -559,7 +561,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca2066/2018qcca2066.html"
 }
 ],
-"contexte": "Procédure — Mise en liberté en appel — Art. 679(1)c) et 679(3) C.cr. — Appel non futile, respect des ordonnances, intérêt public — Les critères de l’art. 679(3) C.cr. sont-ils satisfaits pour une remise en liberté pendant la demande d’autorisation à la Cour suprême? — Facteurs liés au comportement du requérant et au risque de fuite — Remise en liberté accordée | Procédure — Intérêt public — Confia"
+"contexte": "Procédure — Mise en liberté en appel — Art. 679(1)c) et 679(3) C.cr. — Appel non futile, respect des ordonnances, intérêt public — Les critères de l’art. 679(3) C.cr. sont-ils satisfaits pour une remise en liberté pendant la demande d’autorisation à la Cour suprême? — Facteurs liés au comportement du requérant et au risque de fuite — Remise en liberté accordée | Procédure — Intérêt public — Confia",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -585,7 +589,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa5b6ff0d8d218e1e"
+"sujets_cle": "b39718103aa5b6ff0d8d218e1e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -610,7 +616,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2fc19abe2886dd93"
+"sujets_cle": "b39718103a2fc19abe2886dd93",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -638,7 +646,9 @@
 "Introduction par effraction",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac5cef2cb30aa3994"
+"sujets_cle": "b39718103ac5cef2cb30aa3994",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -781,7 +791,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103a199937633f3e250d"
+"sujets_cle": "b39718103a199937633f3e250d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -809,7 +821,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af6f33f4627bd2c67"
+"sujets_cle": "b39718103af6f33f4627bd2c67",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -837,7 +851,9 @@
 "Fraude",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a8a2fe875b40ffc23"
+"sujets_cle": "b39718103a8a2fe875b40ffc23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -890,7 +906,9 @@
 "Facultés affaiblies (symptômes)",
 "Appel"
 ],
-"sujets_cle": "b39718103a40112913326dc0a1"
+"sujets_cle": "b39718103a40112913326dc0a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1132,7 +1150,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aad5d084dddb910bf"
+"sujets_cle": "b39718103aad5d084dddb910bf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1160,7 +1180,9 @@
 "LSJPA (adolescents)",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a39745ad2400b09fc"
+"sujets_cle": "b39718103a39745ad2400b09fc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1185,7 +1207,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a573f7a65f742aec7"
+"sujets_cle": "b39718103a573f7a65f742aec7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1211,7 +1235,9 @@
 "Identification",
 "Appel"
 ],
-"sujets_cle": "b39718103a7051f19564e39858"
+"sujets_cle": "b39718103a7051f19564e39858",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1234,14 +1260,37 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
+"Détention",
+"ADN",
 "Expert",
 "Appel",
 "Jury",
 "Non-responsabilité criminelle (troubles mentaux)",
+"Armes à feu",
 "Homicide / meurtre",
-"Peine (principes)"
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Ordonnances accessoires",
+"Sentence – armes"
 ],
-"sujets_cle": "b39718103a88986342e7361ff6"
+"sujets_cle": "b39718103a7837aa23e7666f84",
+"historique": [
+{
+"ref": "2016 QCCS 1198",
+"titre": "R. c. Vallée",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs1198/2016qccs1198.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCS 1198",
+"titre": "R. c. Vallée",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs1198/2016qccs1198.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Homicide involontaire coupable — Troubles mentaux — Les troubles psychotiques atténuent-ils la peine? — Articles 718 et suiv. C.cr. appliqués — Continuum de l’homicide involontaire coupable rappelé, Lemay c. R., Kane c. R. — Respect du verdict et prise en compte de la psychose — Peine taillée sur mesure de dix années, détention provisoire déduit"
 },
 {
 "col": "decisions",
@@ -1265,11 +1314,39 @@
 "route": false,
 "sujets": [
 "Appel",
+"Apparence de droit",
+"Possession",
 "Vol",
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a0081729d7a5048e6"
+"sujets_cle": "b39718103ab06361cc2b262fbc",
+"historique": [
+{
+"ref": "2015 QCCQ 13654",
+"titre": "R. c. Perreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq13654/2015qccq13654.html"
+},
+{
+"ref": "2015 QCCQ 2805",
+"titre": "R. c. Perreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq2805/2015qccq2805.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 13654",
+"titre": "R. c. Perreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq13654/2015qccq13654.html"
+},
+{
+"ref": "2015 QCCQ 2805",
+"titre": "R. c. Perreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq2805/2015qccq2805.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Proportionnalité — Méfait public commis par une élue — Gravité objective moindre, gravité subjective importante — Le principe de proportionnalité de l’art. 718.1 du Code criminel a‑t‑il été correctement appliqué? — Confiance du public et abus de confiance considérés — Dénonciation et dissuasion privilégiées, art. 718 — Amende  — Infractions criminelles et réglementaires — Méfait public — Éléments de l’infraction — Transmission d’informations fausses aux policiers — Déclaration signée et « liste des biens volés » — Le ministère public a-t-il prouvé tous les éléments hors de tout doute raisonnable? — R. c. Feger, R. v. McMillan, R. v. Distaulo, R. c. C.B. — Culpabilité retenue, Arrêt conditionnel sur chefs subséquents | Inf"
 },
 {
 "col": "decisions",
@@ -1711,7 +1788,9 @@
 "Armes à feu",
 "Vol"
 ],
-"sujets_cle": "b39718103a81ad1685f7f28330"
+"sujets_cle": "b39718103a81ad1685f7f28330",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1738,7 +1817,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a7af205e583c63724"
+"sujets_cle": "b39718103a7af205e583c63724",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1766,7 +1847,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103a4d56d56cc304907d"
+"sujets_cle": "b39718103a4d56d56cc304907d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1801,7 +1884,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1892/2018qcca1892.html"
 }
 ],
-"contexte": "agresseur — manteau gris — victime — mouillés — vêtements"
+"contexte": "agresseur — manteau gris — victime — mouillés — vêtements",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1826,7 +1911,9 @@
 "sujets": [
 "Charte 11 (délais)"
 ],
-"sujets_cle": "b39718103adaf8124ebe5d0d6d"
+"sujets_cle": "b39718103adaf8124ebe5d0d6d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2272,7 +2359,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a166fdb1c00310d9d"
+"sujets_cle": "b39718103a166fdb1c00310d9d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2297,7 +2386,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4f8ae06b0ddf534f"
+"sujets_cle": "b39718103a4f8ae06b0ddf534f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2328,7 +2419,9 @@
 "Dépistage obligatoire (320.27-320.28)",
 "Appel"
 ],
-"sujets_cle": "b39718103a23fe2d0c4c11f64b"
+"sujets_cle": "b39718103a23fe2d0c4c11f64b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2561,7 +2654,9 @@
 "Menaces",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103adaeab7cfdac07c5b"
+"sujets_cle": "b39718103adaeab7cfdac07c5b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2728,7 +2823,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6dcac729e26c2ba0"
+"sujets_cle": "b39718103a6dcac729e26c2ba0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2754,7 +2851,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ab6d5aa2518bb3697"
+"sujets_cle": "b39718103ab6d5aa2518bb3697",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2782,7 +2881,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a6b1ef107d05c2ffb"
+"sujets_cle": "b39718103a6b1ef107d05c2ffb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2811,7 +2912,9 @@
 "Contrainte",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103aba4bb62336dec9e9"
+"sujets_cle": "b39718103aba4bb62336dec9e9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3011,9 +3114,26 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Appel",
+"Alibi",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a14e273747b40097c"
+"sujets_cle": "b39718103a63bdcb819fc9077c",
+"historique": [
+{
+"ref": "2015 QCCQ 539",
+"titre": "R. c. Alipoor",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq539/2015qccq539.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 539",
+"titre": "R. c. Alipoor",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq539/2015qccq539.html"
+}
+],
+"contexte": "Criminal and statutory offences — Sexual offences — Sexual assault — Standard of proof — Whether the Crown proved sexual assault beyond a reasonable doubt applying R. v. W.(D.) — Credibility of complainant accepted over general denial — Threatening phone call corroborative of events — Documentary “alibi” inferences rejected — Guilt established beyond a reasonable doubt — Conviction entered | Evide"
 },
 {
 "col": "decisions",
@@ -3040,7 +3160,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a22ccca52fd59b048"
+"sujets_cle": "b39718103a22ccca52fd59b048",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3067,7 +3189,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a475bedd40043741e"
+"sujets_cle": "b39718103a475bedd40043741e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3096,7 +3220,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a7505f866cf9445e1"
+"sujets_cle": "b39718103a7505f866cf9445e1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3123,7 +3249,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a8c4485898079cade"
+"sujets_cle": "b39718103a8c4485898079cade",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3181,7 +3309,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af22f21dd990d6438"
+"sujets_cle": "b39718103af22f21dd990d6438",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3209,7 +3339,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a1e1634de43f9aad9"
+"sujets_cle": "b39718103a1e1634de43f9aad9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3425,7 +3557,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a5df0a291b387abef"
+"sujets_cle": "b39718103a5df0a291b387abef",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3451,7 +3585,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a5b7a63a20e04f452"
+"sujets_cle": "b39718103a5b7a63a20e04f452",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3546,7 +3682,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ab1feb815036d8c3a"
+"sujets_cle": "b39718103ab1feb815036d8c3a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3753,7 +3891,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103aa0c4f400306300d1"
+"sujets_cle": "b39718103aa0c4f400306300d1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3782,7 +3922,9 @@
 "Consentement",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a16e41e68b4857add"
+"sujets_cle": "b39718103a16e41e68b4857add",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3822,7 +3964,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca375/2019qcca375.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Moyens de défense du Code criminel — Articles 25, 38(1) et 494 C.cr. — La force employée lors d’une arrestation citoyenne était-elle raisonnable et nécessaire? — Asante-Mensah appliqué, vidéo évaluée selon R. c. Nikolovski — Portée restrictive de 38(1) écartant les lésions corporelles confirmée — Verdict soutenu p — Procédure — Appels criminels — Autorisation d’appel — Code criminel, art. 839 — Critères d’accès examinés — Question de droit seulement et importance pour l’administration de la justice — L’appel soulève-t-il une question de droit suffisamment importante? — Référence à R. c. Huneault — Portée de la révision axée sur la décision de la Cour supérieure — Autorisation d’appel refusée | Procédure — Que"
+"contexte": "Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Moyens de défense du Code criminel — Articles 25, 38(1) et 494 C.cr. — La force employée lors d’une arrestation citoyenne était-elle raisonnable et nécessaire? — Asante-Mensah appliqué, vidéo évaluée selon R. c. Nikolovski — Portée restrictive de 38(1) écartant les lésions corporelles confirmée — Verdict soutenu p — Procédure — Appels criminels — Autorisation d’appel — Code criminel, art. 839 — Critères d’accès examinés — Question de droit seulement et importance pour l’administration de la justice — L’appel soulève-t-il une question de droit suffisamment importante? — Référence à R. c. Huneault — Portée de la révision axée sur la décision de la Cour supérieure — Autorisation d’appel refusée | Procédure — Que",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3854,7 +3998,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a3185cd1c9d036800"
+"sujets_cle": "b39718103a3185cd1c9d036800",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3880,7 +4026,9 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Appel"
 ],
-"sujets_cle": "b39718103af5363bb328c347c3"
+"sujets_cle": "b39718103af5363bb328c347c3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3910,7 +4058,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103afe66b2b109038ed5"
+"sujets_cle": "b39718103afe66b2b109038ed5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3936,7 +4086,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a78f2d9a923c57076"
+"sujets_cle": "b39718103a78f2d9a923c57076",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4153,7 +4305,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae8b7c9a40e2a7e51"
+"sujets_cle": "b39718103ae8b7c9a40e2a7e51",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4234,9 +4388,26 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Appel"
+"Appel",
+"Entrave"
 ],
-"sujets_cle": "b39718103a120518242f807a63"
+"sujets_cle": "b39718103ac4a187b72a009472",
+"historique": [
+{
+"ref": "2016 QCCS 4432",
+"titre": "Buckley c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4432/2016qccs4432.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCS 4432",
+"titre": "Buckley c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4432/2016qccs4432.html"
+}
+],
+"contexte": "Criminal and statutory offences — Obstructing a peace officer — Execution of duty — Whether police were in the execution of their duty under s. 129 despite refusals to identify — Code of ethics not a source of police powers — Security perimeter to restore order and assist arrests justified (Knowlton) — No free‑standing obligation to give name or badge number — Appeal dismissed | Criminal and statu"
 },
 {
 "col": "decisions",
@@ -4261,7 +4432,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9affcb554ba01588"
+"sujets_cle": "b39718103a9affcb554ba01588",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4284,11 +4457,40 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Expert",
 "Appel",
 "LSJPA (adolescents)",
+"Homicide / meurtre",
+"Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a9846344963b59392"
+"sujets_cle": "b39718103ab8d71b82ae5d41e3",
+"historique": [
+{
+"ref": "2015 QCCQ 10574",
+"titre": "R. c. Sirois",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq10574/2015qccq10574.html"
+},
+{
+"ref": "2016 QCCA 788",
+"titre": "Sirois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca788/2016qcca788.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 10574",
+"titre": "R. c. Sirois",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq10574/2015qccq10574.html"
+},
+{
+"ref": "2016 QCCA 788",
+"titre": "Sirois c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca788/2016qcca788.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Jeunesse — Peines pour adultes — LSJPA, art. 72(1) — Présomption de culpabilité morale moindre réfutée — La peine spécifique maximale est-elle suffisante pour assurer la protection durable du public? — Proportionnalité, art. 38 — Code criminel, art. 745.1(b) — Meurtres au premier degré et complots — Assujettissement à une peine pour adulte ordonné | Inte — Procédure — Appels criminels — Permission d’appeler de la peine — Règles de la Cour en matière criminelle, art. 55 — Pouvoir de déférer sans décider — Opportunité appréciée par le juge unique — Le tribunal devait-il déférer la requête en vertu de l’art. 55? — Gestion de l’instance d’appel — Dossier référé à la formation, permission à être entendue | Infractions criminelles et réglementaires — Appe"
 },
 {
 "col": "decisions",
@@ -4317,7 +4519,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103a51450ad49c887f4a"
+"sujets_cle": "b39718103a51450ad49c887f4a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4372,7 +4576,9 @@
 "Jury",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a103487964e9b13bd"
+"sujets_cle": "b39718103a103487964e9b13bd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4558,7 +4764,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a5753e052dd86f46a"
+"sujets_cle": "b39718103a5753e052dd86f46a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4582,10 +4790,14 @@
 "route": true,
 "sujets": [
 "Charte 11 (délais)",
+"Soupçons raisonnables",
 "Facultés affaiblies (symptômes)",
-"Appel"
+"ADA (appareil de détection approuvé)",
+"Voir-dire",
+"Appel",
+"Arrêt des procédures"
 ],
-"sujets_cle": "b39718103ae9a73a391c166749",
+"sujets_cle": "b39718103a2ce0b4cac40c67e7",
 "suites": [
 {
 "ref": "2018 QCCA 511",
@@ -4593,7 +4805,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca511/2018qcca511.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Délais — Mesure transitoire Jordan — Plafond présumé dépassé — Application de la mesure transitoire justifiée? — Analyse fondée sur R. c. Jordan, paragr. 94, 96, R. c. Williamson, paragr. 24, 29, et R. c. Cody, paragr. 68-71 — Diligence des parties et contexte antérieur considérés — Décision d’instance respectée — Appel rejeté | Procédure — Appels — Port"
+"contexte": "Procédure — Requêtes constitutionnelles — Seuil de vraisemblance — Rejet sans voir‑dire d’une requête Charte — Pouvoir discrétionnaire d’écarter une requête insuffisamment étayée — Le juge pouvait‑il refuser d’entendre la preuve? — Références à Kutynec, Vukelich, Durette — Gestion judiciaire et efficacité rappelées — Défaut d’arguments additionnels — Appel rejeté | Infractions criminelles et régle — Infractions criminelles et réglementaires — Délais — Mesure transitoire Jordan — Plafond présumé dépassé — Application de la mesure transitoire justifiée? — Analyse fondée sur R. c. Jordan, paragr. 94, 96, R. c. Williamson, paragr. 24, 29, et R. c. Cody, paragr. 68-71 — Diligence des parties et contexte antérieur considérés — Décision d’instance respectée — Appel rejeté | Procédure — Appels — Port",
+"historique": [
+{
+"ref": "2017 QCCS 677",
+"titre": "Paquette c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs677/2017qccs677.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCS 677",
+"titre": "Paquette c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs677/2017qccs677.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -4627,7 +4854,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a7d053f0efeccfc81"
+"sujets_cle": "b39718103a7d053f0efeccfc81",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4650,9 +4879,36 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Appel"
 ],
-"sujets_cle": "b39718103a2c2981a043e4e3f8"
+"sujets_cle": "b39718103a611a2552e27901a7",
+"historique": [
+{
+"ref": "2016 QCCA 1442",
+"titre": "Milette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1442/2016qcca1442.html"
+},
+{
+"ref": "2016 QCCA 1807",
+"titre": "Milette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1807/2016qcca1807.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 1442",
+"titre": "Milette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1442/2016qcca1442.html"
+},
+{
+"ref": "2016 QCCA 1807",
+"titre": "Milette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1807/2016qcca1807.html"
+}
+],
+"contexte": "Procédure — Gestion des requêtes — Appel criminel — La Cour devait-elle accueillir les requêtes incidentes liées au pourvoi projeté? — Requête en permission d’appeler examinée de façon parcimonieuse — Contexte d’un appel d’un jugement de la Cour supérieure confirmant une déclaration de culpabilité — Absence de question de droit importante — Toutes les requêtes rejetées | Procédure — Appels crimine — unique — pénales — arrêt — criminelles — poursuites"
 },
 {
 "col": "decisions",
@@ -4677,7 +4933,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad6fc3a9333df5683"
+"sujets_cle": "b39718103ad6fc3a9333df5683",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4769,7 +5027,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a91269a4faba4ae45"
+"sujets_cle": "b39718103a91269a4faba4ae45",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4857,7 +5117,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aef1bba12d1ff3858"
+"sujets_cle": "b39718103aef1bba12d1ff3858",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4890,7 +5152,9 @@
 "url": "https://www.canlii.org/en/qc/qcca/doc/2017/2017qcca1898/2017qcca1898.html"
 }
 ],
-"contexte": "Procedure — Appeals — Abandonment — Whether the appeal should be declared abandoned — Failure to file factum by set deadline — Appellant absent at hearings despite notice — Prior extension granted and conditions unfulfilled — Conviction for breaking and entering noted as background — Court exercises appellate case management to terminate dormant appeal — Appeal declared abandoned | Procedure — Cas"
+"contexte": "Procedure — Appeals — Abandonment — Whether the appeal should be declared abandoned — Failure to file factum by set deadline — Appellant absent at hearings despite notice — Prior extension granted and conditions unfulfilled — Conviction for breaking and entering noted as background — Court exercises appellate case management to terminate dormant appeal — Appeal declared abandoned | Procedure — Cas",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
