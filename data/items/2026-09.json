@@ -2476,25 +2476,32 @@
 "reference": "2026 QCCQ 5508",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-11",
-"resume": "La Cour du Québec se prononce en matière de faune (infractions de chasse). Éléments de contexte : déclaration écrite aux agents; système d’enregistrement de gros gibier; infractions de responsabilité stricte.",
+"resume": "M. Kluka est poursuivi pour des infractions de responsabilité stricte sous la Loi concernant la conservation et la mise en valeur de la faune. Il lui est reproché d'avoir fourni de faux renseignements en enregistrant un cerf à son nom dans le système d'enregistrement du gros gibier. Il explique avoir agi ainsi afin d'éviter de faire face aux questions d'un boucher.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5508/2026qccq5508.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5508",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Faune — Infractions de chasse — Déclaration écrite aux agents — Système d’enregistrement de gros gibier — Infractions de responsabilité stricte — Le défendeur démontre-t-il un moyen de défense valide en droit? — Loi concernant la conservation et la mise en valeur de la faune, art. 172 — Déclarations de culpabilité prononcées | Infractions criminelles et réglementaires — Responsabilité stricte — Diligence raisonnable — Loi concernant la conservation et la mise en valeur de la faune, art. 56, 24 — Règlement sur la chasse, art. 18 — R. c. Sault Ste-Marie — Lévis (Ville) c. Tétreault — Erreur de droit, art. 19 du Code criminel — Défense rejetée, Céré c. Directeur des poursuites criminelles et pénales — Culpabilité déclarée | Infractions criminelles et réglementaires — Renseignements faux — Enregistrement du cerf — Loi concernant la conservation et la mise en valeur de la faune, art. 12 al. 1, 170, 171 — Règlement sur les activités de chasse, art. 21 — Enregistrer à son nom pour éviter des questions d’un boucher exonère-t-il? — Activité hautement règlementée rappelée — Moyen de défense écarté — Culpabilité déclarée",
-"questions": "Le défendeur démontre-t-il un moyen de défense valide en droit? Enregistrer à son nom pour éviter des questions d’un boucher exonère-t-il?",
-"resultat": "Défense rejetée",
+"questions": "Le défendeur, M. Kluka, démontre-t-il un moyen de défense valide en droit ou une diligence raisonnable à l'encontre des accusations d'infractions de chasse et de transmission de faux renseignements lors de l'enregistrement d'un cerf?",
+"resultat": "Déclarations de culpabilité prononcées contre le défendeur.",
 "dispositions": "Loi concernant la conservation et la mise en valeur de la faune, art. 172; Loi concernant la conservation et la mise en valeur de la faune, art. 56, 24; Règlement sur la chasse, art. 18; Loi concernant la conservation et la mise en valeur de la faune, art. 12 al. 1, 170, 171; Règlement sur les activités de chasse, art. 21",
-"faits": "La Cour du Québec se prononce en matière de faune (infractions de chasse). Éléments de contexte : déclaration écrite aux agents; système d’enregistrement de gros gibier; infractions de responsabilité stricte.",
-"motifs": "Erreur de droit, art. 19 du Code criminel. Moyen de défense écarté. Jurisprudence appliquée : R. c. Sault Ste-Marie; Céré c. Directeur des poursuites criminelles et pénales.",
+"faits": "M. Kluka est poursuivi pour des infractions de responsabilité stricte sous la Loi concernant la conservation et la mise en valeur de la faune. Il lui est reproché d'avoir fourni de faux renseignements en enregistrant un cerf à son nom dans le système d'enregistrement du gros gibier. Il explique avoir agi ainsi afin d'éviter de faire face aux questions d'un boucher.",
+"motifs": "La Cour rappelle que la chasse constitue une activité hautement réglementée donnant lieu à des infractions de responsabilité stricte. En application des principes de l'arrêt R. c. Sault Ste-Marie et de l'affaire Lévis (Ville) c. Tétreault, M. Kluka n'a pas établi de défense de diligence raisonnable. De plus, le moyen de défense soulevé s'apparente à une erreur de droit au sens de l'article 19 du Code criminel, ce qui ne saurait l'exonérer.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Preuve vidéo et numérique",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a287862028fa867c4"
+"sujets_cle": "b39718103adc97da3f2b5afc31",
+"en": {
+"questions": "Does the defendant, Mr. Kluka, establish a valid defense in law or due diligence against charges of hunting offences and providing false information when registering a deer?",
+"faits": "Mr. Kluka was prosecuted for strict liability offences under the Act respecting the conservation and development of wildlife. He was accused of providing false information by registering a deer under his name in the big game registration system. He explained that he did so to avoid answering questions from a butcher.",
+"motifs": "The Court notes that hunting is a highly regulated activity giving rise to strict liability offences. Applying the principles from R. v. Sault Ste-Marie and Lévis (City) v. Tétreault, Mr. Kluka failed to establish a due diligence defense. Furthermore, the defense raised amounts to a mistake of law under section 19 of the Criminal Code, which cannot exonerate him.",
+"resultat": "Findings of guilt entered against the defendant."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2502,18 +2509,18 @@
 "reference": "2026 QCCQ 5504",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-11",
-"resume": "La Cour du Québec se prononce en matière de tabac de contrebande (détermination de la peine). Éléments de contexte : infractions à la Loi concernant l’impôt sur le tabac; plaidoyer de culpabilité et télémandats de perquisition; récidive en semblable matière.",
+"resume": "M. Lafrance a plaidé coupable à des infractions de tabac de contrebande sous la Loi concernant l'impôt sur le tabac à la suite d'exécutions de télémandats de perquisition. Se trouvant en situation de récidive en semblable matière, les parties ont présenté une suggestion commune quant à la peine à lui imposer.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq5504/2026qccq5504.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 5504",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Tabac de contrebande — Détermination de la peine — Infractions à la Loi concernant l’impôt sur le tabac — Plaidoyer de culpabilité et télémandats de perquisition — Récidive en semblable matière — La peine devait-elle inclure détention discontinue, amendes et suspension du permis? — Code de procédure pénale, art. 229 — R. c. Singh — Peine imposée conforme à la suggestion commune | Procédure — Peine — Suggestion commune — Jugement écrit sur la peine (Code de procédure pénale, art. 238) — Critère de la déconsidération de l’administration de la justice — Appréciation des circonstances particulières et des antécédents — Le tribunal devait-il entériner la suggestion commune? — Suggestion commune retenue — Peine prononcée | Interprétation législative — Conflit de normes — Peine d’emprisonnement en matière réglementaire — Code de procédure pénale, art. 231 — Loi concernant l’impôt sur le tabac, art. 14(2) al. 3 — Portée de l’exception malgré l’interdiction générale — La loi fiscale permet-elle l’emprisonnement malgré l’art. 231? — Exception appliquée — Emprisonnement imposé | Infractions criminelles et réglementaires — Peines — Modalités d’exécution — Emprisonnement discontinu et concurrence des peines — Suspension du permis de conduire — Dissuasion, exemplarité et gravité objective — La peine devait-elle refléter la récidive et les quantités saisies? — Détention discontinue ordonnée concurrente — Suspension ordonnée — Amendes imposées,…",
-"questions": "La peine devait-elle inclure détention discontinue, amendes et suspension du permis? Le tribunal devait-il entériner la suggestion commune? La loi fiscale permet-elle l’emprisonnement malgré l’art. 231? La peine devait-elle refléter la récidive et les quantités saisies?",
-"resultat": "Peine imposée conforme à la suggestion commune; Emprisonnement imposé; Détention discontinue ordonnée concurrente; Suspension ordonnée",
+"questions": "Le tribunal devait-il entériner la suggestion commune sur la peine et la Loi concernant l'impôt sur le tabac permet-elle d'imposer une peine d'emprisonnement malgré l'article 231 du Code de procédure pénale?",
+"resultat": "Le tribunal entérine la suggestion commune et impose à M. Lafrance une peine de détention discontinue concurrente, des amendes ainsi que la suspension de son permis de conduire.",
 "dispositions": "Code de procédure pénale, art. 229; Code de procédure pénale, art. 231; Loi concernant l’impôt sur le tabac, art. 14(2) al. 3",
-"faits": "La Cour du Québec se prononce en matière de tabac de contrebande (détermination de la peine). Éléments de contexte : infractions à la Loi concernant l’impôt sur le tabac; plaidoyer de culpabilité et télémandats de perquisition; récidive en semblable matière.",
-"motifs": "Critère de la déconsidération de l’administration de la justice. Appréciation des circonstances particulières et des antécédents. Suggestion commune retenue. Portée de l’exception malgré l’interdiction générale. Jurisprudence appliquée : R. c. Singh.",
+"faits": "M. Lafrance a plaidé coupable à des infractions de tabac de contrebande sous la Loi concernant l'impôt sur le tabac à la suite d'exécutions de télémandats de perquisition. Se trouvant en situation de récidive en semblable matière, les parties ont présenté une suggestion commune quant à la peine à lui imposer.",
+"motifs": "Le tribunal applique le critère de l'arrêt R. c. Singh et conclut que la suggestion commune ne déconsidère pas l'administration de la justice, compte tenu des objectifs de dissuasion et d'exemplarité, des antécédents de l'accusé et des quantités saisies. Sur le plan de l'interprétation législative, l'article 14(2) al. 3 de la Loi concernant l'impôt sur le tabac constitue une exception permettant l'imposition de l'emprisonnement malgré l'interdiction générale de l'article 231 du Code de procédure pénale.",
 "domaine": "penal",
 "route": true,
 "sujets": [
@@ -2526,7 +2533,14 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103a3c340d47f71694d4"
+"sujets_cle": "b39718103a70556bb36d42aa78",
+"en": {
+"questions": "Should the court endorse the joint submission on sentence, and does the Tobacco Tax Act allow for imprisonment despite section 231 of the Code of Penal Procedure?",
+"faits": "Mr. Lafrance pleaded guilty to contraband tobacco offences under the Tobacco Tax Act following the execution of search telewarrants. As Mr. Lafrance was a reoffender in a similar matter, the parties submitted a joint submission regarding the sentence.",
+"motifs": "Applying the test from R. v. Singh, the court concluded that the joint submission would not bring the administration of justice into disrepute, taking into account deterrence, denunciation, the accused's record, and the quantities seized. Regarding statutory interpretation, section 14(2) para. 3 of the Tobacco Tax Act constitutes an exception allowing imprisonment despite the general prohibition in section 231 of the Code of Penal Procedure.",
+"resultat": "The court accepts the joint submission and sentences Mr. Lafrance to concurrent intermittent imprisonment, fines, and the suspension of his driver's licence."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2534,18 +2548,18 @@
 "reference": "2026 QCCQ 4563",
 "tribunal": "Chambre de la jeunesse",
 "date": "2026-09-11",
-"resume": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière de justice pénale pour adolescents (évaluation psychiatrique pré décisionnelle). Éléments de contexte : LSJPA, par. 34(1); LSJPA, sous-al. 34(4)a)(i); risque élevé et état mental inquiétant.",
+"resume": "Dans le cadre de procédures concernant un adolescent, une requête en réouverture d'enquête a été présentée en raison d'une méprise alléguée quant au déroulement des instances, ce à quoi la poursuite a consenti. L'affaire concerne également une demande d'évaluation psychiatrique prédécisionnelle à l'égard de l'adolescent, qui présente un état mental inquiétant et un risque élevé. La question de sa détention durant l'évaluation et du maintien des liens parentaux est également soumise au tribunal.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4563/2026qccq4563.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4563",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Justice pénale pour adolescents — Évaluation psychiatrique pré décisionnelle — LSJPA, par. 34(1) — LSJPA, sous-al. 34(4)a)(i) — La détention est-elle nécessaire aux fins de l’évaluation? — Critères inspirés de R. c. Rondeau — Risque élevé et état mental inquiétant — Mise sous garde ordonnée | Procédure — Tribunal pour adolescent — Réouverture d’enquête — Méprise alléguée quant au déroulement — Consentement de la poursuite — La réouverture devait-elle être accordée et limitée à la mise sous garde? — Objet circonscrit à la détention pendant l’évaluation — Requête accueillie | Famille — Rôle des parents — Soutien parental pendant la garde — LSJPA, sous-al. 3(1)d)(iv) — Parents informés des mesures et encouragés à offrir leur soutien — Le centre de réadaptation doit-il favoriser les contacts parents/adolescent? — Recommandation de favoriser les contacts — Recommandation formulée",
-"questions": "La détention est-elle nécessaire aux fins de l’évaluation? La réouverture devait-elle être accordée et limitée à la mise sous garde? Le centre de réadaptation doit-il favoriser les contacts parents/adolescent?",
-"resultat": "Mise sous garde ordonnée; Requête accueillie",
+"questions": "La réouverture de l'enquête devait-elle être accordée et limitée à la question de la mise sous garde? La détention est-elle nécessaire aux fins de l'évaluation psychiatrique prédécisionnelle? Le centre de réadaptation doit-il favoriser les contacts entre les parents et l'adolescent?",
+"resultat": "La requête en réouverture est accueillie, la mise sous garde aux fins d'évaluation psychiatrique est ordonnée et une recommandation de favoriser les contacts parentaux est formulée.",
 "dispositions": "",
-"faits": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière de justice pénale pour adolescents (évaluation psychiatrique pré décisionnelle). Éléments de contexte : LSJPA, par. 34(1); LSJPA, sous-al. 34(4)a)(i); risque élevé et état mental inquiétant.",
-"motifs": "Jurisprudence appliquée : R. c. Rondeau.",
+"faits": "Dans le cadre de procédures concernant un adolescent, une requête en réouverture d'enquête a été présentée en raison d'une méprise alléguée quant au déroulement des instances, ce à quoi la poursuite a consenti. L'affaire concerne également une demande d'évaluation psychiatrique prédécisionnelle à l'égard de l'adolescent, qui présente un état mental inquiétant et un risque élevé. La question de sa détention durant l'évaluation et du maintien des liens parentaux est également soumise au tribunal.",
+"motifs": "Le tribunal accueille la demande de réouverture d'enquête et en circonscrit l'objet à la détention pendant l'évaluation. En appliquant les alinéas 34(1) et 34(4)a)(i) de la LSJPA et les critères inspirés de l'arrêt R. c. Rondeau, le tribunal conclut que la mise sous garde est nécessaire en raison du risque élevé et de l'état mental inquiétant de l'adolescent. Enfin, conformément au sous-alinéa 3(1)d)(iv) de la LSJPA, le tribunal formule une recommandation au centre de réadaptation afin de favoriser les contacts entre l'adolescent et ses parents.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2553,7 +2567,14 @@
 "LSJPA (adolescents)",
 "Consentement"
 ],
-"sujets_cle": "b39718103a833ef385b309c5a4"
+"sujets_cle": "b39718103af5ea0787ec942694",
+"en": {
+"questions": "Should the reopening of the hearing be granted and limited to the issue of custody? Is detention necessary for the purposes of the pre-sentencing psychiatric assessment? Should the rehabilitation centre facilitate contact between the parents and the young person?",
+"faits": "In proceedings involving a young person, an application to reopen the hearing was filed due to an alleged misunderstanding regarding the conduct of the proceedings, with the Crown's consent. The case also involves a request for a pre-sentencing psychiatric assessment for the young person, who presents a worrisome mental state and a high risk. The issue of detention during the assessment and the maintenance of parental ties is also submitted to the court.",
+"motifs": "The court grants the application to reopen the hearing and limits its scope to custody during the assessment. Applying ss. 34(1) and 34(4)(a)(i) of the YCJA and the criteria derived from R. v. Rondeau, the court concludes that detention is necessary due to the young person's high risk and worrisome mental state. Finally, pursuant to subpara. 3(1)(d)(iv) of the YCJA, the court issues a recommendation to the rehabilitation centre to facilitate contact between the young person and their parents.",
+"resultat": "The application to reopen is granted, custody for the psychiatric assessment is ordered, and a recommendation to facilitate parental contact is issued."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2561,18 +2582,18 @@
 "reference": "2026 QCCQ 4344",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-11",
-"resume": "La Cour du Québec se prononce en matière de verdict (voies de fait, séquestration). Éléments de contexte : enfants placés en famille d’accueil; punitions, usage de la force; enfermement dans la « chambre à souris ».",
+"resume": "M. Charest est accusé de voies de fait et de séquestration à l'endroit d'enfants placés en famille d'accueil, sous les articles 265 et 279(2)a) du Code criminel. Il lui est reproché d'avoir fait usage de la force pour infliger des punitions, notamment en procédant à l'enfermement des enfants dans la « chambre à souris ». Lors des plaidoiries, une demande tardive sans voir-dire a été présentée visant à admettre la situation de Jimmy-Charles à titre de preuve de faits similaires.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4344/2026qccq4344.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4344",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Verdict — Voies de fait, séquestration — Art. 265 C.cr. et art. 279(2)a) C.cr. — Enfants placés en famille d’accueil — Punitions, usage de la force — Enfermement dans la « chambre à souris » — Culpabilité retenue sur l’ensemble des chefs, Déclarations de culpabilité | Preuve — Admissibilité — Faits similaires — Morasse c. R. — Michalk c. R. — R. c. Handy — R. c. Shearing — Demande tardive en plaidoiries sans voir-dire — Valeur probante, effet préjudiciable — La situation de Jimmy-Charles peut-elle rehausser la crédibilité à titre de faits similaires? — Demande rejetée | Preuve — Appréciation — Crédibilité, doute raisonnable — R. c. W.(D) — R. c. W.(R.) — R. c. Kruk — Témoignage d’adultes sur des faits d’enfance, imprécisions périphériques — Témoignages en défense, absences et portée limitée — La défense soulève-t-elle un doute raisonnable? — Doute raisonnable écarté, Culpabilité retenue sur tous les chefs",
-"questions": "La situation de Jimmy-Charles peut-elle rehausser la crédibilité à titre de faits similaires? La défense soulève-t-elle un doute raisonnable?",
-"resultat": "Demande rejetée",
+"questions": "La preuve concernant la situation de Jimmy-Charles est-elle admissible à titre de faits similaires afin de rehausser la crédibilité? La preuve présentée en défense soulève-t-elle un doute raisonnable quant aux chefs de voies de fait et de séquestration?",
+"resultat": "M. Charest est déclaré coupable sur l'ensemble des chefs d'accusation.",
 "dispositions": "Art. 265 C.cr. et art. 279(2)a) C.cr",
-"faits": "La Cour du Québec se prononce en matière de verdict (voies de fait, séquestration). Éléments de contexte : enfants placés en famille d’accueil; punitions, usage de la force; enfermement dans la « chambre à souris ».",
-"motifs": "Culpabilité retenue sur l’ensemble des chefs, Déclarations de culpabilité. Crédibilité, doute raisonnable. Témoignages en défense, absences et portée limitée. Doute raisonnable écarté, Culpabilité retenue sur tous les chefs. Jurisprudence appliquée : R. c. Handy; R. c. Shearing; R. c. W.(D); R. c. W.(R.).",
+"faits": "M. Charest est accusé de voies de fait et de séquestration à l'endroit d'enfants placés en famille d'accueil, sous les articles 265 et 279(2)a) du Code criminel. Il lui est reproché d'avoir fait usage de la force pour infliger des punitions, notamment en procédant à l'enfermement des enfants dans la « chambre à souris ». Lors des plaidoiries, une demande tardive sans voir-dire a été présentée visant à admettre la situation de Jimmy-Charles à titre de preuve de faits similaires.",
+"motifs": "La Cour rejette la demande d'admettre la preuve de faits similaires en raison de sa présentation tardive sans voir-dire et après analyse de sa valeur probante par rapport à son effet préjudiciable, conformément aux enseignements des arrêts Handy et Shearing. Concernant l'appréciation de la preuve au fond, le tribunal applique les principes des arrêts W.(D.), W.(R.) et Kruk régissant l'évaluation des témoignages d'adultes relatant des faits d'enfance, concluant que les imprécisions périphériques n'entachent pas leur crédibilité. Constatant l'absence et la portée limitée des témoignages en défense, le tribunal conclut que le doute raisonnable est écarté.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2581,7 +2602,14 @@
 "Voir-dire",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a3b0df9f12180f47d"
+"sujets_cle": "b39718103af48282c9e3ac6411",
+"en": {
+"questions": "Is the evidence regarding Jimmy-Charles's situation admissible as similar fact evidence to enhance credibility? Does the evidence presented by the defence raise a reasonable doubt regarding the counts of assault and unlawful confinement?",
+"faits": "Mr. Charest was charged under sections 265 and 279(2)(a) of the Criminal Code with assault and unlawful confinement involving children placed in foster care. He was accused of using force to impose punishments, including confining the children in the \"mouse room.\" During closing arguments, a late application was made without a voir dire to admit evidence of Jimmy-Charles's situation as similar fact evidence.",
+"motifs": "The Court dismissed the late application for the admission of similar fact evidence, made without a voir dire, after assessing its probative value against its prejudicial effect in accordance with Handy and Shearing. Regarding the evaluation of the evidence on the merits, the court applied the principles from W.(D.), W.(R.), and Kruk governing adult testimony about childhood events, finding that peripheral inaccuracies did not undermine credibility. Noting the absences and limited weight of the defence testimony, the court concluded that reasonable doubt was excluded.",
+"resultat": "Mr. Charest is found guilty on all counts."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2589,18 +2617,18 @@
 "reference": "2026 QCCQ 4330",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-11",
-"resume": "La Cour du Québec se prononce en matière de peine (détermination de la peine). Éléments de contexte : menaces, harcèlement en institution; voies de fait contre un agent de la paix; entrave au travail d’agents de la paix.",
+"resume": "M. Claveau-Charbonneau fait face à la détermination de sa peine pour des menaces, du harcèlement en institution, des voies de fait contre un agent de la paix, de l'entrave et des bris d'ordonnance de mise en liberté. Le contexte révèle une importante désorganisation et des diagnostics diminuant grandement sa responsabilité morale, les bris étant notamment liés à la médication.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4330/2026qccq4330.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4330",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Peine — Détermination de la peine — Menaces, harcèlement en institution — Voies de fait contre un agent de la paix — Entrave au travail d’agents de la paix — Bris de l’ordonnance de mise en liberté — Peine concurrente sur chaque chef et chaque dossier — Peine d’une journée imposée | Infractions criminelles et réglementaires — Principes de détermination de la peine — Proportionnalité et individualisation — Peine de 9 à 12 mois disproportionnée? — Gravité de l’infraction et degré de responsabilité du délinquant — Désorganisation et diagnostics diminuant beaucoup la responsabilité — Gradation des peines écartée — Peine d’une journée retenue | Preuve — Détermination de la peine — Témoignage sur la peine — Témoins non victimes entendus — Témoignage portant sur la lourdeur des comportements et besoins — Décision de Santé Québec évoquée — Le Tribunal doit-il considérer le stress des employés? — Pertinence limitée aux conséquences du crime — Portée de la preuve recadrée | Procédure — Détermination de la peine — Conditions — Imposition de conditions menant à des bris rapides — Bris de l’ordonnance de mise en liberté liés à la médication — Objectif d’une peine et efficacité des conditions — Le Tribunal doit-il imposer des conditions? — Aucune condition imposée — Peine d’une journée prononcée | Infractions criminelles et réglementaires — Ordonnances accessoires — Interdiction d’armes — Code criminel, art. 109 — Ordonnance rattachée à un chef…",
-"questions": "Peine de 9 à 12 mois disproportionnée? Le Tribunal doit-il considérer le stress des employés? Le Tribunal doit-il imposer des conditions?",
-"resultat": "Peine d’une journée imposée; Aucune condition imposée",
+"questions": "Quelle peine convient-il d'imposer à M. Claveau-Charbonneau pour des infractions de menaces, de harcèlement en institution, de voies de fait contre un agent de la paix, d'entrave et de bris d'ordonnance de mise en liberté? Le Tribunal doit-il écarter une peine de 9 à 12 mois et s'abstenir d'imposer des conditions d'assujettissement?",
+"resultat": "Le Tribunal impose une peine d'une journée d'emprisonnement concurrente sur chaque chef et dossier, sans imposer de conditions, tout en statuant sur les ordonnances d'interdiction d'armes.",
 "dispositions": "Code criminel, art. 109",
-"faits": "La Cour du Québec se prononce en matière de peine (détermination de la peine). Éléments de contexte : menaces, harcèlement en institution; voies de fait contre un agent de la paix; entrave au travail d’agents de la paix.",
-"motifs": "Principes de détermination de la peine. Proportionnalité et individualisation. Gravité de l’infraction et degré de responsabilité du délinquant. Gradation des peines écartée.",
+"faits": "M. Claveau-Charbonneau fait face à la détermination de sa peine pour des menaces, du harcèlement en institution, des voies de fait contre un agent de la paix, de l'entrave et des bris d'ordonnance de mise en liberté. Le contexte révèle une importante désorganisation et des diagnostics diminuant grandement sa responsabilité morale, les bris étant notamment liés à la médication.",
+"motifs": "Le Tribunal conclut qu'une peine de 9 à 12 mois serait disproportionnée au regard du degré de responsabilité réduit de l'accusé. La gradation des peines est écartée au profit d'une peine d'une journée d'emprisonnement concurrente sur chaque chef et chaque dossier. De plus, le Tribunal refuse d'imposer des conditions qui entraîneraient des bris rapides et recadre la portée des témoignages de tiers non-victimes sur le stress des employés aux seules conséquences directes des infractions.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2610,7 +2638,14 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103abf9f3548625ae7e3"
+"sujets_cle": "b39718103a2af9e67d7a34ed5c",
+"en": {
+"questions": "What sentence should be imposed on Mr. Claveau-Charbonneau for offences of uttering threats, harassment in an institution, assault on a peace officer, obstruction, and breach of a release order? Should the Court reject a 9 to 12-month sentence and refrain from imposing conditions?",
+"faits": "Mr. Claveau-Charbonneau is facing sentencing for uttering threats, harassment in an institution, assault on a peace officer, obstruction, and breaches of a release order. The context reveals significant disorganization and mental health diagnoses that substantially diminish his moral culpability, with the breaches being notably linked to medication.",
+"motifs": "The Court concludes that a sentence of 9 to 12 months would be disproportionate given the accused's reduced degree of responsibility. The principle of progressive sentencing is set aside in favour of a concurrent one-day sentence on each count and file. Furthermore, the Court declines to impose conditions that would lead to rapid breaches and limits the scope of non-victim testimony regarding employee stress to the direct consequences of the offences.",
+"resultat": "The Court imposes a concurrent one-day sentence of imprisonment on each count and file, without imposing any conditions, while ruling on weapons prohibition orders."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2618,18 +2653,18 @@
 "reference": "2026 QCCM 41",
 "tribunal": "Cour municipale",
 "date": "2026-09-11",
-"resume": "La cour municipale se prononce en matière de constat d’infraction (poursuite régie par le Code de procédure pénale). Éléments de contexte : instruction en l’absence du défendeur; signification comme point de départ de la poursuite, art. 156 C.p.p; déclare ne pas avoir juridiction.",
+"resume": "La Ville de Montréal a entrepris une poursuite pénale contre M. Singh pour une infraction au Code de la sécurité routière. La cause a été présentée pour instruction en l'absence du défendeur, nécessitant la preuve préalable de la signification du constat. La poursuite devait ainsi établir que le constat d'infraction avait été signifié conformément aux exigences légales.",
 "url": "https://www.canlii.org/fr/qc/qccm/doc/2026/2026qccm41/2026qccm41.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCM 41",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Code de la sécurité routière — Constat d’infraction — Poursuite régie par le Code de procédure pénale — Instruction en l’absence du défendeur — Le Tribunal peut-il déclarer ne pas avoir juridiction faute de signification? — Signification comme point de départ de la poursuite, art. 156 C.p.p. — Déclare ne pas avoir juridiction | Procédure — Signification — Constat d’infraction — Règlement sur la forme des constats d’infraction, art. 34 et 35 — Mentions impératives de la section « SIGNIFICATION » — La preuve d’une signification prescrite par la loi a-t-elle été faite? — Référence à Ville de Laval c. Daignault — Constat non valablement signifié | Procédure — Irrégularité — Art. 29 C.p.p. — Signification entachée d’irrégularité — Prise de connaissance de l’acte de procédure — Le plaidoyer de non-culpabilité suffit-il à convaincre que le destinataire a pris connaissance du constat? — Analyse de Ordre des pharmaciens du Québec c. Vétoquinol N.-A. Inc. — Art. 29 C.p.p. non appliqué | Preuve — Fardeau — Signification — Art. 19 C.p.p. — Preuve de la remise, de l’envoi ou de la transmission — Absence de preuve du mode de signification — À celui qui prétend à la signification d’en faire la preuve? — Appui de Dessau Soprin inc. c. Cour du Québec (Chambre criminelle et pénale) — Preuve jugée insuffisante | Prescription extinctive — Délais — Poursuite pénale — Art. 14 et 15 C.p.p. — Interruption des délais — Absence de signification valable —…",
-"questions": "Le Tribunal peut-il déclarer ne pas avoir juridiction faute de signification? La preuve d’une signification prescrite par la loi a-t-elle été faite? Le plaidoyer de non-culpabilité suffit-il à convaincre que le destinataire a pris connaissance du constat? À celui qui prétend à la signification d’en faire la preuve?",
-"resultat": "",
+"questions": "Le Tribunal a-t-il la juridiction nécessaire pour procéder à l'instruction d'une poursuite en l'absence du défendeur en l'absence de preuve d'une signification valide du constat d'infraction?",
+"resultat": "Le Tribunal déclare ne pas avoir juridiction.",
 "dispositions": "Code de la sécurité routière; Règlement sur la forme des constats d’infraction, art. 34 et 35; Art. 29 C.p.p; Art. 29 C.p.p. non appliqué; Art. 19 C.p.p; Art. 14 et 15 C.p.p",
-"faits": "La cour municipale se prononce en matière de constat d’infraction (poursuite régie par le Code de procédure pénale). Éléments de contexte : instruction en l’absence du défendeur; signification comme point de départ de la poursuite, art. 156 C.p.p; déclare ne pas avoir juridiction.",
-"motifs": "Absence de preuve du mode de signification. Preuve jugée insuffisante. Jurisprudence appliquée : Laval c. Daignault; Québec c. Vétoquinol N.-A. Inc.",
+"faits": "La Ville de Montréal a entrepris une poursuite pénale contre M. Singh pour une infraction au Code de la sécurité routière. La cause a été présentée pour instruction en l'absence du défendeur, nécessitant la preuve préalable de la signification du constat. La poursuite devait ainsi établir que le constat d'infraction avait été signifié conformément aux exigences légales.",
+"motifs": "Le Tribunal rappelle que le fardeau de prouver la signification incombe à la poursuite en vertu de l'article 19 du Code de procédure pénale (C.p.p.), en s'appuyant sur la jurisprudence Dessau Soprin inc. En l'absence des mentions impératives requises par le Règlement sur la forme des constats d'infraction, la preuve de la signification est insuffisante et le constat n'est pas valablement signifié (Ville de Laval c. Daignault). De plus, l'article 29 C.p.p. relatif aux irrégularités ne s'applique pas sans preuve démontrant la prise de connaissance réelle de l'acte par le destinataire (Ordre des pharmaciens du Québec c. Vétoquinol N.-A. Inc.), ce qui prive le Tribunal de sa juridiction pour procéder (art. 156 C.p.p.).",
 "domaine": "penal",
 "route": true,
 "sujets": [
@@ -2637,7 +2672,14 @@
 "Plaidoyers",
 "Remise"
 ],
-"sujets_cle": "b39718103ac166cee539b30199"
+"sujets_cle": "b39718103a7d61d8726d958f74",
+"en": {
+"questions": "Does the Court have jurisdiction to proceed with a trial in the defendant's absence without proof of valid service of the statement of offence?",
+"faits": "The City of Montreal initiated penal proceedings against Mr. Singh for an offense under the Highway Safety Code. The matter proceeded to trial in the defendant's absence, requiring prior proof of service of the statement of offence. The prosecution was required to establish that the statement of offence had been served in accordance with legal requirements.",
+"motifs": "The Court recalls that the burden of proving service rests on the prosecution under article 19 of the Code of Penal Procedure (C.P.P.), relying on Dessau Soprin inc. Absent the mandatory entries required by the Regulation respecting the form of statements of offence, proof of service is insufficient and the statement is not validly served (Ville de Laval v. Daignault). Furthermore, article 29 C.P.P. regarding irregularities does not apply without proof of actual knowledge of the document by the recipient (Ordre des pharmaciens du Québec v. Vétoquinol N.-A. Inc.), depriving the Court of jurisdiction to proceed (art. 156 C.P.P.).",
+"resultat": "The Court declares that it lacks jurisdiction."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2645,22 +2687,23 @@
 "reference": "2026 QCCA 1202",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-11",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (suspension d’exécution de la peine). Éléments de contexte : confiance du public dans l’administration de la justice; mise en liberté; ne pas troubler l’ordre public.",
+"resume": "M. Koungou Anyeng a interjeté appel et demande la suspension de l'exécution de sa peine (ordonnance de sursis et probation) ainsi que de la révocation de son permis de conduire, invoquant notamment des besoins de déplacement pour ses enfants. Il sollicite également l'abrègement du délai de présentation de sa requête. Le ministère public ne s'oppose pas à la suspension de l'interdiction de conduire et la requête n'est pas contestée.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1202/2026qcca1202.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1202",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Appel — Suspension d’exécution de la peine — Code criminel, art. 683(5)d), e) et f) — Naimer c. R. — Boisvert c. R. — R. v. Kuzyk — L’intérêt de la justice commande-t-il la suspension de l’ordonnance de sursis et de la probation? — Confiance du public dans l’administration de la justice — Requête accueillie | Infractions criminelles et réglementaires — Mise en liberté — Conditions — Engagement — L’exécution de la peine doit-elle être suspendue jusqu’à la décision définitive sur l’appel, sous conditions? — Ne pas troubler l’ordre public — Répondre aux convocations du tribunal — Aviser le DPCP de tout changement d’adresse ou d’occupation — Engagement devant un juge de paix — Conditions imposées | Transport — Permis de conduire — Suspension — Code de la sécurité routière, art. 551.1 — Les effets de la révocation du droit de conduire doivent-ils être suspendus pendant l’appel? — Interdiction de conduire — Besoins de déplacement pour les enfants — Suspension demandée sans opposition du ministère public — Retrait du permis suspendu | Procédure — Délais — Requête — L’abrègement du délai de présentation de la requête en suspension doit-il être accordé? — Gestion du cheminement en appel — Décision rendue sur procès-verbal — Requête non contestée — Abrègement ordonné — Délai abrégé accordé",
-"questions": "L’intérêt de la justice commande-t-il la suspension de l’ordonnance de sursis et de la probation? L’exécution de la peine doit-elle être suspendue jusqu’à la décision définitive sur l’appel, sous conditions? Les effets de la révocation du droit de conduire doivent-ils être suspendus pendant l’appel? L’abrègement du délai de présentation de la requête en suspension doit-il être accordé?",
-"resultat": "Requête accueillie; Conditions imposées; Retrait du permis suspendu; Abrègement ordonné; Délai abrégé accordé",
+"questions": "L'intérêt de la justice commande-t-il la suspension de l'exécution de l'ordonnance de sursis, de la probation et de la révocation du droit de conduire de M. Koungou Anyeng jusqu'à la décision sur son appel, et y a-t-il lieu d'accorder l'abrègement du délai de présentation de la requête?",
+"resultat": "La requête est accueillie, l'exécution de la peine et de la révocation du permis est suspendue sous conditions et l'abrègement du délai est accordé.",
 "dispositions": "Code criminel, art. 683(5)d), e) et f); Code de la sécurité routière, art. 551.1",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (suspension d’exécution de la peine). Éléments de contexte : confiance du public dans l’administration de la justice; mise en liberté; ne pas troubler l’ordre public.",
-"motifs": "Jurisprudence appliquée : R. v. Kuzyk.",
+"faits": "M. Koungou Anyeng a interjeté appel et demande la suspension de l'exécution de sa peine (ordonnance de sursis et probation) ainsi que de la révocation de son permis de conduire, invoquant notamment des besoins de déplacement pour ses enfants. Il sollicite également l'abrègement du délai de présentation de sa requête. Le ministère public ne s'oppose pas à la suspension de l'interdiction de conduire et la requête n'est pas contestée.",
+"motifs": "En vertu de l'article 683(5)d), e) et f) du Code criminel et de la jurisprudence pertinente (Naimer, Boisvert, Kuzyk), la Cour conclut que l'intérêt de la justice et la préservation de la confiance du public justifient la suspension de la peine et du retrait du permis de conduire jusqu'au jugement d'appel. Cette suspension est assortie d'un engagement à souscrire devant un juge de paix, comprenant les conditions de ne pas troubler l'ordre public, de répondre aux convocations du tribunal et d'aviser le DPCP de tout changement d'adresse ou d'occupation. L'abrègement du délai de présentation de la requête est également ordonné dans le cadre de la gestion du cheminement en appel.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
 "Engagement de ne pas troubler la paix (810)",
+"Points d'inaptitude et suspension (SAAQ)",
 "Appel",
 "Peine (principes)",
 "Sursis",
@@ -2668,7 +2711,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a072ab3f3c56201e9"
+"sujets_cle": "b39718103a282871f11a8fbba2",
+"en": {
+"questions": "Does the interest of justice require a stay of execution of Mr. Koungou Anyeng's conditional sentence order, probation, and driver's license revocation pending appeal, and should an abridgment of time for presenting the application be granted?",
+"faits": "Mr. Koungou Anyeng filed an appeal and applied for a stay of execution of his sentence (conditional sentence order and probation) as well as the revocation of his driver's license, citing travel needs for his children. He also requested an abridgment of time to present the application. The Crown did not oppose the stay of the driving prohibition, and the application was uncontested.",
+"motifs": "Pursuant to section 683(5)(d), (e), and (f) of the Criminal Code and relevant case law (Naimer, Boisvert, Kuzyk), the Court determined that the interest of justice and public confidence justify staying the execution of the sentence and the driver's license revocation pending the final decision on appeal. The stay is subject to an undertaking entered into before a justice of the peace with conditions to keep the peace, attend court when required, and notify the DPCP of any change of address or occupation. The abridgment of time for presenting the application was also granted as part of the appeal management.",
+"resultat": "The application is granted, the execution of the sentence and the license revocation are stayed under conditions, and the abridgment of time is ordered."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2676,18 +2726,18 @@
 "reference": "2026 CSC 30",
 "tribunal": "Cour suprême du Canada",
 "date": "2026-09-11",
-"resume": "La Cour suprême du Canada se prononce en matière de détermination de la peine (délai postérieur au prononcé du verdict). Éléments de contexte : procédure de détermination de la peine itérative; délai attribuable aux ajournements, indisponibilités et difficultés techniques; droits et libertés.",
+"resume": "L'accusé a été reconnu coupable d'agression sexuelle. Dans le cadre d'une procédure de détermination de la peine itérative, un délai postérieur au prononcé du verdict s'est accumulé en raison d'ajournements, d'indisponibilités et de difficultés techniques. Une violation du droit d'être jugé dans un délai raisonnable garanti par l'al. 11b) de la Charte a été constatée.",
 "url": "https://www.canlii.org/fr/ca/csc/doc/2026/2026csc30/2026csc30.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 CSC 30",
 "trouve_le": "2026-09-11",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Délai postérieur au prononcé du verdict — Agression sexuelle, peine d’emprisonnement avec sursis — Procédure de détermination de la peine itérative — Délai attribuable aux ajournements, indisponibilités et difficultés techniques — Délai de détermination de la peine déraisonnable constaté — Pourvoi rejeté | Constitution — Charte canadienne des droits et libertés — Délai raisonnable — Charte canadienne des droits et libertés, art. 11b) — Plafond présumé de cinq mois écarté — Adoption du critère du délai « nettement plus long » — L’approche Jordan s’applique-t-elle avec plafond au délai postérieur au verdict? — R. c. Jordan, R. c. K.G.K., R. c. Charley — Pourvoi rejeté | Droits et libertés — Délai raisonnable — Délai de détermination de la peine — Appréciation contextuelle et normative — Comparaison du temps réel avec le temps raisonnablement nécessaire — Complexité moyenne du dossier et examen graduel des conséquences indirectes — Le processus a-t-il été nettement plus long qu’il aurait dû raisonnablement l’être? — Violation de l’al. 11b) retenue — Pourvoi rejeté | Constitution — Réparations — Par. 24(1) — Charte canadienne des droits et libertés, art. 24(1) — Réparation postérieure au prononcé du verdict — Arrêt des procédures réservé aux cas manifestes — L’arrêt des procédures doit-il être la réparation automatique en cas de délai déraisonnable à la détermination de la peine? — Réduction de peine…",
-"questions": "L’approche Jordan s’applique-t-elle avec plafond au délai postérieur au verdict? Le processus a-t-il été nettement plus long qu’il aurait dû raisonnablement l’être? L’arrêt des procédures doit-il être la réparation automatique en cas de délai déraisonnable à la détermination de la peine?",
-"resultat": "peine d’emprisonnement avec sursis; Pourvoi rejeté; Arrêt des procédures réservé aux cas manifestes",
+"questions": "L'approche de l'arrêt Jordan comportant un plafond présumé s'applique-t-elle au délai postérieur au verdict en vertu de l'art. 11b) de la Charte canadienne des droits et libertés, le processus de détermination de la peine a-t-il été nettement plus long qu'il aurait dû l'être raisonnablement, et l'arrêt des procédures est-il la réparation automatique en cas de délai déraisonnable à cette étape?",
+"resultat": "Le pourvoi est rejeté.",
 "dispositions": "Charte canadienne des droits et libertés; Charte canadienne des droits et libertés, art. 11b); Charte canadienne des droits et libertés, art. 24(1)",
-"faits": "La Cour suprême du Canada se prononce en matière de détermination de la peine (délai postérieur au prononcé du verdict). Éléments de contexte : procédure de détermination de la peine itérative; délai attribuable aux ajournements, indisponibilités et difficultés techniques; droits et libertés.",
-"motifs": "Délai de détermination de la peine déraisonnable constaté. Plafond présumé de cinq mois écarté. Adoption du critère du délai « nettement plus long ». Appréciation contextuelle et normative. Jurisprudence appliquée : R. c. Jordan; R. c. K.G.K; R. c. Charley.",
+"faits": "L'accusé a été reconnu coupable d'agression sexuelle. Dans le cadre d'une procédure de détermination de la peine itérative, un délai postérieur au prononcé du verdict s'est accumulé en raison d'ajournements, d'indisponibilités et de difficultés techniques. Une violation du droit d'être jugé dans un délai raisonnable garanti par l'al. 11b) de la Charte a été constatée.",
+"motifs": "La Cour suprême du Canada écarte le plafond présumé de cinq mois pour le délai postérieur au verdict et adopte le critère visant à établir si le délai a été « nettement plus long » que ce qui était raisonnablement nécessaire, s'appuyant sur les arrêts Jordan, K.G.K. et Charley. À la suite d'une appréciation contextuelle et normative de ce dossier de complexité moyenne, la Cour confirme la violation de l'al. 11b) de la Charte. En matière de réparation en vertu du par. 24(1) de la Charte, l'arrêt des procédures demeure réservé aux cas manifestes et ne constitue pas une mesure automatique en cas de délai déraisonnable lors de la détermination de la peine.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2702,7 +2752,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a5932b07225b8fe59"
+"sujets_cle": "b39718103a0cbaa56ccc467a09",
+"en": {
+"questions": "Does the Jordan approach involving a presumptive ceiling apply to post-verdict delay under s. 11(b) of the Canadian Charter of Rights and Freedoms, was the sentencing process markedly longer than it reasonably ought to have been, and is a stay of proceedings the automatic remedy for unreasonable delay at the sentencing stage?",
+"faits": "The accused was convicted of sexual assault. During an iterative sentencing process, post-verdict delay accumulated due to adjournments, unavailability, and technical difficulties. A breach of the right to be tried within a reasonable time under s. 11(b) of the Charter was found.",
+"motifs": "The Supreme Court of Canada rejects the presumptive five-month ceiling for post-verdict delay and adopts the test of whether the delay was \"markedly longer\" than reasonably necessary, relying on Jordan, K.G.K., and Charley. Following a contextual and normative assessment of this case of average complexity, the Court confirms the s. 11(b) Charter breach. Regarding remedies under s. 24(1) of the Charter, a stay of proceedings is reserved for the clearest of cases and is not an automatic remedy for unreasonable delay during sentencing.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2710,21 +2767,22 @@
 "reference": "2026 QCCQ 4629",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-10",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (absolution conditionnelle). Éléments de contexte : intérêt véritable de l’accusé et intérêt public; suivi probatoire et travaux communautaires comme contrainte; plaidoyer de culpabilité, absence d’antécédent.",
+"resume": "M. Seddik s'est rendu coupable de vols répétés envers son employeur sur une période de plusieurs mois, commettant ainsi un abus de confiance. Sans antécédents judiciaires, il a plaidé coupable et a procédé au remboursement des objets volés.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4629/2026qccq4629.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4629",
 "trouve_le": "2026-09-10",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Absolution conditionnelle — Code criminel, art. 730 — Intérêt véritable de l’accusé et intérêt public — Le casier judiciaire compromet-il la réinsertion sociale? — Suivi probatoire et travaux communautaires comme contrainte — Absolution conditionnelle accordée | Infractions criminelles et réglementaires — Détermination de la peine — Principes et harmonisation — Code criminel, art. 718 à 718.2 — R. c. Parranto, R. c. Lacasse — La peine respecte-t-elle la proportionnalité et l’harmonisation? — Fourchette des peines pour spoliation de l’employeur — Harbour c. R. — Peine individualisée retenue | Infractions criminelles et réglementaires — Détermination de la peine — Facteurs aggravants et atténuants — Plaidoyer de culpabilité, absence d’antécédent — Remboursement des objets — Abus de confiance envers l’employeur — La répétition des vols sur plusieurs mois aggrave-t-elle la peine? — Équilibre des facteurs retenu — Clémence accordée | Procédure — Peine — Ordonnance de probation — Suivi probatoire, travaux communautaires — Conditions de probation et remise des objets — L’ordonnance assure-t-elle l’accompagnement et la dissuasion spécifique? — Rendez-vous avec le service de probation — Respect des recommandations de l’agent — Ordonnance de probation imposée, conditions fixées",
-"questions": "Le casier judiciaire compromet-il la réinsertion sociale? La peine respecte-t-elle la proportionnalité et l’harmonisation? La répétition des vols sur plusieurs mois aggrave-t-elle la peine? L’ordonnance assure-t-elle l’accompagnement et la dissuasion spécifique?",
-"resultat": "Absolution conditionnelle accordée; Clémence accordée; Ordonnance de probation imposée; conditions fixées",
+"questions": "L'octroi d'une absolution conditionnelle assortie d'une ordonnance de probation et de travaux communautaires est-il justifié dans l'intérêt véritable de M. Seddik et sans nuire à l'intérêt public? La peine imposée respecte-t-elle les principes de proportionnalité et d'harmonisation?",
+"resultat": "Le tribunal accorde une absolution conditionnelle à M. Seddik et lui impose une ordonnance de probation assortie d'un suivi et de travaux communautaires.",
 "dispositions": "Code criminel, art. 730; Code criminel, art. 718 à 718.2",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (absolution conditionnelle). Éléments de contexte : intérêt véritable de l’accusé et intérêt public; suivi probatoire et travaux communautaires comme contrainte; plaidoyer de culpabilité, absence d’antécédent.",
-"motifs": "Principes et harmonisation. Fourchette des peines pour spoliation de l’employeur. Peine individualisée retenue. Facteurs aggravants et atténuants. Jurisprudence appliquée : R. c. Parranto; R. c. Lacasse.",
+"faits": "M. Seddik s'est rendu coupable de vols répétés envers son employeur sur une période de plusieurs mois, commettant ainsi un abus de confiance. Sans antécédents judiciaires, il a plaidé coupable et a procédé au remboursement des objets volés.",
+"motifs": "Le tribunal applique l'article 730 du Code criminel ainsi que les principes de détermination de la peine énoncés aux articles 718 à 718.2 du Code criminel, en référant aux arrêts R. c. Parranto, R. c. Lacasse et Harbour c. R. L'évaluation équilibrée entre les facteurs aggravants (abus de confiance et répétition des gestes) et les facteurs atténuants (plaidoyer de culpabilité, absence d'antécédents et restitution) justifie une peine individualisée et clémentes. Le tribunal retient qu'un casier judiciaire compromettrait la réinsertion sociale de M. Seddik et qu'une absolution conditionnelle, encadrée par une probation et des travaux communautaires, répond tant à l'intérêt de l'accusé qu'à l'intérêt public tout en assurant la dissuasion spécifique.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Biens saisis",
 "Plaidoyers",
 "Remise",
 "Vol",
@@ -2732,7 +2790,14 @@
 "Absolution",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a68ec47b789651bc9"
+"sujets_cle": "b39718103a6de507e902387cb9",
+"en": {
+"questions": "Is granting a conditional discharge accompanied by a probation order and community service justified in Mr. Seddik's best interest and not contrary to the public interest? Does the sentence comply with the principles of proportionality and parity of sentencing?",
+"faits": "Mr. Seddik committed repeated thefts against his employer over a period of several months, constituting a breach of trust. Having no prior criminal record, he pleaded guilty and reimbursed the stolen items.",
+"motifs": "The court applied section 730 of the Criminal Code and general sentencing principles under sections 718 to 718.2 of the Criminal Code, citing R. v. Parranto, R. v. Lacasse, and Harbour v. R. The balance between aggravating factors (breach of trust and repeated acts) and mitigating factors (guilty plea, clean record, and restitution) warrants an individualized and lenient sentence. The court found that a criminal record would compromise Mr. Seddik's social reintegration and that a conditional discharge combined with probation and community service serves both the accused's best interest and the public interest while providing specific deterrence.",
+"resultat": "The court grants Mr. Seddik a conditional discharge and imposes a probation order including supervision and community service."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2740,25 +2805,32 @@
 "reference": "2026 QCCQ 4566",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-10",
-"resume": "La Cour du Québec se prononce en matière d’infractions sexuelles (attouchements sexuels (art. 151a) C.cr). Éléments de contexte : invitation à des contacts sexuels (art. 152a) C.cr; infraction consommée dès l’invitation; rejet des éléments disculpatoires.",
+"resume": "M. Casimir est accusé d'attouchements sexuels et d'invitation à des contacts sexuels à l'égard de la plaignante, qui relate à l'âge adulte des événements survenus durant son enfance. Il lui est notamment reproché d'avoir tenu des propos suggérant des contacts sexuels. Face aux accusations, M. Casimir a livré une version comportant des contradictions et des incohérences.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4566/2026qccq4566.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4566",
 "trouve_le": "2026-09-10",
 "source_resume": "Infractions criminelles et réglementaires — Infractions sexuelles — Attouchements sexuels (art. 151a) C.cr. — Le ministère public a-t-il prouvé hors de tout doute raisonnable les infractions reprochées ? — Critère objectif de la nature sexuelle, R. c. Chase — Appréciation de l’ensemble des circonstances — Fardeau de la preuve, R. c. Lifchus — Déclaration de culpabilité, Acquittement partiel | Infractions criminelles et réglementaires — Infractions sexuelles — Invitation à des contacts sexuels (art. 152a) C.cr. — La portée d’« invitation » inclut-elle des paroles exprimant l’intention de toucher la plaignante ? — Infraction consommée dès l’invitation — Analyse des propos « la peser », « la manger » — Référence à R. c. Gray et Desmarais c. R. — Culpabilité retenue, Doute raisonnable en partie | Preuve — Témoignages contradictoires — Crédibilité et fiabilité (R. c. W.(D.)) — Le Tribunal a-t-il appliqué correctement la démarche de R. c. W.(D.) en présence de versions incompatibles ? — Rejet des éléments disculpatoires — Contradictions et incohérences du témoignage de l’accusé — Distinction fiabilité et crédibilité, R. c. G.F. — Témoignage de la plaignante retenu — Déclaration de culpabilité, Acquittement partiel | Preuve — Témoignage — Adulte relatant des événements d’enfance — Les imprécisions sur le moment, le lieu et les détails périphériques minent-elles la fiabilité du récit ? — Référence à R. c. W.(R.) et R. c. X — Trame temporelle imprécise, écoulement du temps — Mythes…",
-"questions": "Le ministère public a-t-il prouvé hors de tout doute raisonnable les infractions reprochées? La portée d’« invitation » inclut-elle des paroles exprimant l’intention de toucher la plaignante? Le Tribunal a-t-il appliqué correctement la démarche de R. c. W.(D.) en présence de versions incompatibles? Les imprécisions sur le moment, le lieu et les détails périphériques minent-elles la fiabilité du récit?",
-"resultat": "Acquittement partiel",
+"questions": "Le ministère public a-t-il prouvé hors de tout doute raisonnable les accusations d'attouchements sexuels (art. 151a) C.cr.) et d'invitation à des contacts sexuels (art. 152a) C.cr.) portées contre M. Casimir ? La fiabilité du récit de la plaignante est-elle minée par des imprécisions liées à l'écoulement du temps, et le Tribunal a-t-il correctement appliqué l'analyse de crédibilité selon R. c. W.(D.) ?",
+"resultat": "M. Casimir est déclaré coupable en partie et acquitté pour le reste.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière d’infractions sexuelles (attouchements sexuels (art. 151a) C.cr). Éléments de contexte : invitation à des contacts sexuels (art. 152a) C.cr; infraction consommée dès l’invitation; rejet des éléments disculpatoires.",
-"motifs": "Appréciation de l’ensemble des circonstances. Analyse des propos « la peser », « la manger ». Culpabilité retenue, Doute raisonnable en partie. Témoignage de la plaignante retenu. Jurisprudence appliquée : R. c. Chase; R. c. Lifchus; R. c. Gray et Desmarais c. R; R. c. G.F.",
+"faits": "M. Casimir est accusé d'attouchements sexuels et d'invitation à des contacts sexuels à l'égard de la plaignante, qui relate à l'âge adulte des événements survenus durant son enfance. Il lui est notamment reproché d'avoir tenu des propos suggérant des contacts sexuels. Face aux accusations, M. Casimir a livré une version comportant des contradictions et des incohérences.",
+"motifs": "En appliquant la démarche de R. c. W.(D.) et la distinction entre crédibilité et fiabilité (R. c. G.F.), le Tribunal rejette les éléments disculpatoires de M. Casimir en raison de leurs contradictions et retient le témoignage de la plaignante. Les imprécisions quant au moment, au lieu ou aux détails périphériques s'expliquent par le temps écoulé et n'affectent pas la fiabilité centrale de son récit (R. c. W.(R.)). Sur l'accusation d'invitation à des contacts sexuels (R. c. Gray, Desmarais c. R.), l'infraction est consommée dès l'invitation, appréciée selon un critère objectif de nature sexuelle (R. c. Chase).",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103aede1b2a0a0ae0218"
+"sujets_cle": "b39718103ac88cf2689b588747",
+"en": {
+"questions": "Did the Crown prove beyond a reasonable doubt the charges of sexual touching (s. 151(a) Cr. C.) and invitation to sexual touching (s. 152(a) Cr. C.) brought against Mr. Casimir? Is the reliability of the complainant's account undermined by inaccuracies resulting from the passage of time, and did the Court properly apply the credibility framework under R. v. W.(D.)?",
+"faits": "Mr. Casimir was charged with sexual touching and invitation to sexual touching involving a complainant recounting childhood events as an adult. He was alleged to have made statements suggesting sexual contacts. In response to the charges, Mr. Casimir provided a version of events marked by contradictions and inconsistencies.",
+"motifs": "Applying the framework from R. v. W.(D.) and distinguishing reliability from credibility (R. v. G.F.), the Court rejects Mr. Casimir's exculpatory testimony due to contradictions and accepts the complainant's testimony. Inaccuracies regarding time, place, or peripheral details are explained by the passage of time and do not undermine the essential reliability of her account (R. v. W.(R.)). Regarding the charge of invitation to sexual touching (R. v. Gray, Desmarais v. R.), the offence is completed upon the invitation itself, assessed under an objective standard of sexual nature (R. v. Chase).",
+"resultat": "Mr. Casimir is found guilty on certain counts and acquitted on the remainder."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2766,24 +2838,34 @@
 "reference": "2026 QCCQ 4548",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-10",
-"resume": "La Cour du Québec se prononce en matière d’evidence (prior testimony). Éléments de contexte : criminal Code, s. 715(1); whether admitting preliminary inquiry testimony would operate unfairly; witness’s later statements and guilty plea agreed facts unavailable for cross-examination.",
+"resume": "La poursuite demande l'admission du témoignage rendu lors de l'enquête préliminaire par un témoin accompli et informateur qui refuse maintenant de témoigner au procès de M. Nixon. Bien que M. Nixon ait pu contre-interroger ce témoin pendant plusieurs heures à l'enquête préliminaire, le témoin a par la suite donné une nouvelle version des faits et a signé un exposé des faits dans le cadre d'un plaidoyer de culpabilité.",
 "url": "https://www.canlii.org/en/qc/qccq/doc/2026/2026qccq4548/2026qccq4548.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4548",
 "trouve_le": "2026-09-10",
 "source_resume": "Evidence — Prior testimony — Criminal Code, s. 715(1) — R. v. Potvin — Whether admitting preliminary inquiry testimony would operate unfairly — Witness’s later statements and guilty plea agreed facts unavailable for cross-examination — Unfairness in manner evidence obtained and to trial fairness — Application denied | Procedure — Voir-dire — Criminal Code, s. 715(1) application — Refusal to testify — Whether refusal must be manifested in court “at the trial” — Refusal inferred from pre-trial utterances, demeanour, and conduct at institution meeting — Statutory condition satisfied — Application denied | Procedure — Cross-examination — Criminal Code, s. 715(1) “full opportunity” — Whether accused lacked full opportunity to cross-examine at preliminary inquiry — Hours of cross-examination conducted using prior police statements — Later information treated under trial fairness discretion, not “full opportunity” — Statutory condition met — Application denied | Evidence — Trial fairness — Unfairness in obtaining prior testimony — Whether admission unfair where witness later gave new account and signed guilty plea statement of facts — Inability to confront witness on bookcase knowledge, safety fears, and plea admissions — Risk of contamination with mother’s evidence — Application denied | Evidence — Prejudicial effect versus probative value — Reliability — Whether testimony is highly prejudicial and of modest probative value — Accomplice and informer witness, credibility…",
-"questions": "",
-"resultat": "",
+"questions": "Est-il opportun d'admettre au procès le témoignage rendu à l'enquête préliminaire par un témoin qui refuse désormais de témoigner, en vertu de l'article 715(1) du Code criminel? L'admission de ce témoignage porterait-elle atteinte à l'équité du procès de M. Nixon en raison de l'impossibilité de contre-interroger le témoin sur des faits et des déclarations survenus ultérieurement?",
+"resultat": "La demande de la poursuite visant à admettre le témoignage antérieur en vertu de l'article 715(1) du Code criminel est rejetée.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière d’evidence (prior testimony). Éléments de contexte : criminal Code, s. 715(1); whether admitting preliminary inquiry testimony would operate unfairly; witness’s later statements and guilty plea agreed facts unavailable for cross-examination.",
-"motifs": "Jurisprudence appliquée : R. v. Potvin.",
+"faits": "La poursuite demande l'admission du témoignage rendu lors de l'enquête préliminaire par un témoin accompli et informateur qui refuse maintenant de témoigner au procès de M. Nixon. Bien que M. Nixon ait pu contre-interroger ce témoin pendant plusieurs heures à l'enquête préliminaire, le témoin a par la suite donné une nouvelle version des faits et a signé un exposé des faits dans le cadre d'un plaidoyer de culpabilité.",
+"motifs": "La Cour du Québec constate que les conditions statutaires de l'article 715(1) du Code criminel sont remplies, le refus du témoin étant établi et M. Nixon ayant eu une pleine possibilité de le contre-interroger à l'époque. Néanmoins, en vertu du pouvoir discrétionnaire énoncé dans l'arrêt R. c. Potvin, le tribunal refuse d'admettre le témoignage antérieur afin de préserver l'équité du procès. L'incapacité de la défense de confronter le témoin au sujet de ses déclarations ultérieures, des faits admis lors de son plaidoyer et de ses craintes pour sa sécurité génère un préjudice disproportionné par rapport à la valeur probante de la preuve.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Voir-dire"
+"Informateur",
+"Voir-dire",
+"Plaidoyers",
+"Enquête préliminaire"
 ],
-"sujets_cle": "b39718103aa602addaabbe1af8"
+"sujets_cle": "b39718103a2d827993b3bef6eb",
+"en": {
+"questions": "Should the preliminary inquiry testimony of a witness who now refuses to testify be admitted at trial under section 715(1) of the Criminal Code? Would admitting this prior testimony operate unfairly against Mr. Nixon due to the inability to cross-examine the witness on subsequent statements and events?",
+"faits": "The Crown applied to admit the preliminary inquiry testimony of an accomplice and informer witness who now refuses to testify at Mr. Nixon's trial. Although Mr. Nixon cross-examined the witness for hours during the preliminary inquiry, the witness subsequently provided a new account and signed a statement of agreed facts upon entering a guilty plea.",
+"motifs": "The Court of Quebec found that the statutory conditions of section 715(1) of the Criminal Code were satisfied, as the refusal to testify was established and Mr. Nixon had a full opportunity to cross-examine at the time. However, applying the judicial discretion under R. v. Potvin, the court refused to admit the testimony to preserve trial fairness. The defence's inability to confront the witness regarding his later statements, guilty plea admissions, and safety fears creates prejudice that outweighs the modest probative value of the evidence.",
+"resultat": "The Crown's application to admit the prior testimony under section 715(1) of the Criminal Code is denied."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2791,18 +2873,18 @@
 "reference": "2026 QCCQ 4296",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-10",
-"resume": "La Cour du Québec se prononce en matière de peine (négligence criminelle causant des lésions corporelles). Éléments de contexte : observations sur la peine devant un autre juge; confiance du public dans l’administration de la justice.",
+"resume": "Mme Koungou Anyeng fait face à l'imposition d'une peine pour des infractions de négligence criminelle causant des lésions corporelles à trois victimes. Les observations sur la peine ont lieu devant un autre juge en application de l'article 669.2 du Code criminel.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4296/2026qccq4296.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4296",
 "trouve_le": "2026-09-10",
 "source_resume": "Infractions criminelles et réglementaires — Peine — Négligence criminelle causant des lésions corporelles — Code criminel, art. 669.2 — Observations sur la peine devant un autre juge — Gravité objective et conséquences sur trois victimes — Pondération dénonciation, dissuasion et réinsertion selon Code criminel, art. 718 — Analyse de la culpabilité morale et des facteurs aggravants et atténuants — Emprisonnement dans la collectivité ordonné | Infractions criminelles et réglementaires — Peine — Absolution — Code criminel, art. 730 — L’absolution est-elle dans l’intérêt véritable de l’accusée ? — L’absolution est-elle contraire à l’intérêt public ? — Référence à Gignac Joncas c. R. et R. c. Houle — Écart avec les peines généralement infligées — Confiance du public dans l’administration de la justice — Absolution refusée | Infractions criminelles et réglementaires — Peine — Proportionnalité — Code criminel, art. 718, art. 718.2 b) — La peine doit-elle s’harmoniser avec les comparables ? — R. c. Lacasse et R. c. Nasogaluak — Fourchettes et modération, emprisonnement dernier recours — Comparaison avec R. c. Bouchard, Directeur des poursuites criminelles et pénales c. Crépeault, R. c. Giroux — Peine calibrée au bas de l’échelle retenue — Emprisonnement de dix mois imposé | Infractions criminelles et réglementaires — Peine — Emprisonnement avec sursis — Code criminel, art. 742.1 — Les critères relatifs à cette mesure sont-ils présents ? — R. c. Proulx — Sécurité de la collectivité…",
-"questions": "L’absolution est-elle dans l’intérêt véritable de l’accusée? L’absolution est-elle contraire à l’intérêt public? La peine doit-elle s’harmoniser avec les comparables? Les critères relatifs à cette mesure sont-ils présents?",
-"resultat": "Emprisonnement dans la collectivité ordonné; Absolution refusée; Emprisonnement de dix mois imposé; Emprisonnement avec sursis",
+"questions": "Une absolution en vertu de l'article 730 du Code criminel est-elle appropriée pour l'accusée, ou convient-il plutôt de lui imposer une peine d'emprisonnement avec sursis pour négligence criminelle causant des lésions corporelles à trois victimes ?",
+"resultat": "Le tribunal refuse d'accorder une absolution à Mme Koungou Anyeng et lui impose une peine de dix mois d'emprisonnement avec sursis à purger dans la collectivité.",
 "dispositions": "Code criminel, art. 669.2; Code criminel, art. 730; Code criminel, art. 718, art. 718.2 b); Code criminel, art. 742.1",
-"faits": "La Cour du Québec se prononce en matière de peine (négligence criminelle causant des lésions corporelles). Éléments de contexte : observations sur la peine devant un autre juge; confiance du public dans l’administration de la justice.",
-"motifs": "Gravité objective et conséquences sur trois victimes. Pondération dénonciation, dissuasion et réinsertion selon Code criminel, art. 718. Analyse de la culpabilité morale et des facteurs aggravants et atténuants. Écart avec les peines généralement infligées. Jurisprudence appliquée : Joncas c. R. et R. c. Houle; R. c. Lacasse et R. c. Nasogaluak; R. c. Bouchard; R. c. Giroux.",
+"faits": "Mme Koungou Anyeng fait face à l'imposition d'une peine pour des infractions de négligence criminelle causant des lésions corporelles à trois victimes. Les observations sur la peine ont lieu devant un autre juge en application de l'article 669.2 du Code criminel.",
+"motifs": "Le tribunal refuse l'absolution demandée au motif qu'elle serait contraire à l'intérêt public et créerait un écart injustifié par rapport aux peines généralement infligées, ce qui porterait atteinte à la confiance du public dans l'administration de la justice (art. 730 C.cr.; Gignac Joncas c. R., R. c. Houle). En vertu des principes de dénonciation, de dissuasion, de réinsertion et de proportionnalité (art. 718 et 718.2 b) C.cr.; R. c. Lacasse, R. c. Nasogaluak), l'emprisonnement demeure une mesure de dernier recours. Après avoir évalué la culpabilité morale, les facteurs aggravants et atténuants ainsi que les décisions comparables (R. c. Bouchard, Directeur des poursuites criminelles et pénales c. Crépeault, R. c. Giroux), le tribunal conclut que les critères de l'emprisonnement avec sursis sont remplis (R. c. Proulx) et calibre la peine au bas de l'échelle des comparables.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2812,7 +2894,14 @@
 "Absolution",
 "Sursis"
 ],
-"sujets_cle": "b39718103a313d55beef3bfb5a"
+"sujets_cle": "b39718103a5d7ed7d998d6cdfa",
+"en": {
+"questions": "Is a discharge under section 730 of the Criminal Code appropriate for the accused, or should a conditional sentence of imprisonment be imposed for criminal negligence causing bodily harm to three victims?",
+"faits": "Ms. Koungou Anyeng faces sentencing for criminal negligence causing bodily harm to three victims. The sentencing proceedings were conducted before another judge pursuant to section 669.2 of the Criminal Code.",
+"motifs": "The court refuses to grant a discharge, finding that it would be contrary to the public interest and create an unjustified disparity with sentences generally imposed, thereby undermining public confidence in the administration of justice (s. 730 Cr.C.; Gignac Joncas v. R., R. v. Houle). Applying the principles of denunciation, deterrence, rehabilitation, and proportionality (ss. 718 and 718.2(b) Cr.C.; R. v. Lacasse, R. v. Nasogaluak), imprisonment remains a sanction of last resort. After weighing moral blameworthiness, aggravating and mitigating factors, and comparable cases (R. v. Bouchard, Directeur des poursuites criminelles et pénales v. Crépeault, R. v. Giroux), the court finds that the criteria for a conditional sentence are met (R. v. Proulx) and sets the sentence at the lower end of the range of comparable cases.",
+"resultat": "The court refuses to grant a discharge to Ms. Koungou Anyeng and imposes a ten-month conditional sentence of imprisonment to be served in the community."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
