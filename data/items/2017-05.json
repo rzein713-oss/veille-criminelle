@@ -151,10 +151,28 @@
 "route": true,
 "sujets": [
 "Charte 11 (délais)",
+"Excès de vitesse",
+"Code de procédure pénale",
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103af840d2e65bf6e30e"
+"sujets_cle": "b39718103ab35b3b2a16ffdf87",
+"historique": [
+{
+"ref": "2016 QCCQ 12773",
+"titre": "Laheurte c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq12773/2016qccq12773.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCQ 12773",
+"titre": "Laheurte c. Directeur des poursuites criminelles et pénales",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq12773/2016qccq12773.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Poursuites statutaires — Délais — Constat d’infraction pour excès de vitesse, art. 328 Code de la sécurité routière — Dépassement marqué du plafond de 18 mois pour la Cour du Québec — Application de R. c. Jordan et R. c. Williamson — L’arrêt des procédures est-il la réparation appropriée? — Délais institutionnels tenaces relevés — Arrêt des procédures or"
 },
 {
 "col": "decisions",
@@ -1098,7 +1116,15 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a7441fb00b1436ad0"
+"sujets_cle": "b39718103a7441fb00b1436ad0",
+"suites": [
+{
+"ref": "2018 QCCA 21",
+"titre": "R. c. R.P.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca21/2018qcca21.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peine — Appel de la peine — Agression sexuelle et grossière indécence — Santé gravement déclinante — La peine dans la collectivité était-elle manifestement non indiquée? — Fourchettes de R. c. Cloutier considérées — Déférence d’appel rappelée selon R. c. Lacasse — Facteurs humanitaires et pratiques examinés — Références à Thibault c. R., R. v. A.R., R. c"
 },
 {
 "col": "decisions",
@@ -1539,7 +1565,15 @@
 "Ordonnances accessoires",
 "Sentence – conduite dangereuse"
 ],
-"sujets_cle": "b39718103ab5846cbe623833fa"
+"sujets_cle": "b39718103ab5846cbe623833fa",
+"suites": [
+{
+"ref": "2017 QCCA 1721",
+"titre": "Foisy c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1721/2017qcca1721.html"
+}
+],
+"contexte": "Droits et libertés — Charte — Fouilles, perquisitions et saisies — Droit à l’avocat — Art. 10a), 10b) et 8 — Détention inexistante lors des premiers contacts — R. c. Grant, R. c. Suberu appliqués — Expectative de vie privée dans les aires communes — Utilisation policière de bandes vidéo — La violation alléguée justifie-t-elle une réduction de peine? — R. c. Nasogaluak considéré — Réduction de pein"
 },
 {
 "col": "decisions",
@@ -1675,12 +1709,17 @@
 "sujets_cle": "b39718103a0280d45db6dde278",
 "suites": [
 {
+"ref": "2017 QCCS 5791",
+"titre": "R. c. Ramsurrun",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs5791/2017qccs5791.html"
+},
+{
 "ref": "2019 QCCA 2134",
 "titre": "Ramsurrun c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca2134/2019qcca2134.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Meurtres — Appel d’un verdict de culpabilité — Meurtre premier et deuxième degré, art. 231(2), 231(5)e), 231(6), 235 C.cr. — La preuve circonstancielle permettait-elle des verdicts de premier degré? — Lettre disculpatoire P-10, nettoyage de la scène, mobile et propos délibéré — Standards d’examen en appel rappelés — Appel rejeté | Droits et libertés — Dé"
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Meurtre au deuxième degré — Art. 745.4 appliqué — Facteurs aggravants et atténuants évalués — R. c. Shropshire, R. c. Lemieux considérés — Le seuil de 15 ans devait-il être franchi? — Art. 718, 718.1, 718.2 C. cr. mobilisés — Violence conjugale retenue — Période d’inadmissibilité portée à 15 ans — Appel non en cause — Peine co — Infractions criminelles et réglementaires — Meurtres — Appel d’un verdict de culpabilité — Meurtre premier et deuxième degré, art. 231(2), 231(5)e), 231(6), 235 C.cr. — La preuve circonstancielle permettait-elle des verdicts de premier degré? — Lettre disculpatoire P-10, nettoyage de la scène, mobile et propos délibéré — Standards d’examen en appel rappelés — Appel rejeté | Droits et libertés — Dé"
 },
 {
 "col": "decisions",
@@ -3257,7 +3296,15 @@
 "Appel",
 "Entrave"
 ],
-"sujets_cle": "b39718103a947b8800c433ab9d"
+"sujets_cle": "b39718103a947b8800c433ab9d",
+"suites": [
+{
+"ref": "2017 QCCA 1179",
+"titre": "Alain c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1179/2017qcca1179.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Déclarations de culpabilité pour fabrication et utilisation de faux, complot, fraude — Incompétence alléguée de l’avocat et défense pleine et entière — La permission d’appeler doit-elle être accordée en présence d’allégations sérieuses? — Contexte de R. c. Fedele mentionné — Prorogation antérieure dans Alain c. R. — Permission d’appeler accordé"
 },
 {
 "col": "decisions",
@@ -4875,7 +4922,15 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a75dfe63f28d0dc2f"
+"sujets_cle": "b39718103a75dfe63f28d0dc2f",
+"suites": [
+{
+"ref": "2017 QCCA 1379",
+"titre": "Mataev c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1379/2017qcca1379.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Gestion de l’instance — Remise de l’audition en appel — Application des Règles de la Cour d’appel du Québec en matière criminelle, art. 79, art. 97 — L’audience doit-elle être reportée compte tenu du changement d’avocat? — Organisation d’une visioconférence pour un appelant détenu — Référence à Mataev c. R., 2017 QCCA 722 — Mise au rôle spécial — Remise accordée, Aff"
 },
 {
 "col": "decisions",

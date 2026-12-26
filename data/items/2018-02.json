@@ -2678,7 +2678,9 @@
 "Voies de fait",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a1bae12a79f7fe318"
+"sujets_cle": "b39718103a1bae12a79f7fe318",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2764,7 +2766,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aece79e55911ed57e"
+"sujets_cle": "b39718103aece79e55911ed57e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2793,7 +2797,9 @@
 "Apparence de droit",
 "Sursis"
 ],
-"sujets_cle": "b39718103a90d008688e019f9b"
+"sujets_cle": "b39718103a90d008688e019f9b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2821,7 +2827,9 @@
 "Enquête préliminaire",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103ad7cadc69320cec20"
+"sujets_cle": "b39718103ad7cadc69320cec20",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2872,7 +2880,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103ad9ce0bafd7ee0532"
+"sujets_cle": "b39718103ad9ce0bafd7ee0532",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3026,15 +3036,35 @@
 "route": false,
 "sujets": [
 "Enquête caution",
+"Bris de conditions (145)",
 "Confessions",
 "Appel",
 "Consentement",
+"Intoxication / intoxication extrême",
 "Drogue",
 "Violence conjugale",
 "Peine (principes)",
+"Peine minimale obligatoire",
+"Sentence – production de stupéfiants",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a2b0536cd3210f5e9"
+"sujets_cle": "b39718103a6611bcb2ae279cff",
+"historique": [
+{
+"ref": "2018 QCCQ 371",
+"titre": "R. c. Normandin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq371/2018qccq371.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 QCCQ 371",
+"titre": "R. c. Normandin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2018/2018qccq371/2018qccq371.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Stupéfiants — Production de cannabis sous la LRCDAS, quantité importante — Bris de conditions lors de la remise en liberté, facteurs aggravants — La peine d’incarcération est-elle justifiée et concurrente? — Mention de la peine maximale et de l’art. 7(2)b)(v) LRCDAS — Probation ordonnée pour favoriser la réinsertion — Peine d’"
 },
 {
 "col": "decisions",
@@ -3070,7 +3100,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca1814/2019qcca1814.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Agressions armées — Utilisation d’une arme — Code criminel, art. 267a), 85(2)a)(3) — Règle Kienapple mentionnée — Le verdict de culpabilité devait-il être confirmé? — Témoignages contradictoires appréciés — Armes trouvées dans le véhicule immédiatement après l’incident — Lien factuel retenu — Standard d’intervention en appel respecté — Appel rejeté, Perm"
+"contexte": "Infractions criminelles et réglementaires — Agressions armées — Utilisation d’une arme — Code criminel, art. 267a), 85(2)a)(3) — Règle Kienapple mentionnée — Le verdict de culpabilité devait-il être confirmé? — Témoignages contradictoires appréciés — Armes trouvées dans le véhicule immédiatement après l’incident — Lien factuel retenu — Standard d’intervention en appel respecté — Appel rejeté, Perm",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3097,7 +3129,9 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Appel"
 ],
-"sujets_cle": "b39718103a9e650c2672b54615"
+"sujets_cle": "b39718103a9e650c2672b54615",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3191,7 +3225,9 @@
 "Sentence – violence conjugale",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a5c64ff5ec0ac997c"
+"sujets_cle": "b39718103a5c64ff5ec0ac997c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3352,7 +3388,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a0ebaf41d11e98772"
+"sujets_cle": "b39718103a0ebaf41d11e98772",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3378,7 +3416,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a0991d0f8533836f7"
+"sujets_cle": "b39718103a0991d0f8533836f7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3403,7 +3443,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1db0793ba17aebc8"
+"sujets_cle": "b39718103a1db0793ba17aebc8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3436,7 +3478,9 @@
 "Arrêt des procédures",
 "Récusation"
 ],
-"sujets_cle": "b39718103a82348f9b0fd3d343"
+"sujets_cle": "b39718103a82348f9b0fd3d343",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3656,7 +3700,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a246cc37fb8858904"
+"sujets_cle": "b39718103a246cc37fb8858904",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3681,7 +3727,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a43e0bdb18bc156b7"
+"sujets_cle": "b39718103a43e0bdb18bc156b7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3707,7 +3755,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad509991d97b2e401"
+"sujets_cle": "b39718103ad509991d97b2e401",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3985,7 +4035,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a109e2c3d1931dfdd"
+"sujets_cle": "b39718103a109e2c3d1931dfdd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4011,7 +4063,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a12fe2118e77010ed"
+"sujets_cle": "b39718103a12fe2118e77010ed",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4036,7 +4090,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4d790a1dba696369"
+"sujets_cle": "b39718103a4d790a1dba696369",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4072,7 +4128,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1186/2020qcca1186.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Plaidoyers de culpabilité — Retrait — Conséquence administrative liée à l’antidémarreur éthylométrique — Code de la sécurité routière, art. 76.1.6(1) — Norme du préjudice subjectif et possibilité raisonnable — Le juge a-t-il exigé un fardeau erroné pour retirer le plaidoyer? — R. c. Wong, R. v. Quick — Appel rejeté | Preuve — Preuve nouvelle en appel — D"
+"contexte": "Infractions criminelles et réglementaires — Plaidoyers de culpabilité — Retrait — Conséquence administrative liée à l’antidémarreur éthylométrique — Code de la sécurité routière, art. 76.1.6(1) — Norme du préjudice subjectif et possibilité raisonnable — Le juge a-t-il exigé un fardeau erroné pour retirer le plaidoyer? — R. c. Wong, R. v. Quick — Appel rejeté | Preuve — Preuve nouvelle en appel — D",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4100,7 +4158,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5545a671ec2cf6f6"
+"sujets_cle": "b39718103a5545a671ec2cf6f6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4126,9 +4186,26 @@
 "Charte 11 (délais)",
 "Appel",
 "Arrêt des procédures",
-"Enquête préliminaire"
+"Enquête préliminaire",
+"Jury"
 ],
-"sujets_cle": "b39718103a1c36242f8d2e4b63"
+"sujets_cle": "b39718103a9b15148090062da8",
+"historique": [
+{
+"ref": "2016 QCCS 4507",
+"titre": "Rice c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4507/2016qccs4507.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCS 4507",
+"titre": "Rice c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4507/2016qccs4507.html"
+}
+],
+"contexte": "jury list — prosecution — representativeness of the jury — residents — bilingual jury"
 },
 {
 "col": "decisions",
@@ -4155,7 +4232,7 @@
 "Appel",
 "Extradition"
 ],
-"sujets_cle": "b39718103a759d2a6cb7c5bcf5",
+"sujets_cle": "b39718103ae0cc247bfc421b7a",
 "suites": [
 {
 "ref": "2019 CSC 21",
@@ -4173,7 +4250,22 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2020/2020csc18/2020csc18.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Droit criminel — Appels — Accusé inculpé de meurtre au deuxième degré — Arrêt des procédures pour délai déraisonnable dans le renvoi à procès — Appel du ministère public contre l’arrêt des procédures — Accusé expulsé avant l’audition — Pourvoi accueilli | Procédure — Appels — Caractère théorique — La Cour d’appel a-t-elle erré en concluant au caractère t — Infractions criminelles et réglementaires — Charte, art. 11b — Arrêt des procédures — Calcul du délai net selon Jordan — Déductions pour événements distincts et périodes de délibéré en cours d’instance examinées — La majorité a‑t‑elle correctement attribué les délais et appliqué Rice? — Référence à R. c. Jordan, R. c. Cody, R. c. Morin, R. c. Rice — Délai global très supérieur au plafond — Arrêt d — Droits et libertés — Charte des droits — Délai raisonnable — Charte canadienne des droits et libertés, art. 11b) — Culture de délais systémiques et endémiques — Délai entre accusations et conclusion anticipée du procès — Requête en arrêt des procédures — Pourvoi de plein droit — Arrêt des procédures confirmé, Pourvoi rejeté | Droits et libertés — Charte des droits — Cadre Jordan — R. c. Jord"
+"contexte": "Rights and freedoms — Charter s. 11(b) — Reasonable time — Application of R. v. Jordan to transitional case — Whether the 55‑month net delay breaches s. 11(b) — Presumptive ceiling of 30 months exceeded — Complexity not established — Institutional delay dominant — Accused detained since arrest — Right to be tried within a reasonable time violated — Stay of proceedings ordered | Rights and freedoms — Infractions criminelles et réglementaires — Droit criminel — Appels — Accusé inculpé de meurtre au deuxième degré — Arrêt des procédures pour délai déraisonnable dans le renvoi à procès — Appel du ministère public contre l’arrêt des procédures — Accusé expulsé avant l’audition — Pourvoi accueilli | Procédure — Appels — Caractère théorique — La Cour d’appel a-t-elle erré en concluant au caractère t — Infractions criminelles et réglementaires — Charte, art. 11b — Arrêt des procédures — Calcul du délai net selon Jordan — Déductions pour événements distincts et périodes de délibéré en cours d’instance examinées — La majorité a‑t‑elle correctement attribué les délais et appliqué Rice? — Référence à R. c. Jordan, R. c. Cody, R. c. Morin, R. c. Rice — Délai global très supérieur au plafond — A",
+"historique": [
+{
+"ref": "2017 QCCS 1271",
+"titre": "R. c. Thanabalasingham",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs1271/2017qccs1271.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2017 QCCS 1271",
+"titre": "R. c. Thanabalasingham",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs1271/2017qccs1271.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -4200,7 +4292,9 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ab8bd6ce51922c89c"
+"sujets_cle": "b39718103ab8bd6ce51922c89c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4227,7 +4321,9 @@
 "Apparence de droit",
 "Drogue"
 ],
-"sujets_cle": "b39718103adaaff068128bf39b"
+"sujets_cle": "b39718103adaaff068128bf39b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4468,7 +4564,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a80163a318fb02128"
+"sujets_cle": "b39718103a80163a318fb02128",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4493,7 +4591,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaf65978f040557d4"
+"sujets_cle": "b39718103aaf65978f040557d4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4571,7 +4671,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaabc4e316be7c51e"
+"sujets_cle": "b39718103aaabc4e316be7c51e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4599,7 +4701,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a8bf095c3a855cc7c"
+"sujets_cle": "b39718103a8bf095c3a855cc7c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4625,7 +4729,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aeca8dff6f9f6d5c5"
+"sujets_cle": "b39718103aeca8dff6f9f6d5c5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4771,7 +4877,9 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a92d38d99af0c2b95"
+"sujets_cle": "b39718103a92d38d99af0c2b95",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4907,7 +5015,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a084f5f4614abecae"
+"sujets_cle": "b39718103a084f5f4614abecae",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4932,7 +5042,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae6f30f885ce227c2"
+"sujets_cle": "b39718103ae6f30f885ce227c2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4957,7 +5069,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a580e9ce0ebc5f463"
+"sujets_cle": "b39718103a580e9ce0ebc5f463",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4982,7 +5096,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9505b4964b285030"
+"sujets_cle": "b39718103a9505b4964b285030",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5010,7 +5126,9 @@
 "Plaidoyers",
 "Consentement"
 ],
-"sujets_cle": "b39718103ac9d8293541dbe73e"
+"sujets_cle": "b39718103ac9d8293541dbe73e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5037,7 +5155,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a43a0847c9af0e4b6"
+"sujets_cle": "b39718103a43a0847c9af0e4b6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5065,7 +5185,9 @@
 "Consentement",
 "Possession"
 ],
-"sujets_cle": "b39718103a922c67834c61e573"
+"sujets_cle": "b39718103a922c67834c61e573",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5120,7 +5242,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a76c937870e664bf8"
+"sujets_cle": "b39718103a76c937870e664bf8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5268,7 +5392,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a8e1aed7403eac306"
+"sujets_cle": "b39718103a8e1aed7403eac306",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5294,7 +5420,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a77ba34b58856638e"
+"sujets_cle": "b39718103a77ba34b58856638e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
