@@ -3,6 +3,19 @@
 "items": [
 {
 "col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Un homme tué à l’arme blanche dans les rues de Montréal le soir de Noël",
+"date": "2026-12-25",
+"resume": "Il s’agit du 22e meurtre à survenir sur l’île de Montréal en 2026, selon le SPVM.",
+"url": "https://ici.radio-canada.ca/article/info/2309552/agression-armee-reveillon-montreal",
+"source": "Radio-Canada",
+"id": "presse:un homme tué à l arme blanche dans les rues de montréal le soir de noël",
+"trouve_le": "2026-12-25",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
 "categorie": "Tendances et société",
 "titre": "Montréal | Un homme repose dans un état critique après une agression armée",
 "date": "2026-12-25",
@@ -17,12 +30,12 @@
 {
 "col": "presse",
 "categorie": "Tendances et société",
-"titre": "Lanaudière | Un adolescent meurt dans une sortie de route à Sainte-Julienne",
+"titre": "Lanaudière | Un adolescent meurt à la suite d’une sortie de route à Sainte-Julienne",
 "date": "2026-12-25",
 "resume": "Un adolescent 17 ans a perdu la vie au petit matin vendredi à la suite d’une sortie de route à Sainte-Julienne, dans la région de Lanaudière.",
-"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-dans-une-sortie-de-route-a-sainte-julienne.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-a-la-suite-d-une-sortie-de-route-a-sainte-julienne.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
 "source": "La Presse",
-"id": "presse:lanaudière un adolescent meurt dans une sortie de route à sainte julienne",
+"id": "presse:lanaudière un adolescent meurt à la suite d une sortie de route à sainte julienne",
 "trouve_le": "2026-12-25",
 "domaine": "criminel",
 "route": false
