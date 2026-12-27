@@ -2887,10 +2887,40 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Appel",
-"Peine (principes)"
+"Remise",
+"Violence conjugale",
+"Peine (principes)",
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a51393e790b29edbb"
+"sujets_cle": "b39718103a9da6c2ccea6a2c02",
+"historique": [
+{
+"ref": "2014 QCCA 1400",
+"titre": "F.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1400/2014qcca1400.html"
+},
+{
+"ref": "2014 QCCA 735",
+"titre": "F.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca735/2014qcca735.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1400",
+"titre": "F.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1400/2014qcca1400.html"
+},
+{
+"ref": "2014 QCCA 735",
+"titre": "F.B. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca735/2014qcca735.html"
+}
+],
+"contexte": "Procédure — Appels — Gestion de l’instance — Déférer la requête pour permission d’appeler de la peine — Formation saisie de l’appel sur la culpabilité — La requête peut-elle être déférée à la formation d’appel? — Coordination des étapes d’appel confirmée — Mesures organisationnelles rendues en chambre — Décision incidente structurant l’audition — Requête déférée | Procédure — Appels — Mémoires et  — Infractions criminelles et réglementaires — Détention provisoire en appel — Mise en liberté en vertu de l’art. 679(3) C.cr. — Critères de l’appel non futile, du respect des conditions et de l’intérêt public — Les critères de l’art. 679(3) C.cr. sont-ils satisfaits? — Référence à J.V. c. R. quant à la privation de liberté inutile — Respect antérieur des engagements démontré — Requête accueillie, Mi"
 },
 {
 "col": "decisions",
@@ -2919,7 +2949,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103aa239d4e1ec4adb2b"
+"sujets_cle": "b39718103aa239d4e1ec4adb2b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2945,7 +2977,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103adeff3a4480d2228a"
+"sujets_cle": "b39718103adeff3a4480d2228a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2997,7 +3031,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103a67c1a3d68b5ca514"
+"sujets_cle": "b39718103a67c1a3d68b5ca514",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3025,7 +3061,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ae4914f91a082f415"
+"sujets_cle": "b39718103ae4914f91a082f415",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3050,7 +3088,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103adb2352eaefafb1b7"
+"sujets_cle": "b39718103adb2352eaefafb1b7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3285,10 +3325,40 @@
 "Conduite dangereuse",
 "Négligence criminelle",
 "Crédibilité (W.(D.))",
+"Expert",
 "Appel",
+"Automatisme",
+"Consentement",
+"Autrefois acquit / convict, Kienapple",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103abdc89b42bb3349c4"
+"sujets_cle": "b39718103ac1efc9da9a5a4673",
+"historique": [
+{
+"ref": "2014 QCCA 1592",
+"titre": "Graham c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1592/2014qcca1592.html"
+},
+{
+"ref": "2014 QCCQ 6926",
+"titre": "R. c. Graham",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq6926/2014qccq6926.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1592",
+"titre": "Graham c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1592/2014qcca1592.html"
+},
+{
+"ref": "2014 QCCQ 6926",
+"titre": "R. c. Graham",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq6926/2014qccq6926.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Gestion de l’instance — Déférer la requête pour permission d’appeler à la formation saisie de l’appel? — Application de l’art. 69.5 des Règles de pratique de la Cour d’appel du Québec en matière criminelle — Consentement du ministère public pris en compte — Pouvoir discrétionnaire exercé lors de l’audience — Requête déférée | Infractions criminelles et réglementaires — Criminal and statutory offences — Criminal negligence — Dangerous operation — Whether actus reus and mens rea proven beyond a reasonable doubt — Modified objective test applied per R. v. Beatty and R. v. Roy — Marked departure and wanton and reckless disregard under Criminal Code, s. 219 — High speed, illegal passing, school zone, collisions, causation admitted — Guilty verdicts entered | Evidence"
 },
 {
 "col": "decisions",
@@ -3316,7 +3386,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103af768a845e0f76a76"
+"sujets_cle": "b39718103af768a845e0f76a76",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3346,7 +3418,9 @@
 "Peine (principes)",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a4fc03282b02b5c4b"
+"sujets_cle": "b39718103a4fc03282b02b5c4b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3375,7 +3449,9 @@
 "Remise",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103ab7dd1b1f3bfd6137"
+"sujets_cle": "b39718103ab7dd1b1f3bfd6137",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3402,7 +3478,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a720b858fc272feb5"
+"sujets_cle": "b39718103a720b858fc272feb5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3516,7 +3594,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aae3bf8676f5e32f5"
+"sujets_cle": "b39718103aae3bf8676f5e32f5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3546,7 +3626,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103ad94bc7244465e28b"
+"sujets_cle": "b39718103ad94bc7244465e28b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3592,7 +3674,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca948/2018qcca948.html"
 }
 ],
-"contexte": "Procédure — Appels — Sursis d’exécution — Loi sur la Cour suprême, art. 65.1(2) — Construction De Castel inc. c. DPCP — Critères du sérieux, préjudice irréparable et inconvénients — Le sursis doit-il être accordé pendant la demande d’autorisation? — Consentement du ministère public — Stare decisis horizontal évoqué pour le sérieux de l’appel — Sursis accordé | Infractions criminelles et réglementa — Infractions criminelles et réglementaires — Alcool au volant — Demande ADA — Refus d’obtempérer, art. 254(5) C.cr. — L’ordre demeure-t-il légal lorsque l’ADA n’est pas immédiatement disponible? — Portée de Woods, Grant, Bernshaw, Dewald — Application de R. c. Petit confirmée — Stare decisis vertical imposé — Délai court toléré dans la mise en œuvre — Appel accueilli, Jugement de la Cour municipale"
+"contexte": "Procédure — Appels — Sursis d’exécution — Loi sur la Cour suprême, art. 65.1(2) — Construction De Castel inc. c. DPCP — Critères du sérieux, préjudice irréparable et inconvénients — Le sursis doit-il être accordé pendant la demande d’autorisation? — Consentement du ministère public — Stare decisis horizontal évoqué pour le sérieux de l’appel — Sursis accordé | Infractions criminelles et réglementa — Infractions criminelles et réglementaires — Alcool au volant — Demande ADA — Refus d’obtempérer, art. 254(5) C.cr. — L’ordre demeure-t-il légal lorsque l’ADA n’est pas immédiatement disponible? — Portée de Woods, Grant, Bernshaw, Dewald — Application de R. c. Petit confirmée — Stare decisis vertical imposé — Délai court toléré dans la mise en œuvre — Appel accueilli, Jugement de la Cour municipale",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3649,7 +3733,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac572bff602a49173"
+"sujets_cle": "b39718103ac572bff602a49173",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3726,13 +3812,30 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Confessions",
 "Appel",
 "Peine (principes)",
 "Sursis",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103a63b22c74dc51fccd"
+"sujets_cle": "b39718103ae77ca6046d9f075c",
+"historique": [
+{
+"ref": "2014 QCCQ 3833",
+"titre": "R. c. Methot",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq3833/2014qccq3833.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 3833",
+"titre": "R. c. Methot",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq3833/2014qccq3833.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Suramende compensatoire obligatoire — Intégration de la suramende à la peine — Comment la suramende obligatoire s’intègre-t-elle à la peine globale? — Code criminel, art. 737(1), art. 734(5) — Conséquences sur l’emprisonnement et la probation — Refus de payer, travaux compensatoires écartés — Peine globale modulée | Infractions criminelles et ré"
 },
 {
 "col": "decisions",
@@ -3759,7 +3862,23 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a3dddf416be5add32"
+"sujets_cle": "b39718103abcef1d918e183b0e",
+"historique": [
+{
+"ref": "2014 QCCA 492",
+"titre": "R. c. Phengsai",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca492/2014qcca492.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 492",
+"titre": "R. c. Phengsai",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca492/2014qcca492.html"
+}
+],
+"contexte": "déférer — connexité — invités — joindre — fera"
 },
 {
 "col": "decisions",
@@ -3785,7 +3904,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5ec376c40101a22e"
+"sujets_cle": "b39718103a5ec376c40101a22e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3813,7 +3934,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103ab94d25b183380e36"
+"sujets_cle": "b39718103ab94d25b183380e36",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3841,7 +3964,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a52e08af9509ac16d"
+"sujets_cle": "b39718103a52e08af9509ac16d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3866,7 +3991,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae4678d5622159427"
+"sujets_cle": "b39718103ae4678d5622159427",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3889,10 +4016,38 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Appel",
+"Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a8b6c1b56c57a46a0"
+"sujets_cle": "b39718103aa93ade53c7527f39",
+"historique": [
+{
+"ref": "2014 QCCA 1548",
+"titre": "Chaussé c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1548/2014qcca1548.html"
+},
+{
+"ref": "2014 QCCQ 5234",
+"titre": "R. c. Chaussé",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq5234/2014qccq5234.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1548",
+"titre": "Chaussé c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1548/2014qcca1548.html"
+},
+{
+"ref": "2014 QCCQ 5234",
+"titre": "R. c. Chaussé",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq5234/2014qccq5234.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Permission d’appeler de la peine — Code criminel, art. 675(1)b) — Requête non contestée par l’intimée — Consentement pris en compte par la cour — La permission d’appeler devait-elle être accordée? — Règles de la Cour d’appel en matière criminelle, art. 21 et ss. — Pouvoir discrétionnaire exercé — Permission d’appeler accordée | Procédu — Infractions criminelles et réglementaires — Peines — Suramende compensatoire — Administration de la peine confiée au percepteur — La renonciation au délai de 45 jours peut-elle être reçue par le tribunal? — Code criminel, art. 737, 736 — R. c. Wu appliqué quant au rôle du percepteur — Situation d’indigence évoquée, capacité de payer non déterminante — Renonciation adressée au percepteur — Demande "
 },
 {
 "col": "decisions",
@@ -3915,10 +4070,58 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Biens saisis",
 "Appel",
-"Peine (principes)"
+"Peine (principes)",
+"Délinquants autochtones (Gladue)"
 ],
-"sujets_cle": "b39718103a5e368fd81bf05713"
+"sujets_cle": "b39718103ae33e8aabb7c26462",
+"historique": [
+{
+"ref": "2014 QCCA 2122",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2122/2014qcca2122.html"
+},
+{
+"ref": "2014 QCCQ 464",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq464/2014qccq464.html"
+},
+{
+"ref": "2014 QCCA 1680",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1680/2014qcca1680.html"
+},
+{
+"ref": "2014 QCCA 418",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca418/2014qcca418.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1680",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1680/2014qcca1680.html"
+},
+{
+"ref": "2014 QCCA 2122",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2122/2014qcca2122.html"
+},
+{
+"ref": "2014 QCCA 418",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca418/2014qcca418.html"
+},
+{
+"ref": "2014 QCCQ 464",
+"titre": "R. c. Cloud",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq464/2014qccq464.html"
+}
+],
+"contexte": "Procédure — Appel — Nouveau moyen — Suramende compensatoire, art. 737 C.cr. — Règle générale d’irrecevabilité des moyens nouveaux en appel — R. c. Brown appliqué, R. c. Rudnicki cité — La Cour peut-elle permettre de soulever pour la première fois un moyen constitutionnel en appel? — Préjudice et dossier insuffisant — Requête rejetée | Constitution — Charte canadienne — Recours constitutionnel — Ar — rudin — consents to the motion — intervene — arguments — allowed — Procédure — Appels criminels — Gestion d’instance — Requête pour joindre les dossiers — Jonction de trois appels entendus conjointement — Pouvoir discrétionnaire de la cour d’appel — La jonction de dossiers distincts favorise-t-elle une audition efficace et équitable? — Dossiers joints et gestion d’instance ordonnée — Communication avec le greffe requise — Jonction accordée | Infractions criminell — Statutory interpretation — Criminal Code — Victim surcharge under s. 737 — Is the surcharge an integral element of sentence and a fine? — Characterisation as mandatory minimum punishment — Not restitution within s. 738 — Applied in addition to any other punishment — Reading with s. 716 and ss. 673, 785 — Interpretation aligne"
 },
 {
 "col": "decisions",
@@ -3948,7 +4151,9 @@
 "Appel",
 "Entrave"
 ],
-"sujets_cle": "b39718103a9210102cab707c4e"
+"sujets_cle": "b39718103a9210102cab707c4e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4008,7 +4213,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a757b62798f60a2af"
+"sujets_cle": "b39718103a757b62798f60a2af",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4035,7 +4242,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103acbcac846e906aa34"
+"sujets_cle": "b39718103acbcac846e906aa34",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4073,7 +4282,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1756/2018qcca1756.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Permission d’appeler — Application de l’art. 839 C.cr. — L’appel de la décision de la Cour supérieure exigeait-il une autorisation? — Référence à Duhamel c. R. — Avis d’appel déposé sans permission — Non-applicabilité de l’appel de plein droit — Cadre normatif confirmé — Appel irrecevable en l’absence d’autorisation — Appel rejeté | Procédure — Rejet sommaire — Gesti — Procédure — Appels — Jugement final — Rejet antérieur de l’appel — R. c. M.E. 2018 QCCA 1544 mentionné — Le rejet d’un appel antérieur empêche-t-il une nouvelle requête? — Portée de l’autorité de chose jugée procédurale examinée — Pouvoir de la Cour d’appel de réentendre la contestation — Effet conclusif du rejet confirmé — Appel antérieur définitif, Nouvelle requête irrecevable | Infractions crim"
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Application de l’art. 839 C.cr. — L’appel de la décision de la Cour supérieure exigeait-il une autorisation? — Référence à Duhamel c. R. — Avis d’appel déposé sans permission — Non-applicabilité de l’appel de plein droit — Cadre normatif confirmé — Appel irrecevable en l’absence d’autorisation — Appel rejeté | Procédure — Rejet sommaire — Gesti — Procédure — Appels — Jugement final — Rejet antérieur de l’appel — R. c. M.E. 2018 QCCA 1544 mentionné — Le rejet d’un appel antérieur empêche-t-il une nouvelle requête? — Portée de l’autorité de chose jugée procédurale examinée — Pouvoir de la Cour d’appel de réentendre la contestation — Effet conclusif du rejet confirmé — Appel antérieur définitif, Nouvelle requête irrecevable | Infractions crim",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4098,7 +4309,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeec779db94f072f5"
+"sujets_cle": "b39718103aeec779db94f072f5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4382,7 +4595,32 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a6ff7288c2a9a3920"
+"sujets_cle": "b39718103a6ff7288c2a9a3920",
+"historique": [
+{
+"ref": "2016 QCCA 262",
+"titre": "Sénéchal c. Québec (Procureure générale)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca262/2016qcca262.html"
+},
+{
+"ref": "2015 QCCS 6455",
+"titre": "Sénéchal c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs6455/2015qccs6455.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCS 6455",
+"titre": "Sénéchal c. Québec (Procureur général)",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs6455/2015qccs6455.html"
+},
+{
+"ref": "2016 QCCA 262",
+"titre": "Sénéchal c. Québec (Procureure générale)",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca262/2016qcca262.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -4411,7 +4649,9 @@
 "Menaces",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a25dcd59b7cd4f071"
+"sujets_cle": "b39718103a25dcd59b7cd4f071",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

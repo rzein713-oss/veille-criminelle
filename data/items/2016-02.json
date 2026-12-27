@@ -141,7 +141,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a63988ce2271ef165"
+"sujets_cle": "b39718103a63988ce2271ef165",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -170,7 +172,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a9e80e29912cc10f8"
+"sujets_cle": "b39718103a9e80e29912cc10f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -195,7 +199,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac4f24270ce5824b2"
+"sujets_cle": "b39718103ac4f24270ce5824b2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -356,9 +362,26 @@
 "sujets": [
 "Enquête caution",
 "Appel",
-"Consentement"
+"Consentement",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a71c916267397b54f"
+"sujets_cle": "b39718103a329a4c97154333b0",
+"historique": [
+{
+"ref": "2013 QCCA 2193",
+"titre": "Agostini c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2193/2013qcca2193.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 2193",
+"titre": "Agostini c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2193/2013qcca2193.html"
+}
+],
+"contexte": "Criminal and statutory offences — Appeals — Interim release — Remise en liberté en attendant la décision de l’appel — Should the appellant be released pending appeal? — Suspension of the execution of the sentence ordered — Amending judgment granting motion — Appellant to be released upon signature of undertaking — Court of Appeal jurisdiction engaged — Motion granted | Procedure — Bail pending app"
 },
 {
 "col": "decisions",
@@ -382,9 +405,29 @@
 "route": false,
 "sujets": [
 "Appel",
-"Peine (principes)"
+"Drogue",
+"Agression sexuelle",
+"Peine (principes)",
+"Absolution",
+"Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a94f377e5d934ce1c"
+"sujets_cle": "b39718103a62802ac53faefb6a",
+"historique": [
+{
+"ref": "2016 QCCA 96",
+"titre": "R. c. Laouar",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca96/2016qcca96.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 96",
+"titre": "R. c. Laouar",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca96/2016qcca96.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels par le ministère public — Peine — Autorisation d’appel — Code criminel, al. 676(1)d) — Critère du mérite apparent et norme d’intervention — L’appel de la peine présente-t-il une question défendable? — Condamnations déjà en appel, coordination judiciaire envisagée — Requête accueillie et déférée à la formation — Autorisation déférée | Infractions c"
 },
 {
 "col": "decisions",
@@ -407,11 +450,15 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Expert",
 "Appel",
-"Plaidoyers",
-"Diligence raisonnable"
+"Retrait de plaidoyer",
+"Diligence raisonnable",
+"Violence conjugale",
+"Peine (principes)",
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a3ee175068ebca14e",
+"sujets_cle": "b39718103a33036d40e798b46b",
 "suites": [
 {
 "ref": "2016 QCCA 1094",
@@ -419,7 +466,32 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1094/2016qcca1094.html"
 }
 ],
-"contexte": "Interprétation législative — Appels criminels — Code criminel, art. 675(4) — Portée du mécanisme pour faire statuer la cour après un refus d’autorisation — Délai de sept jours non prorogeable par la Cour — Le paragraphe 675(4) s’applique-t-il à une décision rendue sous l’art. 678(2)? — Finalité des jugements et compétence épuisée — Requêtes rejetées | Procédure — Appels criminels — Prorogation de "
+"contexte": "plaidoyer — étoffé — inscription — avisent — irrégulier — Procédure — Plaidoyer de culpabilité — Volontarité et caractère éclairé — Pressions indues alléguées par l’accusé et la conjointe — Application des par. 606(1) et 606(1.1) du Code criminel — Le plaidoyer était-il libre, volontaire et informé? — Références à R. c. Adgey, Bergeron c. R., R. c. Lyons, R. c. Richard — Fardeau non rencontré — Requête en retrait rejetée | Preuve — Expertise — Admissibil — Interprétation législative — Appels criminels — Code criminel, art. 675(4) — Portée du mécanisme pour faire statuer la cour après un refus d’autorisation — Délai de sept jours non prorogeable par la Cour — Le paragraphe 675(4) s’applique-t-il à une décision rendue sous l’art. 678(2)? — Finalité des jugements et compétence épuisée — Requêtes rejetées | Procédure — Appels criminels — Prorogation de ",
+"historique": [
+{
+"ref": "2013 QCCA 1052",
+"titre": "Bériault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1052/2013qcca1052.html"
+},
+{
+"ref": "2013 QCCQ 4484",
+"titre": "R. c. Bériault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq4484/2013qccq4484.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 1052",
+"titre": "Bériault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1052/2013qcca1052.html"
+},
+{
+"ref": "2013 QCCQ 4484",
+"titre": "R. c. Bériault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq4484/2013qccq4484.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -448,7 +520,9 @@
 "Possession",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a44a423d5903e3c82"
+"sujets_cle": "b39718103a44a423d5903e3c82",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -475,7 +549,9 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103acc6a14d669b94a9a"
+"sujets_cle": "b39718103acc6a14d669b94a9a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -506,7 +582,9 @@
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103af7277593567bcec2"
+"sujets_cle": "b39718103af7277593567bcec2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -532,7 +610,9 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a8b425bc1dbd5c5d2"
+"sujets_cle": "b39718103a8b425bc1dbd5c5d2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -651,7 +731,7 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a7029669d42858f67",
+"sujets_cle": "b39718103aa348534b54b4cfb9",
 "suites": [
 {
 "ref": "2016 QCCA 1936",
@@ -659,7 +739,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1936/2016qcca1936.html"
 }
 ],
-"contexte": "Procédure — Mise en liberté pendant appel — Critères de l’art. 679(3) C.cr. — Les critères de l’art. 679(3) C.cr. sont‑ils satisfaits? — Appel non futile démontré par la dissidence, application de 679(3)a) — Présentation volontaire antérieure, respect d’ordonnances, application de 679(3)b) — Intérêt public, protection du public et confiance, R. c. Quinton — Considération de l’absence d’antécédents"
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Infractions sexuelles contre des enfants — Proportionnalité et objectifs — Les art. 718 à 718.2 encadrent-ils la peine pour refléter la gravité et la culpabilité morale? — Référence à R. c. M. (C.A.) et R. c. Solowan — Dénonciation et dissuasion priorisées — Peine individualisée tenant compte des facteurs aggravants et atténua — Procédure — Mise en liberté pendant appel — Critères de l’art. 679(3) C.cr. — Les critères de l’art. 679(3) C.cr. sont‑ils satisfaits? — Appel non futile démontré par la dissidence, application de 679(3)a) — Présentation volontaire antérieure, respect d’ordonnances, application de 679(3)b) — Intérêt public, protection du public et confiance, R. c. Quinton — Considération de l’absence d’antécédents",
+"historique": [
+{
+"ref": "2015 QCCQ 5226",
+"titre": "R. c. Savard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq5226/2015qccq5226.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 5226",
+"titre": "R. c. Savard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq5226/2015qccq5226.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -691,7 +786,7 @@
 "Jury",
 "Remise"
 ],
-"sujets_cle": "b39718103ae78590a50c34a2a5",
+"sujets_cle": "b39718103a89b5f6870df9b765",
 "suites": [
 {
 "ref": "2016 QCCA 1936",
@@ -704,7 +799,22 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2017/2017csc21/2017csc21.html"
 }
 ],
-"contexte": "Procédure — Mise en liberté pendant appel — Critères de l’art. 679(3) C.cr. — Les critères de l’art. 679(3) C.cr. sont‑ils satisfaits? — Appel non futile démontré par la dissidence, application de 679(3)a) — Présentation volontaire antérieure, respect d’ordonnances, application de 679(3)b) — Intérêt public, protection du public et confiance, R. c. Quinton — Considération de l’absence d’antécédents — Infractions criminelles et réglementaires — Infractions à caractère sexuel — Déclarations de culpabilité — Attentat à la pudeur et grossière indécence — Infractions sur la personne de neveux et d’une nièce — Pourvoi de plein droit fondé sur une dissidence — Déclarations de culpabilité confirmées en appel — Pourvoi rejeté | Procédure — Appel — Verdict raisonnable — Conclusion de la Cour d’appel sur"
+"contexte": "Infractions criminelles et réglementaires — Infractions sexuelles historiques — Attentat à la pudeur, grossière indécence — Les éléments des art. 141, 148, 149 du Code criminel sont-ils prouvés? — Conduites indécentes établies, contexte familial et d’autorité considéré — Référence à R. c. St-Pierre pour la grossière indécence — Témoignages crédibles, absence de collusion — Fardeau hors de tout dou — Procédure — Mise en liberté pendant appel — Critères de l’art. 679(3) C.cr. — Les critères de l’art. 679(3) C.cr. sont‑ils satisfaits? — Appel non futile démontré par la dissidence, application de 679(3)a) — Présentation volontaire antérieure, respect d’ordonnances, application de 679(3)b) — Intérêt public, protection du public et confiance, R. c. Quinton — Considération de l’absence d’antécédents — Infractions criminelles et réglementaires — Infractions à caractère sexuel — Déclarations de culpabilité — Attentat à la pudeur et grossière indécence — Infractions sur la personne de neveux et d’une nièce — Pourvoi de plein droit fondé sur une dissidence — Déclarations de culpabilité confirmées en appel — Pourvoi rejeté | Procédure — Appel — Verdict raisonnable — Conclusion de la Cour d’app",
+"historique": [
+{
+"ref": "2014 QCCQ 10256",
+"titre": "R. c. Savard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq10256/2014qccq10256.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 10256",
+"titre": "R. c. Savard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq10256/2014qccq10256.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -733,7 +843,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ae1d421b5b974b81c"
+"sujets_cle": "b39718103ae1d421b5b974b81c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -759,12 +871,40 @@
 "Facultés affaiblies (symptômes)",
 "Causant la mort",
 "Appel",
+"Consentement",
+"Drogue",
 "Peine (principes)",
 "Ordonnances accessoires",
 "Sentence – facultés affaiblies causant la mort",
 "Sentence – causant la mort"
 ],
-"sujets_cle": "b39718103a8c72c7f4b0ca5f93"
+"sujets_cle": "b39718103a9d9c0a3d065e7987",
+"historique": [
+{
+"ref": "2015 QCCA 785",
+"titre": "Brais c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca785/2015qcca785.html"
+},
+{
+"ref": "2015 QCCA 971",
+"titre": "Brais c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca971/2015qcca971.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 785",
+"titre": "Brais c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca785/2015qcca785.html"
+},
+{
+"ref": "2015 QCCA 971",
+"titre": "Brais c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca971/2015qcca971.html"
+}
+],
+"contexte": "Preuve — Preuve nouvelle en appel criminel — Compétence du juge unique — Art. 683(1) C.cr. — Une demande de preuve nouvelle peut-elle être tranchée par un juge unique? — Portée institutionnelle de la formation de trois juges — Règles de la Cour d’appel applicables rappelées — Demande renvoyée à une formation compétente — Requête déférée à une formation de trois juges | Procédure — Appel criminel — — peine — pertinence — apparaissant — admissibilité — nouvelle"
 },
 {
 "col": "decisions",
@@ -791,14 +931,33 @@
 "Facultés affaiblies (symptômes)",
 "Conduite dangereuse",
 "Négligence criminelle",
+"Causant la mort",
 "Cellulaire au volant",
 "Excès de vitesse",
+"Expert",
 "Appel",
 "Peine (principes)",
 "Sentence – conduite dangereuse",
-"Sentence – facultés affaiblies"
+"Sentence – facultés affaiblies causant la mort",
+"Sentence – causant la mort"
 ],
-"sujets_cle": "b39718103aefd3373c33d73fa2"
+"sujets_cle": "b39718103a377f5e2b56809a67",
+"historique": [
+{
+"ref": "2014 QCCQ 3037",
+"titre": "R. c. Brais",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq3037/2014qccq3037.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 3037",
+"titre": "R. c. Brais",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq3037/2014qccq3037.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Conduite dangereuse — Critères applicables rappelés — Norme de l’écart marqué pour la conduite dangereuse — L’alcool et la vitesse ont-ils contribué de façon plus que négligeable? — Code criminel, art. 253 a) — R. c. Beatty appliqué — Analyse de la causalité et de la diligence objective — Culpabilité retenue | Infract"
 },
 {
 "col": "decisions",
@@ -825,7 +984,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a400623c9087a532f"
+"sujets_cle": "b39718103a400623c9087a532f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -856,7 +1017,9 @@
 "Enquête préliminaire",
 "Jury"
 ],
-"sujets_cle": "b39718103ae34d923ec787c008"
+"sujets_cle": "b39718103ae34d923ec787c008",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -937,7 +1100,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1b93f8a93680f0eb"
+"sujets_cle": "b39718103a1b93f8a93680f0eb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -961,15 +1126,33 @@
 "route": false,
 "sujets": [
 "Bris de conditions (145)",
+"Identification",
 "Crédibilité (W.(D.))",
 "Appel",
 "Enquête préliminaire",
 "Récusation",
+"Consentement",
 "Drogue",
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103ad249711b91a3e3ea"
+"sujets_cle": "b39718103a050dc186fda4bd12",
+"historique": [
+{
+"ref": "2013 QCCQ 2073",
+"titre": "R. c. Flamand",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq2073/2013qccq2073.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCQ 2073",
+"titre": "R. c. Flamand",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq2073/2013qccq2073.html"
+}
+],
+"contexte": "Preuve — Crédibilité — Preuve contradictoire — Directives de R. c. W.(D.) appliquées — C.L.Y., Dinardo, R.E.M. cités — Browne c. Dunn et R. c. Lyttle invoqués — Le témoignage de la plaignante est-il crédible et fiable? — Éléments corroboratifs retenus — Dénégations de l’accusé jugées invraisemblables — Doute raisonnable écarté — Culpabilité établie | Infractions criminelles et réglementaires — Inf"
 },
 {
 "col": "decisions",
@@ -992,12 +1175,50 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
+"Biens saisis",
 "Appel",
 "Fraude",
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a74b175031b48fd11"
+"sujets_cle": "b39718103a83b49c497f54581c",
+"historique": [
+{
+"ref": "2015 QCCA 1837",
+"titre": "R. c. Thibault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1837/2015qcca1837.html"
+},
+{
+"ref": "2015 QCCQ 8910",
+"titre": "R. c. Thibault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq8910/2015qccq8910.html"
+},
+{
+"ref": "2015 QCCA 1629",
+"titre": "Thibault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1629/2015qcca1629.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 1629",
+"titre": "Thibault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1629/2015qcca1629.html"
+},
+{
+"ref": "2015 QCCA 1837",
+"titre": "R. c. Thibault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1837/2015qcca1837.html"
+},
+{
+"ref": "2015 QCCQ 8910",
+"titre": "R. c. Thibault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq8910/2015qccq8910.html"
+}
+],
+"contexte": "mise en liberté provisoire — prisonnière — paix — souscrits — peine — Procédure — Appels criminels — Permission d’appeler — Permission d’appeler d’une peine — Critère applicable et seuil d’intervention — Le ministère public satisfait-il aux exigences de la permission d’appeler? — Gestion de l’instance en appel de la peine — Articulation avec le caractère manifestement déraisonnable — Requête examinée à la lumière des Règles — Requête déférée | Procédure — Gestion d’ — Infractions criminelles et réglementaires — Peines — Fraude et abus de confiance — Objectifs de dénonciation et de dissuasion — Application des art. 718, 718.1, 718.2 C.cr. — Circonstances aggravantes de l’art. 380.1 — Réputation d’intégrité indûment exploitée — La peine est-elle proportionnelle à la gravité et à la culpabilité? — R. c. Proulx, R. c. L.M., R. c. Coffin — Emprisonnement de 18 mois "
 },
 {
 "col": "decisions",
@@ -1022,10 +1243,32 @@
 "sujets": [
 "Charte 9 (détention arbitraire, motifs)",
 "Charte 24(2) (exclusion de la preuve)",
+"Détention pour fins d'enquête",
+"Soupçons raisonnables",
+"Conduite durant interdiction",
 "Confessions",
-"Appel"
+"Appel",
+"Autrefois acquit / convict, Kienapple",
+"Intoxication / intoxication extrême",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103aace7714fd8dcaf37"
+"sujets_cle": "b39718103ab45e1e0ae7808548",
+"historique": [
+{
+"ref": "2015 QCCA 1138",
+"titre": "Gagnon c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1138/2015qcca1138.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 1138",
+"titre": "Gagnon c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1138/2015qcca1138.html"
+}
+],
+"contexte": "Droits et libertés — Charte — Détention — Détention aux fins d’enquête — Soupçons raisonnables — Article 9 — La détention était-elle conforme à l’article 9 de la Charte? — R. c. Grant appliqué, R. c. Mann et R. c. Simard discutés — Détention illégale reconnue par la majorité, dissidence sur la portée — Intervention rapide, absence d’indices objectifs — Atteinte constatée, Appel rejeté | Preuve — E"
 },
 {
 "col": "decisions",
@@ -1057,7 +1300,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103aa2625d3c6df66efd"
+"sujets_cle": "b39718103aa2625d3c6df66efd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1090,7 +1335,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ae787ff2fd898e06b"
+"sujets_cle": "b39718103ae787ff2fd898e06b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",

@@ -3,6 +3,58 @@
 "items": [
 {
 "col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Nouveau palais de justice de Rouyn-Noranda : la SQI cherche un entrepreneur",
+"date": "2026-12-27",
+"resume": "Les entreprises intéressées ont jusqu'au 19 janvier pour déposer leur candidature à l'appel de qualification.",
+"url": "https://ici.radio-canada.ca/article/info/2307836/justice-nouveau-palais-construction",
+"source": "Radio-Canada",
+"id": "presse:nouveau palais de justice de rouyn noranda la sqi cherche un entrepreneur",
+"trouve_le": "2026-12-27",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Laval | Un homme perd la vie dans une collision frontale",
+"date": "2026-12-27",
+"resume": "Un homme de 34 ans a perdu la vie dans une collision frontale survenue tôt dimanche matin sur la route 335, à Laval. L’accident a aussi fait un blessé, un homme de 21 ans.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-27/laval/un-homme-perd-la-vie-dans-une-collision-frontale.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:laval un homme perd la vie dans une collision frontale",
+"trouve_le": "2026-12-27",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Des monuments religieux d’une église de Saint-Léonard vandalisés",
+"date": "2026-12-26",
+"resume": "La police de Montréal enquête sur des vols de statues survenus en décembre à l’église Notre-Dame-du-Mont-Carmel, à Saint-Léonard.",
+"url": "https://www.journaldemontreal.com/2026/12/26/des-monuments-religieux-de-saint-leonard-gravement-vandalise",
+"source": "Journal de Montréal",
+"id": "presse:des monuments religieux d une église de saint léonard vandalisés",
+"trouve_le": "2026-12-27",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Lanaudière | Un adolescent meurt à la suite d’une sortie de route à Sainte-Julienne",
+"date": "2026-12-25",
+"resume": "Un adolescent 17 ans a perdu la vie au petit matin vendredi à la suite d’une sortie de route à Sainte-Julienne, dans la région de Lanaudière.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-a-la-suite-d-une-sortie-de-route-a-sainte-julienne.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:lanaudière un adolescent meurt à la suite d une sortie de route à sainte julienne",
+"trouve_le": "2026-12-27",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
 "categorie": "Police et enquêtes",
 "titre": "Une nuit de Noël mouvementée pour les policiers de Saguenay",
 "date": "2026-12-26",
@@ -88,19 +140,6 @@
 "url": "https://www.journaldemontreal.com/2026/12/26/ca-prend-des-arrestations---la-mairesse-de-saint-lin-laurentides-a-bout-de-patience-devant-les-incendies-criminels",
 "source": "Journal de Montréal",
 "id": "presse: ça prend des arrestations la mairesse de saint lin laurentides à bout de patience devant ",
-"trouve_le": "2026-12-26",
-"domaine": "criminel",
-"route": false
-},
-{
-"col": "presse",
-"categorie": "Tendances et société",
-"titre": "Lanaudière | Un adolescent meurt à la suite d’une sortie de route à Sainte-Julienne",
-"date": "2026-12-25",
-"resume": "Un adolescent 17 ans a perdu la vie au petit matin vendredi à la suite d’une sortie de route à Sainte-Julienne, dans la région de Lanaudière.",
-"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-25/lanaudiere/un-adolescent-meurt-a-la-suite-d-une-sortie-de-route-a-sainte-julienne.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
-"source": "La Presse",
-"id": "presse:lanaudière un adolescent meurt à la suite d une sortie de route à sainte julienne",
 "trouve_le": "2026-12-26",
 "domaine": "criminel",
 "route": false
