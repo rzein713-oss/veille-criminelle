@@ -2909,18 +2909,18 @@
 "reference": "2026 QCCS 3378",
 "tribunal": "Cour supérieure",
 "date": "2026-09-09",
-"resume": "La Cour supérieure se prononce en matière de communications harcelantes (confusion des éléments constitutifs entre infractions). Éléments de contexte : seuil de l’« incidence significative »; pouvoirs en appel; verdict de culpabilité.",
+"resume": "M. Lagacé a été acquitté en première instance d'accusations de communications harcelantes (art. 372(3)(4)b) et art. 264 C.cr.) survenues dans un contexte de travail conflictuel. Le ministère public interjette appel de cet acquittement en soutenant que la preuve a été analysée selon la mauvaise infraction.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs3378/2026qccs3378.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 3378",
 "trouve_le": "2026-09-09",
 "source_resume": "Infractions criminelles et réglementaires — Code criminel — Communications harcelantes — Art. 372(3)(4)b) C.cr., art. 264 C.cr. — Confusion des éléments constitutifs entre infractions — La preuve a-t-elle été analysée selon la mauvaise infraction? — R. v. Berhe, Manrique c. R. — Acquittement annulé, Nouveau procès ordonné | Procédure — Appel d’un acquittement — Erreur de droit — Seuil de l’« incidence significative » — R. c. Cowan, R. c. Pineault — Le ministère public a-t-il démontré une erreur de droit suffisamment significative? — Degré raisonnable de certitude appliqué — Appel accueilli, Acquittement annulé | Procédure — Pouvoirs en appel — Verdict de culpabilité — Annulation de l’acquittement — La cour devait-elle déclarer l’intimé coupable? — Issue autre que la culpabilité examinée — Conclusions factuelles compatibles avec l’acquittement — Verdict de culpabilité refusé, Nouveau procès ordonné | Preuve — Appréciation — Doute raisonnable — Témoignage de l’intimé retenu — Contexte de travail conflictuel — Les conclusions factuelles pouvaient-elles mener à un acquittement selon l’art. 372(3)(4)b) C.cr.? — « Doutes raisonnables » relevés par la juge du procès — Possibilité d’acquittement maintenue, Nouveau procès ordonné",
-"questions": "La preuve a-t-elle été analysée selon la mauvaise infraction? Le ministère public a-t-il démontré une erreur de droit suffisamment significative? La cour devait-elle déclarer l’intimé coupable? Les conclusions factuelles pouvaient-elles mener à un acquittement selon l’art. 372(3)(4)b) C.cr.?",
-"resultat": "Acquittement annulé; Nouveau procès ordonné; Appel d’un acquittement; Appel accueilli; Annulation de l’acquittement; Conclusions factuelles compatibles avec l’acquittement; Verdict de culpabilité refusé; Possibilité d’acquittement maintenue",
+"questions": "La juge du procès a-t-elle commis une erreur de droit ayant eu une incidence significative sur le verdict en confondant les éléments constitutifs des infractions de communications harcelantes (art. 372(3) et 264 C.cr.)? En cas d'annulation de l'acquittement, la cour doit-elle inscrire un verdict de culpabilité ou ordonner un nouveau procès?",
+"resultat": "L'appel du ministère public est accueilli, l'acquittement de M. Lagacé est annulé et un nouveau procès est ordonné.",
 "dispositions": "Code criminel; Art. 372(3)(4)b) C.cr., art. 264 C.cr",
-"faits": "La Cour supérieure se prononce en matière de communications harcelantes (confusion des éléments constitutifs entre infractions). Éléments de contexte : seuil de l’« incidence significative »; pouvoirs en appel; verdict de culpabilité.",
-"motifs": "Erreur de droit. Degré raisonnable de certitude appliqué. Témoignage de l’intimé retenu. « Doutes raisonnables » relevés par la juge du procès. Jurisprudence appliquée : R. v. Berhe; R. c. Cowan; R. c. Pineault.",
+"faits": "M. Lagacé a été acquitté en première instance d'accusations de communications harcelantes (art. 372(3)(4)b) et art. 264 C.cr.) survenues dans un contexte de travail conflictuel. Le ministère public interjette appel de cet acquittement en soutenant que la preuve a été analysée selon la mauvaise infraction.",
+"motifs": "La Cour supérieure accueille l'appel au motif que le ministère public a démontré une erreur de droit ayant eu une incidence significative sur le verdict (R. c. Cowan, R. c. Pineault), résultant d'une confusion des éléments constitutifs des infractions. Toutefois, la Cour refuse d'inscrire un verdict de culpabilité puisque les conclusions factuelles du procès, fondées sur l'appréciation de la preuve et du témoignage de M. Lagacé, demeurent compatibles avec la possibilité d'un acquittement (R. v. Berhe, Manrique c. R.). La tenue d'un nouveau procès est donc ordonnée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2929,7 +2929,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103ac165441d93fa6475"
+"sujets_cle": "b39718103a44b5c491526744f1",
+"en": {
+"questions": "Did the trial judge commit an error of law with a material bearing on the verdict by confusing the essential elements of the offences of harassing communications (ss. 372(3) and 264 Cr.C.)? Upon setting aside the acquittal, should the court enter a verdict of guilt or order a new trial?",
+"faits": "Mr. Lagacé was acquitted at trial of charges of harassing communications (ss. 372(3)(4)(b) and 264 Cr.C.) arising within a conflictual workplace context. The Crown appeals the acquittal, arguing that the evidence was analyzed under the wrong offence.",
+"motifs": "The Superior Court allows the appeal, finding that the Crown demonstrated an error of law with a material bearing on the verdict (R. v. Cowan, R. v. Pineault) stemming from the confusion of the constituent elements of the offences. However, the Court refuses to enter a verdict of guilt because the factual findings at trial, based on the assessment of the evidence and Mr. Lagacé's testimony, remain compatible with an acquittal (R. v. Berhe, Manrique v. R.). A new trial is therefore ordered.",
+"resultat": "The Crown's appeal is allowed, Mr. Lagacé's acquittal is set aside, and a new trial is ordered."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2937,21 +2944,22 @@
 "reference": "2026 QCCS 3366",
 "tribunal": "Cour supérieure",
 "date": "2026-09-09",
-"resume": "La Cour supérieure se prononce en matière de détermination de la peine (absolution conditionnelle). Éléments de contexte : conditions préalables de l’absolution, intérêt véritable et intérêt public; ordonnance de probation comme mesure accessoire; travail et emploi.",
+"resume": "M. Farhat a été déclaré coupable d'une infraction au paragraphe 129(1)e) du Code criminel. En raison du risque réaliste de perdre son emploi d'aide-livreur découlant d'une politique de tolérance zéro quant au casier judiciaire, l'enregistrement d'une condamnation lui causait un préjudice appréciable lié à ses obligations financières et à sa réhabilitation. Il a interjeté appel de la peine imposée en première instance.",
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2026/2026qccs3366/2026qccs3366.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCS 3366",
 "trouve_le": "2026-09-09",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Absolution conditionnelle — Code criminel, par. 129(1)(e) — Sentence suspendue, probation et travaux communautaires — Conditions préalables de l’absolution, intérêt véritable et intérêt public — Une absolution nuirait-elle à la confiance du public? — Ordonnance de probation comme mesure accessoire — Appel accueilli | Travail et emploi — Casier judiciaire — Perte d’emploi — Politique de tolérance zéro, emploi d’aide-livreur — L’appelant devait-il prouver la rigueur d’application de la politique? — Risque réaliste de perte d’emploi — Préjudice appréciable lié aux obligations financières et à la réhabilitation — Intérêt véritable établi — Absolution prononcée | Procédure — Appel — Intervention en détermination de la peine — Erreurs de principe en première instance — Facteur pertinent écarté, conclusion factuelle erronée sur la conscientisation — R. c. Friesen et R. c. Nahanee — La Cour devait-elle déterminer la peine de nouveau? — Peine remplacée par une absolution conditionnelle avec probation — Appel accueilli",
-"questions": "Une absolution nuirait-elle à la confiance du public? L’appelant devait-il prouver la rigueur d’application de la politique? La Cour devait-elle déterminer la peine de nouveau?",
-"resultat": "Sentence suspendue; Appel accueilli",
+"questions": "La Cour supérieure doit-elle intervenir dans la détermination de la peine de M. Farhat et lui accorder une absolution conditionnelle assortie d'une ordonnance de probation?",
+"resultat": "L'appel est accueilli et la peine est remplacée par une absolution conditionnelle assortie d'une ordonnance de probation.",
 "dispositions": "Code criminel, par. 129(1)(e)",
-"faits": "La Cour supérieure se prononce en matière de détermination de la peine (absolution conditionnelle). Éléments de contexte : conditions préalables de l’absolution, intérêt véritable et intérêt public; ordonnance de probation comme mesure accessoire; travail et emploi.",
-"motifs": "Préjudice appréciable lié aux obligations financières et à la réhabilitation. Intérêt véritable établi. Erreurs de principe en première instance. Facteur pertinent écarté, conclusion factuelle erronée sur la conscientisation. Jurisprudence appliquée : R. c. Friesen et R. c. Nahanee.",
+"faits": "M. Farhat a été déclaré coupable d'une infraction au paragraphe 129(1)e) du Code criminel. En raison du risque réaliste de perdre son emploi d'aide-livreur découlant d'une politique de tolérance zéro quant au casier judiciaire, l'enregistrement d'une condamnation lui causait un préjudice appréciable lié à ses obligations financières et à sa réhabilitation. Il a interjeté appel de la peine imposée en première instance.",
+"motifs": "Le juge de première instance a commis des erreurs de principe en écartant un facteur pertinent et en tirant une conclusion factuelle erronée sur la conscientisation de l'accusé, ce qui justifie l'intervention en appel (R. c. Friesen, R. c. Nahanee). L'intérêt véritable de M. Farhat est établi puisqu'il n'avait pas à prouver la rigueur de l'application de la politique d'emploi pour démontrer le risque de préjudice. De plus, l'octroi d'une absolution conditionnelle assortie d'une ordonnance de probation ne nuit pas à la confiance du public et répond au critère de l'intérêt public.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Preuve vidéo et numérique",
 "Appel",
 "Entrave",
 "Peine (principes)",
@@ -2960,7 +2968,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a93cbf59e1d7609f6"
+"sujets_cle": "b39718103aa0f806df2012b83c",
+"en": {
+"questions": "Should the Superior Court intervene in Mr. Farhat's sentencing and grant him a conditional discharge accompanied by a probation order?",
+"faits": "Mr. Farhat was convicted of an offence under paragraph 129(1)(e) of the Criminal Code. Due to a realistic risk of losing his job as a delivery assistant under a zero-tolerance criminal record policy, the entry of a conviction caused him significant prejudice regarding his financial obligations and rehabilitation. He appealed the sentence imposed at trial.",
+"motifs": "The trial judge committed errors of principle by setting aside a relevant factor and making an erroneous factual finding concerning the accused's insight, justifying appellate intervention (R. v. Friesen, R. v. Nahanee). Mr. Farhat established his own best interest, as he was not required to prove the strictness of the employment policy's enforcement to show a risk of prejudice. Furthermore, granting a conditional discharge accompanied by a probation order would not undermine public confidence and satisfies the public interest requirement.",
+"resultat": "The appeal is allowed, and the sentence is substituted with a conditional discharge accompanied by a probation order."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2968,18 +2983,18 @@
 "reference": "2026 QCCQ 4692",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-09",
-"resume": "La Cour du Québec se prononce en matière de détermination de la peine (leurre). Éléments de contexte : annonce d’escorte sur Internet; arrestation dans une chambre d’hôtel; peine d’emprisonnement six mois, probation et ordonnances accessoires.",
+"resume": "M. Bilodeau a été arrêté dans une chambre d'hôtel à la suite d'une opération d'infiltration policière liée à une annonce d'escorte sur Internet. Il répond à des accusations relatives au leurre et aux services sexuels moyennant rétribution (art. 172.1 et 286.1 du Code criminel). Il a enregistré un plaidoyer de culpabilité, n'a aucun antécédent judiciaire et a entrepris des démarches thérapeutiques.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4692/2026qccq4692.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4692",
 "trouve_le": "2026-09-09",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Leurre — Code criminel, art. 172.1, art. 286.1 — Opération d’infiltration — Annonce d’escorte sur Internet — Arrestation dans une chambre d’hôtel — Peine d’emprisonnement six mois, probation et ordonnances accessoires | Infractions criminelles et réglementaires — Emprisonnement avec sursis — Critères d’application — Code criminel, art. 742.1, art. 718 à 718.2 — R. c. Proulx, R. c. Friesen — Le sursis est-il conforme à la dénonciation et à la dissuasion? — Culpabilité morale élevée malgré l’absence de victime réelle — Emprisonnement avec sursis refusé | Infractions criminelles et réglementaires — Harmonisation des peines — Proportionnalité — Code criminel, art. 718.1, art. 718.2 — Québec (Procureur général) c. Denis, Tremblay c. R. — Une peine de six mois est-elle appropriée en semblable matière? — Comparaison Québec et Ontario — Retenue et facteurs atténuants considérés — Détention six mois imposée | Infractions criminelles et réglementaires — Facteurs aggravants et atténuants — Individualisation — Écart d’âge important — Nature des services requis et banalisation — Plaidoyer de culpabilité, absence d’antécédents, démarches thérapeutiques — Les circonstances justifient-elles l’incarcération ferme plutôt que la collectivité? — Succession d’actes délibérés, persistance démontrée — Incarcération jugée nécessaire | Infractions criminelles et réglementaires — Ordonnances accessoires — Interdictions et…",
-"questions": "Le sursis est-il conforme à la dénonciation et à la dissuasion? Une peine de six mois est-elle appropriée en semblable matière? Les circonstances justifient-elles l’incarcération ferme plutôt que la collectivité?",
-"resultat": "Emprisonnement avec sursis; Emprisonnement avec sursis refusé; Détention six mois imposée",
+"questions": "L'imposition d'une peine d'emprisonnement avec sursis est-elle conforme aux objectifs de dénonciation et de dissuasion pour des infractions de leurre découlant d'une opération d'infiltration? Une peine de six mois d'emprisonnement ferme est-elle proportionnelle et appropriée compte tenu des facteurs aggravants et atténuants propres à M. Bilodeau?",
+"resultat": "M. Bilodeau est condamné à une peine de six mois d'emprisonnement, assortie d'une période de probation et d'ordonnances accessoires.",
 "dispositions": "Code criminel, art. 172.1, art. 286.1; Code criminel, art. 742.1, art. 718 à 718.2; Code criminel, art. 718.1, art. 718.2",
-"faits": "La Cour du Québec se prononce en matière de détermination de la peine (leurre). Éléments de contexte : annonce d’escorte sur Internet; arrestation dans une chambre d’hôtel; peine d’emprisonnement six mois, probation et ordonnances accessoires.",
-"motifs": "Culpabilité morale élevée malgré l’absence de victime réelle. Retenue et facteurs atténuants considérés. Facteurs aggravants et atténuants. Écart d’âge important. Jurisprudence appliquée : R. c. Proulx; R. c. Friesen.",
+"faits": "M. Bilodeau a été arrêté dans une chambre d'hôtel à la suite d'une opération d'infiltration policière liée à une annonce d'escorte sur Internet. Il répond à des accusations relatives au leurre et aux services sexuels moyennant rétribution (art. 172.1 et 286.1 du Code criminel). Il a enregistré un plaidoyer de culpabilité, n'a aucun antécédent judiciaire et a entrepris des démarches thérapeutiques.",
+"motifs": "La Cour du Québec refuse l'emprisonnement avec sursis, concluant que la culpabilité morale de M. Bilodeau est élevée malgré l'absence de victime réelle dans le cadre de l'opération d'infiltration (arrêts R. c. Proulx et R. c. Friesen). La succession d'actes délibérés, la persistance démontrée, l'écart d'âge important et la banalisation des gestes constituent des facteurs aggravants qui l'emportent sur les facteurs atténuants. Conformément aux principes de proportionnalité et d'harmonisation des peines (Québec (Procureur général) c. Denis et Tremblay c. R.), une peine de détention ferme de six mois s'avère nécessaire et adéquate.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2988,7 +3003,14 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a87b5c56e1d888589"
+"sujets_cle": "b39718103a3e25e24d7fb75cd2",
+"en": {
+"questions": "Is a conditional sentence consistent with the objectives of denunciation and deterrence for luring offences arising from an undercover operation? Is a six-month sentence of real imprisonment proportionate and appropriate considering M. Bilodeau's aggravating and mitigating factors?",
+"faits": "M. Bilodeau was arrested in a hotel room following a police undercover operation involving an online escort advertisement. He faces charges related to luring and obtaining sexual services for consideration (ss. 172.1 and 286.1 of the Criminal Code). He pleaded guilty, has no prior criminal record, and undertook therapeutic steps.",
+"motifs": "The Court of Québec refused a conditional sentence, finding that M. Bilodeau's moral blameworthiness was high despite the absence of an actual victim in the undercover operation (R. v. Proulx, R. v. Friesen). The series of deliberate acts, demonstrated persistence, significant age gap, and trivialization of the acts constituted aggravating factors that outweighed the mitigating factors. Applying the principles of proportionality and sentence parity (Québec (Procureur général) v. Denis, Tremblay v. R.), a six-month sentence of real imprisonment was held to be necessary and adequate.",
+"resultat": "M. Bilodeau is sentenced to six months of imprisonment, accompanied by a probation order and ancillary orders."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2996,18 +3018,18 @@
 "reference": "2026 QCCQ 4331",
 "tribunal": "Chambre de la jeunesse",
 "date": "2026-09-09",
-"resume": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière de recel (éléments essentiels). Éléments de contexte : possession du véhicule au volant; provenance illicite non prouvée; CRPQ invoqué par policier.",
+"resume": "L'adolescent s'est vu reprocher d'avoir eu en sa possession un véhicule qu'il conduisait, sachant qu'il avait été obtenu de façon illicite. Pour prouver le vol, la poursuite a présenté le témoignage d'un policier ayant consulté le CRPQ, sans entendre le propriétaire ni produire d'affidavit. Le véhicule comportait par ailleurs sa clé et ne présentait aucun bris apparent.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4331/2026qccq4331.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4331",
 "trouve_le": "2026-09-09",
 "source_resume": "Infractions criminelles et réglementaires — Recel — Éléments essentiels — Code criminel, art. 354 1 a) — Possession du véhicule au volant — Provenance illicite non prouvée — La poursuite a-t-elle prouvé l’infraction hors de tout doute raisonnable? — Fardeau de la preuve rappelé — Deux éléments essentiels non établis — Acquittement | Preuve — Admissibilité — Ouï-dire — CRPQ invoqué par policier — Propriétaire non entendu, absence d’affidavit — Code criminel, art. 655, art. 657.1 — La déclaration policière prouve-t-elle que le véhicule a été volé? — Aucune preuve admissible du vol et du moment — Preuve insuffisante — Acquittement | Infractions criminelles et réglementaires — Présomptions et inférences — Possession récente — R. c. Aprile — R. c. Choquette — Déduction non obligatoire de connaissance — La théorie de la possession récente peut-elle s’appliquer sans date du vol en preuve? — Absence de preuve admissible sur la survenance et la date du vol — Théorie inapplicable — Acquittement | Infractions criminelles et réglementaires — Mens rea — Aveuglement volontaire — R. c. Briscoe — R. c. Brown — Versions contradictoires sur l’origine du véhicule — Clé du véhicule, absence de bris apparent — L’aveuglement volontaire est-il établi hors de tout doute raisonnable? — Déduction affaiblie par la clé et l’état du véhicule — Doute raisonnable — Acquittement | Procédure — Appréciation de la preuve — Doute raisonnable — R. c. W. (D.) — R. c. Rozon — R. c. S. L. — R. c. Mah — Témoignage…",
-"questions": "La poursuite a-t-elle prouvé l’infraction hors de tout doute raisonnable? La déclaration policière prouve-t-elle que le véhicule a été volé? La théorie de la possession récente peut-elle s’appliquer sans date du vol en preuve? L’aveuglement volontaire est-il établi hors de tout doute raisonnable?",
-"resultat": "Acquittement",
+"questions": "La poursuite a-t-elle prouvé l'infraction de recel hors de tout doute raisonnable, notamment quant à la provenance illicite du véhicule, l'application de la théorie de la possession récente et l'aveuglement volontaire de l'adolescent?",
+"resultat": "L'adolescent est acquitté.",
 "dispositions": "Code criminel, art. 354 1 a); Code criminel, art. 655, art. 657.1",
-"faits": "La Chambre de la jeunesse de la Cour du Québec se prononce en matière de recel (éléments essentiels). Éléments de contexte : possession du véhicule au volant; provenance illicite non prouvée; CRPQ invoqué par policier.",
-"motifs": "Fardeau de la preuve rappelé. Deux éléments essentiels non établis. Absence de preuve admissible sur la survenance et la date du vol. Clé du véhicule, absence de bris apparent. Jurisprudence appliquée : R. c. Aprile; R. c. Choquette; R. c. Briscoe; R. c. Brown.",
+"faits": "L'adolescent s'est vu reprocher d'avoir eu en sa possession un véhicule qu'il conduisait, sachant qu'il avait été obtenu de façon illicite. Pour prouver le vol, la poursuite a présenté le témoignage d'un policier ayant consulté le CRPQ, sans entendre le propriétaire ni produire d'affidavit. Le véhicule comportait par ailleurs sa clé et ne présentait aucun bris apparent.",
+"motifs": "La Chambre de la jeunesse retient que la déclaration policière basée sur le CRPQ constitue du ouï-dire inadmissible et qu'aucune preuve admissible n'établit le vol ni la date de sa survenance. Sans date de vol en preuve, la théorie de la possession récente ne peut s'appliquer. De plus, la présence de la clé et l'absence de bris apparent affaiblissent la déduction d'aveuglement volontaire et soulèvent un doute raisonnable quant à la mens rea, en application des règles d'appréciation de la preuve.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -3018,7 +3040,14 @@
 "Possession",
 "Vol"
 ],
-"sujets_cle": "b39718103a7cd692dda34b92fa"
+"sujets_cle": "b39718103afe8e2c432f9c5a79",
+"en": {
+"questions": "Did the Crown prove the offence of possession of property obtained by crime beyond a reasonable doubt, specifically regarding the unlawful origin of the vehicle, the application of the doctrine of recent possession, and willful blindness by the young person?",
+"faits": "The young person was accused of possession of property obtained by crime while driving a vehicle. To prove the theft, the Crown relied on a police officer's statement who consulted the CRPQ, without calling the owner to testify or filing an affidavit. Furthermore, the vehicle had its key and showed no visible damage.",
+"motifs": "The Youth Division holds that the police officer's testimony based on the CRPQ constitutes inadmissible hearsay, leaving no admissible evidence of the theft or its date. In the absence of a known date of theft, the doctrine of recent possession cannot apply. Additionally, the presence of the key and lack of visible damage weaken the inference of willful blindness, raising a reasonable doubt regarding mens rea under established principles for assessing evidence.",
+"resultat": "The young person is acquitted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3026,27 +3055,35 @@
 "reference": "2026 QCCA 1192",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-09-09",
-"resume": "La Cour d'appel du Québec se prononce en matière de procedure (motions). Éléments de contexte : suspension pending appeal; criminal Code, s. 683(5), s. 462.37; whether it is in the interest of justice to suspend the obligation to pay a fine pending appeal.",
+"resume": "M. Gnanachandran a présenté une requête afin d'obtenir la suspension de l'exécution d'une ordonnance lui imposant le paiement d'une amende tenant lieu de confiscation en attendant le jugement sur son appel de la peine. La poursuite ne s'est pas opposée à cette demande de suspension de l'obligation de payer.",
 "url": "https://www.canlii.org/en/qc/qcca/doc/2026/2026qcca1192/2026qcca1192.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1192",
 "trouve_le": "2026-09-09",
 "source_resume": "Procedure — Motions — Suspension pending appeal — Criminal Code, s. 683(5), s. 462.37 — Whether it is in the interest of justice to suspend the obligation to pay a fine pending appeal — Motion for suspension of execution of an order made pursuant to s. 462.37 — Suspension sought only for fine in lieu of forfeiture — Motions granted | Criminal and statutory offences — Sentencing — Fine in lieu of forfeiture — Criminal Code, s. 683(5), s. 462.37 — Whether the interests of justice justified suspending payment of a fine in lieu of forfeiture pending sentence appeal — Consequences to appellants if suspension refused considered — Lack of opposition by respondent considered — Payment obligation suspended pending appeal | Criminal and statutory offences — Appeals — Suspension factors — Bebawi c. R., 2020 QCCA 1397 — Factors relevant to suspending execution pending appeal compiled — Seriousness of offence, merits of appeal, potential academic appeal, harm, public confidence considered — Particular importance given to strength of appeal grounds and consequences — Suspension ordered | Criminal and statutory offences — Appeals — Merits of sentencing appeal — Grounds of appeal concerning imposition of fines in lieu of forfeiture — Whether strength of grounds of appeal supported suspension under s. 683(5) Cr.C. — Appeal grounds dealing specifically with fines treated as strong — Strength given particular importance in interest of justice analysis — Suspension ordered pending final…",
-"questions": "",
-"resultat": "",
+"questions": "Est-il dans l'intérêt de la justice, au sens de l'article 683(5) du Code criminel, de suspendre l'obligation de payer une amende tenant lieu de confiscation imposée en vertu de l'article 462.37 du Code criminel en attendant l'issue de l'appel de la peine?",
+"resultat": "La requête en suspension de l'exécution de l'obligation de payer l'amende tenant lieu de confiscation en attendant l'issue de l'appel est accordée.",
 "dispositions": "",
-"faits": "La Cour d'appel du Québec se prononce en matière de procedure (motions). Éléments de contexte : suspension pending appeal; criminal Code, s. 683(5), s. 462.37; whether it is in the interest of justice to suspend the obligation to pay a fine pending appeal.",
-"motifs": "Whether the interests of justice justified suspending payment of a fine in lieu of forfeiture pending sentence appeal. Jurisprudence appliquée : Bebawi c. R.",
+"faits": "M. Gnanachandran a présenté une requête afin d'obtenir la suspension de l'exécution d'une ordonnance lui imposant le paiement d'une amende tenant lieu de confiscation en attendant le jugement sur son appel de la peine. La poursuite ne s'est pas opposée à cette demande de suspension de l'obligation de payer.",
+"motifs": "La Cour d'appel applique les facteurs définis dans l'arrêt Bebawi c. R., notamment la gravité de l'infraction, les mérites de l'appel, le préjudice et la confiance du public, en accordant une importance particulière à la force des moyens d'appel et aux conséquences pour les appelants. Constatant la solidité des arguments invoqués contre l'amende ainsi que l'absence d'opposition de la poursuite, la Cour conclut que l'intérêt de la justice justifie de suspendre le paiement de l'amende tenant lieu de confiscation pendant l'instance d'appel.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Biens infractionnels",
 "Appel",
 "Peine (principes)"
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a104a1a2387e914b7"
+"sujets_cle": "b39718103acae5b50c7827584a",
+"en": {
+"questions": "Is it in the interest of justice under s. 683(5) of the Criminal Code to suspend the obligation to pay a fine in lieu of forfeiture imposed pursuant to s. 462.37 of the Criminal Code pending sentence appeal?",
+"faits": "Mr. Gnanachandran filed a motion seeking to suspend the execution of an order imposing a fine in lieu of forfeiture pending the outcome of his sentence appeal. The respondent did not oppose the application to suspend the payment obligation.",
+"motifs": "The Court of Appeal applied the factors set out in Bebawi c. R., including the seriousness of the offence, the merits of the appeal, harm, and public confidence, giving particular weight to the strength of the grounds of appeal and the consequences to the appellants. Considering the strength of the arguments raised against the fine and the respondent's lack of opposition, the Court concluded that the interest of justice justified suspending the payment of the fine in lieu of forfeiture pending appeal.",
+"resultat": "The motion for suspension of execution of the obligation to pay the fine in lieu of forfeiture pending appeal is granted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3054,18 +3091,18 @@
 "reference": "2026 QCCQ 4855",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-09-08",
-"resume": "La Cour du Québec se prononce en matière de voies de fait (justification policière). Éléments de contexte : témoignages Dubé et Cossette examinés; équité du procès; aucun remède formel requis.",
+"resume": "M. Lévesque fait face à des accusations de voies de fait et de menaces de causer des lésions corporelles. L'affaire implique l'utilisation de la force dans le cadre d'une justification policière liée aux témoignages de Dubé et Cossette, ainsi que la formulation de paroles conditionnelles. La poursuite a également soulevé une question préliminaire portant sur le contre-interrogatoire et le respect de la règle dans l'arrêt Browne v. Dunn.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4855/2026qccq4855.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4855",
 "trouve_le": "2026-09-08",
 "source_resume": "Infractions criminelles et réglementaires — Voies de fait — Justification policière — Code criminel, art. 25 et 26 — La force employée excédait-elle celle légalement justifiée? — Motifs raisonnables et force nécessaire, appréciation contextuelle — Fardeau de présentation et doute raisonnable, R. c. W.(D.), Paul c. R. — Témoignages Dubé et Cossette examinés — Acquittement | Procédure — Équité du procès — Contre-interrogatoire — Browne v. Dunn — Des éléments nouveaux de la version de l’accusé devaient-ils être soumis aux témoins à charge? — Discrétion du juge du procès, R. c. Lyttle — Ajout de faits à une preuve silencieuse, absence de contradiction directe — Aucun remède formel requis — Question préliminaire rejetée | Infractions criminelles et réglementaires — Menaces — Élément moral — Code criminel, art. 264.1(1)a) — Les paroles conditionnelles constituent-elles une menace de lésions corporelles? — Critère objectif et mens rea, R. c. O’Brien, Martel c. R. — Mise en garde alléguée, intention de menacer non prouvée — Doute raisonnable retenu — Acquittement",
-"questions": "La force employée excédait-elle celle légalement justifiée? Des éléments nouveaux de la version de l’accusé devaient-ils être soumis aux témoins à charge? Les paroles conditionnelles constituent-elles une menace de lésions corporelles?",
-"resultat": "Acquittement; Question préliminaire rejetée",
+"questions": "La force employée par M. Lévesque excédait-elle celle légalement justifiée en vertu des articles 25 et 26 du Code criminel? Des éléments nouveaux de la version de l'accusé devaient-ils être soumis aux témoins à charge en vertu de la règle de l'arrêt Browne v. Dunn? Les paroles conditionnelles prononcées constituaient-elles une menace de causer des lésions corporelles au sens de l'article 264.1(1)a) du Code criminel?",
+"resultat": "La question préliminaire est rejetée et M. Lévesque est acquitté des accusations de voies de fait et de menaces.",
 "dispositions": "Code criminel, art. 25 et 26; Code criminel, art. 264.1(1)a)",
-"faits": "La Cour du Québec se prononce en matière de voies de fait (justification policière). Éléments de contexte : témoignages Dubé et Cossette examinés; équité du procès; aucun remède formel requis.",
-"motifs": "Motifs raisonnables et force nécessaire, appréciation contextuelle. Ajout de faits à une preuve silencieuse, absence de contradiction directe. Doute raisonnable retenu. Jurisprudence appliquée : R. c. W.(D.); Browne v. Dunn; R. c. Lyttle; R. c. O’Brien.",
+"faits": "M. Lévesque fait face à des accusations de voies de fait et de menaces de causer des lésions corporelles. L'affaire implique l'utilisation de la force dans le cadre d'une justification policière liée aux témoignages de Dubé et Cossette, ainsi que la formulation de paroles conditionnelles. La poursuite a également soulevé une question préliminaire portant sur le contre-interrogatoire et le respect de la règle dans l'arrêt Browne v. Dunn.",
+"motifs": "Concernant la question préliminaire, le tribunal conclut à l'absence de contradiction directe et à un simple ajout de faits à une preuve silencieuse, ne nécessitant aucun remède formel dans l'exercice de sa discrétion (R. c. Lyttle). Sur le chef de voies de fait, l'appréciation contextuelle de la force nécessaire et des motifs raisonnables soulève un doute raisonnable quant au dépassement de la justification policière (R. c. W.(D.), Paul c. R.). Enfin, concernant l'infraction de menaces, l'analyse objective et l'examen de l'élément moral (R. c. O’Brien, Martel c. R.) révèlent qu'il s'agissait d'une mise en garde alléguée dont l'intention criminelle n'a pas été prouvée hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -3075,7 +3112,14 @@
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a47e3c2c70e3b8da4"
+"sujets_cle": "b39718103a32e48399afba2b10",
+"en": {
+"questions": "Did the force used by Mr. Lévesque exceed that which is legally justified under sections 25 and 26 of the Criminal Code? Did the rule in Browne v. Dunn require that new elements of the accused's version be put to the Crown witnesses? Did the conditional words spoken constitute a threat to cause bodily harm under section 264.1(1)(a) of the Criminal Code?",
+"faits": "Mr. Lévesque faced charges of assault and uttering threats to cause bodily harm. The case involved the use of force under a police justification defence relating to the testimony of Dubé and Cossette, as well as the use of conditional words. A preliminary issue was also raised regarding cross-examination and compliance with the rule in Browne v. Dunn.",
+"motifs": "Regarding the preliminary issue, the court found no direct contradiction but rather an addition of facts to a silent record, requiring no formal remedy within judicial discretion (R. v. Lyttle). On the assault charge, a contextual assessment of necessary force and reasonable grounds raised a reasonable doubt as to whether police justification was exceeded (R. v. W.(D.), Paul v. R.). Finally, regarding the charge of uttering threats, an objective analysis and assessment of mens rea (R. v. O’Brien, Martel v. R.) showed that the statement was an alleged warning for which criminal intent was not proven beyond a reasonable doubt.",
+"resultat": "The preliminary application is dismissed and Mr. Lévesque is acquitted of the assault and threat charges."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
