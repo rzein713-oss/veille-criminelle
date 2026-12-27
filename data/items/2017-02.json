@@ -2991,7 +2991,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103ab47fbb7509d57eb1"
+"sujets_cle": "b39718103ab47fbb7509d57eb1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3162,7 +3164,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8dcf5931518b9365"
+"sujets_cle": "b39718103a8dcf5931518b9365",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3187,7 +3191,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa52b78f9006a8ed0"
+"sujets_cle": "b39718103aa52b78f9006a8ed0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3212,7 +3218,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a66b194c27d1d35f2"
+"sujets_cle": "b39718103a66b194c27d1d35f2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3236,16 +3244,35 @@
 "route": false,
 "sujets": [
 "Charte 24(2) (exclusion de la preuve)",
+"Lésions",
 "Déclarations",
 "Crédibilité (W.(D.))",
 "Appel",
 "Légitime défense",
 "Automatisme",
+"Erreur de fait",
 "Intoxication / intoxication extrême",
 "Amnésie / blackout / GHB",
+"Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103aac6da878ba2bb70e"
+"sujets_cle": "b39718103a39463da7ee9f719b",
+"historique": [
+{
+"ref": "2015 QCCQ 13881",
+"titre": "R. c. Royer",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq13881/2015qccq13881.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 13881",
+"titre": "R. c. Royer",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq13881/2015qccq13881.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Voies de fait — Élément moral — Art. 265(1)a) du Code criminel — Coup porté par réflexe, absence d’intention d’appliquer la force — Un seul coup, contexte d’ébriété et de bousculade — Le geste réflexe exclut-il la mens rea requise? — R. v. Wolfe appliqué — Crédibilité de l’accusé retenue — Accusation de lésions corporelles non établie — Acquittement | In"
 },
 {
 "col": "decisions",
@@ -3357,7 +3384,9 @@
 "Infractions sexuelles envers les enfants",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5f02acaeeb51f7a4"
+"sujets_cle": "b39718103a5f02acaeeb51f7a4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3383,7 +3412,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103ae31dd0e0b17f1740"
+"sujets_cle": "b39718103ae31dd0e0b17f1740",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3406,12 +3437,29 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 9 (détention arbitraire, motifs)",
 "Preuve vidéo et numérique",
 "Expert",
 "Appel",
 "Erreur de fait"
 ],
-"sujets_cle": "b39718103a6d2cb442a52df907"
+"sujets_cle": "b39718103a4ce6c87e33a9641d",
+"historique": [
+{
+"ref": "2015 QCCS 4950",
+"titre": "Paul c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs4950/2015qccs4950.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCS 4950",
+"titre": "Paul c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs4950/2015qccs4950.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Moyens de défense — Art. 25(1) Code criminel — Intervention policière et usage de la force — Motifs raisonnables, appréciation subjective et objective — La force employée était-elle nécessaire et proportionnée dans les circonstances? — R. c. Nasogaluak appliqué, référence à R. c. Storrey et R. c. Bottrell — Justification écartée — Appel rejeté | Preuve —"
 },
 {
 "col": "decisions",
@@ -3434,10 +3482,41 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 11 (délais)",
 "Appel",
-"Remise"
+"Remise",
+"Drogue",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Sursis"
 ],
-"sujets_cle": "b39718103a3e52d94d0fe59f73"
+"sujets_cle": "b39718103a69952ace8fb24367",
+"historique": [
+{
+"ref": "2016 QCCA 1735",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1735/2016qcca1735.html"
+},
+{
+"ref": "2016 QCCS 4931",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4931/2016qccs4931.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 1735",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1735/2016qcca1735.html"
+},
+{
+"ref": "2016 QCCS 4931",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4931/2016qccs4931.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Peine — Permission d’appeler — Al. 676(1)d) C.cr. — Critères pour déférer la requête à la Cour — Référence à R. c. Nasogaluak et R. c. Jordan quant aux moyens invoqués — La permission doit-elle être déférée malgré la norme d’intervention en matière de peine? — Requêtes jugées suffisamment sérieuses — Permission d’appeler déférée | Proc — Infractions criminelles et réglementaires — Peines — Proportionnalité — Articles 718, 718.1, 718.2 C.cr. — R. c. Nasogaluak, R. c. Chicoine cités — Faut-il imposer une peine proportionnelle pour complot et recyclage? — Facteurs aggravants et atténuants évalués, rôle périphérique, absence de bénéfice — Dénonciation, dissuasion, réhabilitation pondérées — Parité et totalité considérées — Sursis au p"
 },
 {
 "col": "decisions",
@@ -3490,7 +3569,9 @@
 "Appel",
 "Légitime défense"
 ],
-"sujets_cle": "b39718103a7f1b86ae6c2b15be"
+"sujets_cle": "b39718103a7f1b86ae6c2b15be",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3638,7 +3719,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a08ca9a6e6012fcc5"
+"sujets_cle": "b39718103a08ca9a6e6012fcc5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3664,7 +3747,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a0e00be9542a0c5df"
+"sujets_cle": "b39718103a0e00be9542a0c5df",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3692,7 +3777,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103abcd3908b46803885"
+"sujets_cle": "b39718103abcd3908b46803885",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3719,7 +3806,9 @@
 "Garde et contrôle",
 "Appel"
 ],
-"sujets_cle": "b39718103a23096d7dc49fa5fb"
+"sujets_cle": "b39718103a23096d7dc49fa5fb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3747,7 +3836,9 @@
 "Refus (ADA, échantillons)",
 "Appel"
 ],
-"sujets_cle": "b39718103a0858872768828075"
+"sujets_cle": "b39718103a0858872768828075",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3966,13 +4057,31 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Lésions",
 "Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Appel",
 "Légitime défense",
-"Voies de fait"
+"Voies de fait",
+"Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aa535ab1afb148bca"
+"sujets_cle": "b39718103ab63cf23d1e0e7da3",
+"historique": [
+{
+"ref": "2015 QCCQ 9641",
+"titre": "R. c. Fortin Chartier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq9641/2015qccq9641.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 9641",
+"titre": "R. c. Fortin Chartier",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq9641/2015qccq9641.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Voies de fait graves — Éléments et participation — Art. 268, art. 21 — Légitime défense rejetée — Acharnement sur une personne au sol — Prévisibilité objective des lésions corporelles — Vidéo et témoins corroborants — Les éléments de l’infraction sont-ils prouvés hors de tout doute raisonnable? — Verdicts contrastés sur deux chefs — Déclarations de culpa"
 },
 {
 "col": "decisions",
@@ -4000,7 +4109,9 @@
 "Consentement",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a3c246ddc81d18826"
+"sujets_cle": "b39718103a3c246ddc81d18826",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4023,7 +4134,9 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [],
-"sujets_cle": "b39718103a6256f28da38b6f95"
+"sujets_cle": "b39718103a6256f28da38b6f95",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4380,7 +4493,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a37ff7de0a711497a"
+"sujets_cle": "b39718103a37ff7de0a711497a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4404,13 +4519,32 @@
 "route": false,
 "sujets": [
 "Bris de conditions (145)",
+"Biens infractionnels",
 "Appel",
 "Armes à feu",
 "Possession",
 "Peine (principes)",
+"Ordonnances accessoires",
+"Sentence – possession de stupéfiants",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103aa6e789423a1a130d"
+"sujets_cle": "b39718103ac79d83c70a13399e",
+"historique": [
+{
+"ref": "2016 QCCQ 2364",
+"titre": "R. c. Desjardins",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq2364/2016qccq2364.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCQ 2364",
+"titre": "R. c. Desjardins",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq2364/2016qccq2364.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Possession d’arme à feu prohibée — Art. 95(2)a) C. cr., art. 718 — Comment calibrer une peine proportionnée pour une possession simple, chargée, numéro oblitéré? — Facteurs aggravants et atténuants retenus — Référence à l’éventail de peines dans Lévis Mercier c. DPCP — Dénonciation et dissuasion privilégiées — Emprisonnement de 12 mois, peines c"
 },
 {
 "col": "decisions",
@@ -4439,7 +4573,9 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a76e4b116151e6354"
+"sujets_cle": "b39718103a76e4b116151e6354",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4465,7 +4601,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a895dc5ac8791d236"
+"sujets_cle": "b39718103a895dc5ac8791d236",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4838,7 +4976,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac56300ebda7042dc"
+"sujets_cle": "b39718103ac56300ebda7042dc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4871,7 +5011,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca575/2018qcca575.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Drogues — Production de cannabis — LSCDAS, art. 7(1) — Pourvoi de plein droit contre la culpabilité — Permission d’appeler déférée et accordée — Les motifs et la preuve d’identification suffisent-ils pour maintenir le verdict? — Norme d’intervention sur faits et crédibilité rappelée — Sheppard, R.E.M., Nikolovski appliqués — Permission accordée, Appel re"
+"contexte": "Infractions criminelles et réglementaires — Drogues — Production de cannabis — LSCDAS, art. 7(1) — Pourvoi de plein droit contre la culpabilité — Permission d’appeler déférée et accordée — Les motifs et la preuve d’identification suffisent-ils pour maintenir le verdict? — Norme d’intervention sur faits et crédibilité rappelée — Sheppard, R.E.M., Nikolovski appliqués — Permission accordée, Appel re",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4898,7 +5040,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a32029408a916563b"
+"sujets_cle": "b39718103a32029408a916563b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4926,7 +5070,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad06d3d9fdcce6ec6"
+"sujets_cle": "b39718103ad06d3d9fdcce6ec6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5132,7 +5278,9 @@
 "Légitime défense",
 "Menaces"
 ],
-"sujets_cle": "b39718103a162475b8b8b6b64f"
+"sujets_cle": "b39718103a162475b8b8b6b64f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5220,7 +5368,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2370c7dc447a25c1"
+"sujets_cle": "b39718103a2370c7dc447a25c1",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

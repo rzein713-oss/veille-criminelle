@@ -37,7 +37,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a7c525e1d63244b1d"
+"sujets_cle": "b39718103a7c525e1d63244b1d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -333,7 +335,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103a5fbdc7731ed520f8"
+"sujets_cle": "b39718103a5fbdc7731ed520f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -500,7 +504,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a96836801afea65da"
+"sujets_cle": "b39718103a96836801afea65da",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -528,7 +534,9 @@
 "Possession",
 "Menaces"
 ],
-"sujets_cle": "b39718103a6bcd270d3b23cb22"
+"sujets_cle": "b39718103a6bcd270d3b23cb22",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -702,9 +710,11 @@
 "Appel",
 "Peine (principes)",
 "Absolution",
+"Suggestion commune (Anthony-Cook)",
+"Crédit pour détention présentencielle",
 "Peine minimale obligatoire"
 ],
-"sujets_cle": "b39718103ac535532443404d8f",
+"sujets_cle": "b39718103a17ff23e36df4f5a0",
 "suites": [
 {
 "ref": "2018 CSC 58",
@@ -712,7 +722,22 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2018/2018csc58/2018csc58.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire obligatoire — Code criminel, art. 737 — Peine automatique pour chaque infraction — Exécution de la suramende, audiences relatives à l’incarcération — Contrevenants impécunieux — Suramende qualifiée de peine — Disposition déclarée invalide — Pourvois accueillis | Constitution — Charte canadienne des droi"
+"contexte": "Constitution — Charte des droits — Peines — Suramende compensatoire obligatoire — Art. 12 de la Charte — La suramende mandatoire de l’art. 737(1) constitue-t-elle une peine cruelle et inusitée? — Test de disproportion exagérée appliqué — Référence à R. c. Smith, R. c. Wiles, R. c. Goltz — Situations hypothétiques raisonnables écartées — Inconstitutionnalité non démontrée — Contestation rejetée | C — Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire obligatoire — Code criminel, art. 737 — Peine automatique pour chaque infraction — Exécution de la suramende, audiences relatives à l’incarcération — Contrevenants impécunieux — Suramende qualifiée de peine — Disposition déclarée invalide — Pourvois accueillis | Constitution — Charte canadienne des droi",
+"historique": [
+{
+"ref": "2015 QCCQ 8504",
+"titre": "R. c. Boudreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq8504/2015qccq8504.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 8504",
+"titre": "R. c. Boudreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq8504/2015qccq8504.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -882,7 +907,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a7dd34e1300ced79a"
+"sujets_cle": "b39718103a7dd34e1300ced79a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -907,7 +934,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a079da69cb20bfe23"
+"sujets_cle": "b39718103a079da69cb20bfe23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -940,7 +969,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca766/2017qcca766.html"
 }
 ],
-"contexte": "Procédure — Intervention et huis clos — Intérêt et qualité du poursuivant — Le Directeur pouvait-il intervenir et obtenir la levée partielle du huis clos? — Code de procédure civile, art. 49 — Ordonnance modifiable sur demande légitime d’un tiers — Portée des engagements et contrôle judiciaire — Références à Lac d’Amiante, Juman c. Doucette — Intervention jugée conforme à l’intérêt de la justice —"
+"contexte": "Procédure — Intervention et huis clos — Intérêt et qualité du poursuivant — Le Directeur pouvait-il intervenir et obtenir la levée partielle du huis clos? — Code de procédure civile, art. 49 — Ordonnance modifiable sur demande légitime d’un tiers — Portée des engagements et contrôle judiciaire — Références à Lac d’Amiante, Juman c. Doucette — Intervention jugée conforme à l’intérêt de la justice —",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1002,7 +1033,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103aaea553e9107b5065"
+"sujets_cle": "b39718103aaea553e9107b5065",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1085,7 +1118,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6e45396a6457ffdf"
+"sujets_cle": "b39718103a6e45396a6457ffdf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1112,7 +1147,9 @@
 "Récusation",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aafe7e19d6cd133c9"
+"sujets_cle": "b39718103aafe7e19d6cd133c9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1200,7 +1237,9 @@
 "Défense des biens",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a0f09493589493894"
+"sujets_cle": "b39718103a0f09493589493894",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1306,7 +1345,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a57666497dd5eaee5"
+"sujets_cle": "b39718103a57666497dd5eaee5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1331,7 +1372,23 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac9f6c013f7dfe7ef"
+"sujets_cle": "b39718103a50f4e90ac2c9feff",
+"historique": [
+{
+"ref": "2016 QCCA 1624",
+"titre": "Jacques c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1624/2016qcca1624.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 1624",
+"titre": "Jacques c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1624/2016qcca1624.html"
+}
+],
+"contexte": "technologique — interligne — exemplaires — exposé — modifiée pour permission d appeler"
 },
 {
 "col": "decisions",
@@ -1356,7 +1413,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aea3ddc0b48bf9dc8"
+"sujets_cle": "b39718103aea3ddc0b48bf9dc8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1542,7 +1601,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aea4f265ec7885342"
+"sujets_cle": "b39718103aea4f265ec7885342",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1695,7 +1756,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a7ae5175f9e9b763b"
+"sujets_cle": "b39718103a7ae5175f9e9b763b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1720,7 +1783,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8392f37c5361d0b8"
+"sujets_cle": "b39718103a8392f37c5361d0b8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1750,7 +1815,9 @@
 "Absolution",
 "Sursis"
 ],
-"sujets_cle": "b39718103aeacd203f659b66a9"
+"sujets_cle": "b39718103aeacd203f659b66a9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1818,7 +1885,9 @@
 "Entrave",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a612f116060d4de6e"
+"sujets_cle": "b39718103a612f116060d4de6e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1845,7 +1914,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103aed92cc51fa7604f8"
+"sujets_cle": "b39718103aed92cc51fa7604f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2062,7 +2133,23 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103ae29fb432b5c5593e"
+"sujets_cle": "b39718103a69a7563a78c2a2db",
+"historique": [
+{
+"ref": "2015 QCCA 1652",
+"titre": "Lebeuf c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1652/2015qcca1652.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 1652",
+"titre": "Lebeuf c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1652/2015qcca1652.html"
+}
+],
+"contexte": "courriel — mémoire — déféré — rôles — pénales"
 },
 {
 "col": "decisions",
@@ -2184,7 +2271,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a84b2c6a7ba17924c"
+"sujets_cle": "b39718103a84b2c6a7ba17924c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2209,7 +2298,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a41b046a9b9a24fe0"
+"sujets_cle": "b39718103a41b046a9b9a24fe0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2439,7 +2530,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1950/2018qcca1950.html"
 }
 ],
-"contexte": "Interprétation législative — Code criminel, art. 718.2(a)(ii), art. 2 — Violence conjugale — La circonstance aggravante vise-t‑elle les ex‑conjoints ou une cohabitation contestée? — Portée non exhaustive des facteurs aggravants — Cook c. R. confirmé, R. v. Pakoo, R. v. Denkers cités — Contexte conjugal retenu malgré la séparation — Circonstance aggravante confirmée | Infractions criminelles et rég"
+"contexte": "Interprétation législative — Code criminel, art. 718.2(a)(ii), art. 2 — Violence conjugale — La circonstance aggravante vise-t‑elle les ex‑conjoints ou une cohabitation contestée? — Portée non exhaustive des facteurs aggravants — Cook c. R. confirmé, R. v. Pakoo, R. v. Denkers cités — Contexte conjugal retenu malgré la séparation — Circonstance aggravante confirmée | Infractions criminelles et rég",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2491,7 +2584,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4a7a1165ec287e99"
+"sujets_cle": "b39718103a4a7a1165ec287e99",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2517,7 +2612,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a72b70c0759cd7939"
+"sujets_cle": "b39718103a72b70c0759cd7939",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2545,7 +2642,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a2f167d50b3e925d9"
+"sujets_cle": "b39718103a2f167d50b3e925d9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2657,9 +2756,26 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Consentement",
+"Voies de fait",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103aef112e816caec719"
+"sujets_cle": "b39718103a06d046727fda12ab",
+"historique": [
+{
+"ref": "2014 QCCQ 6387",
+"titre": "R. c. Lalancette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq6387/2014qccq6387.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 6387",
+"titre": "R. c. Lalancette",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq6387/2014qccq6387.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Définition par renvoi aux voies de fait, art. 265 — Consentement et retrait, art. 273.1 — Cadre de R. c. Ewanchuk appliqué — La preuve établit-elle l’absence de consentement hors de tout doute? — Témoignages contradictoires appréciés — Doute raisonnable persistant — Accusé acquitté sur les trois chefs | Preuve — Crédib"
 },
 {
 "col": "decisions",
@@ -2689,7 +2805,9 @@
 "Sentence – possession de stupéfiants",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a09a099f169982aac"
+"sujets_cle": "b39718103a09a099f169982aac",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2714,7 +2832,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aabb6dfb7c3db1d4d"
+"sujets_cle": "b39718103aabb6dfb7c3db1d4d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2742,7 +2862,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103a145db44cace7d7ad"
+"sujets_cle": "b39718103a145db44cace7d7ad",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2825,7 +2947,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a15df45846118f245"
+"sujets_cle": "b39718103a15df45846118f245",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2848,6 +2972,7 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Bris de conditions (145)",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
 "Appel",
@@ -2855,7 +2980,23 @@
 "Consentement",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a3b70b1a6613fcd9b"
+"sujets_cle": "b39718103a9dc0fdc5a0c82209",
+"historique": [
+{
+"ref": "2015 QCCS 5088",
+"titre": "Belle-Isle c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs5088/2015qccs5088.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCS 5088",
+"titre": "Belle-Isle c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs5088/2015qccs5088.html"
+}
+],
+"contexte": "Preuve — Crédibilité — Arrêt W.(D.) — Doute raisonnable — Le juge a-t-il correctement appliqué W.(D.) dans l’analyse des versions contradictoires? — Prise en compte des déclarations de la plaignante et de ses admissions — Gagnon, Biniaris, Beaudry, R.P. — Éléments favorables à l’appelant omis — Contradictions et jeux de rôle considérés insuffisamment — Verdict déraisonnable — Nouveau procès ordonn"
 },
 {
 "col": "decisions",
@@ -2884,7 +3025,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a0c6f6f4e4a60bd73"
+"sujets_cle": "b39718103a0c6f6f4e4a60bd73",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2968,7 +3111,9 @@
 "Appel",
 "Vol"
 ],
-"sujets_cle": "b39718103aa87b94ad15e83395"
+"sujets_cle": "b39718103aa87b94ad15e83395",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2993,7 +3138,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa5a8577a88f8ffad"
+"sujets_cle": "b39718103aa5a8577a88f8ffad",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3117,13 +3264,40 @@
 "url": "https://www.canlii.org/en/qc/qcca/doc/2020/2020qcca780/2020qcca780.html"
 }
 ],
-"contexte": "Criminal and statutory offences — Appeals — Judicial interim release — Release pending determination of appeal under s. 679(1)(c) Cr.C. — Whether the applicant meets the s. 679(3) criteria for release pending leave — Burden on balance of probabilities — Criterion (b) and public safety conceded — Criteria analysed against record and authorities — Application for judicial interim release dismissed | — Infractions criminelles et réglementaires — Appels criminels — Révision d’une décision de mise en liberté — Demande de permission d’interjeter appel à la Cour suprême en instance — Refus d’un juge unique, révision sollicitée — Critères d’autorisation appliqués — Le dossier justifie-t-il une révision par une formation? — par. 680(1) C.cr. et R. c. Oland, par. 64 — Révision autorisée, Audition fixée — Procedure — Appeals — s. 680(1) Cr.C. review — Scope of intervention under R. v. Oland — Whether the decision of the single judge disclosed palpable and overriding error, legal error, or was clearly unwarranted — Deference to findings of fact and discretionary balancing reaffirmed — Symmetry with trial stage review emphasised — Application to review dismissed | Procedure — Interim release pe",
+"contexte": "Procedure — Appeals — Criminal appeals — Leave to appeal sentence — Whether to refer motion for leave to the panel hearing the appeal from the verdict — Interest of justice considered — Reference to Weinberg v. The Queen, Doyon J.A. — Respondent not contesting referral — Consolidated hearing approach favoured — Motion for leave referred | Procedure — Case management — Time limits and filing direct — Criminal and statutory offences — Sentencing — Major fraud — Fit sentence for large-scale fraud, forgery and uttering forged documents — Public company affected and investor confidence considered — Denunciation and general deterrence prevail under Criminal Code, s. 718 — Aggravating and mitigating circumstances weighed — Role as directing mind and planning emphasized — Total sentence of eight year — Criminal and statutory offences — Appeals — Judicial interim release — Release pending determination of appeal under s. 679(1)(c) Cr.C. — Whether the applicant meets the s. 679(3) criteria for release pending leave — Burden on balance of probabilities — Criterion (b) and public safety conceded — Criteria analysed against record and authorities — Application for judicial interim release dismi",
 "sujets": [
 "Charte 11 (délais)",
 "Appel",
-"Jury"
+"Jury",
+"Fraude",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103aa4a2c20f54364968"
+"sujets_cle": "b39718103a0829a1b9c397f348",
+"historique": [
+{
+"ref": "2016 QCCS 3138",
+"titre": "R. c. Xanthoudakis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs3138/2016qccs3138.html"
+},
+{
+"ref": "2016 QCCA 1253",
+"titre": "Xanthoudakis c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1253/2016qcca1253.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 1253",
+"titre": "Xanthoudakis c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1253/2016qcca1253.html"
+},
+{
+"ref": "2016 QCCS 3138",
+"titre": "R. c. Xanthoudakis",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs3138/2016qccs3138.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3262,7 +3436,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a0d3449a9506c1785"
+"sujets_cle": "b39718103a0d3449a9506c1785",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3287,7 +3463,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2a59ba679eb4a807"
+"sujets_cle": "b39718103a2a59ba679eb4a807",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3320,7 +3498,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca544/2017qcca544.html"
 }
 ],
-"contexte": "autres demandes connexes formulées — appeler hors délai — unique — coiffe — prévalant"
+"contexte": "autres demandes connexes formulées — appeler hors délai — unique — coiffe — prévalant",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3346,7 +3526,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3f286b61839834d8"
+"sujets_cle": "b39718103a3f286b61839834d8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3371,7 +3553,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2859a512f2fc89a7"
+"sujets_cle": "b39718103a2859a512f2fc89a7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3577,7 +3761,9 @@
 "LSJPA (adolescents)",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ae6f67866f78d2596"
+"sujets_cle": "b39718103ae6f67866f78d2596",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3604,7 +3790,9 @@
 "LSJPA (adolescents)",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a22e1de33125b5836"
+"sujets_cle": "b39718103a22e1de33125b5836",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3629,7 +3817,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acc6abbefb48356f3"
+"sujets_cle": "b39718103acc6abbefb48356f3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3660,7 +3850,9 @@
 "Sursis",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103abbd2b3da97487b61"
+"sujets_cle": "b39718103abbd2b3da97487b61",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3686,7 +3878,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103aab2331ecff4e85f7"
+"sujets_cle": "b39718103aab2331ecff4e85f7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3719,7 +3913,9 @@
 "Drogue",
 "Possession"
 ],
-"sujets_cle": "b39718103acb0db29a8f9eb9cd"
+"sujets_cle": "b39718103acb0db29a8f9eb9cd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",

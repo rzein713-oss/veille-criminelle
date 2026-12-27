@@ -55,7 +55,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a641cbd3496f67b9f"
+"sujets_cle": "b39718103a641cbd3496f67b9f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -205,7 +207,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa68e1986f95719c4"
+"sujets_cle": "b39718103aa68e1986f95719c4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -351,11 +355,28 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Bris de conditions (145)",
 "Appel",
 "Plaidoyers"
 ],
-"sujets_cle": "b39718103a5c96898961eb16e0"
+"sujets_cle": "b39718103a06de8aa78d835618",
+"historique": [
+{
+"ref": "2016 QCCA 1200",
+"titre": "Thébaud c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1200/2016qcca1200.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 1200",
+"titre": "Thébaud c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1200/2016qcca1200.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Prorogation de délai — Code criminel, art. 678(2) — Diligence du requérant démontrée — Critères applicables à la prorogation examinés — Le délai d’appel peut-il être prorogé au vu de la diligence et de l’intérêt de la justice? — Facteurs pertinents retenus, explication sommaire — Appel autorisé à être formé — Prorogation accordée | Procédure — Appels criminels — Perm"
 },
 {
 "col": "decisions",
@@ -381,9 +402,34 @@
 "Charte 11 (délais)",
 "Appel",
 "Drogue",
-"Peine (principes)"
+"Participation, complot, tentative",
+"Peine (principes)",
+"Sursis"
 ],
-"sujets_cle": "b39718103a4aa7007428bd1f96"
+"sujets_cle": "b39718103adc8b5ff4aa79e739",
+"historique": [
+{
+"ref": "2016 QCCS 4931",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4931/2016qccs4931.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCS 4931",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs4931/2016qccs4931.html"
+}
+],
+"suites": [
+{
+"ref": "2017 QCCA 231",
+"titre": "R. c. Purdy",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca231/2017qcca231.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Proportionnalité — Articles 718, 718.1, 718.2 C.cr. — R. c. Nasogaluak, R. c. Chicoine cités — Faut-il imposer une peine proportionnelle pour complot et recyclage? — Facteurs aggravants et atténuants évalués, rôle périphérique, absence de bénéfice — Dénonciation, dissuasion, réhabilitation pondérées — Parité et totalité considérées — Sursis au p — reportée — exposés — annexes — prorogés — audience"
 },
 {
 "col": "decisions",
@@ -408,7 +454,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8e8bd350306e87d4"
+"sujets_cle": "b39718103a8e8bd350306e87d4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -434,7 +482,17 @@
 "Appel",
 "Impossibilité d'agir"
 ],
-"sujets_cle": "b39718103af6f946e909d5432a"
+"sujets_cle": "b39718103af6f946e909d5432a",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2016 QCCA 2014",
+"titre": "Pozzobon c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca2014/2016qcca2014.html"
+}
+],
+"contexte": "appeler — greffant — questions — comportant — défendables"
 },
 {
 "col": "decisions",
@@ -511,7 +569,9 @@
 "Appel",
 "Intoxication / intoxication extrême"
 ],
-"sujets_cle": "b39718103a106a647aff62d927"
+"sujets_cle": "b39718103a106a647aff62d927",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -804,7 +864,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3a57549c324d1759"
+"sujets_cle": "b39718103a3a57549c324d1759",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -833,7 +895,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103ad65116eb2321b83e"
+"sujets_cle": "b39718103ad65116eb2321b83e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -976,7 +1040,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a58f8a15e35658362"
+"sujets_cle": "b39718103a58f8a15e35658362",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1001,7 +1067,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a58a0ecae3be7b500"
+"sujets_cle": "b39718103a58a0ecae3be7b500",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1026,7 +1094,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad95f9ea4d902c439"
+"sujets_cle": "b39718103ad95f9ea4d902c439",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1053,7 +1123,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103afc7feb29c3360b9a"
+"sujets_cle": "b39718103afc7feb29c3360b9a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1078,7 +1150,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a37f11d5dd3d097f9"
+"sujets_cle": "b39718103a37f11d5dd3d097f9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1112,7 +1186,9 @@
 "Violence conjugale",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a47d3851b948e3931"
+"sujets_cle": "b39718103a47d3851b948e3931",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1138,7 +1214,9 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Appel"
 ],
-"sujets_cle": "b39718103a20a5691b5450aa13"
+"sujets_cle": "b39718103a20a5691b5450aa13",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1161,9 +1239,27 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Appel"
+"Enquête caution",
+"Appel",
+"Drogue"
 ],
-"sujets_cle": "b39718103a605a5195e284b49b"
+"sujets_cle": "b39718103ab8358f466a114cbf",
+"historique": [
+{
+"ref": "2016 QCCA 1698",
+"titre": "Gauthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1698/2016qcca1698.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCA 1698",
+"titre": "Gauthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1698/2016qcca1698.html"
+}
+],
+"contexte": "mise en liberté provisoire — drogues — paix — dispensée — validement"
 },
 {
 "col": "decisions",
@@ -1195,7 +1291,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103a082a5c3ac6011d71"
+"sujets_cle": "b39718103a082a5c3ac6011d71",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1222,7 +1320,9 @@
 "Menaces",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a62772cc35f9b0afc"
+"sujets_cle": "b39718103a62772cc35f9b0afc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1364,7 +1464,9 @@
 "Charte 11 (délais)",
 "Appel"
 ],
-"sujets_cle": "b39718103a1277d99814e9083c"
+"sujets_cle": "b39718103a1277d99814e9083c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1396,7 +1498,9 @@
 "Ordonnances accessoires",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a01d8460fe23a4912"
+"sujets_cle": "b39718103a01d8460fe23a4912",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1429,7 +1533,9 @@
 "Intoxication / intoxication extrême",
 "Drogue"
 ],
-"sujets_cle": "b39718103a7853ef974b0b76e9"
+"sujets_cle": "b39718103a7853ef974b0b76e9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1654,7 +1760,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa3b358028cb627a0"
+"sujets_cle": "b39718103aa3b358028cb627a0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1684,7 +1792,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a08a22d3517bc7367"
+"sujets_cle": "b39718103a08a22d3517bc7367",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1709,7 +1819,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5d31811279dd8ac5"
+"sujets_cle": "b39718103a5d31811279dd8ac5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1734,7 +1846,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6b83f38cbdef340a"
+"sujets_cle": "b39718103a6b83f38cbdef340a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1761,7 +1875,17 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103af3f33313a47fbea3"
+"sujets_cle": "b39718103af3f33313a47fbea3",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2016 QCCA 1708",
+"titre": "Gauthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1708/2016qcca1708.html"
+}
+],
+"contexte": "modification — remplacer — mise en liberté — sous-paragr — souscrite"
 },
 {
 "col": "decisions",
@@ -1789,7 +1913,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a965c891c47e7d14c"
+"sujets_cle": "b39718103a965c891c47e7d14c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1958,7 +2084,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a64a16fb5939cb66b"
+"sujets_cle": "b39718103a64a16fb5939cb66b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1987,7 +2115,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a6b72fa35046cb5dc"
+"sujets_cle": "b39718103a6b72fa35046cb5dc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2012,7 +2142,9 @@
 "sujets": [
 "Code de procédure pénale"
 ],
-"sujets_cle": "b39718103abe946d2e87d6669b"
+"sujets_cle": "b39718103abe946d2e87d6669b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2121,7 +2253,9 @@
 "Jury",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103adc30d64ad839ef6d"
+"sujets_cle": "b39718103adc30d64ad839ef6d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2176,7 +2310,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103af7070a7a392fcc29"
+"sujets_cle": "b39718103af7070a7a392fcc29",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2617,7 +2753,9 @@
 "Retrait de plaidoyer",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a989f1e4284ad6fa9"
+"sujets_cle": "b39718103a989f1e4284ad6fa9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2650,7 +2788,9 @@
 "Lésions",
 "Appel"
 ],
-"sujets_cle": "b39718103a79619e2f6cf957fc"
+"sujets_cle": "b39718103a79619e2f6cf957fc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2742,7 +2882,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3b803fed7da67a61"
+"sujets_cle": "b39718103a3b803fed7da67a61",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2779,7 +2921,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1648/2017qcca1648.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Norme d’intervention — Agression sexuelle par procédure sommaire — Proportionnalité et individualisation — Les objectifs des art. 718 et 718.1 C.cr. ont-ils été correctement appliqués? — Absolution et sursis examinés selon les art. 730 et 742.1 C.cr. — R. c. Lacasse et R. c. C.A.M. confirmés — Appel rejeté | Infractions criminelles et réglementa"
+"contexte": "Infractions criminelles et réglementaires — Peines — Norme d’intervention — Agression sexuelle par procédure sommaire — Proportionnalité et individualisation — Les objectifs des art. 718 et 718.1 C.cr. ont-ils été correctement appliqués? — Absolution et sursis examinés selon les art. 730 et 742.1 C.cr. — R. c. Lacasse et R. c. C.A.M. confirmés — Appel rejeté | Infractions criminelles et réglementa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2927,7 +3071,9 @@
 "Appel",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103abc97c0569483383e"
+"sujets_cle": "b39718103abc97c0569483383e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2959,7 +3105,9 @@
 "Ordonnances accessoires",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a69b8385adac8b719"
+"sujets_cle": "b39718103a69b8385adac8b719",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2985,7 +3133,9 @@
 "Délais remorqueuse (saisie du véhicule)",
 "Appel"
 ],
-"sujets_cle": "b39718103adf91a0e3b0da1945"
+"sujets_cle": "b39718103adf91a0e3b0da1945",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3065,7 +3215,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa826d8ffcaa2a2a5"
+"sujets_cle": "b39718103aa826d8ffcaa2a2a5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3093,7 +3245,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103afee19cab74d2c5d4"
+"sujets_cle": "b39718103afee19cab74d2c5d4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3124,7 +3278,9 @@
 "Dossiers de tiers (O'Connor/Mills)",
 "Appel"
 ],
-"sujets_cle": "b39718103a016c0937d19cf650"
+"sujets_cle": "b39718103a016c0937d19cf650",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3211,7 +3367,9 @@
 "Drogue",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a8fa2eefe78400930"
+"sujets_cle": "b39718103a8fa2eefe78400930",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3245,7 +3403,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca732/2017qcca732.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Plaidoyer de culpabilité — Autrefois convict — Plaidoyers répétés pour mêmes infractions après transfert de dossier — Code criminel, art. 145(3)a) mentionné — La défense spéciale d’autrefois convict devait-elle mener à l’annulation? — Délais et erreurs de dossier entre districts examinés — Appel non contesté, 2016 QCCA 1638 signalé — Appel accueilli, Arr"
+"contexte": "Infractions criminelles et réglementaires — Plaidoyer de culpabilité — Autrefois convict — Plaidoyers répétés pour mêmes infractions après transfert de dossier — Code criminel, art. 145(3)a) mentionné — La défense spéciale d’autrefois convict devait-elle mener à l’annulation? — Délais et erreurs de dossier entre districts examinés — Appel non contesté, 2016 QCCA 1638 signalé — Appel accueilli, Arr",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3270,7 +3430,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abad44c4a9da47dc4"
+"sujets_cle": "b39718103abad44c4a9da47dc4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3333,7 +3495,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a16f54b6114a76618"
+"sujets_cle": "b39718103a16f54b6114a76618",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3358,7 +3522,9 @@
 "sujets": [
 "Charte 11 (délais)"
 ],
-"sujets_cle": "b39718103ad86644e8973e47be"
+"sujets_cle": "b39718103ad86644e8973e47be",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3474,7 +3640,33 @@
 "Fraude",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aef3cfc54a4f02115"
+"sujets_cle": "b39718103a61450c8af5f0505a",
+"historique": [
+{
+"ref": "2015 QCCQ 3731",
+"titre": "R. c. Lavallée",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq3731/2015qccq3731.html"
+},
+{
+"ref": "2015 QCCA 1443",
+"titre": "R. c. Lavallée",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1443/2015qcca1443.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 1443",
+"titre": "R. c. Lavallée",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1443/2015qcca1443.html"
+},
+{
+"ref": "2015 QCCQ 3731",
+"titre": "R. c. Lavallée",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq3731/2015qccq3731.html"
+}
+],
+"contexte": "peine — formation qui entendra — permission d appeler — accusé — criminel — Criminal and statutory offences — Sentencing — Fraud — Breach of trust — Aggravating factors under s. 380.1 considered — Whether a custodial sentence at the high end of the range is fit — Denunciation and deterrence prioritised under ss. 718, 718.1, 718.2 — Comparable cases including Coffin and Wellman applied — Concurrent sentences on multiple counts — Sentence of 33 months imposed | Criminal and"
 },
 {
 "col": "decisions",
@@ -3499,7 +3691,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a199e4a15fcfea625"
+"sujets_cle": "b39718103a199e4a15fcfea625",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3524,7 +3718,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1c589038ee2437a2"
+"sujets_cle": "b39718103a1c589038ee2437a2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3628,13 +3824,19 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Confessions",
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel",
+"Croyance sincère au consentement (273.2)",
+"Consentement",
+"Agression sexuelle",
 "Peine (principes)",
 "Absolution",
-"Sursis"
+"Sursis",
+"Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a5d001439fccb5a29",
+"sujets_cle": "b39718103aed8b1821c12aabd2",
 "suites": [
 {
 "ref": "2017 QCCA 1648",
@@ -3642,7 +3844,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1648/2017qcca1648.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Norme d’intervention — Agression sexuelle par procédure sommaire — Proportionnalité et individualisation — Les objectifs des art. 718 et 718.1 C.cr. ont-ils été correctement appliqués? — Absolution et sursis examinés selon les art. 730 et 742.1 C.cr. — R. c. Lacasse et R. c. C.A.M. confirmés — Appel rejeté | Infractions criminelles et réglementa"
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Consentement — Art. 271 C.cr. — Absence de consentement subjectif démontrée — La plaignante a-t‑elle manifesté un accord volontaire à l’activité sexuelle? — Références à art. 273.1 C.cr., R. c. M.(M.L.) — Comportements de refus et départ vers la porte — Messages textes postérieurs évalués — Déclaration de culpabilité inscrite | Infra — Infractions criminelles et réglementaires — Peines — Norme d’intervention — Agression sexuelle par procédure sommaire — Proportionnalité et individualisation — Les objectifs des art. 718 et 718.1 C.cr. ont-ils été correctement appliqués? — Absolution et sursis examinés selon les art. 730 et 742.1 C.cr. — R. c. Lacasse et R. c. C.A.M. confirmés — Appel rejeté | Infractions criminelles et réglementa",
+"historique": [
+{
+"ref": "2014 QCCQ 8118",
+"titre": "R. c. Bouchard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8118/2014qccq8118.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 8118",
+"titre": "R. c. Bouchard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8118/2014qccq8118.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3726,7 +3943,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103ac0a589eb54210436"
+"sujets_cle": "b39718103ac0a589eb54210436",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3761,7 +3980,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2020/2020qcca1599/2020qcca1599.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel d’un verdict de jury — Complot relatif à l’importation et à la possession en vue de trafic — Compatibilité des verdicts et preuve circonstancielle — Le verdict de culpabilité pour complot était-il soutenable en droit face aux acquittements et impasses? — Norme de contrôle réitérée, liens avec Villaroman et Biniaris — Appel rejeté | Droits et libert"
+"contexte": "Infractions criminelles et réglementaires — Appel d’un verdict de jury — Complot relatif à l’importation et à la possession en vue de trafic — Compatibilité des verdicts et preuve circonstancielle — Le verdict de culpabilité pour complot était-il soutenable en droit face aux acquittements et impasses? — Norme de contrôle réitérée, liens avec Villaroman et Biniaris — Appel rejeté | Droits et libert",
+"historique": [
+{
+"ref": "2016 QCCS 323",
+"titre": "Charron c. Di Lallo",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs323/2016qccs323.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCS 323",
+"titre": "Charron c. Di Lallo",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs323/2016qccs323.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3790,7 +4024,9 @@
 "Appel",
 "Entrave"
 ],
-"sujets_cle": "b39718103a4e1b416018fb4323"
+"sujets_cle": "b39718103a4e1b416018fb4323",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3817,7 +4053,9 @@
 "Appel",
 "Apparence de droit"
 ],
-"sujets_cle": "b39718103ae35b8ebb89036da4"
+"sujets_cle": "b39718103ae35b8ebb89036da4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3953,7 +4191,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af8ecdfd1b573094c"
+"sujets_cle": "b39718103af8ecdfd1b573094c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3978,7 +4218,17 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8cfc63e089af14df"
+"sujets_cle": "b39718103a8cfc63e089af14df",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2016 QCCA 1889",
+"titre": "Jacques c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1889/2016qcca1889.html"
+}
+],
+"contexte": "interrogatoires — transcription — contre-interrogatoires — délai — proroger"
 },
 {
 "col": "decisions",
@@ -4011,7 +4261,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca785/2017qcca785.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels de la peine — Suggestions communes — Réduction de peine sollicitée en réaction aux manquements de divulgation — Application des principes de l’art. 718 C.cr. et de l’art. 24(1) de la Charte — La réduction de la peine est-elle justifiée pour sanctionner l’abus allégué? — Références à Auclair c. R. et R. c. Nasogaluak — Appel rejeté | Droits et libe"
+"contexte": "Infractions criminelles et réglementaires — Appels de la peine — Suggestions communes — Réduction de peine sollicitée en réaction aux manquements de divulgation — Application des principes de l’art. 718 C.cr. et de l’art. 24(1) de la Charte — La réduction de la peine est-elle justifiée pour sanctionner l’abus allégué? — Références à Auclair c. R. et R. c. Nasogaluak — Appel rejeté | Droits et libe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4040,7 +4292,9 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103a92d778a6930dbb16"
+"sujets_cle": "b39718103a92d778a6930dbb16",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
