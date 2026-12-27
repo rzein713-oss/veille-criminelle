@@ -5179,7 +5179,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a209253a70fb3161e"
+"sujets_cle": "b39718103a209253a70fb3161e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5204,7 +5206,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8b5a9bf673b25c08"
+"sujets_cle": "b39718103a8b5a9bf673b25c08",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5229,7 +5233,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af46a66fda9a3e82d"
+"sujets_cle": "b39718103af46a66fda9a3e82d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5252,10 +5258,42 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
-"Appel"
+"Communication de la preuve (Stinchcombe)",
+"Dossiers de tiers (O'Connor/Mills)",
+"Appel",
+"Arrêt des procédures",
+"Jury",
+"Remise"
 ],
-"sujets_cle": "b39718103a6b03ebf86c469e7a"
+"sujets_cle": "b39718103a53a04d05c5b15b8d",
+"historique": [
+{
+"ref": "2014 QCCQ 10256",
+"titre": "R. c. Savard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq10256/2014qccq10256.html"
+},
+{
+"ref": "2016 QCCA 380",
+"titre": "Savard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca380/2016qcca380.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 10256",
+"titre": "R. c. Savard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq10256/2014qccq10256.html"
+},
+{
+"ref": "2016 QCCA 380",
+"titre": "Savard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca380/2016qcca380.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Infractions sexuelles historiques — Attentat à la pudeur, grossière indécence — Les éléments des art. 141, 148, 149 du Code criminel sont-ils prouvés? — Conduites indécentes établies, contexte familial et d’autorité considéré — Référence à R. c. St-Pierre pour la grossière indécence — Témoignages crédibles, absence de collusion — Fardeau hors de tout dou — Infractions criminelles et réglementaires — Appels criminels — Attentat à la pudeur et grossière indécence — Norme d’intervention sur le caractère raisonnable — Le verdict est-il déraisonnable au sens de l’art. 686(1)a)(i) C.cr.? — Corbett c. R., R. c. Sinclair, R. c. Beaudry appliqués — Appréciation de la crédibilité, grande déférence — Témoignages des plaignants jugés fiables — Appel rejeté | Pr"
 }
 ]
 }

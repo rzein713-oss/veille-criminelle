@@ -34,7 +34,9 @@
 "Peine (principes)",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a02b6fe25b3b5e8a9"
+"sujets_cle": "b39718103a02b6fe25b3b5e8a9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -146,7 +148,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aeb8b47d4afbe3f9d"
+"sujets_cle": "b39718103aeb8b47d4afbe3f9d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -312,7 +316,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a854b895ada6c1a5f"
+"sujets_cle": "b39718103a854b895ada6c1a5f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -338,7 +344,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103aa456a92d6b0118d5"
+"sujets_cle": "b39718103aa456a92d6b0118d5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -363,7 +371,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa1886ca3945b3fc3"
+"sujets_cle": "b39718103aa1886ca3945b3fc3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -388,7 +398,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a63a5688f48106720"
+"sujets_cle": "b39718103a63a5688f48106720",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -415,7 +427,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103ad3bc5b488656513d"
+"sujets_cle": "b39718103ad3bc5b488656513d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -438,14 +452,49 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Identification",
 "Déclarations",
+"Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel",
 "Plaidoyers",
+"Consentement",
 "Armes à feu",
+"Drogue",
+"Violence conjugale",
+"Vol",
+"Introduction par effraction",
 "Participation, complot, tentative",
-"Peine (principes)"
+"Peine (principes)",
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ac385f7239fcab878"
+"sujets_cle": "b39718103a04671aba04051716",
+"historique": [
+{
+"ref": "2014 QCCQ 16208",
+"titre": "R. c. Auguste",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq16208/2014qccq16208.html"
+},
+{
+"ref": "2015 QCCQ 12898",
+"titre": "R. c. Auguste",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq12898/2015qccq12898.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 16208",
+"titre": "R. c. Auguste",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq16208/2014qccq16208.html"
+},
+{
+"ref": "2015 QCCQ 12898",
+"titre": "R. c. Auguste",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq12898/2015qccq12898.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Invasion de domicile et vols qualifiés — Participation comme auteur principal et complice — Multiplicité de chefs, bris de probation, stupéfiants — La preuve permet-elle de conclure à la culpabilité hors de tout doute raisonnable? — Vidéo de surveillance, identification contextuelle, messages incriminants — R. c. Sabater, R. c. Griffin cités — Déclaratio — Infractions criminelles et réglementaires — Peines — Home invasion, vols qualifiés, armes — Gravité objective et subjective — Facteurs aggravants dont art. 348.1 C.cr. — Al. 718.2b) C.cr. et individualisation — La peine respecte-t-elle proportionnalité, dénonciation et dissuasion? — Violence soutenue, préméditation, fins lucratives — Crédits de détention appliqués — Peine de 10 ans fixée | Preuve "
 },
 {
 "col": "decisions",
@@ -503,7 +552,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103afab102bfffdb4e43"
+"sujets_cle": "b39718103afab102bfffdb4e43",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -526,14 +577,49 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 9 (détention arbitraire, motifs)",
+"Enquête caution",
+"Cellulaire au volant",
+"Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
 "Appel",
+"Entrave",
+"Consentement",
+"Menaces",
 "Voies de fait",
 "Peine (principes)",
 "Absolution",
-"Sursis"
+"Sursis",
+"Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103a2ce2eda875b592f7"
+"sujets_cle": "b39718103a42f115715d2abfca",
+"historique": [
+{
+"ref": "2016 QCCQ 8776",
+"titre": "R. c. Goulet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq8776/2016qccq8776.html"
+},
+{
+"ref": "2016 QCCQ 2221",
+"titre": "R. c. Goulet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq2221/2016qccq2221.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCQ 2221",
+"titre": "R. c. Goulet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq2221/2016qccq2221.html"
+},
+{
+"ref": "2016 QCCQ 8776",
+"titre": "R. c. Goulet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq8776/2016qccq8776.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Résistance à un agent de la paix — Éléments et preuve — Arrestation annoncée, agitation persistante — Jambes raidies, contrôle articulaire nécessaire — La résistance à des agents dans l’exécution de leurs fonctions est-elle prouvée hors de tout doute raisonnable? — Témoignages cohérents corroborés par l’enregistrement vidéo — Conducte provocatrice mainte — Infractions criminelles et réglementaires — Peine — Absolution — Art. 730 C.cr. — Personne de bon caractère, intérêt véritable et intérêt public — L’absolution peut-elle être accordée sans miner la confiance du public? — R. c. Elsharawy cité, R. c. Rozon cité — Attitude arrogante, absence de remords, transfert de blâme — Absolution refusée | Infractions criminelles et réglementaires — Peine — Obje"
 },
 {
 "col": "decisions",
@@ -663,7 +749,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a60ba197432ff845b"
+"sujets_cle": "b39718103a60ba197432ff845b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -690,7 +778,9 @@
 "Jury",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a7a7daf1fc33789bd"
+"sujets_cle": "b39718103a7a7daf1fc33789bd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -717,7 +807,9 @@
 "Jury",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a15b8d16e0fa5963b"
+"sujets_cle": "b39718103a15b8d16e0fa5963b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -832,7 +924,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a5308aa8d312a2ab7"
+"sujets_cle": "b39718103a5308aa8d312a2ab7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -876,7 +970,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca511/2018qcca511.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Conduite avec facultés affaiblies — Infractions visées par l’art. 253(1)a) et 253(1)b) C.cr. — Permission d’appeler recherchée contre un jugement confirmant la culpabilité — La Cour devait-elle limiter la permission aux questions ciblées? — Référence au contexte de R. c. Jordan, régime transitoire évoqué — Permission d’appeler accordée — Infractions criminelles et réglementaires — Délais — Mesure transitoire Jordan — Plafond présumé dépassé — Application de la mesure transitoire justifiée? — Analyse fondée sur R. c. Jordan, paragr. 94, 96, R. c. Williamson, paragr. 24, 29, et R. c. Cody, paragr. 68-71 — Diligence des parties et contexte antérieur considérés — Décision d’instance respectée — Appel rejeté | Procédure — Appels — Port"
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Conduite avec facultés affaiblies — Infractions visées par l’art. 253(1)a) et 253(1)b) C.cr. — Permission d’appeler recherchée contre un jugement confirmant la culpabilité — La Cour devait-elle limiter la permission aux questions ciblées? — Référence au contexte de R. c. Jordan, régime transitoire évoqué — Permission d’appeler accordée — Infractions criminelles et réglementaires — Délais — Mesure transitoire Jordan — Plafond présumé dépassé — Application de la mesure transitoire justifiée? — Analyse fondée sur R. c. Jordan, paragr. 94, 96, R. c. Williamson, paragr. 24, 29, et R. c. Cody, paragr. 68-71 — Diligence des parties et contexte antérieur considérés — Décision d’instance respectée — Appel rejeté | Procédure — Appels — Port",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -929,7 +1025,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a69e91178180d2ce3"
+"sujets_cle": "b39718103a69e91178180d2ce3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -959,7 +1057,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a2321d1443cbdab4a"
+"sujets_cle": "b39718103a2321d1443cbdab4a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -986,7 +1086,9 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a4d1db28fa1c45619"
+"sujets_cle": "b39718103a4d1db28fa1c45619",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1128,7 +1230,9 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ac6645faaa0efae8b"
+"sujets_cle": "b39718103ac6645faaa0efae8b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1156,7 +1260,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ac070e479480d77ba"
+"sujets_cle": "b39718103ac070e479480d77ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1218,11 +1324,30 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Communication de la preuve (Stinchcombe)",
 "Secret professionnel",
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a77059cd216ea3a6e"
+"sujets_cle": "b39718103a1539db6c97a3d78c",
+"historique": [
+{
+"ref": "2014 QCCS 5573",
+"titre": "R. c. Harrison",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs5573/2014qccs5573.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCS 5573",
+"titre": "R. c. Harrison",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs5573/2014qccs5573.html"
+}
+],
+"contexte": "Professions réglementées — Conflit d’intérêts — Inhabilité — Avocats de la défense et témoins de la poursuite — Code de déontologie des avocats, art. 3.06.01 et 3.06.07 — Le conflit d’intérêts justifie‑t‑il l’inhabilité? — Succession MacDonald c. Martin appliqué — R. c. Beauchamps et R. c. W. (W.) considérés — Administration de la justice, apparence d’équité — Avocats déclarés inhabiles | Professi"
 },
 {
 "col": "decisions",
@@ -1250,7 +1375,9 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a99c9be9a46f192d0"
+"sujets_cle": "b39718103a99c9be9a46f192d0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1359,7 +1486,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a99a5d5ead286e1c1"
+"sujets_cle": "b39718103a99a5d5ead286e1c1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1384,7 +1513,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a47169d484f772d2b"
+"sujets_cle": "b39718103a47169d484f772d2b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1409,7 +1540,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a61aae6c98fafd8db"
+"sujets_cle": "b39718103a61aae6c98fafd8db",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1435,7 +1568,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a19a1a95df129c592"
+"sujets_cle": "b39718103a19a1a95df129c592",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1461,7 +1596,9 @@
 "Appel",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103a694e9ba29aed240c"
+"sujets_cle": "b39718103a694e9ba29aed240c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1488,7 +1625,9 @@
 "Appel",
 "Alibi"
 ],
-"sujets_cle": "b39718103a0c5da6404fc94114"
+"sujets_cle": "b39718103a0c5da6404fc94114",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1538,11 +1677,30 @@
 "sujets": [
 "Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",
+"Interception (636 C.s.r. et common law)",
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
+"Échantillons d'haleine",
+"Cellulaire au volant",
 "Appel"
 ],
-"sujets_cle": "b39718103a88a8895a0b6c9ad6"
+"sujets_cle": "b39718103a156b9c4cd15efa71",
+"historique": [
+{
+"ref": "2015 QCCQ 14919",
+"titre": "R. c. Salvail",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq14919/2015qccq14919.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCQ 14919",
+"titre": "R. c. Salvail",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq14919/2015qccq14919.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Dépistage routier — Exigence d’immédiateté — L’ordonnance de fournir un échantillon en vertu de l’art. 254(2) C.cr. a-t-elle été donnée et exécutée immédiatement? — Notion d’immédiateté et « possibilité réaliste » — Woods, Bernshaw, Quansah cités — Détention lors de l’interception confirmée — Requête accueillie, Preuve"
 },
 {
 "col": "decisions",
@@ -1565,13 +1723,31 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Charte 10b) (droit à l'avocat)",
 "Charte 24(2) (exclusion de la preuve)",
+"Interception (636 C.s.r. et common law)",
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
 "Cellulaire au volant",
 "Appel"
 ],
-"sujets_cle": "b39718103ae8e6190abc7db2fc"
+"sujets_cle": "b39718103a9c1597ea51b6b496",
+"historique": [
+{
+"ref": "2016 QCCQ 4881",
+"titre": "R. c. Duval",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq4881/2016qccq4881.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCQ 4881",
+"titre": "R. c. Duval",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq4881/2016qccq4881.html"
+}
+],
+"contexte": "Droits et libertés — Charte — Détention et droit à l’avocat — Interception routière et attente de l’ADA — Obligation d’informer promptement du droit à l’avocat — L’accusé pouvait-il exercer l’art. 10b) durant l’attente réaliste? — Suberu, Bartle et Quansah appliqués — Communication non facilitée malgré un délai disponible — Atteinte confirmée au droit à l’assistance d’un avocat — Violation de l’ar"
 },
 {
 "col": "decisions",
@@ -1688,7 +1864,9 @@
 "Menaces",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aeae4f7ddc99276ce"
+"sujets_cle": "b39718103aeae4f7ddc99276ce",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2078,11 +2256,56 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Charte 7 (silence, justice fondamentale)",
+"Charte 24(2) (exclusion de la preuve)",
+"Identification",
+"Délais remorqueuse (saisie du véhicule)",
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
-"Appel"
+"Confessions",
+"Ouï-dire / déclarations antérieures (KGB)",
+"Voir-dire",
+"Communication de la preuve (Stinchcombe)",
+"Appel",
+"Défense d'Evans / bolus drinking"
 ],
-"sujets_cle": "b39718103ac89ef53f7fa4d91b"
+"sujets_cle": "b39718103ac5c66fd8b738eb68",
+"historique": [
+{
+"ref": "2015 QCCM 164",
+"titre": "R. c. Légaré",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2015/2015qccm164/2015qccm164.html"
+},
+{
+"ref": "2015 QCCM 88",
+"titre": "R. c. Légaré",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2015/2015qccm88/2015qccm88.html"
+},
+{
+"ref": "2016 QCCS 207",
+"titre": "R. c. Légaré",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs207/2016qccs207.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCM 164",
+"titre": "R. c. Légaré",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2015/2015qccm164/2015qccm164.html"
+},
+{
+"ref": "2015 QCCM 88",
+"titre": "R. c. Légaré",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2015/2015qccm88/2015qccm88.html"
+},
+{
+"ref": "2016 QCCS 207",
+"titre": "R. c. Légaré",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2016/2016qccs207/2016qccs207.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Éléments de l’infraction — Code criminel, art. 253(1)a), 253(1)b), 255(1) — La conduite d’un véhicule a-t-elle été prouvée hors de tout doute raisonnable? — Indices matériels et déclarations pondérés — Absence de preuve directe de conduite — Doute raisonnable sur l’unicité de l’hypothèse de culpabilité — Acquittement  — Preuve — Déclarations aux policiers — Auto-incrimination — Admissibilité d’aveux informels obtenus sur les lieux d’un accident — Application de R. c. White — L’utilisation des déclarations porte-t-elle atteinte aux principes de justice fondamentale de l’art. 7 de la Charte? — Lien avec l’enquête criminelle pour alcool au volant, Code criminel, art. 253a), 253b), 255(1) — Déclarations exclues | Dro — Infractions criminelles et réglementaires — Appel d’un acquittement — Conduite avec facultés affaiblies, alcoolémie dépassant quatre-vingts milligrammes — Exclusion des déclarations pour auto-incrimination contestée — Les policiers avaient-ils « franchi le Rubicon » lors des premières questions? — R. c. Jarvis appliqué — R. c. Suberu et R. c. Clayton considérés — Déclarations antérieures à l"
 },
 {
 "col": "decisions",
@@ -2110,7 +2333,9 @@
 "Diligence raisonnable",
 "Non-responsabilité criminelle (troubles mentaux)"
 ],
-"sujets_cle": "b39718103ab11eeb85c4590fa8"
+"sujets_cle": "b39718103ab11eeb85c4590fa8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2145,7 +2370,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca736/2018qcca736.html"
 }
 ],
-"contexte": "Procédure — Quérulence — Portée des ordonnances — Pouvoir de la Cour supérieure d’assujettir l’accès aux tribunaux sous son pouvoir de contrôle — Tremblay c. Charest confirmé — H.E. c. Lack rappelé — L’ordonnance peut viser les greffes judiciaires et administratifs subordonnés — La restriction peut-elle s’étendre au-delà du ressort immédiat? — Application aux instances visées, exclusion des cours "
+"contexte": "Procédure — Quérulence — Portée des ordonnances — Pouvoir de la Cour supérieure d’assujettir l’accès aux tribunaux sous son pouvoir de contrôle — Tremblay c. Charest confirmé — H.E. c. Lack rappelé — L’ordonnance peut viser les greffes judiciaires et administratifs subordonnés — La restriction peut-elle s’étendre au-delà du ressort immédiat? — Application aux instances visées, exclusion des cours ",
+"historique": [
+{
+"ref": "2009 QCCQ 15092",
+"titre": "Milette c. Young",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2009/2009qccq15092/2009qccq15092.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2009 QCCQ 15092",
+"titre": "Milette c. Young",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2009/2009qccq15092/2009qccq15092.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -2336,7 +2576,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca733/2017qcca733.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Proportionnalité — Principes de détermination de la peine, art. 718 C.cr. — Écarts par rapport aux fourchettes et contrôle en appel, R. c. Lacasse — La peine reflète-t-elle la gravité de l’infraction et la culpabilité morale? — Utilisation impropre de facteurs aggravants écartée — Appel accueilli — Peine de première instance infirmée — Peine d’u"
+"contexte": "Infractions criminelles et réglementaires — Peines — Proportionnalité — Principes de détermination de la peine, art. 718 C.cr. — Écarts par rapport aux fourchettes et contrôle en appel, R. c. Lacasse — La peine reflète-t-elle la gravité de l’infraction et la culpabilité morale? — Utilisation impropre de facteurs aggravants écartée — Appel accueilli — Peine de première instance infirmée — Peine d’u",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2365,7 +2607,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103abf25e768eeed844d"
+"sujets_cle": "b39718103abf25e768eeed844d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2392,7 +2636,9 @@
 "Appel",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103a8434f7939d3e4850"
+"sujets_cle": "b39718103a8434f7939d3e4850",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2416,14 +2662,53 @@
 "route": false,
 "sujets": [
 "Écoute électronique",
+"Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
 "Expert",
 "Appel",
+"Plaidoyers",
 "Réouverture d'enquête",
 "Participation, complot, tentative",
-"Peine (principes)"
+"Peine (principes)",
+"Absolution"
 ],
-"sujets_cle": "b39718103ae782ba1467b5b343"
+"sujets_cle": "b39718103a13cb8dafede1740d",
+"historique": [
+{
+"ref": "2013 QCCS 1223",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs1223/2013qccs1223.html"
+},
+{
+"ref": "2013 QCCS 4040",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs4040/2013qccs4040.html"
+},
+{
+"ref": "2013 QCCS 716",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs716/2013qccs716.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCS 1223",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs1223/2013qccs1223.html"
+},
+{
+"ref": "2013 QCCS 4040",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs4040/2013qccs4040.html"
+},
+{
+"ref": "2013 QCCS 716",
+"titre": "R. c. Gosselin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs716/2013qccs716.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Concurrence — Complot — Loi sur la concurrence, art. 45 — Fixation concertée des prix de l’essence ordinaire — Actus reus et mens rea établis — Caractère « indu » démontré par preuve économique et écoutes — Les ententes de prix à Sherbrooke et Magog constituent-elles une infraction criminelle? — R. c. Nova Scotia Pharmaceutical Society appliqué — Déclara — Preuve — Déclaration de la victime — Portée et admissibilité — Code criminel, art. 722, 722.2, 723 — La déclaration peut-elle inclure des considérations générales sur la concurrence et des plaidoyers sur la peine? — Définition de « victime » et lien avec l’infraction — CRARR c. Millette, R. c. Jackson — Parties non reçues, seules pertes non indemnisées retenues — Admission partielle | Infractions  — Procédure — Réouverture de l’enquête — Pouvoir discrétionnaire — Clôture de la preuve du ministère public — Critères de R. c. M.B.P. appliqués — Imbroglio sur la portée des admissions — Préjudice à la défense évalué — Le tribunal pouvait-il rouvrir pour compléter la preuve essentielle? — Référence à R. v. Irwin quant à l’absence de droit acquis — Réouverture accordée | Preuve — Admissions — "
 },
 {
 "col": "decisions",
@@ -2649,12 +2934,33 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 12 (peine cruelle)",
 "Appel",
 "Consentement",
+"Armes à feu",
+"Vol",
 "Peine (principes)",
-"Peine minimale obligatoire"
+"Crédit pour détention présentencielle",
+"Peine minimale obligatoire",
+"Sentence – armes"
 ],
-"sujets_cle": "b39718103ab87ed71349826e32"
+"sujets_cle": "b39718103a98908247b950d7d8",
+"historique": [
+{
+"ref": "2016 QCCQ 13089",
+"titre": "R. c. Perron",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq13089/2016qccq13089.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2016 QCCQ 13089",
+"titre": "R. c. Perron",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2016/2016qccq13089/2016qccq13089.html"
+}
+],
+"contexte": "Droits et libertés — Peines minimales — Art. 12 de la Charte — Al. 344(1)a.1) C.cr. — La peine minimale de 4 ans pour vol qualifié avec une arme à feu est‑elle exagérément disproportionnée? — Test de R. c. Nur et R. c. Lloyd appliqué — Réprobation sociale, dénonciation, dissuasion — R. c. Lapierre et R. v. Wust considérés — Violation non établie | Droits et libertés — Limites raisonnables — Art. 1"
 },
 {
 "col": "decisions",
