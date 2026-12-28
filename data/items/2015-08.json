@@ -57,7 +57,9 @@
 "url": "https://www.canlii.org/en/qc/qcca/doc/2017/2017qcca1332/2017qcca1332.html"
 }
 ],
-"contexte": "Evidence — Fresh evidence on appeal — Criminal Code, s. 683(1) — Palmer test for cogency — Whether reports on weak intellect and handwriting analysis could reasonably be expected to affect the verdict — Compatibility of psychological reports with credibility findings assessed — Evidence not cogent under Palmer and Truscott — Motion for fresh evidence dismissed | Procedure — Appeals — Standard of r"
+"contexte": "Evidence — Fresh evidence on appeal — Criminal Code, s. 683(1) — Palmer test for cogency — Whether reports on weak intellect and handwriting analysis could reasonably be expected to affect the verdict — Compatibility of psychological reports with credibility findings assessed — Evidence not cogent under Palmer and Truscott — Motion for fresh evidence dismissed | Procedure — Appeals — Standard of r",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -82,7 +84,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac27a866256e54e09"
+"sujets_cle": "b39718103ac27a866256e54e09",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -454,12 +458,42 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Charte 9 (détention arbitraire, motifs)",
+"Plain view / plain smell",
 "Facultés affaiblies (symptômes)",
+"ADA (appareil de détection approuvé)",
 "Déclarations",
+"Crédibilité (W.(D.))",
 "Appel",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a3e395c906e275c05"
+"sujets_cle": "b39718103a94af9bbeba86a7f4",
+"historique": [
+{
+"ref": "2015 QCCS 1616",
+"titre": "Fortin c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs1616/2015qccs1616.html"
+},
+{
+"ref": "2014 QCCQ 8255",
+"titre": "R. c. Fortin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8255/2014qccq8255.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 8255",
+"titre": "R. c. Fortin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8255/2014qccq8255.html"
+},
+{
+"ref": "2015 QCCS 1616",
+"titre": "Fortin c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs1616/2015qccs1616.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec capacité affaiblie — Code criminel, art. 253(1)a — Critère du moindre degré confirmé — R. c. Stellato, R. c. Boisvert — La démonstration d’un affaiblissement léger suffit-elle pour constituer l’infraction? — Symptômes retenus, conduite et indices physiques — Affaiblissement établi sans exigence d’un état marqué — Culpabilité retenue | Preuv — Infractions criminelles et réglementaires — Alcool au volant — Conduite avec capacités affaiblies, art. 253a) C.cr. — Le verdict de culpabilité était-il déraisonnable au regard de la preuve? — R. c. Stellato cité pour l’écart avec une personne normale — Preuve circonstancielle retenue, symptômes observés cumulativement — Taux d’alcoolémie non déterminant, R. c. Boucher — Appel rejeté | Procédure —"
 },
 {
 "col": "decisions",
@@ -490,7 +524,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a4077dbd7f3fc40f6"
+"sujets_cle": "b39718103a4077dbd7f3fc40f6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -575,7 +611,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103acc8dd35a7b23efd3"
+"sujets_cle": "b39718103acc8dd35a7b23efd3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -603,7 +641,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103acd78d4bb9883b302"
+"sujets_cle": "b39718103acd78d4bb9883b302",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -628,7 +668,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af4d211a8b0fe7b09"
+"sujets_cle": "b39718103af4d211a8b0fe7b09",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1006,7 +1048,9 @@
 "Peine (principes)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103a87ba39e1e5806268"
+"sujets_cle": "b39718103a87ba39e1e5806268",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1031,7 +1075,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4abb53bd205c48b2"
+"sujets_cle": "b39718103a4abb53bd205c48b2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1060,7 +1106,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a0b2cf785a26de99d"
+"sujets_cle": "b39718103a0b2cf785a26de99d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1091,7 +1139,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a1bc7af3927033168"
+"sujets_cle": "b39718103a1bc7af3927033168",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1120,7 +1170,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a624e8c28e74ed13c"
+"sujets_cle": "b39718103a624e8c28e74ed13c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1238,7 +1290,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a060d21c5ae74531a"
+"sujets_cle": "b39718103a060d21c5ae74531a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1293,7 +1347,23 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a59b0dd33124b1c2d"
+"sujets_cle": "b39718103a3aada70667323634",
+"historique": [
+{
+"ref": "2015 QCCA 955",
+"titre": "Lacasse c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca955/2015qcca955.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 955",
+"titre": "Lacasse c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca955/2015qcca955.html"
+}
+],
+"contexte": "contestée — présentable — proroger — prolongés — autorisation"
 },
 {
 "col": "decisions",
@@ -1320,7 +1390,9 @@
 "Diligence raisonnable",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a79abc849036f0696"
+"sujets_cle": "b39718103a79abc849036f0696",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1346,7 +1418,9 @@
 "Appel",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103ac88e5cfd5c68c564"
+"sujets_cle": "b39718103ac88e5cfd5c68c564",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1377,7 +1451,9 @@
 "Sentence – agression sexuelle",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a1b69d52b71faf325"
+"sujets_cle": "b39718103a1b69d52b71faf325",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1407,7 +1483,17 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103afa28a3cb27080078"
+"sujets_cle": "b39718103afa28a3cb27080078",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2015 QCCA 1422",
+"titre": "Plante c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1422/2015qcca1422.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec une alcoolémie supérieure à la limite — Présomption d’alcoolémie — Code criminel, art. 253(1)b), 255(1), 258(1)c) — Le ministère public pouvait-il invoquer la présomption d’alcoolémie malgré l’argument sur l’heure de l’infraction? — Délais de prélèvement inférieurs à deux heures — Conclusions de fait déterminantes — Questions non nouvelles "
 },
 {
 "col": "decisions",
@@ -1643,7 +1729,7 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103ab1b54592982e2df0",
+"sujets_cle": "b39718103ac24b5c187fa84bf1",
 "suites": [
 {
 "ref": "2017 QCCA 1575",
@@ -1651,7 +1737,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1575/2017qcca1575.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Code criminel, art. 151 — Choix du mode de poursuite contesté, délai de comparution évoqué — L’appel doit-il mener à un arrêt des procédures ou à un nouveau procès? — Appréciation de l’exercice du pouvoir discrétionnaire du poursuivant — Analyse globale des moyens d’appel — Appel rejeté | Droits et libertés — Char"
+"contexte": "Procédure — Appel criminel — Prolongation de délai — Code criminel, art. 678(2) — Les motifs justifiant la prolongation du délai sont-ils suffisants? — Moyens non contestés — Exercice du pouvoir discrétionnaire du juge unique — Contexte d’une demande d’autorisation d’appel — Circonstances particulières reconnues — Délai prolongé | Infractions criminelles et réglementaires — Appels — Autorisation d — Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Code criminel, art. 151 — Choix du mode de poursuite contesté, délai de comparution évoqué — L’appel doit-il mener à un arrêt des procédures ou à un nouveau procès? — Appréciation de l’exercice du pouvoir discrétionnaire du poursuivant — Analyse globale des moyens d’appel — Appel rejeté | Droits et libertés — Char",
+"historique": [
+{
+"ref": "2014 QCCA 2320",
+"titre": "St-Pierre c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2320/2014qcca2320.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 2320",
+"titre": "St-Pierre c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2320/2014qcca2320.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1767,7 +1868,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103aa67157428d1c3fd4"
+"sujets_cle": "b39718103aa67157428d1c3fd4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1795,7 +1898,9 @@
 "Diligence raisonnable",
 "Sursis"
 ],
-"sujets_cle": "b39718103a813feeb4a25a69f9"
+"sujets_cle": "b39718103a813feeb4a25a69f9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1821,7 +1926,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac2adbde4cacc783b"
+"sujets_cle": "b39718103ac2adbde4cacc783b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1878,7 +1985,9 @@
 "Peine minimale obligatoire",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103ae03c69a4bfded8a3"
+"sujets_cle": "b39718103ae03c69a4bfded8a3",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

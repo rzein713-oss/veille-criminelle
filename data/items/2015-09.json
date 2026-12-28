@@ -122,7 +122,9 @@
 "Appel",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103a76947026bcb76ea5"
+"sujets_cle": "b39718103a76947026bcb76ea5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -147,7 +149,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aecc3c56dd2c5fd27"
+"sujets_cle": "b39718103aecc3c56dd2c5fd27",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -180,7 +184,9 @@
 "Sentence – conduite dangereuse",
 "Sentence – délit de fuite"
 ],
-"sujets_cle": "b39718103af05414d8a29b3784"
+"sujets_cle": "b39718103af05414d8a29b3784",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -205,7 +211,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5ee2ce1b99f657a8"
+"sujets_cle": "b39718103a5ee2ce1b99f657a8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -383,7 +391,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a947b020ab6270bab"
+"sujets_cle": "b39718103a947b020ab6270bab",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -414,7 +424,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a815b04afb706e3f8"
+"sujets_cle": "b39718103a815b04afb706e3f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -443,7 +455,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a118be6a592e1c144"
+"sujets_cle": "b39718103a118be6a592e1c144",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -469,7 +483,9 @@
 "Appel",
 "Plaidoyers"
 ],
-"sujets_cle": "b39718103a2558106eb7978634"
+"sujets_cle": "b39718103a2558106eb7978634",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -549,7 +565,9 @@
 "Jury",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a484c2a6c321a6b2e"
+"sujets_cle": "b39718103a484c2a6c321a6b2e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -580,7 +598,9 @@
 "Peine (principes)",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a99e479c451ee2793"
+"sujets_cle": "b39718103a99e479c451ee2793",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -695,7 +715,9 @@
 "Appel",
 "Retrait de plaidoyer"
 ],
-"sujets_cle": "b39718103aeddff41b4582c7d2"
+"sujets_cle": "b39718103aeddff41b4582c7d2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -721,7 +743,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103af493de3908bf6df8"
+"sujets_cle": "b39718103af493de3908bf6df8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -751,7 +775,9 @@
 "Possession",
 "Sursis"
 ],
-"sujets_cle": "b39718103a23aaddac7bc73594"
+"sujets_cle": "b39718103a23aaddac7bc73594",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -876,7 +902,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5f817c30bd93208b"
+"sujets_cle": "b39718103a5f817c30bd93208b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -899,13 +927,33 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Enquête caution",
+"Biens infractionnels",
 "Appel",
 "Drogue",
+"Crime organisé",
+"Participation, complot, tentative",
 "Peine (principes)",
+"Crédit pour détention présentencielle",
+"Ordonnances accessoires",
 "Sentence – production de stupéfiants"
 ],
-"sujets_cle": "b39718103a26a05797f7e134a4"
+"sujets_cle": "b39718103a47c904b71b857209",
+"historique": [
+{
+"ref": "2014 QCCQ 11341",
+"titre": "R. c. Calderon",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq11341/2014qccq11341.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 11341",
+"titre": "R. c. Calderon",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq11341/2014qccq11341.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Détermination de la peine — Production de méthamphétamine, complot et gangstérisme — Objectifs de dénonciation et dissuasion privilégiés — Parité des peines, facteurs aggravants importants — Les principes des art. 718 à 718.2 C.cr. sont-ils correctement appliqués? — Tadros c. La Reine, R. c. Overacker, R. c. Ling cités — Peine globale sévère con"
 },
 {
 "col": "decisions",
@@ -930,7 +978,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3fad09e327fd141f"
+"sujets_cle": "b39718103a3fad09e327fd141f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -957,7 +1007,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103aef68533e3d4817cb"
+"sujets_cle": "b39718103aef68533e3d4817cb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1269,7 +1321,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a8ffd6f36d8acc194"
+"sujets_cle": "b39718103a8ffd6f36d8acc194",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1296,7 +1350,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a6cf0289441938365"
+"sujets_cle": "b39718103a6cf0289441938365",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1522,7 +1578,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103af59105c5ccbda4b0"
+"sujets_cle": "b39718103af59105c5ccbda4b0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1587,7 +1645,9 @@
 "ADA (appareil de détection approuvé)",
 "Appel"
 ],
-"sujets_cle": "b39718103a15cb7c1e0b3600d0"
+"sujets_cle": "b39718103a15cb7c1e0b3600d0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1788,7 +1848,9 @@
 "Consentement",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103aeaffcea16494a70b"
+"sujets_cle": "b39718103aeaffcea16494a70b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1820,7 +1882,9 @@
 "Provocation policière (piège)",
 "Menaces"
 ],
-"sujets_cle": "b39718103a3783080232f6fa99"
+"sujets_cle": "b39718103a3783080232f6fa99",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1848,7 +1912,23 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3b649b9ff77b8659"
+"sujets_cle": "b39718103a9aeeb9b58164291e",
+"historique": [
+{
+"ref": "2014 QCCA 1690",
+"titre": "Onwualu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1690/2014qcca1690.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1690",
+"titre": "Onwualu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1690/2014qcca1690.html"
+}
+],
+"contexte": "Procedure — Appeals — Extension of time — Criminal Code, subs. 678(2) — Whether criteria in Lamontagne v. The Queen for extending time to seek leave to appeal sentence are met — Affidavit evidence of intention and diligence while in jail accepted — Interests of justice favour extension — Fast track without factums ordered — Extension granted and leave granted | Criminal and statutory offences — Se"
 },
 {
 "col": "decisions",
@@ -1880,7 +1960,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a30279cd032d09077"
+"sujets_cle": "b39718103a30279cd032d09077",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1997,7 +2079,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a7e896201d854c722"
+"sujets_cle": "b39718103a7e896201d854c722",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2028,7 +2112,9 @@
 "Sursis",
 "Sentence – conduite dangereuse"
 ],
-"sujets_cle": "b39718103ad3387adf3fae03bb"
+"sujets_cle": "b39718103ad3387adf3fae03bb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2057,7 +2143,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a365718a972eb67a2"
+"sujets_cle": "b39718103a365718a972eb67a2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2084,7 +2172,9 @@
 "Consentement",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103abad52d829af64a4e"
+"sujets_cle": "b39718103abad52d829af64a4e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2114,9 +2204,26 @@
 "Enquête préliminaire",
 "Consentement",
 "Drogue",
-"Possession"
+"Possession",
+"Vol"
 ],
-"sujets_cle": "b39718103a7025ffb10e8b3850"
+"sujets_cle": "b39718103aab15e2cc924ba58b",
+"historique": [
+{
+"ref": "2014 QCCQ 1257",
+"titre": "R. c. Beaudoin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq1257/2014qccq1257.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 1257",
+"titre": "R. c. Beaudoin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq1257/2014qccq1257.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Stupéfiants — Production et possession en vue de trafic — Preuve circonstancielle cumulée — Application des éléments matériels et intentionnels — La preuve établit-elle la culpabilité hors de tout doute raisonnable? — Loi réglementant certaines drogues et autres substances, art. 5(2), 7(1) — R. c. Jackson, Dunlop c. La Reine — Culpabilité retenue pour le"
 },
 {
 "col": "decisions",
@@ -2147,7 +2254,9 @@
 "Possession conjointe",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a975150c4d3ed657d"
+"sujets_cle": "b39718103a975150c4d3ed657d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2288,7 +2397,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103afdb3e1fed8eddc40"
+"sujets_cle": "b39718103afdb3e1fed8eddc40",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2315,7 +2426,9 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103afb1425625cc1330b"
+"sujets_cle": "b39718103afb1425625cc1330b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2345,7 +2458,9 @@
 "Violence conjugale",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103aa68bd14561e3194a"
+"sujets_cle": "b39718103aa68bd14561e3194a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2633,9 +2748,26 @@
 "sujets": [
 "Appel",
 "Voies de fait",
-"Introduction par effraction"
+"Introduction par effraction",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a6062e0083d6d512c"
+"sujets_cle": "b39718103ae36a06f2e6eb501a",
+"historique": [
+{
+"ref": "2013 QCCA 1484",
+"titre": "Boussebha c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1484/2013qcca1484.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 1484",
+"titre": "Boussebha c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1484/2013qcca1484.html"
+}
+],
+"contexte": "criminel — salle d audience ce jour — poursuivante — sentence — aout"
 },
 {
 "col": "decisions",
@@ -2665,7 +2797,9 @@
 "Jury",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103af69bd984f564c897"
+"sujets_cle": "b39718103af69bd984f564c897",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2696,7 +2830,9 @@
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a0dfc0b454975d65d"
+"sujets_cle": "b39718103a0dfc0b454975d65d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2723,7 +2859,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a04b36f7e1d30d7e6"
+"sujets_cle": "b39718103a04b36f7e1d30d7e6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2810,7 +2948,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ab4acc54c11b189f1"
+"sujets_cle": "b39718103ab4acc54c11b189f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2836,7 +2976,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a8f410fd6539a4d4a"
+"sujets_cle": "b39718103a8f410fd6539a4d4a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2870,7 +3012,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1388/2016qcca1388.html"
 }
 ],
-"contexte": "Preuve — Appel — Preuve nouvelle — Admissibilité selon Palmer c. la Reine — Rapport thérapeutique post-sentenciel — Pertinence, plausibilité et effet décisif évalués — Les progrès de réadaptation démontrent-ils qu’une déclaration est déraisonnable? — R. c. Sipos appliqué — Poids insuffisant pour modifier l’issue — Aucune possibilité raisonnable d’un résultat différent — Requête pour preuve nouvell"
+"contexte": "Preuve — Appel — Preuve nouvelle — Admissibilité selon Palmer c. la Reine — Rapport thérapeutique post-sentenciel — Pertinence, plausibilité et effet décisif évalués — Les progrès de réadaptation démontrent-ils qu’une déclaration est déraisonnable? — R. c. Sipos appliqué — Poids insuffisant pour modifier l’issue — Aucune possibilité raisonnable d’un résultat différent — Requête pour preuve nouvell",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2895,7 +3039,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5d00f69ff5e3849f"
+"sujets_cle": "b39718103a5d00f69ff5e3849f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2920,7 +3066,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a199aed75127e7abd"
+"sujets_cle": "b39718103a199aed75127e7abd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2947,7 +3095,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af8041f2d25a19f8e"
+"sujets_cle": "b39718103af8041f2d25a19f8e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3083,7 +3233,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ab5719ea6af078a73"
+"sujets_cle": "b39718103ab5719ea6af078a73",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3112,7 +3264,9 @@
 "Armes à feu",
 "Possession"
 ],
-"sujets_cle": "b39718103a119cc007e79d1c74"
+"sujets_cle": "b39718103a119cc007e79d1c74",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3138,7 +3292,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a39b99c7a71a825ea"
+"sujets_cle": "b39718103a39b99c7a71a825ea",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3164,7 +3320,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a10e404e4dee3bea4"
+"sujets_cle": "b39718103a10e404e4dee3bea4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3316,7 +3474,9 @@
 "url": "https://www.canlii.org/en/qc/qcca/doc/2019/2019qcca858/2019qcca858.html"
 }
 ],
-"contexte": "Criminal and statutory offences — Sentencing — Denunciation and deterrence — Criminal Code, s. 718 — Did the judge give insufficient weight to denunciation and deterrence? — Use of a knife and objective gravity acknowledged — Remorse, intoxication and post‑offence conduct weighed — R. v. Lacasse standard on weighing factors applied — Appeal dismissed | Criminal and statutory offences — Sentencing "
+"contexte": "Criminal and statutory offences — Sentencing — Denunciation and deterrence — Criminal Code, s. 718 — Did the judge give insufficient weight to denunciation and deterrence? — Use of a knife and objective gravity acknowledged — Remorse, intoxication and post‑offence conduct weighed — R. v. Lacasse standard on weighing factors applied — Appeal dismissed | Criminal and statutory offences — Sentencing ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3371,7 +3531,9 @@
 "Appel",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a45c1f7bf8312f16e"
+"sujets_cle": "b39718103a45c1f7bf8312f16e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3428,7 +3590,9 @@
 "Diligence raisonnable",
 "Impossibilité d'agir"
 ],
-"sujets_cle": "b39718103a242ae95c72414692"
+"sujets_cle": "b39718103a242ae95c72414692",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3456,7 +3620,9 @@
 "Appel",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103a817ad89153623eb6"
+"sujets_cle": "b39718103a817ad89153623eb6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3488,7 +3654,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103a0347f8fd2e70922b"
+"sujets_cle": "b39718103a0347f8fd2e70922b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3622,7 +3790,9 @@
 "Légitime défense",
 "Erreur de droit / erreur provoquée par une personne en autorité"
 ],
-"sujets_cle": "b39718103a601eb4102f8a5b44"
+"sujets_cle": "b39718103a601eb4102f8a5b44",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3648,7 +3818,9 @@
 "Appel",
 "Enquête préliminaire"
 ],
-"sujets_cle": "b39718103a73238604ecc72a3d"
+"sujets_cle": "b39718103a73238604ecc72a3d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3729,13 +3901,32 @@
 "domaine": "criminel",
 "route": true,
 "sujets": [
+"Charte 7 (silence, justice fondamentale)",
 "Charte 10b) (droit à l'avocat)",
 "Facultés affaiblies (symptômes)",
+"Confessions",
 "Déclarations",
+"Crédibilité (W.(D.))",
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103aebd468dbc52d2ccc"
+"sujets_cle": "b39718103a7a9e0f205fde2427",
+"historique": [
+{
+"ref": "2015 QCCS 3691",
+"titre": "Plante c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs3691/2015qccs3691.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCS 3691",
+"titre": "Plante c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs3691/2015qccs3691.html"
+}
+],
+"contexte": "Droits et libertés — Droit au silence — Assistance d’un avocat — Déclaration auto-incriminante — Quatre mises en garde, consultation d’avocat — Les policiers devaient-ils préciser qu’elle n’avait pas à répondre au scénario de consommation? — R. c. Graetz cité — Absence d’obligation de sonder la compréhension des conseils — Caractère libre et volontaire retenu — Aucune erreur manifeste et détermina"
 },
 {
 "col": "decisions",
@@ -3817,7 +4008,9 @@
 "Appel",
 "Exhibitionnisme / actions indécentes (173-174)"
 ],
-"sujets_cle": "b39718103ae38dfd329696e670"
+"sujets_cle": "b39718103ae38dfd329696e670",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4064,7 +4257,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a91ee8f212e4077ad"
+"sujets_cle": "b39718103a91ee8f212e4077ad",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4090,7 +4285,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1d425933769cd4a1"
+"sujets_cle": "b39718103a1d425933769cd4a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4117,7 +4314,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a0b70eeaadb5abfa9"
+"sujets_cle": "b39718103a0b70eeaadb5abfa9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4316,7 +4515,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a4be9a4e7d898c9bf"
+"sujets_cle": "b39718103a4be9a4e7d898c9bf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4462,7 +4663,9 @@
 "url": "https://www.canlii.org/en/qc/qcca/doc/2016/2016qcca1655/2016qcca1655.html"
 }
 ],
-"contexte": "Criminal and statutory offences — Sentencing — Restitution orders — Whether inability to pay should preclude restitution for fraud — Priority of victims’ claims in fraud with breach of trust — Weight of rehabilitation versus compensation to victims — Application of R. v. Fitzgibbon and The Queen v. Zelensky — Criminal Code, s. 738 — Bankruptcy Act, s. 178(1)(e) — Appeal allowed and restitution ord"
+"contexte": "Criminal and statutory offences — Sentencing — Restitution orders — Whether inability to pay should preclude restitution for fraud — Priority of victims’ claims in fraud with breach of trust — Weight of rehabilitation versus compensation to victims — Application of R. v. Fitzgibbon and The Queen v. Zelensky — Criminal Code, s. 738 — Bankruptcy Act, s. 178(1)(e) — Appeal allowed and restitution ord",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4487,7 +4690,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103afe145fb719cdb827"
+"sujets_cle": "b39718103afe145fb719cdb827",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4513,7 +4718,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a43d9f0ce1b9fc470"
+"sujets_cle": "b39718103a43d9f0ce1b9fc470",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4540,7 +4747,9 @@
 "Jury",
 "Possession"
 ],
-"sujets_cle": "b39718103a0fcc268b2f4c05e4"
+"sujets_cle": "b39718103a0fcc268b2f4c05e4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4567,7 +4776,9 @@
 "Jury",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a10e74da74af1cb43"
+"sujets_cle": "b39718103a10e74da74af1cb43",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

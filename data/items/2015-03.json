@@ -312,9 +312,54 @@
 "route": false,
 "sujets": [
 "Appel",
-"Participation, complot, tentative"
+"Possession",
+"Participation, complot, tentative",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a58bbaa3f933be2d7"
+"sujets_cle": "b39718103aba1f73a156b409da",
+"historique": [
+{
+"ref": "2015 QCCA 515",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca515/2015qcca515.html"
+},
+{
+"ref": "2014 QCCQ 8890",
+"titre": "R. c. Chun",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8890/2014qccq8890.html"
+},
+{
+"ref": "2015 QCCQ 2029",
+"titre": "R. c. Chun",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq2029/2015qccq2029.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 8890",
+"titre": "R. c. Chun",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8890/2014qccq8890.html"
+},
+{
+"ref": "2015 QCCA 515",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca515/2015qcca515.html"
+},
+{
+"ref": "2015 QCCQ 2029",
+"titre": "R. c. Chun",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq2029/2015qccq2029.html"
+}
+],
+"suites": [
+{
+"ref": "2015 QCCA 1021",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2015/2015qcca1021/2015qcca1021.html"
+}
+],
+"contexte": "Criminal and statutory offences — Money-laundering — CDSA s. 9, Criminal Code s. 462.31 — Whether accused used, sent or transported proceeds of drug crimes — Intention to convert or conceal established — Knowledge or wilful blindness proved by circumstantial evidence and common sense inference — Numerous transactions through exchange bureaux and transfers to Cambodia — Counts 1 and 2 proved — Guil — Procédure — Appels — Prorogation du délai d’appel — Pouvoir de proroger en matière criminelle — Règles de la Cour d’appel du Québec en matière criminelle, art. 21, art. 36(2) — La Cour pouvait-elle proroger un délai expiré pour permettre le dépôt d’un avis d’appel amendé? — Irrégularité procédurale traitée — Discrétion exercée de manière favorable — Prorogation accordée | Infractions criminelles e — Criminal and statutory offences — Sentencing — Proportionality and denunciation — Fit sentence for large-scale money-laundering and possession of proceeds? — Exceptional gravity, sustained and complex campaign over four years, more than $100,000,000 — Denunciation and deterrence paramount, parity with Tran and Nicolucci — Maximum viable, eight-year concurrent terms on core counts, lesser cou"
 },
 {
 "col": "decisions",
@@ -392,7 +437,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5250cd3ef6293b99"
+"sujets_cle": "b39718103a5250cd3ef6293b99",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -449,7 +496,9 @@
 "Légitime défense",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ae150b7b3d7c9013b"
+"sujets_cle": "b39718103ae150b7b3d7c9013b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -681,7 +730,9 @@
 "Récusation",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a6f0eb45272b8e0f1"
+"sujets_cle": "b39718103a6f0eb45272b8e0f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -788,7 +839,9 @@
 "Erreur de fait",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a13ab05305cdfe311"
+"sujets_cle": "b39718103a13ab05305cdfe311",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -815,7 +868,9 @@
 "Diligence raisonnable",
 "Vol"
 ],
-"sujets_cle": "b39718103ac365419e109b0038"
+"sujets_cle": "b39718103ac365419e109b0038",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1068,7 +1123,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa685b4168930591e"
+"sujets_cle": "b39718103aa685b4168930591e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1096,7 +1153,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1cd1ef715988f195"
+"sujets_cle": "b39718103a1cd1ef715988f195",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1123,7 +1182,9 @@
 "Drogue",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103af72e36086316df87"
+"sujets_cle": "b39718103af72e36086316df87",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1151,7 +1212,9 @@
 "Homicide / meurtre",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa22df70b7898787e"
+"sujets_cle": "b39718103aa22df70b7898787e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1235,7 +1298,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a011c2c44be0ceff8"
+"sujets_cle": "b39718103a011c2c44be0ceff8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1265,7 +1330,9 @@
 "Voies de fait",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a90c0320bc7b1de75"
+"sujets_cle": "b39718103a90c0320bc7b1de75",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1544,7 +1611,9 @@
 "Appel",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103af1fcfd2be4869e1a"
+"sujets_cle": "b39718103af1fcfd2be4869e1a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1569,7 +1638,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeafaab0511301b2e"
+"sujets_cle": "b39718103aeafaab0511301b2e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1595,7 +1666,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a7688dc07f0bc9b79"
+"sujets_cle": "b39718103a7688dc07f0bc9b79",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1621,7 +1694,9 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Appel"
 ],
-"sujets_cle": "b39718103a2669707652ebd906"
+"sujets_cle": "b39718103a2669707652ebd906",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1647,7 +1722,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a615f8e4374b2d6c2"
+"sujets_cle": "b39718103a615f8e4374b2d6c2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1890,7 +1967,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a859c7693e515b8d7"
+"sujets_cle": "b39718103a859c7693e515b8d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1918,7 +1997,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ac64207f849a44609"
+"sujets_cle": "b39718103ac64207f849a44609",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1945,7 +2026,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3883f2243f2a17c9"
+"sujets_cle": "b39718103a3883f2243f2a17c9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2159,7 +2242,20 @@
 "Possession",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a28df5605c68001d3"
+"sujets_cle": "b39718103a28df5605c68001d3",
+"suites": [
+{
+"ref": "2015 QCCA 1021",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2015/2015qcca1021/2015qcca1021.html"
+},
+{
+"ref": "2015 QCCA 590",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2015/2015qcca590/2015qcca590.html"
+}
+],
+"contexte": "Procedure — Release pending appeal — Criminal Code, s. 679(3)(a) — Whether appeal is not frivolous — Grounds concerning money laundering and related tax offences assessed — Low threshold of “not frivolous” applied — Allegations considered serious at this stage — Appeals on all counts meet s. 679(3)(a) threshold — Motion dismissed | Procedure — Release pending appeal — Criminal Code, s. 679(3)(b) — — Procedure — Criminal appeals — Forfeiture orders — Whether an order of forfeiture is suspended automatically upon notice of appeal against conviction — Criminal Code, s. 689 interpreted in relation to s. 462.45 — Potentially definitive impact of forfeiture considered — Automatic suspension found to arise by operation of law — Execution stayed | Procedure — Stays pending appeal — Discretionary susp"
 },
 {
 "col": "decisions",
@@ -2186,7 +2282,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a11fb10ca6e619434"
+"sujets_cle": "b39718103a11fb10ca6e619434",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2211,7 +2309,22 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaddafc34a99927e7"
+"sujets_cle": "b39718103aaddafc34a99927e7",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2015 QCCA 1021",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2015/2015qcca1021/2015qcca1021.html"
+},
+{
+"ref": "2015 QCCA 590",
+"titre": "Chun c. R.",
+"url": "https://www.canlii.org/en/qc/qcca/doc/2015/2015qcca590/2015qcca590.html"
+}
+],
+"contexte": "Procedure — Release pending appeal — Criminal Code, s. 679(3)(a) — Whether appeal is not frivolous — Grounds concerning money laundering and related tax offences assessed — Low threshold of “not frivolous” applied — Allegations considered serious at this stage — Appeals on all counts meet s. 679(3)(a) threshold — Motion dismissed | Procedure — Release pending appeal — Criminal Code, s. 679(3)(b) — — Procedure — Criminal appeals — Forfeiture orders — Whether an order of forfeiture is suspended automatically upon notice of appeal against conviction — Criminal Code, s. 689 interpreted in relation to s. 462.45 — Potentially definitive impact of forfeiture considered — Automatic suspension found to arise by operation of law — Execution stayed | Procedure — Stays pending appeal — Discretionary susp"
 },
 {
 "col": "decisions",
@@ -2239,7 +2352,9 @@
 "Jury",
 "Entrave"
 ],
-"sujets_cle": "b39718103ab7e945e1e2ce3bb5"
+"sujets_cle": "b39718103ab7e945e1e2ce3bb5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2266,7 +2381,9 @@
 "LSJPA (adolescents)",
 "Consentement"
 ],
-"sujets_cle": "b39718103a67260831392bd79b"
+"sujets_cle": "b39718103a67260831392bd79b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2322,7 +2439,9 @@
 "Cellulaire au volant",
 "Appel"
 ],
-"sujets_cle": "b39718103a72c4f45398ecf67c"
+"sujets_cle": "b39718103a72c4f45398ecf67c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2545,7 +2664,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a394074b97b4513c6"
+"sujets_cle": "b39718103a394074b97b4513c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2601,7 +2722,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a936a3ba7ada12869"
+"sujets_cle": "b39718103a936a3ba7ada12869",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2798,7 +2921,9 @@
 "Dossiers de tiers (O'Connor/Mills)",
 "Appel"
 ],
-"sujets_cle": "b39718103a37cc74361eeaee6a"
+"sujets_cle": "b39718103a37cc74361eeaee6a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2823,7 +2948,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a07905c24488a4778"
+"sujets_cle": "b39718103a07905c24488a4778",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2851,7 +2978,9 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103acda9c671d7e30075"
+"sujets_cle": "b39718103acda9c671d7e30075",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2879,9 +3008,26 @@
 "Crédibilité (W.(D.))",
 "Appel",
 "Arrêt des procédures",
-"Entrave"
+"Entrave",
+"Consentement"
 ],
-"sujets_cle": "b39718103a033a78d062a92f1b"
+"sujets_cle": "b39718103ae4f49dbdb42cb6a8",
+"historique": [
+{
+"ref": "2014 QCCA 1981",
+"titre": "Sabtaoui c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1981/2014qcca1981.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1981",
+"titre": "Sabtaoui c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1981/2014qcca1981.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Code criminel, art. 839(1)a) — Critères de permission — La Cour devait-elle accorder la permission d’interjeter appel d’une décision de la Cour supérieure? — Substitution alléguée de l’appréciation des faits — Mention d’une autre affaire jugée inappropriée — Dispense de mémoire sur consentement — Rôle et échéancier d’audience fixés — Permission"
 },
 {
 "col": "decisions",
@@ -2907,7 +3053,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a22137730843b2487"
+"sujets_cle": "b39718103a22137730843b2487",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2936,7 +3084,9 @@
 "Jury",
 "Drogue"
 ],
-"sujets_cle": "b39718103afd2864aa074591e2"
+"sujets_cle": "b39718103afd2864aa074591e2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2970,7 +3120,9 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ac89953fcb83ae2f8"
+"sujets_cle": "b39718103ac89953fcb83ae2f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3001,7 +3153,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a15625eead5146c23"
+"sujets_cle": "b39718103a15625eead5146c23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3111,7 +3265,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103accd20acc3c699165"
+"sujets_cle": "b39718103accd20acc3c699165",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3179,7 +3335,9 @@
 "Consentement",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103a9d850ad65a02a1eb"
+"sujets_cle": "b39718103a9d850ad65a02a1eb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3295,7 +3453,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1730/2017qcca1730.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels — Verdicts — Négligence criminelle — La preuve établit-elle l’actus reus et la faute? — Code criminel, art. 219, 220, 221 — Conduite objectivement dangereuse, hutte de sudation intrinsèquement risquée — Norme de l’écart marqué et important rappelée — Aucune erreur manifeste du juge du procès — Appels entendus conjointement — Appels rejetés | Infra"
+"contexte": "Infractions criminelles et réglementaires — Appels — Verdicts — Négligence criminelle — La preuve établit-elle l’actus reus et la faute? — Code criminel, art. 219, 220, 221 — Conduite objectivement dangereuse, hutte de sudation intrinsèquement risquée — Norme de l’écart marqué et important rappelée — Aucune erreur manifeste du juge du procès — Appels entendus conjointement — Appels rejetés | Infra",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3320,7 +3480,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeb7d29783297f968"
+"sujets_cle": "b39718103aeb7d29783297f968",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3348,7 +3510,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a4c184eda99907a7a"
+"sujets_cle": "b39718103a4c184eda99907a7a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3465,7 +3629,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a6d5db4858b886603"
+"sujets_cle": "b39718103a6d5db4858b886603",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3494,7 +3660,9 @@
 "Drogue",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ad2f155d935bf6297"
+"sujets_cle": "b39718103ad2f155d935bf6297",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3703,7 +3871,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a592115893ca06a2d"
+"sujets_cle": "b39718103a592115893ca06a2d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3729,7 +3899,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0dde6d50c0c7b539"
+"sujets_cle": "b39718103a0dde6d50c0c7b539",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3754,7 +3926,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9075ff6fabdb40f1"
+"sujets_cle": "b39718103a9075ff6fabdb40f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3780,7 +3954,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103aad89e00e5386c759"
+"sujets_cle": "b39718103aad89e00e5386c759",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3808,7 +3984,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a3773cd8d87b3027f"
+"sujets_cle": "b39718103a3773cd8d87b3027f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3979,7 +4157,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a310bdb7abce9606d"
+"sujets_cle": "b39718103a310bdb7abce9606d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4008,7 +4188,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103a14ce43a5bcaad9be"
+"sujets_cle": "b39718103a14ce43a5bcaad9be",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4093,7 +4275,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103aac0189cde4ec1423"
+"sujets_cle": "b39718103aac0189cde4ec1423",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4118,7 +4302,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a45e6fa013d3e3192"
+"sujets_cle": "b39718103a45e6fa013d3e3192",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4203,7 +4389,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a99508ef82b7e1fdf"
+"sujets_cle": "b39718103a99508ef82b7e1fdf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4231,7 +4419,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a050d956890e3baec"
+"sujets_cle": "b39718103a050d956890e3baec",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4283,7 +4473,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a34bcf2be2c39049c"
+"sujets_cle": "b39718103a34bcf2be2c39049c",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

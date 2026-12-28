@@ -58,13 +58,73 @@
 "Identification",
 "ADN",
 "Chaîne de possession",
+"Crédibilité (W.(D.))",
 "Communication de la preuve (Stinchcombe)",
 "Appel",
 "Arrêt des procédures",
 "Jury",
-"Possession"
+"Alibi",
+"Possession",
+"Vol",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a7bd4260a8278ff99"
+"sujets_cle": "b39718103a9b842f026d28972b",
+"historique": [
+{
+"ref": "2012 QCCS 1025",
+"titre": "R. c. Simard",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs1025/2012qccs1025.html"
+},
+{
+"ref": "2013 QCCA 2238",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2238/2013qcca2238.html"
+},
+{
+"ref": "2014 QCCA 1689",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1689/2014qcca1689.html"
+},
+{
+"ref": "2012 QCCS 1484",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs1484/2012qccs1484.html"
+},
+{
+"ref": "2012 QCCS 5589",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs5589/2012qccs5589.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCS 1025",
+"titre": "R. c. Simard",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs1025/2012qccs1025.html"
+},
+{
+"ref": "2012 QCCS 1484",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs1484/2012qccs1484.html"
+},
+{
+"ref": "2012 QCCS 5589",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs5589/2012qccs5589.html"
+},
+{
+"ref": "2013 QCCA 2238",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2238/2013qcca2238.html"
+},
+{
+"ref": "2014 QCCA 1689",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1689/2014qcca1689.html"
+}
+],
+"contexte": "Droits et libertés — Charte canadienne — Fouilles, perquisitions et saisies — Art. 8 — Autorisation de prélèvement sous l’art. 487.055 C.cr. — La saisie d’un échantillon pour la Banque nationale est‑elle abusive? — Objet d’identification confirmé, garanties encadrées — Référence à R. c. Rodgers, finalité d’identification — Respect de la Charte démontré — Requête rejetée | Infractions criminelles e — Infractions criminelles et réglementaires — Moyens préliminaires — Arrêt des procédures — Destruction de documents d’un tiers — Délai pré-inculpatoire examiné — Portée du mandat ADN considérée (Code criminel, art. 487.05) — L’arrêt des procédures s’impose-t-il en raison du préjudice allégué? — Contexte de vol qualifié, séquestration — Lien causal avec le préjudice non démontré — Requête en arrêt d — Preuve — Antécédents judiciaires — Requête de type Corbett — Pouvoir discrétionnaire du juge du procès — Faut-il retrancher des condamnations antérieures similaires aux accusations actuelles? — R. c. Corbett appliqué — Tremblay c. R. et Charrette c. R. considérés — Limitation du contre-interrogatoire pour atteinte disproportionnée à la crédibilité — Condamnations de 1973, 1994 et 2000 écarté"
 },
 {
 "col": "decisions",
@@ -190,7 +250,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca1937/2016qcca1937.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels — Interdiction de conduire — Conduite pendant une interdiction, par. 259(4)a) C.cr. — Portée de l’ordonnance de prohibition, par. 259(1) C.cr. — Interception fondée sur le Code de la sécurité routière, art. 424 — Les éléments de l’infraction étaient-ils établis? — Arrestation justifiée après vérification du permis — Verdict de culpabilité maintenu"
+"contexte": "Infractions criminelles et réglementaires — Appels — Interdiction de conduire — Conduite pendant une interdiction, par. 259(4)a) C.cr. — Portée de l’ordonnance de prohibition, par. 259(1) C.cr. — Interception fondée sur le Code de la sécurité routière, art. 424 — Les éléments de l’infraction étaient-ils établis? — Arrestation justifiée après vérification du permis — Verdict de culpabilité maintenu",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -215,7 +277,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8c74eff4399a6f67"
+"sujets_cle": "b39718103a8c74eff4399a6f67",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -247,7 +311,23 @@
 "Voies de fait",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103a819f2806307a009b"
+"sujets_cle": "b39718103a086bf4baf9ad06bd",
+"historique": [
+{
+"ref": "2014 QCCA 1143",
+"titre": "R. c. Simpson",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1143/2014qcca1143.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1143",
+"titre": "R. c. Simpson",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1143/2014qcca1143.html"
+}
+],
+"contexte": "verdicts of acquittal — policemen — beyond a reasonable doubt — color — lateness"
 },
 {
 "col": "decisions",
@@ -336,7 +416,9 @@
 "Crédit pour détention présentencielle",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103af16ab210b989cd05"
+"sujets_cle": "b39718103af16ab210b989cd05",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -366,7 +448,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a2fe4de5df839f3f0"
+"sujets_cle": "b39718103a2fe4de5df839f3f0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -424,7 +508,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a84e535bb156b4f7f"
+"sujets_cle": "b39718103a84e535bb156b4f7f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -451,7 +537,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aabca48e73e99fb5f"
+"sujets_cle": "b39718103aabca48e73e99fb5f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -481,7 +569,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a4de9632e6f4c5043"
+"sujets_cle": "b39718103a4de9632e6f4c5043",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -510,7 +600,9 @@
 "Légitime défense",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a2f1a0f8941387882"
+"sujets_cle": "b39718103a2f1a0f8941387882",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -538,7 +630,9 @@
 "Légitime défense",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ae28e52996754256d"
+"sujets_cle": "b39718103ae28e52996754256d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -597,7 +691,9 @@
 "Détention pour fins d'enquête",
 "Appel"
 ],
-"sujets_cle": "b39718103a162a422c259a2599"
+"sujets_cle": "b39718103a162a422c259a2599",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -655,7 +751,9 @@
 "Possession",
 "Fraude"
 ],
-"sujets_cle": "b39718103a06e493dfb72c41eb"
+"sujets_cle": "b39718103a06e493dfb72c41eb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -681,7 +779,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a61b17667340ef641"
+"sujets_cle": "b39718103a61b17667340ef641",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -865,7 +965,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103abcc5328a52c0ce2b"
+"sujets_cle": "b39718103abcc5328a52c0ce2b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -903,7 +1005,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca2067/2016qcca2067.html"
 }
 ],
-"contexte": "Droits et libertés — Délais déraisonnables — Charte, art. 11b) — Application transitoire de Jordan — Calcul des délais, déductions liées à la défense — Grève des procureurs du DPCP considérée circonstance exceptionnelle — Le plafond de Jordan était-il dépassé et la présomption non réfutée? — Référence à R. c. Jordan, R. c. Morin, R. c. Rahey — Arrêt des procédures refusé | Preuve — Charge de la pr — Procédure — Appel criminel — Mise en liberté pendant l’instance — Code criminel, al. 679(1)c), par. 679(3) — La demande d’autorisation d’appel est-elle futile? — Engagement de se livrer et intérêt public évalués — Demande non contestée — Critères satisfaits au vu du dossier d’appel et de la conduite du requérant — Mise en liberté ordonnée | Infractions criminelles et réglementaires — Appel — Compé"
+"contexte": "Droits et libertés — Délais déraisonnables — Charte, art. 11b) — Application transitoire de Jordan — Calcul des délais, déductions liées à la défense — Grève des procureurs du DPCP considérée circonstance exceptionnelle — Le plafond de Jordan était-il dépassé et la présomption non réfutée? — Référence à R. c. Jordan, R. c. Morin, R. c. Rahey — Arrêt des procédures refusé | Preuve — Charge de la pr — Procédure — Appel criminel — Mise en liberté pendant l’instance — Code criminel, al. 679(1)c), par. 679(3) — La demande d’autorisation d’appel est-elle futile? — Engagement de se livrer et intérêt public évalués — Demande non contestée — Critères satisfaits au vu du dossier d’appel et de la conduite du requérant — Mise en liberté ordonnée | Infractions criminelles et réglementaires — Appel — Compé",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -928,7 +1032,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2375520470216d11"
+"sujets_cle": "b39718103a2375520470216d11",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -955,7 +1061,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a9ccc15652484f85e"
+"sujets_cle": "b39718103a9ccc15652484f85e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1035,7 +1143,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a74b9a12583f0d2a2"
+"sujets_cle": "b39718103a74b9a12583f0d2a2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1090,7 +1200,9 @@
 "Automatisme",
 "Non-responsabilité criminelle (troubles mentaux)"
 ],
-"sujets_cle": "b39718103a09e51d87fe3b0ace"
+"sujets_cle": "b39718103a09e51d87fe3b0ace",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1175,7 +1287,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aadcd5a4e43e8f693"
+"sujets_cle": "b39718103aadcd5a4e43e8f693",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1204,7 +1318,9 @@
 "Appel",
 "Intoxication / intoxication extrême"
 ],
-"sujets_cle": "b39718103a8a90491ee2a66fbf"
+"sujets_cle": "b39718103a8a90491ee2a66fbf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1532,7 +1648,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa30b86e87edaeb7d"
+"sujets_cle": "b39718103aa30b86e87edaeb7d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1832,7 +1950,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a101597b22c8a1b5d"
+"sujets_cle": "b39718103a101597b22c8a1b5d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1858,7 +1978,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103af62cad7f43a80078"
+"sujets_cle": "b39718103af62cad7f43a80078",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1887,7 +2009,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ad2a5845121cac3f1"
+"sujets_cle": "b39718103ad2a5845121cac3f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2026,7 +2150,9 @@
 "Sentence – conduite dangereuse",
 "Sentence – délit de fuite"
 ],
-"sujets_cle": "b39718103af64ff2b54583e118"
+"sujets_cle": "b39718103af64ff2b54583e118",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2105,7 +2231,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5816480847b4210f"
+"sujets_cle": "b39718103a5816480847b4210f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2130,7 +2258,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae91ae34e1d950d71"
+"sujets_cle": "b39718103ae91ae34e1d950d71",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2157,7 +2287,9 @@
 "Appel",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a29d2899ca796168e"
+"sujets_cle": "b39718103a29d2899ca796168e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2184,7 +2316,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad277e85798e4f2db"
+"sujets_cle": "b39718103ad277e85798e4f2db",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2210,7 +2344,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a34c3d8a6c907f00c"
+"sujets_cle": "b39718103a34c3d8a6c907f00c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2238,7 +2374,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad985ed8217bfc35d"
+"sujets_cle": "b39718103ad985ed8217bfc35d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2266,7 +2404,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a2e5ec68842abe917"
+"sujets_cle": "b39718103a2e5ec68842abe917",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2436,7 +2576,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a791a0cc31842a930"
+"sujets_cle": "b39718103a791a0cc31842a930",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2541,7 +2683,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0f94eb344ebccf6b"
+"sujets_cle": "b39718103a0f94eb344ebccf6b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2616,7 +2760,9 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2016/2016csc6/2016csc6.html"
 }
 ],
-"contexte": "Droits et libertés — Charte des droits — Réparation — Charte canadienne des droits et libertés, art. 24(2) — Exclusion d’éléments de preuve — Mise en balance des facteurs pertinents — La mise en balance milite-t-elle en faveur de l’exclusion de la preuve ? — Détention de l’accusé par les policiers illégale — Pourvoi rejeté | Constitution — Charte des droits — Détention arbitraire — Charte canadien"
+"contexte": "Droits et libertés — Charte des droits — Réparation — Charte canadienne des droits et libertés, art. 24(2) — Exclusion d’éléments de preuve — Mise en balance des facteurs pertinents — La mise en balance milite-t-elle en faveur de l’exclusion de la preuve ? — Détention de l’accusé par les policiers illégale — Pourvoi rejeté | Constitution — Charte des droits — Détention arbitraire — Charte canadien",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2676,7 +2822,9 @@
 "Appel",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103abc4dcad74167e4ef"
+"sujets_cle": "b39718103abc4dcad74167e4ef",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2701,7 +2849,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a40ec8cc7e27fb1be"
+"sujets_cle": "b39718103a40ec8cc7e27fb1be",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2727,7 +2877,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1c35f0b557d20862"
+"sujets_cle": "b39718103a1c35f0b557d20862",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2752,7 +2904,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3ba2fa94c9b55ed3"
+"sujets_cle": "b39718103a3ba2fa94c9b55ed3",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

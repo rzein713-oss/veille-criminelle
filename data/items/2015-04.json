@@ -132,7 +132,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0dfe84c93205d00d"
+"sujets_cle": "b39718103a0dfe84c93205d00d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -157,7 +159,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4683a59852bf324e"
+"sujets_cle": "b39718103a4683a59852bf324e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -389,7 +393,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ab1b5d170a427e7be"
+"sujets_cle": "b39718103ab1b5d170a427e7be",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -416,7 +422,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103aaa5d02bd82549fc3"
+"sujets_cle": "b39718103aaa5d02bd82549fc3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -445,7 +453,17 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af1c2eec943838320"
+"sujets_cle": "b39718103af1c2eec943838320",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2015 QCCA 1775",
+"titre": "Beaudoin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1775/2015qcca1775.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Production de cannabis — Facteurs aggravants et atténuants — art. 718, 718.1 C.cr. — Le juge a-t-il correctement exercé sa discrétion en privilégiant dénonciation et dissuasion? — R. c. Nasogaluak appliqué — Nombre de plants, sophistication, antécédent considérés — Emprisonnement avec sursis écarté — Appel rejeté | Infractions"
 },
 {
 "col": "decisions",
@@ -472,7 +490,17 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a4febb264489716fb"
+"sujets_cle": "b39718103a4febb264489716fb",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2015 QCCA 989",
+"titre": "Lacroix c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca989/2015qcca989.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Critères de l’art. 839 du Code criminel — Une permission d’appeler peut-elle être accordée sans véritable question de droit? — Référence à Bouchard c. R., R. c. Lebel, R. c. Huneault, Singh c. R. — Demande ne révélant aucune circonstance particulière ni motif suffisant — Permission d’appeler refusée | Procédure — Appels criminels — Questions de"
 },
 {
 "col": "decisions",
@@ -614,7 +642,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abad4628332db6313"
+"sujets_cle": "b39718103abad4628332db6313",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -639,7 +669,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae6b35befc80dbebf"
+"sujets_cle": "b39718103ae6b35befc80dbebf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -664,7 +696,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a029d1818cf6bdc11"
+"sujets_cle": "b39718103a029d1818cf6bdc11",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -856,7 +890,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a066c3640ba80eacd"
+"sujets_cle": "b39718103a066c3640ba80eacd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -882,7 +918,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103affe5720599e13d0c"
+"sujets_cle": "b39718103affe5720599e13d0c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -906,14 +944,32 @@
 "route": false,
 "sujets": [
 "Enquête caution",
+"Crédibilité (W.(D.))",
 "Appel",
+"Consentement",
 "Fraude",
 "Participation, complot, tentative",
 "Peine (principes)",
 "Sursis",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103a5064b24637d7710c"
+"sujets_cle": "b39718103a770c614172e85c12",
+"historique": [
+{
+"ref": "2015 QCCA 377",
+"titre": "Ortenza c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca377/2015qcca377.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 377",
+"titre": "Ortenza c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca377/2015qcca377.html"
+}
+],
+"contexte": "Procédure — Appels — Gestion de l’instance — Autorisation d’en appeler de la peine — Art. 675(1)b) — Règles de la Cour d’appel du Québec en matière criminelle, règles 56 à 60 — Documentation substitutive au mémoire et échéancier — L’autorisation d’appel de la peine peut-elle être accordée sur consentement et sans mémoire? — Affaire portée au rôle, dépôt des documents ordonné — Permission accordée "
 },
 {
 "col": "decisions",
@@ -936,17 +992,50 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 7 (silence, justice fondamentale)",
+"Charte 24(2) (exclusion de la preuve)",
+"Enquête caution",
+"Détention",
 "Provocation policière",
 "Confessions",
 "Crédibilité (W.(D.))",
 "Faits similaires / preuve de caractère",
+"Expert",
 "Appel",
 "Arrêt des procédures",
 "Jury",
 "Provocation policière (piège)",
-"Homicide / meurtre"
+"Menaces",
+"Homicide / meurtre",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a646ed0579b0e33f8"
+"sujets_cle": "b39718103ac1bc095ec0afe562",
+"historique": [
+{
+"ref": "2013 QCCA 834",
+"titre": "Perreault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca834/2013qcca834.html"
+},
+{
+"ref": "2010 QCCA 1399",
+"titre": "R. c. Perreault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca1399/2010qcca1399.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCA 1399",
+"titre": "R. c. Perreault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca1399/2010qcca1399.html"
+},
+{
+"ref": "2013 QCCA 834",
+"titre": "Perreault c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca834/2013qcca834.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté provisoire — Protection du public — Al. 515(10)b) C.cr., fardeau inversé de l’art. 522(2) C.cr. — La détention est-elle nécessaire eu égard à la probabilité marquée de dangerosité? — Facteurs R. c. Rondeau appliqués — Enthousiasme à commettre des actes violents — Cautions insuffisantes — Ordonnance de mise en liberté révisée — Détention o — Infractions criminelles et réglementaires — Appel criminel — Meurtre au premier degré — Norme d’intervention en appel — Le verdict s’inscrit-il parmi ceux qu’un jury bien instruit pouvait raisonnablement rendre? — Réexamen global du dossier, poids des aveux et de l’expertise — Code criminel, art. 686(1)a)i) — R. c. Yebes appliqué — R. c. Burke rappelé — Pourvoi rejeté | Preuve — Aveux extrajudicia"
 },
 {
 "col": "decisions",
@@ -1027,7 +1116,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a18bf5a99a383777e"
+"sujets_cle": "b39718103a18bf5a99a383777e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1052,9 +1143,28 @@
 "sujets": [
 "Crédibilité (W.(D.))",
 "Appel",
-"Agression sexuelle"
+"Consentement",
+"Agression sexuelle",
+"Peine (principes)",
+"Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a560c8a015ddc541d"
+"sujets_cle": "b39718103aeffea5a2a19c5a5e",
+"historique": [
+{
+"ref": "2011 QCCA 35",
+"titre": "Takri c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca35/2011qcca35.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCA 35",
+"titre": "Takri c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca35/2011qcca35.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Agression sexuelle — Détermination du consentement — Motifs de première instance jugés insuffisants — Évaluation globale du verdict de culpabilité — La présomption d’innocence a-t-elle été protégée adéquatement? — Référence à R. c. Sheppard pour l’obligation de motiver — Défaut d’appliquer correctement R. c. W. (D) relevé — Déclaration de culpab"
 },
 {
 "col": "decisions",
@@ -1245,7 +1355,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a157a037623e70dee"
+"sujets_cle": "b39718103a157a037623e70dee",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1271,7 +1383,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a4cf28519a0394a08"
+"sujets_cle": "b39718103a4cf28519a0394a08",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1296,7 +1410,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5d68f5637a874e20"
+"sujets_cle": "b39718103a5d68f5637a874e20",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1319,6 +1435,7 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 10a) (information des motifs)",
 "Déclarations",
 "Crédibilité (W.(D.))",
 "Voir-dire",
@@ -1327,7 +1444,23 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a432e6046194c9e04"
+"sujets_cle": "b39718103ac6be28f23f2c1653",
+"historique": [
+{
+"ref": "2013 QCCA 557",
+"titre": "Keyzer c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca557/2013qcca557.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 557",
+"titre": "Keyzer c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca557/2013qcca557.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Procédure hybride, avis d’appel et requête — Code criminel, art. 675(1)a) — Quels moyens exigent une autorisation en appel criminel? — Questions de droit procédant de plano, autres moyens soumis à permission — Nouvelle inscription en appel ordonnée — Gestion des moyens 9 a), b), c) ii), 10 a), b) précisée — Demandes partiellement rejetées | Pro"
 },
 {
 "col": "decisions",
@@ -1352,7 +1485,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9a037ad6f2e549c5"
+"sujets_cle": "b39718103a9a037ad6f2e549c5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1379,7 +1514,9 @@
 "Appel",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103addaa83511c6a4942"
+"sujets_cle": "b39718103addaa83511c6a4942",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1407,7 +1544,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103ab26d75acd93a89f6"
+"sujets_cle": "b39718103ab26d75acd93a89f6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1583,7 +1722,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a5e714f9cdcfdfce5"
+"sujets_cle": "b39718103a5e714f9cdcfdfce5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1609,7 +1750,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1e98e03b6c4d140b"
+"sujets_cle": "b39718103a1e98e03b6c4d140b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1636,7 +1779,9 @@
 "Appel",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a4f5a18b9dfff396f"
+"sujets_cle": "b39718103a4f5a18b9dfff396f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1663,7 +1808,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad27a1d56cec3eba5"
+"sujets_cle": "b39718103ad27a1d56cec3eba5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1850,7 +1997,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a60dadd134ed676fd"
+"sujets_cle": "b39718103a60dadd134ed676fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1904,7 +2053,9 @@
 "Refus (ADA, échantillons)",
 "Appel"
 ],
-"sujets_cle": "b39718103a8d8ebbe1bd5e275d"
+"sujets_cle": "b39718103a8d8ebbe1bd5e275d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2041,7 +2192,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103af60fed7f5e9ef93a"
+"sujets_cle": "b39718103af60fed7f5e9ef93a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2069,7 +2222,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103aebb678b256df6afd"
+"sujets_cle": "b39718103aebb678b256df6afd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2093,12 +2248,34 @@
 "route": false,
 "sujets": [
 "Identification",
+"ADN",
+"Déclarations",
 "Crédibilité (W.(D.))",
 "Preuve vidéo et numérique",
+"Expert",
 "Appel",
+"Armes à feu",
+"Homicide / meurtre",
+"Vol",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a0118701b9028ac2b"
+"sujets_cle": "b39718103a2302e3c388d610aa",
+"historique": [
+{
+"ref": "2012 QCCQ 20897",
+"titre": "R. c. Marcellus",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq20897/2012qccq20897.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCQ 20897",
+"titre": "R. c. Marcellus",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq20897/2012qccq20897.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Vol qualifié et armes à feu — Éléments constitutifs — Les éléments matériels et intentionnels des chefs sont-ils prouvés? — Code criminel, art. 2, art. 84 — Tentative de meurtre, intention spécifique non établie — Complot inféré de la synchronisation et échanges de messages — Culpabilité établie pour les chefs 1, 2, 4 et 5 — Acquittement pour le chef 3 |"
 },
 {
 "col": "decisions",
@@ -2126,7 +2303,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103a11a46722d00cc973"
+"sujets_cle": "b39718103a11a46722d00cc973",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2155,7 +2334,9 @@
 "Non-responsabilité criminelle (troubles mentaux)",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103adbe93951769c2d48"
+"sujets_cle": "b39718103adbe93951769c2d48",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2181,7 +2362,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af4327f1629e7d941"
+"sujets_cle": "b39718103af4327f1629e7d941",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2210,7 +2393,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103ac441b7b6319e2df7"
+"sujets_cle": "b39718103ac441b7b6319e2df7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2331,7 +2516,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a5bb77e9a106d09ba"
+"sujets_cle": "b39718103a5bb77e9a106d09ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2358,7 +2545,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a7b10ed988f849424"
+"sujets_cle": "b39718103a7b10ed988f849424",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2389,7 +2578,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a13ee7c0883430774"
+"sujets_cle": "b39718103a13ee7c0883430774",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2443,7 +2634,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aed793631ea43c997"
+"sujets_cle": "b39718103aed793631ea43c997",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2479,7 +2672,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca356/2016qcca356.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Conduite avec capacités affaiblies causant la mort et des lésions — Peine manifestement non indiquée? — Facteurs aggravants distingués des éléments constitutifs — Paré c. R. et Silbande c. R. considérés — R. c. Nasogaluak, R. c. Proulx, R. c. M.(C.A.) rappelés — Peine sévère maintenue, ordonnance d’interdiction ajustée — Appel accueilli en parti"
+"contexte": "Infractions criminelles et réglementaires — Peines — Conduite avec capacités affaiblies causant la mort et des lésions — Peine manifestement non indiquée? — Facteurs aggravants distingués des éléments constitutifs — Paré c. R. et Silbande c. R. considérés — R. c. Nasogaluak, R. c. Proulx, R. c. M.(C.A.) rappelés — Peine sévère maintenue, ordonnance d’interdiction ajustée — Appel accueilli en parti",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2507,7 +2702,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a9ce9ae623c7d0f32"
+"sujets_cle": "b39718103a9ce9ae623c7d0f32",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2564,7 +2761,9 @@
 "Appel",
 "Menaces"
 ],
-"sujets_cle": "b39718103a56d2aea64d909fb4"
+"sujets_cle": "b39718103a56d2aea64d909fb4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2708,7 +2907,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abdac7b1564cf8495"
+"sujets_cle": "b39718103abdac7b1564cf8495",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2738,7 +2939,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a9a4f1f8592f4210c"
+"sujets_cle": "b39718103a9a4f1f8592f4210c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2769,7 +2972,9 @@
 "Peine minimale obligatoire",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103afdd838b88a5ae0fb"
+"sujets_cle": "b39718103afdd838b88a5ae0fb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2799,7 +3004,9 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103ae85b25c8de110fa9"
+"sujets_cle": "b39718103ae85b25c8de110fa9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2989,7 +3196,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a567f537101870d58"
+"sujets_cle": "b39718103a567f537101870d58",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3014,7 +3223,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3f1359075154ddb8"
+"sujets_cle": "b39718103a3f1359075154ddb8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3039,7 +3250,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5e44329abd9c7a6b"
+"sujets_cle": "b39718103a5e44329abd9c7a6b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3064,7 +3277,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaccd81c3c2658cc9"
+"sujets_cle": "b39718103aaccd81c3c2658cc9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3089,7 +3304,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1da088b3a5c79d44"
+"sujets_cle": "b39718103a1da088b3a5c79d44",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3120,7 +3337,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a7eff3a61ab85e7f1"
+"sujets_cle": "b39718103a7eff3a61ab85e7f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3147,7 +3366,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a7344579dc352fc59"
+"sujets_cle": "b39718103a7344579dc352fc59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3175,7 +3396,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103afb9ae584cc0f6b55"
+"sujets_cle": "b39718103afb9ae584cc0f6b55",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3203,7 +3426,9 @@
 "Appel",
 "Intoxication / intoxication extrême"
 ],
-"sujets_cle": "b39718103abdb6bd1afa5329a5"
+"sujets_cle": "b39718103abdb6bd1afa5329a5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3231,7 +3456,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a04a60a08eb366ead"
+"sujets_cle": "b39718103a04a60a08eb366ead",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3260,7 +3487,17 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103aa47fca3b4ed01abf"
+"sujets_cle": "b39718103aa47fca3b4ed01abf",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2015 QCCA 1385",
+"titre": "Fortin c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1385/2015qcca1385.html"
+}
+],
+"contexte": "Procédure — Appels — Autorisation d’appeler — Appels en matière sommaire — Art. 839(1) C.cr. — Questions de droit d’importance pour l’administration de la justice — La demande respecte-t-elle le seuil d’intervention strict? — R. v. R. (R.), R. v. Im, R. v. Gavin cités — Moyens jugés insuffisants et non transcendants — Requête rejetée | Procédure — Questions de droit — Qualification — Moyens d’appe"
 },
 {
 "col": "decisions",
@@ -3342,7 +3579,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103ab89ad32633a7c805"
+"sujets_cle": "b39718103ab89ad32633a7c805",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3368,7 +3607,23 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a6d79a971da2b0b94"
+"sujets_cle": "b39718103a51b53bb853206e21",
+"historique": [
+{
+"ref": "2013 QCCS 4337",
+"titre": "9177-4158 Québec inc. c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs4337/2013qccs4337.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCS 4337",
+"titre": "9177-4158 Québec inc. c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2013/2013qccs4337/2013qccs4337.html"
+}
+],
+"contexte": "Sûretés — Hypothèque immobilière — Exercice des recours hypothécaires — Préavis d’exercice, délaissement forcé, vente sous contrôle de justice — Les conditions de l’art. 2765 C.c.Q. sont-elles satisfaites? — Défaut non remédié, hypothèque publiée, créance établie — Entente provisoire sans effet novatoire — Préavis maintenu, vente de gré à gré autorisée — Délaissement ordonné, Requête en radiation "
 },
 {
 "col": "decisions",
@@ -3397,7 +3652,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103ab24ee85d744ef54e"
+"sujets_cle": "b39718103ab24ee85d744ef54e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3479,7 +3736,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103abc0c5ec607b48e78"
+"sujets_cle": "b39718103abc0c5ec607b48e78",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3505,7 +3764,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1ecf4609e098e767"
+"sujets_cle": "b39718103a1ecf4609e098e767",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3532,7 +3793,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a043f89dd0538dce4"
+"sujets_cle": "b39718103a043f89dd0538dce4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3557,7 +3820,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a33597bdec50435ce"
+"sujets_cle": "b39718103a33597bdec50435ce",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3770,7 +4035,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a357db0988894140e"
+"sujets_cle": "b39718103a357db0988894140e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3795,7 +4062,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1ef836fc23f1954f"
+"sujets_cle": "b39718103a1ef836fc23f1954f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3823,7 +4092,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103ae6f6fe954b1332dd"
+"sujets_cle": "b39718103ae6f6fe954b1332dd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3854,7 +4125,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a23893e69501530ef"
+"sujets_cle": "b39718103a23893e69501530ef",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4005,15 +4278,35 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"ADN",
+"Biens saisis",
 "Preuve vidéo et numérique",
 "Expert",
 "Appel",
 "Plaidoyers",
+"Consentement",
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
+"Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103af0be828b0cc3963d"
+"sujets_cle": "b39718103a361efe3a76197e09",
+"historique": [
+{
+"ref": "2014 QCCQ 6174",
+"titre": "R. c. Perron",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq6174/2014qccq6174.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 6174",
+"titre": "R. c. Perron",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq6174/2014qccq6174.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Détermination — Contacts sexuels, incitation, leurre — Application des art. 718, 718.01, 718.1, 718.2 C.cr. — Fourchettes et facteurs aggravants examinés — Référence à R. c. Bergeron et Aubut — Ordonnances accessoires art. 109, 161, 487.051, 490.012 — Peine globale proportionnelle et peines consécutives justifiées — Peine globale fixée, Ordonnan"
 },
 {
 "col": "decisions",
@@ -4038,7 +4331,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a51262b929b0a6aaa"
+"sujets_cle": "b39718103a51262b929b0a6aaa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4351,7 +4646,9 @@
 "Appel",
 "Légitime défense"
 ],
-"sujets_cle": "b39718103a57c65003782b6c89"
+"sujets_cle": "b39718103a57c65003782b6c89",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4562,7 +4859,9 @@
 "Appel",
 "Non-responsabilité criminelle (troubles mentaux)"
 ],
-"sujets_cle": "b39718103a7b05eb95e5b61406"
+"sujets_cle": "b39718103a7b05eb95e5b61406",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

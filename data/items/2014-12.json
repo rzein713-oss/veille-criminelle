@@ -29,7 +29,17 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a7693107e3eafde4a"
+"sujets_cle": "b39718103a7693107e3eafde4a",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2015 QCCA 73",
+"titre": "Wolff c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca73/2015qcca73.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Gestion d’instance — Appel de la peine entendu avec l’appel de la culpabilité — La jonction des dossiers est-elle appropriée? — Permission d’appeler contre la peine déjà accordée, 2014 QCCA 2381 — Déférence à la formation saisie du pourvoi sur la culpabilité — Coordination des étapes procédurales — Audience conjointe ordonnée — Appel instruit conjointement | Procédur"
 },
 {
 "col": "decisions",
@@ -165,7 +175,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2a7b866010153dbe"
+"sujets_cle": "b39718103a2a7b866010153dbe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -193,7 +205,22 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ae9b772ed775ea09c"
+"sujets_cle": "b39718103ae9b772ed775ea09c",
+"historique": [
+{
+"ref": "2014 QCCS 6514",
+"titre": "Drouin c. Benoit",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs6514/2014qccs6514.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCS 6514",
+"titre": "Drouin c. Benoit",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs6514/2014qccs6514.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -477,7 +504,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a9c044427774d85c2"
+"sujets_cle": "b39718103a9c044427774d85c2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -775,7 +804,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a712e6066f685f06a"
+"sujets_cle": "b39718103a712e6066f685f06a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1672,12 +1703,17 @@
 "sujets_cle": "b39718103aa635b5842eda737a",
 "suites": [
 {
+"ref": "2015 QCCA 1330",
+"titre": "St-Pierre c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1330/2015qcca1330.html"
+},
+{
 "ref": "2017 QCCA 1575",
 "titre": "St-Pierre c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca1575/2017qcca1575.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Code criminel, art. 151 — Choix du mode de poursuite contesté, délai de comparution évoqué — L’appel doit-il mener à un arrêt des procédures ou à un nouveau procès? — Appréciation de l’exercice du pouvoir discrétionnaire du poursuivant — Analyse globale des moyens d’appel — Appel rejeté | Droits et libertés — Char"
+"contexte": "Procédure — Appels — Gestion de l’instance — Renvoi à la formation sur la recevabilité et la valeur probante — Ordonnances de production d’affidavits, rapports et transcriptions — Consentement de l’intimée au dépôt — La recevabilité doit-elle être tranchée par la formation siégeant au fond? — Coordination avec 2014 QCCA 2320 — Débat déféré à la formation, Production autorisée | Preuve — Appel crim — Infractions criminelles et réglementaires — Appel d’une déclaration de culpabilité — Code criminel, art. 151 — Choix du mode de poursuite contesté, délai de comparution évoqué — L’appel doit-il mener à un arrêt des procédures ou à un nouveau procès? — Appréciation de l’exercice du pouvoir discrétionnaire du poursuivant — Analyse globale des moyens d’appel — Appel rejeté | Droits et libertés — Char"
 },
 {
 "col": "decisions",
@@ -4146,7 +4182,15 @@
 "Garde et contrôle",
 "Appel"
 ],
-"sujets_cle": "b39718103a4b4ccb418abd633d"
+"sujets_cle": "b39718103a4b4ccb418abd633d",
+"suites": [
+{
+"ref": "2015 QCCA 1787",
+"titre": "R. c. Bernier",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1787/2015qcca1787.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Garde ou contrôle — Risque réaliste de danger — Art. 253, art. 258 C.cr. — R. c. Boudreault appliqué — La juge d’appel a-t‑elle ajouté une exigence de danger immédiat ou imminent? — Clé au contact, siège du conducteur, capacité de démarrer instantanément — Norme factuelle respectée par le juge d’instance — Appel accueilli, verdict de culpabilité rétabli "
 },
 {
 "col": "decisions",
