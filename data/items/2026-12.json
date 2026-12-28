@@ -3,6 +3,32 @@
 "items": [
 {
 "col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Un incendie mortel à Magog visé par une enquête",
+"date": "2026-12-27",
+"resume": "La Sûreté du Québec enquête sur un incendie survenu à Magog, dans la nuit du 24 au 25 décembre.",
+"url": "https://ici.radio-canada.ca/article/info/2309693/incendie-magog-surete-quebec-mort",
+"source": "Radio-Canada",
+"id": "presse:un incendie mortel à magog visé par une enquête",
+"trouve_le": "2026-12-27",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Un homme accusé de meurtre après une attaque la veille de Noël à Wrigley, aux T.N.-O.",
+"date": "2026-12-27",
+"resume": "Après avoir pris la fuite, le suspect a été retrouvé dans la communauté jeudi après-midi et arrêté.",
+"url": "https://ici.radio-canada.ca/article/info/2309680/meurtre-attaque-couteau-wrigley-tno",
+"source": "Radio-Canada",
+"id": "presse:un homme accusé de meurtre après une attaque la veille de noël à wrigley aux t n o ",
+"trouve_le": "2026-12-27",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
 "categorie": "Crimes et procès",
 "titre": "Nouveau palais de justice de Rouyn-Noranda : la SQI cherche un entrepreneur",
 "date": "2026-12-27",

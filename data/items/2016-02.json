@@ -1472,12 +1472,39 @@
 "route": false,
 "sujets": [
 "Appel",
+"Drogue",
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Peine minimale obligatoire",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ac83269d87cfbe772"
+"sujets_cle": "b39718103a832fae08b2dc3097",
+"historique": [
+{
+"ref": "2013 QCCA 7",
+"titre": "R. c. Bergeron",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca7/2013qcca7.html"
+},
+{
+"ref": "2012 QCCA 1435",
+"titre": "R. c. Bergeron",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca1435/2012qcca1435.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCA 1435",
+"titre": "R. c. Bergeron",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca1435/2012qcca1435.html"
+},
+{
+"ref": "2013 QCCA 7",
+"titre": "R. c. Bergeron",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca7/2013qcca7.html"
+}
+],
+"contexte": "Procédure — Appels — Permission d’appeler d’une peine — Critère des moyens défendables — Le dossier révèle-t-il des moyens d’appel qui valent d’être soumis à la Cour? — Représentations des avocats entendues — Affaire portée au rôle pour audition sans mémoire — Calendrier d’audience établi — Permission d’appeler accordée | Procédure — Gestion de l’instance en appel — Directives procédurales — Règle — Infractions criminelles et réglementaires — Détermination de la peine — Dénonciation et dissuasion — Art. 151, 172.1, 718, 718.01, 718.1, 718.2 C.cr. — La peine de 90 jours respectait‑elle la proportionnalité et l’attention particulière due aux abus envers un mineur? — Gravité objective et subjective examinées — Lien de confiance et vulnérabilité — R. c. Ipeelee, R. c. Nasogaluak — Appel accueilli"
 },
 {
 "col": "decisions",
@@ -1504,7 +1531,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aca16b890ec16170a"
+"sujets_cle": "b39718103aca16b890ec16170a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1536,7 +1565,32 @@
 "Jury",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103abe57b7674b691d40"
+"sujets_cle": "b39718103abe57b7674b691d40",
+"historique": [
+{
+"ref": "2006 QCCS 3919",
+"titre": "R. c. Desjardins",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2006/2006qccs3919/2006qccs3919.html"
+},
+{
+"ref": "2006 QCCS 3920",
+"titre": "R. c. Desjardins",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2006/2006qccs3920/2006qccs3920.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2006 QCCS 3919",
+"titre": "R. c. Desjardins",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2006/2006qccs3919/2006qccs3919.html"
+},
+{
+"ref": "2006 QCCS 3920",
+"titre": "R. c. Desjardins",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2006/2006qccs3920/2006qccs3920.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1700,7 +1754,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acab92227257aaf4c"
+"sujets_cle": "b39718103acab92227257aaf4c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1725,7 +1781,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9b616a34d16bd603"
+"sujets_cle": "b39718103a9b616a34d16bd603",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1750,7 +1808,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a329d5480a9e1e96c"
+"sujets_cle": "b39718103a329d5480a9e1e96c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1776,7 +1836,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a678799cd7e3f6e23"
+"sujets_cle": "b39718103a678799cd7e3f6e23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1992,7 +2054,9 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a3b233b2d022aa5da"
+"sujets_cle": "b39718103a3b233b2d022aa5da",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2020,7 +2084,9 @@
 "Appel",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103adfb11483ad65977f"
+"sujets_cle": "b39718103adfb11483ad65977f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2047,7 +2113,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abf52c54f3c51d547"
+"sujets_cle": "b39718103abf52c54f3c51d547",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2072,10 +2140,28 @@
 "sujets": [
 "ADN",
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel",
+"Consentement",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a359eb04d87ca8f32"
+"sujets_cle": "b39718103aa897833aa690ebc9",
+"historique": [
+{
+"ref": "2013 QCCQ 17822",
+"titre": "R. c. F.D.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq17822/2013qccq17822.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCQ 17822",
+"titre": "R. c. F.D.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq17822/2013qccq17822.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agressions sexuelles contre un mineur — Contacts sexuels et incitation — Code criminel, art. 151, 152 — Relation particulière et occasions de « soirées de gars » — Éléments matériels et intentionnels établis — La preuve démontre-t-elle les infractions alléguées? — Courriels et contexte corroborant — Crédibilité du plaignant retenue — Culpabilité déclarée"
 },
 {
 "col": "decisions",
@@ -2101,7 +2187,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a2fc84d71b3d56ac7"
+"sujets_cle": "b39718103a2fc84d71b3d56ac7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2312,7 +2400,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a17a0ce74f193ebcc"
+"sujets_cle": "b39718103a17a0ce74f193ebcc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2338,7 +2428,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103ad0ef2b063ba5b63f"
+"sujets_cle": "b39718103ad0ef2b063ba5b63f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2363,7 +2455,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6e763147c635f664"
+"sujets_cle": "b39718103a6e763147c635f664",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2391,7 +2485,9 @@
 "Peine (principes)",
 "Sentence – production de stupéfiants"
 ],
-"sujets_cle": "b39718103a8235546d1d5166a6"
+"sujets_cle": "b39718103a8235546d1d5166a6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2417,7 +2513,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103a1e111fe839a34a60"
+"sujets_cle": "b39718103a1e111fe839a34a60",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2512,7 +2610,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103abae1fcd084cb8f36"
+"sujets_cle": "b39718103abae1fcd084cb8f36",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2537,7 +2637,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ada1bb239b5662821"
+"sujets_cle": "b39718103ada1bb239b5662821",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2616,7 +2718,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a71e2c9cc41e186b0"
+"sujets_cle": "b39718103a71e2c9cc41e186b0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2640,9 +2744,10 @@
 "route": false,
 "sujets": [
 "Appel",
+"Violence conjugale",
 "Délinquants autochtones (Gladue)"
 ],
-"sujets_cle": "b39718103a2c53431fb7363776",
+"sujets_cle": "b39718103a0a663ddcf54d55d1",
 "suites": [
 {
 "ref": "2019 QCCA 442",
@@ -2650,7 +2755,32 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2019/2019qcca442/2019qcca442.html"
 }
 ],
-"contexte": "Procédure — Provision pour frais — Test Okanagan — Absence de moyens, fondement prima facie, intérêt public — Le juge a-t-il mal appliqué Okanagan et Little Sisters? — Norme d’intervention en appel rappelée — Forum pertinent pour les revendications autochtones considéré, référence à Marshall — Discrétion judiciaire confirmée — Appel rejeté | Preuve — Appel — Preuve nouvelle — Critères d’admissibil"
+"contexte": "Peuples autochtones — Droits ancestraux — Métis — Provision pour frais demandée pour faire valoir un droit de pêche protégé par l’art. 35 — Les questions dépassent-elles l’intérêt du plaideur? — R. c. Caron et C.-B. c. Bande indienne Okanagan cités — Little Sisters Book rappelé sur l’exceptionnalité — Importance publique non démontrée — Provision pour frais refusée | Procédure — Compétence inhéren — Procédure — Provision pour frais — Test Okanagan — Absence de moyens, fondement prima facie, intérêt public — Le juge a-t-il mal appliqué Okanagan et Little Sisters? — Norme d’intervention en appel rappelée — Forum pertinent pour les revendications autochtones considéré, référence à Marshall — Discrétion judiciaire confirmée — Appel rejeté | Preuve — Appel — Preuve nouvelle — Critères d’admissibil",
+"historique": [
+{
+"ref": "2013 QCCQ 5173",
+"titre": "Directeur des poursuites pénales du Canada c. Parent",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq5173/2013qccq5173.html"
+},
+{
+"ref": "2014 QCCS 6322",
+"titre": "Parent c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs6322/2014qccs6322.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCQ 5173",
+"titre": "Directeur des poursuites pénales du Canada c. Parent",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq5173/2013qccq5173.html"
+},
+{
+"ref": "2014 QCCS 6322",
+"titre": "Parent c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs6322/2014qccs6322.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -2817,7 +2947,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aa7a72f77affe7876"
+"sujets_cle": "b39718103aa7a72f77affe7876",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2842,7 +2974,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1cf2e3c43103e0c1"
+"sujets_cle": "b39718103a1cf2e3c43103e0c1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2869,7 +3003,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3b38ce75494f8516"
+"sujets_cle": "b39718103a3b38ce75494f8516",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2980,7 +3116,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad39a532c47dffb84"
+"sujets_cle": "b39718103ad39a532c47dffb84",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3007,7 +3145,9 @@
 "Facultés affaiblies (symptômes)",
 "Appel"
 ],
-"sujets_cle": "b39718103a8bc28ceb353a791d"
+"sujets_cle": "b39718103a8bc28ceb353a791d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3060,7 +3200,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a83552073e4ae1a4f"
+"sujets_cle": "b39718103a83552073e4ae1a4f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3088,7 +3230,9 @@
 "Consentement",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a2b1a81fb09f68a8c"
+"sujets_cle": "b39718103a2b1a81fb09f68a8c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3114,7 +3258,9 @@
 "Appel",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a708768d041367917"
+"sujets_cle": "b39718103a708768d041367917",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3141,7 +3287,9 @@
 "Remise",
 "Sursis"
 ],
-"sujets_cle": "b39718103ae77c6d2fa7cce255"
+"sujets_cle": "b39718103ae77c6d2fa7cce255",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3342,7 +3490,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5829f05a5295afec"
+"sujets_cle": "b39718103a5829f05a5295afec",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3367,7 +3517,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a25ab3000d88f5056"
+"sujets_cle": "b39718103a25ab3000d88f5056",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3392,7 +3544,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5806c0ca334c1e51"
+"sujets_cle": "b39718103a5806c0ca334c1e51",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3588,7 +3742,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103aa23b8e0b1aa4f798"
+"sujets_cle": "b39718103aa23b8e0b1aa4f798",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3784,7 +3940,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103acde74b21b316a93c"
+"sujets_cle": "b39718103acde74b21b316a93c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3809,7 +3967,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a516b34b5a5293b41"
+"sujets_cle": "b39718103a516b34b5a5293b41",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3891,7 +4051,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0625bb5d0347f125"
+"sujets_cle": "b39718103a0625bb5d0347f125",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3916,7 +4078,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af74ff72dc8077860"
+"sujets_cle": "b39718103af74ff72dc8077860",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3943,7 +4107,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a284208e5ccdf734f"
+"sujets_cle": "b39718103a284208e5ccdf734f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4092,7 +4258,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103af30d8b39388c1f5b"
+"sujets_cle": "b39718103af30d8b39388c1f5b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4117,7 +4285,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae2f6783ccc49ae76"
+"sujets_cle": "b39718103ae2f6783ccc49ae76",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4178,7 +4348,9 @@
 "Autrefois acquit / convict, Kienapple",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6bed8d39f482544f"
+"sujets_cle": "b39718103a6bed8d39f482544f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4207,7 +4379,9 @@
 "Absolution",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a70ccf20a292f250d"
+"sujets_cle": "b39718103a70ccf20a292f250d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4294,7 +4468,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad9342d27abd7f49c"
+"sujets_cle": "b39718103ad9342d27abd7f49c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4319,7 +4495,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abefeba428c654aca"
+"sujets_cle": "b39718103abefeba428c654aca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4347,7 +4525,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a9b831e7b85765f63"
+"sujets_cle": "b39718103a9b831e7b85765f63",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4374,7 +4554,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103ab5ab0f826180cf48"
+"sujets_cle": "b39718103ab5ab0f826180cf48",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

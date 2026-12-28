@@ -227,14 +227,43 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Expert",
 "Appel",
 "Plaidoyers",
+"Remise",
+"LSJPA (adolescents)",
 "Drogue",
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a68169c3a63c1778b"
+"sujets_cle": "b39718103a8b729e55d56bf6f9",
+"historique": [
+{
+"ref": "2015 QCCA 1595",
+"titre": "Elmir c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1595/2015qcca1595.html"
+},
+{
+"ref": "2015 QCCQ 8607",
+"titre": "R. c. Elmir",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq8607/2015qccq8607.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 1595",
+"titre": "Elmir c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1595/2015qcca1595.html"
+},
+{
+"ref": "2015 QCCQ 8607",
+"titre": "R. c. Elmir",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2015/2015qccq8607/2015qccq8607.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Permission d’appeler de la peine — Règles de la Cour d’appel du Québec en matière criminelle, règles 56, 57, 58, 59 — Les critères d’autorisation d’appel de la peine sont-ils rencontrés? — Échéancier, documents tenant lieu de mémoire, dispense de mémoire — Affaire portée au rôle, directives quant au dépôt et signification — Requête accueillie | Preuve — Détermination — Infractions criminelles et réglementaires — Détermination de la peine — Production de pornographie juvénile — Peine avec sursis ou détention ferme? — Al. 163.1(2)a) C. cr., objectif de dénonciation accru, art. 718.01 — Finalité commerciale et abus d’autorité considérés — Référence à R. v. Hunt, R. v. Golden, R. v. Jarvis, R. c. G. B. — Empathie absente, risque de récidive présent — Emprisonnement "
 },
 {
 "col": "decisions",
@@ -261,7 +290,23 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a7cd7db81f54abe26"
+"sujets_cle": "b39718103aa9e0eec4fa12469b",
+"historique": [
+{
+"ref": "2015 QCCA 95",
+"titre": "Fréchette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca95/2015qcca95.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCA 95",
+"titre": "Fréchette c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca95/2015qcca95.html"
+}
+],
+"contexte": "permission d appeler — culpabilité — questions mixtes — criminel — déclaration"
 },
 {
 "col": "decisions",
@@ -287,7 +332,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a37b20b7edbd3a75a"
+"sujets_cle": "b39718103a37b20b7edbd3a75a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -707,7 +754,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ad82b00a4bd92e83f"
+"sujets_cle": "b39718103ad82b00a4bd92e83f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -733,7 +782,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a4c5a6fec96f20ee3"
+"sujets_cle": "b39718103a4c5a6fec96f20ee3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -761,7 +812,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5702985400601488"
+"sujets_cle": "b39718103a5702985400601488",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -951,7 +1004,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a73b653bf6ad92df5"
+"sujets_cle": "b39718103a73b653bf6ad92df5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -979,7 +1034,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6186aca386ac2faa"
+"sujets_cle": "b39718103a6186aca386ac2faa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1008,7 +1065,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0b350cb98eeb55de"
+"sujets_cle": "b39718103a0b350cb98eeb55de",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1229,7 +1288,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8493ba3485df4d05"
+"sujets_cle": "b39718103a8493ba3485df4d05",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1254,7 +1315,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a23a968b93ff50259"
+"sujets_cle": "b39718103a23a968b93ff50259",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1283,7 +1346,9 @@
 "Possession",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a32d23c97f6d28fc0"
+"sujets_cle": "b39718103a32d23c97f6d28fc0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1461,7 +1526,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ad65351af46eee5ba"
+"sujets_cle": "b39718103ad65351af46eee5ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1488,7 +1555,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af42096c17923c21a"
+"sujets_cle": "b39718103af42096c17923c21a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1514,7 +1583,9 @@
 "Appel",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103a5c10a5fa563787c7"
+"sujets_cle": "b39718103a5c10a5fa563787c7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1539,7 +1610,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae6f79c03e50de01c"
+"sujets_cle": "b39718103ae6f79c03e50de01c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1581,7 +1654,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca948/2018qcca948.html"
 }
 ],
-"contexte": "Procédure — Appels — Sursis d’exécution — Loi sur la Cour suprême, art. 65.1(2) — Construction De Castel inc. c. DPCP — Critères du sérieux, préjudice irréparable et inconvénients — Le sursis doit-il être accordé pendant la demande d’autorisation? — Consentement du ministère public — Stare decisis horizontal évoqué pour le sérieux de l’appel — Sursis accordé | Infractions criminelles et réglementa — Infractions criminelles et réglementaires — Alcool au volant — Demande ADA — Refus d’obtempérer, art. 254(5) C.cr. — L’ordre demeure-t-il légal lorsque l’ADA n’est pas immédiatement disponible? — Portée de Woods, Grant, Bernshaw, Dewald — Application de R. c. Petit confirmée — Stare decisis vertical imposé — Délai court toléré dans la mise en œuvre — Appel accueilli, Jugement de la Cour municipale"
+"contexte": "Procédure — Appels — Sursis d’exécution — Loi sur la Cour suprême, art. 65.1(2) — Construction De Castel inc. c. DPCP — Critères du sérieux, préjudice irréparable et inconvénients — Le sursis doit-il être accordé pendant la demande d’autorisation? — Consentement du ministère public — Stare decisis horizontal évoqué pour le sérieux de l’appel — Sursis accordé | Infractions criminelles et réglementa — Infractions criminelles et réglementaires — Alcool au volant — Demande ADA — Refus d’obtempérer, art. 254(5) C.cr. — L’ordre demeure-t-il légal lorsque l’ADA n’est pas immédiatement disponible? — Portée de Woods, Grant, Bernshaw, Dewald — Application de R. c. Petit confirmée — Stare decisis vertical imposé — Délai court toléré dans la mise en œuvre — Appel accueilli, Jugement de la Cour municipale",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1732,7 +1807,9 @@
 "Entrave",
 "Menaces"
 ],
-"sujets_cle": "b39718103a2b632ea586759e91"
+"sujets_cle": "b39718103a2b632ea586759e91",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1758,7 +1835,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a601a74ed7e6017ad"
+"sujets_cle": "b39718103a601a74ed7e6017ad",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1783,7 +1862,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa14f10fd1759dc9a"
+"sujets_cle": "b39718103aa14f10fd1759dc9a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1808,7 +1889,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a36f83b7026e93ab6"
+"sujets_cle": "b39718103a36f83b7026e93ab6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1834,7 +1917,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103afb92eb3b5bb92466"
+"sujets_cle": "b39718103afb92eb3b5bb92466",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1900,7 +1985,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a21a1c197ac6496c5"
+"sujets_cle": "b39718103a21a1c197ac6496c5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1928,7 +2015,9 @@
 "Autrefois acquit / convict, Kienapple",
 "Possession"
 ],
-"sujets_cle": "b39718103ad10e642babca0ae4"
+"sujets_cle": "b39718103ad10e642babca0ae4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1972,7 +2061,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca261/2017qcca261.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Permission d’appeler — Questions de droit d’importance — La Cour d’appel pouvait-elle accorder l’autorisation d’appeler en presence de questions de droit d’importance? — Référence aux jugements antérieurs R. c. Légaré, 2016 QCCS 207, 2015 QCCM 164 — Mise en état par exposé ordonnée — Règles de la Cour d’appel du Québec en matière criminelle, art. 70 — Permission acco — Infractions criminelles et réglementaires — Alcool au volant — Déclarations aux policiers — Collision avec dommages matériels — Arrivée des agents, ADA, arrestation — Application éventuelle de l’art. 258(1)c) du Code criminel mentionnée — L’ordonnance de nouveau procès est-elle justifiée? — Norme de contrôle de l’erreur de droit appliquée — Verdict d’acquittement infirmé — Appel rejeté, Nouveau pr"
+"contexte": "Procédure — Appels criminels — Permission d’appeler — Questions de droit d’importance — La Cour d’appel pouvait-elle accorder l’autorisation d’appeler en presence de questions de droit d’importance? — Référence aux jugements antérieurs R. c. Légaré, 2016 QCCS 207, 2015 QCCM 164 — Mise en état par exposé ordonnée — Règles de la Cour d’appel du Québec en matière criminelle, art. 70 — Permission acco — Infractions criminelles et réglementaires — Alcool au volant — Déclarations aux policiers — Collision avec dommages matériels — Arrivée des agents, ADA, arrestation — Application éventuelle de l’art. 258(1)c) du Code criminel mentionnée — L’ordonnance de nouveau procès est-elle justifiée? — Norme de contrôle de l’erreur de droit appliquée — Verdict d’acquittement infirmé — Appel rejeté, Nouveau pr",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2061,7 +2152,9 @@
 "Sursis",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a8cbc5b8d0d289a8e"
+"sujets_cle": "b39718103a8cbc5b8d0d289a8e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2325,7 +2418,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca372/2016qcca372.html"
 }
 ],
-"contexte": "Procédure — Appel criminel — Relèvement du défaut — Règles de la Cour d’appel du Québec en matière criminelle, art. 57, règles 15, 32, 56(3) — Le ministère public peut-il être relevé de son défaut de produire dans le délai? — Requête non contestée — Imbroglio lié au jumelage des dossiers — Intérêt des deux parties — Saine administration de la justice — Requête accueillie, Relèvement accordé | Proc"
+"contexte": "Procédure — Appel criminel — Relèvement du défaut — Règles de la Cour d’appel du Québec en matière criminelle, art. 57, règles 15, 32, 56(3) — Le ministère public peut-il être relevé de son défaut de produire dans le délai? — Requête non contestée — Imbroglio lié au jumelage des dossiers — Intérêt des deux parties — Saine administration de la justice — Requête accueillie, Relèvement accordé | Proc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2350,7 +2445,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad304f25d28b42876"
+"sujets_cle": "b39718103ad304f25d28b42876",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2517,7 +2614,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aacb3497bb7900f50"
+"sujets_cle": "b39718103aacb3497bb7900f50",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2553,7 +2652,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca808/2017qcca808.html"
 }
 ],
-"contexte": "Droits et libertés — Fouilles, perquisitions et saisies — Domicile — Entrée sans mandat pour bruit excessif — Pouvoir général de maintien de la paix, art. 48 de la Loi sur la police — Arts 83–85 C.p.p. et test de Waterfield — L’entrée était-elle justifiée par l’urgence ou une exception reconnue? — Référence à Godoy, MacDonald, Silveira — Atteinte à l’art. 8 confirmée — Pourvoi accueilli | Preuve —"
+"contexte": "Droits et libertés — Fouilles, perquisitions et saisies — Domicile — Entrée sans mandat pour bruit excessif — Pouvoir général de maintien de la paix, art. 48 de la Loi sur la police — Arts 83–85 C.p.p. et test de Waterfield — L’entrée était-elle justifiée par l’urgence ou une exception reconnue? — Référence à Godoy, MacDonald, Silveira — Atteinte à l’art. 8 confirmée — Pourvoi accueilli | Preuve —",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2582,7 +2683,9 @@
 "Consentement",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a6c3102bd097a3c28"
+"sujets_cle": "b39718103a6c3102bd097a3c28",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2609,7 +2712,9 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a2d3b986a50762449"
+"sujets_cle": "b39718103a2d3b986a50762449",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2711,7 +2816,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103adc40def9e64b293d"
+"sujets_cle": "b39718103adc40def9e64b293d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2862,6 +2969,8 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Ouï-dire / déclarations antérieures (KGB)",
+"Crédibilité (W.(D.))",
 "Appel",
 "Jury",
 "Agression sexuelle",
@@ -2869,7 +2978,23 @@
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a9773a1004c9f46ca"
+"sujets_cle": "b39718103ab3d7cd5528a0d155",
+"historique": [
+{
+"ref": "2015 QCCS 5138",
+"titre": "Laplante c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs5138/2015qccs5138.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2015 QCCS 5138",
+"titre": "Laplante c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2015/2015qccs5138/2015qccs5138.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agression sexuelle — Éléments de l’infraction — Nature sexuelle d’un contact aux hanches — Le verdict était-il raisonnable au regard de la preuve? — Analyse du contexte, gestes, paroles et partie du corps — Référence à R. c. Chase, R. c. Larue, R. c. Lutoslawski, R. c. V.K.B., R. c. Grey — Norme de Yebes et Biniaris — Code criminel, art. 271(1)b) — Appel"
 },
 {
 "col": "decisions",
@@ -2902,7 +3027,9 @@
 "Légitime défense",
 "Menaces"
 ],
-"sujets_cle": "b39718103a867158a3ddb6b64b"
+"sujets_cle": "b39718103a867158a3ddb6b64b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2928,7 +3055,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aceaca2d93700408e"
+"sujets_cle": "b39718103aceaca2d93700408e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3044,7 +3173,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a06f32eba42171721"
+"sujets_cle": "b39718103a06f32eba42171721",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3071,7 +3202,9 @@
 "Plaidoyers",
 "Retrait de plaidoyer"
 ],
-"sujets_cle": "b39718103afc12b70b494aaf6a"
+"sujets_cle": "b39718103afc12b70b494aaf6a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3216,7 +3349,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a233c2e8bd0f9a185"
+"sujets_cle": "b39718103a233c2e8bd0f9a185",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3242,7 +3377,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa5342351d61f2ef9"
+"sujets_cle": "b39718103aa5342351d61f2ef9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3302,7 +3439,9 @@
 "Appel",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ab1e073cd7a78d23f"
+"sujets_cle": "b39718103ab1e073cd7a78d23f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3364,7 +3503,9 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a7344cc44774ad16a"
+"sujets_cle": "b39718103a7344cc44774ad16a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3390,7 +3531,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103aef5e9a5f5bf782dc"
+"sujets_cle": "b39718103aef5e9a5f5bf782dc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3596,7 +3739,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103adc85aed0ed5f92ed"
+"sujets_cle": "b39718103adc85aed0ed5f92ed",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3622,7 +3767,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a6e9ec6c4025610c8"
+"sujets_cle": "b39718103a6e9ec6c4025610c8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3845,7 +3992,9 @@
 "Ordonnances accessoires",
 "Sentence – possession de stupéfiants"
 ],
-"sujets_cle": "b39718103a8a9ff1dd7dc812cb"
+"sujets_cle": "b39718103a8a9ff1dd7dc812cb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3870,7 +4019,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaf81c8564b8c32a5"
+"sujets_cle": "b39718103aaf81c8564b8c32a5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3899,7 +4050,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af82363c9750c2b2e"
+"sujets_cle": "b39718103af82363c9750c2b2e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4017,7 +4170,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a709d2bfa4673770c"
+"sujets_cle": "b39718103a709d2bfa4673770c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4042,7 +4197,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a30c9f3c9d4e9f260"
+"sujets_cle": "b39718103a30c9f3c9d4e9f260",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4068,7 +4225,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af83f4bb073803397"
+"sujets_cle": "b39718103af83f4bb073803397",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4096,7 +4255,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103acec4efa265779bea"
+"sujets_cle": "b39718103acec4efa265779bea",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4130,7 +4291,9 @@
 "Consentement",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a89b17df3f1f5a423"
+"sujets_cle": "b39718103a89b17df3f1f5a423",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4275,7 +4438,9 @@
 "Identification",
 "Appel"
 ],
-"sujets_cle": "b39718103af2146f905080968e"
+"sujets_cle": "b39718103af2146f905080968e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
