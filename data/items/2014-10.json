@@ -344,7 +344,9 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103af475c215ba5603cd"
+"sujets_cle": "b39718103af475c215ba5603cd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -508,7 +510,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af7512c5e18297b98"
+"sujets_cle": "b39718103af7512c5e18297b98",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -542,7 +546,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca467/2015qcca467.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel criminel — Nouveau procès — Chefs de supposition de personne et d’entrave — Code criminel, al. 403(3)b), 129a), 129e) — Faut-il maintenir l’ordonnance de nouveau procès? — Appréciation des pouvoirs policiers et du remède d’arrêt — Contrôle de l’erreur manifeste et déterminante — Appel rejeté, Nouveau procès maintenu | Procédure — Abus de procédure "
+"contexte": "Infractions criminelles et réglementaires — Appel criminel — Nouveau procès — Chefs de supposition de personne et d’entrave — Code criminel, al. 403(3)b), 129a), 129e) — Faut-il maintenir l’ordonnance de nouveau procès? — Appréciation des pouvoirs policiers et du remède d’arrêt — Contrôle de l’erreur manifeste et déterminante — Appel rejeté, Nouveau procès maintenu | Procédure — Abus de procédure ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -572,7 +578,9 @@
 "Intoxication / intoxication extrême",
 "Amnésie / blackout / GHB"
 ],
-"sujets_cle": "b39718103af3605c88a698820a"
+"sujets_cle": "b39718103af3605c88a698820a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -886,7 +894,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a47107822c1faa070"
+"sujets_cle": "b39718103a47107822c1faa070",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -911,7 +921,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8c6a9e6a0ec27a4b"
+"sujets_cle": "b39718103a8c6a9e6a0ec27a4b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -936,7 +948,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3b326ad1283d0ecc"
+"sujets_cle": "b39718103a3b326ad1283d0ecc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -963,7 +977,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103a8ae90381fdff4485"
+"sujets_cle": "b39718103a8ae90381fdff4485",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1225,7 +1241,9 @@
 "Jury",
 "Remise"
 ],
-"sujets_cle": "b39718103a796bc58ed8d8dcd3"
+"sujets_cle": "b39718103a796bc58ed8d8dcd3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1252,7 +1270,23 @@
 "Garde et contrôle",
 "Appel"
 ],
-"sujets_cle": "b39718103a184358c7ceb01ec3"
+"sujets_cle": "b39718103ae20547fda23c2c4d",
+"historique": [
+{
+"ref": "2014 QCCS 4745",
+"titre": "R. c. St-Arnaud",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs4745/2014qccs4745.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCS 4745",
+"titre": "R. c. St-Arnaud",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2014/2014qccs4745/2014qccs4745.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Garde ou contrôle — Code criminel, art. 253 — Présomption applicable, place du conducteur occupée — Intention de ne pas conduire et risque réaliste de danger — Le juge a-t-il correctement appliqué R. c. Boudreault 2012 3 RCS 157? — Contexte crédible, appel au taxi, véhicule stationné — Appel rejeté | Procédure — Appel "
 },
 {
 "col": "decisions",
@@ -1282,7 +1316,9 @@
 "Voies de fait",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ac72be6430a15fba7"
+"sujets_cle": "b39718103ac72be6430a15fba7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1309,7 +1345,9 @@
 "Remise",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103af5980b90b101247d"
+"sujets_cle": "b39718103af5980b90b101247d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1334,7 +1372,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a89cccb6f0902374f"
+"sujets_cle": "b39718103a89cccb6f0902374f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1862,7 +1902,9 @@
 "Sentence – conduite dangereuse",
 "Sentence – causant la mort"
 ],
-"sujets_cle": "b39718103a70c22184e859aae6"
+"sujets_cle": "b39718103a70c22184e859aae6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1888,7 +1930,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac165338fc319018f"
+"sujets_cle": "b39718103ac165338fc319018f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2047,7 +2091,9 @@
 "Peine minimale obligatoire",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103ad5d3f77e0e45b7e6"
+"sujets_cle": "b39718103ad5d3f77e0e45b7e6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2071,12 +2117,31 @@
 "route": false,
 "sujets": [
 "ADN",
+"Biens saisis",
+"Preuve vidéo et numérique",
 "Appel",
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
-"Absolution"
+"Absolution",
+"Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a4520386484861a93"
+"sujets_cle": "b39718103aa94872cd32a3e09b",
+"historique": [
+{
+"ref": "2014 QCCQ 8305",
+"titre": "R. c. Maltais",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8305/2014qccq8305.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 8305",
+"titre": "R. c. Maltais",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq8305/2014qccq8305.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Absolution — Art. 730 C.cr., art. 718 C.cr. — L’absolution satisfait‑elle à l’intérêt véritable de l’accusé sans nuire à l’intérêt public? — Luring en ligne sans autres infractions, risque de récidive faible — Référence à R. c. Nasogaluak pour l’écart de la fourchette — Dissuasion et dénonciation pondérées — Absolution incondi"
 },
 {
 "col": "decisions",
@@ -2102,7 +2167,9 @@
 "Charte 11 (délais)",
 "Appel"
 ],
-"sujets_cle": "b39718103aebbc43e6c488d9e2"
+"sujets_cle": "b39718103aebbc43e6c488d9e2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2129,7 +2196,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a7874867fa92cb2af"
+"sujets_cle": "b39718103a7874867fa92cb2af",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3478,7 +3547,15 @@
 "Conduite dangereuse",
 "Appel"
 ],
-"sujets_cle": "b39718103a72a6303dd0f3ba14"
+"sujets_cle": "b39718103a72a6303dd0f3ba14",
+"suites": [
+{
+"ref": "2014 QCCA 2190",
+"titre": "R. c. Turcotte",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2190/2014qcca2190.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté — Confiance du public, al. 515(10)c) C.cr. — Critères cumulatifs examinés — Gravité et circonstances des meurtres, peine à perpétuité — La détention est-elle nécessaire pour ne pas miner la confiance du public? — R. c. Hall appliqué — Force apparente soupesée avec moyens de défense — Public informé, présomption d’innocence — Mise en liber"
 },
 {
 "col": "decisions",

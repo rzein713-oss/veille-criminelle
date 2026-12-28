@@ -27,7 +27,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a902a3e015d68655e"
+"sujets_cle": "b39718103a902a3e015d68655e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -54,7 +56,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103ae5628ef2b7b10354"
+"sujets_cle": "b39718103ae5628ef2b7b10354",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -217,7 +221,9 @@
 "Jury",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a7793a7b9ca6e7dfc"
+"sujets_cle": "b39718103a7793a7b9ca6e7dfc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -242,7 +248,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a34a409eaec553356"
+"sujets_cle": "b39718103a34a409eaec553356",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -268,7 +276,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103ac98e915fd2738705"
+"sujets_cle": "b39718103ac98e915fd2738705",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -294,7 +304,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103add648536ab1ad279"
+"sujets_cle": "b39718103add648536ab1ad279",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -442,7 +454,9 @@
 "Consentement",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103afe54c117c4dd8ca6"
+"sujets_cle": "b39718103afe54c117c4dd8ca6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -469,7 +483,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a2d4cfde4e20c3137"
+"sujets_cle": "b39718103a2d4cfde4e20c3137",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -551,7 +567,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a13f915e029f09ca8"
+"sujets_cle": "b39718103a13f915e029f09ca8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -724,7 +742,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abc985b2e32c1ece5"
+"sujets_cle": "b39718103abc985b2e32c1ece5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -751,7 +771,9 @@
 "Garde et contrôle",
 "Appel"
 ],
-"sujets_cle": "b39718103a233e01c9f34737aa"
+"sujets_cle": "b39718103a233e01c9f34737aa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -857,7 +879,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0651d58e9c4eb5ae"
+"sujets_cle": "b39718103a0651d58e9c4eb5ae",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -994,7 +1018,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103ad372a6b84ebf741a"
+"sujets_cle": "b39718103ad372a6b84ebf741a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1024,7 +1050,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a62685d4313d48019"
+"sujets_cle": "b39718103a62685d4313d48019",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1051,7 +1079,22 @@
 "Garde et contrôle",
 "Appel"
 ],
-"sujets_cle": "b39718103adea2e932c18a5b87"
+"sujets_cle": "b39718103adea2e932c18a5b87",
+"historique": [
+{
+"ref": "2006 CSC 17 (CanLII), [2006] 1 RCS 621",
+"titre": "R. c. Gagnon",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2006/2006csc17/2006csc17.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2006 CSC 17 (CanLII), [2006] 1 RCS 621",
+"titre": "R. c. Gagnon",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2006/2006csc17/2006csc17.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -1222,7 +1265,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103acd5de28afa169d25"
+"sujets_cle": "b39718103acd5de28afa169d25",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1247,7 +1292,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a82955b05b6528331"
+"sujets_cle": "b39718103a82955b05b6528331",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1272,7 +1319,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8cbea9ae46bb2d73"
+"sujets_cle": "b39718103a8cbea9ae46bb2d73",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1301,7 +1350,9 @@
 "Possession",
 "Vol"
 ],
-"sujets_cle": "b39718103a38b40c35533fcf47"
+"sujets_cle": "b39718103a38b40c35533fcf47",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1354,7 +1405,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a91a37e6b4ed2ccda"
+"sujets_cle": "b39718103a91a37e6b4ed2ccda",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1384,7 +1437,9 @@
 "Arrêt des procédures",
 "Vol"
 ],
-"sujets_cle": "b39718103abf4fe5beb27bef45"
+"sujets_cle": "b39718103abf4fe5beb27bef45",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1469,7 +1524,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103a1f5feec427355553"
+"sujets_cle": "b39718103a1f5feec427355553",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1526,7 +1583,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a4235e65268b097c0"
+"sujets_cle": "b39718103a4235e65268b097c0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1562,7 +1621,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2017/2017qcca263/2017qcca263.html"
 }
 ],
-"contexte": "Procédure — Inhabilité — Conflit d’intérêts en appel — Rencontre de témoins de la poursuite, déclarations sous serment — Déclaration d’inhabilité en appel justifiée? — R. c. Neil appliqué — McKercher rappelé — Code de déontologie des avocats — Risque sérieux pour la représentation, apparence de conflit — Intégrité du système de justice privilégiée — Requête accueillie, Avocat déclaré inhabile | Pr"
+"contexte": "Procédure — Inhabilité — Conflit d’intérêts en appel — Rencontre de témoins de la poursuite, déclarations sous serment — Déclaration d’inhabilité en appel justifiée? — R. c. Neil appliqué — McKercher rappelé — Code de déontologie des avocats — Risque sérieux pour la représentation, apparence de conflit — Intégrité du système de justice privilégiée — Requête accueillie, Avocat déclaré inhabile | Pr",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1740,7 +1801,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0fe1f793c0933bb6"
+"sujets_cle": "b39718103a0fe1f793c0933bb6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1773,7 +1836,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca567/2016qcca567.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire — Intégration obligatoire à toute peine — La suramende de l’art. 737 C.cr. fait-elle partie de la peine? — Alignement avec les objectifs de l’art. 718 C.cr. — Référence à R. c. Crowell et R. c. Rodgers — Ajustements de la peine sans neutraliser le minimum légal — Appel accueilli en partie | Infractions "
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire — Intégration obligatoire à toute peine — La suramende de l’art. 737 C.cr. fait-elle partie de la peine? — Alignement avec les objectifs de l’art. 718 C.cr. — Référence à R. c. Crowell et R. c. Rodgers — Ajustements de la peine sans neutraliser le minimum légal — Appel accueilli en partie | Infractions ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1802,7 +1867,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aed3a089d442f4b31"
+"sujets_cle": "b39718103aed3a089d442f4b31",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1832,7 +1899,9 @@
 "ADA (appareil de détection approuvé)",
 "Appel"
 ],
-"sujets_cle": "b39718103a55607ebde4517e3a"
+"sujets_cle": "b39718103a55607ebde4517e3a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1862,7 +1931,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103a2670b8ddd1a1e888"
+"sujets_cle": "b39718103a2670b8ddd1a1e888",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2258,7 +2329,9 @@
 "Vol",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ae6c33fbbafd1f762"
+"sujets_cle": "b39718103ae6c33fbbafd1f762",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2432,7 +2505,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8669d5ff98612e84"
+"sujets_cle": "b39718103a8669d5ff98612e84",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2458,7 +2533,9 @@
 "Interception (636 C.s.r. et common law)",
 "Écoute électronique"
 ],
-"sujets_cle": "b39718103a224b3437b5feb1b2"
+"sujets_cle": "b39718103a224b3437b5feb1b2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2573,7 +2650,9 @@
 "Délinquants autochtones (Gladue)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103a23a598f3997fbfd8"
+"sujets_cle": "b39718103a23a598f3997fbfd8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2627,7 +2706,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8a4ab45cae1ecc38"
+"sujets_cle": "b39718103a8a4ab45cae1ecc38",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2768,7 +2849,9 @@
 "Jury",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad970d3890f45b41b"
+"sujets_cle": "b39718103ad970d3890f45b41b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2791,13 +2874,31 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Crédibilité (W.(D.))",
 "Appel",
 "Jury",
 "Remise",
-"Drogue"
+"Drogue",
+"Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103abf8072ecde94f77f"
+"sujets_cle": "b39718103aea70b7ea3fcad9e6",
+"historique": [
+{
+"ref": "2013 QCCQ 7163",
+"titre": "R. c. Tremblay",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq7163/2013qccq7163.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCQ 7163",
+"titre": "R. c. Tremblay",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq7163/2013qccq7163.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Stupéfiants — Trafic — Remise de paquets à un tiers — Introduction en unité familiale d’un pénitencier — Les éléments du trafic sont-ils établis hors de tout doute raisonnable? — Témoignage de la témoin, découverte d’un « boudin » dans la valise, circonstances exclusives — Absence d’explication alternative plausible — Chef d’accusation multiple confirmé "
 },
 {
 "col": "decisions",
@@ -2820,12 +2921,32 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Identification",
 "Crédibilité (W.(D.))",
 "Expert",
 "Appel",
-"Fraude"
+"Remise",
+"Possession",
+"Fraude",
+"Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a83d12e274d18dd47"
+"sujets_cle": "b39718103ab2dbbf742d74b3b1",
+"historique": [
+{
+"ref": "2011 QCCQ 7694",
+"titre": "R. c. Turk",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq7694/2011qccq7694.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCQ 7694",
+"titre": "R. c. Turk",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq7694/2011qccq7694.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Fraude — Affacturage bancaire — Code criminel, art. 380(1)a) — Les éléments matériels et l’intention de frauder sont-ils établis? — Factures et documents de transport falsifiés — Montant escompté par Natexport déposé au compte du vendeur — Contrôle des démarches par le consultant — Participation au stratagème d’escompte prouvée — Culpabilité retenue | In"
 },
 {
 "col": "decisions",
@@ -2853,7 +2974,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103ac43b20603bc1bd3a"
+"sujets_cle": "b39718103ac43b20603bc1bd3a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2885,7 +3008,9 @@
 "Possession",
 "Possession conjointe"
 ],
-"sujets_cle": "b39718103adabd32792bf775a0"
+"sujets_cle": "b39718103adabd32792bf775a0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2919,7 +3044,9 @@
 "Fraude",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a7701030cb1914978"
+"sujets_cle": "b39718103a7701030cb1914978",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2946,7 +3073,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a5d42d3177e71a46e"
+"sujets_cle": "b39718103a5d42d3177e71a46e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3004,7 +3133,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a25602b3bd10596c4"
+"sujets_cle": "b39718103a25602b3bd10596c4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3086,7 +3217,9 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ac2087508d4095896"
+"sujets_cle": "b39718103ac2087508d4095896",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3115,7 +3248,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aab114dafe8095822"
+"sujets_cle": "b39718103aab114dafe8095822",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3140,7 +3275,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aafa281443079ab33"
+"sujets_cle": "b39718103aafa281443079ab33",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3170,7 +3307,9 @@
 "Sursis",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a7ea2c7ab50edc42d"
+"sujets_cle": "b39718103a7ea2c7ab50edc42d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3196,7 +3335,9 @@
 "Appel",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103adb5d55f9fcc9cece"
+"sujets_cle": "b39718103adb5d55f9fcc9cece",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3224,7 +3365,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ab5de1a6fecb765fc"
+"sujets_cle": "b39718103ab5de1a6fecb765fc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3251,7 +3394,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa3f68c8daf445f1e"
+"sujets_cle": "b39718103aa3f68c8daf445f1e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3283,7 +3428,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103a7b85567a3b7201c1"
+"sujets_cle": "b39718103a7b85567a3b7201c1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3311,7 +3458,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aa1e04b4d1d82ff1c"
+"sujets_cle": "b39718103aa1e04b4d1d82ff1c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3368,7 +3517,9 @@
 "Introduction par effraction",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103af50a2245f3a0b956"
+"sujets_cle": "b39718103af50a2245f3a0b956",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3391,16 +3542,34 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Preuve vidéo et numérique",
 "Appel",
 "Plaidoyers",
 "Enquête préliminaire",
+"Diligence raisonnable",
 "Agression sexuelle",
 "Participation, complot, tentative",
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a4d1816fc4d33fe72"
+"sujets_cle": "b39718103ab70efbdd5ad2befe",
+"historique": [
+{
+"ref": "2014 QCCA 1733",
+"titre": "Côté c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1733/2014qcca1733.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 1733",
+"titre": "Côté c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1733/2014qcca1733.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Prorogation du délai d’appel — Requête pour permission d’appeler de la peine — Intention d’appeler pendant le délai et diligence raisonnable démontrées — Critères de R. c. Lamontagne appliqués — La prorogation du délai devait-elle être accordée? — Dépôt autorisé de l’enregistrement de l’audition — Requête accueillie, Appel déféré, Cause inscrite au rôle | Infractions"
 },
 {
 "col": "decisions",
@@ -3425,7 +3594,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acd376291648806d7"
+"sujets_cle": "b39718103acd376291648806d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3593,7 +3764,9 @@
 "Intoxication / intoxication extrême",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103a193c1c147ac84c62"
+"sujets_cle": "b39718103a193c1c147ac84c62",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3814,7 +3987,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac963573a20496f59"
+"sujets_cle": "b39718103ac963573a20496f59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3841,7 +4016,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103ae2cf9c7292c1d0a5"
+"sujets_cle": "b39718103ae2cf9c7292c1d0a5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3866,7 +4043,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1232514d6ff7b675"
+"sujets_cle": "b39718103a1232514d6ff7b675",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3891,7 +4070,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abf7839a1b2ef9218"
+"sujets_cle": "b39718103abf7839a1b2ef9218",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3919,7 +4100,9 @@
 "Fraude",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a21d8bec3b073f526"
+"sujets_cle": "b39718103a21d8bec3b073f526",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
