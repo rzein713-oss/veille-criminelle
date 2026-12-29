@@ -82,7 +82,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a427a95c39fa4486b"
+"sujets_cle": "b39718103a427a95c39fa4486b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -106,10 +108,42 @@
 "route": false,
 "sujets": [
 "Enquête caution",
+"Cellulaire au volant",
+"Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel",
+"Menaces",
+"Harcèlement criminel",
+"Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a41f5b45947287d85"
+"sujets_cle": "b39718103a211c0ef6fea25807",
+"historique": [
+{
+"ref": "2013 QCCA 1012",
+"titre": "Ménard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1012/2013qcca1012.html"
+},
+{
+"ref": "2013 QCCQ 2144",
+"titre": "R. c. Ménard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq2144/2013qccq2144.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 1012",
+"titre": "Ménard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1012/2013qcca1012.html"
+},
+{
+"ref": "2013 QCCQ 2144",
+"titre": "R. c. Ménard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq2144/2013qccq2144.html"
+}
+],
+"contexte": "dépôt — déclarants — permission d appeler — preuve nouvelle — cueillette — Infractions criminelles et réglementaires — Parties à l’infraction — Application de l’art. 21 C.cr. — Profération de menaces, harcèlement criminel, méfaits, incendie criminel, complot, rapport trompeur — Les éléments des art. 264.1, 264, 430, 434, 465, 140 sont-ils prouvés? — Témoignage du complice crédible — Preuve circonstancielle et directe concordante — Auteur réel et participant — Déclaration"
 },
 {
 "col": "decisions",
@@ -138,7 +172,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a20e2d80480755074"
+"sujets_cle": "b39718103a20e2d80480755074",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -164,7 +200,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103afebecf78dbb43c81"
+"sujets_cle": "b39718103afebecf78dbb43c81",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -192,7 +230,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a95999af284d88589"
+"sujets_cle": "b39718103a95999af284d88589",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -317,7 +357,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad39c39866d806dbb"
+"sujets_cle": "b39718103ad39c39866d806dbb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -351,7 +393,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1524/2015qcca1524.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Introduction par effraction — Voies de fait — Éléments de l’al. 348(1)b) C.cr. — Définition d’« introduction » au paragr. 350(a) et d’« effraction » à l’art. 321 — Les voies de fait ont-elles été commises à la suite de l’introduction? — Porte poussée contre le pied, seuil franchi, entrée sans droit — Interprétation confirmée — Appel rejeté | Interprétati"
+"contexte": "Infractions criminelles et réglementaires — Introduction par effraction — Voies de fait — Éléments de l’al. 348(1)b) C.cr. — Définition d’« introduction » au paragr. 350(a) et d’« effraction » à l’art. 321 — Les voies de fait ont-elles été commises à la suite de l’introduction? — Porte poussée contre le pied, seuil franchi, entrée sans droit — Interprétation confirmée — Appel rejeté | Interprétati",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -378,7 +422,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a0be7d721da8f3a05"
+"sujets_cle": "b39718103a0be7d721da8f3a05",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -401,12 +447,39 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
 "Crédibilité (W.(D.))",
 "Appel",
 "Jury",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103aa5aab18bf0d6ac30"
+"sujets_cle": "b39718103a5caa2e4ada097a62",
+"historique": [
+{
+"ref": "2008 QCCA 2045",
+"titre": "Côté c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2008/2008qcca2045/2008qcca2045.html"
+},
+{
+"ref": "1977 CanLII 1 (CSC), [1978] 1 RCS 8",
+"titre": "La Reine c. Côté",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1977/1977canlii1/1977canlii1.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "1977 CanLII 1 (CSC), [1978] 1 RCS 8",
+"titre": "La Reine c. Côté",
+"url": "https://www.canlii.org/fr/ca/csc/doc/1977/1977canlii1/1977canlii1.html"
+},
+{
+"ref": "2008 QCCA 2045",
+"titre": "Côté c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2008/2008qcca2045/2008qcca2045.html"
+}
+],
+"contexte": "Droits et libertés — Charte — Réparations — Requête de type Rowbotham — Pouvoir d’ordonner des services d’assistance non prévus par la Loi sur l’aide juridique? — Portée du par. 24(1) de la Charte — Effet de l’art. 52 de la Charte — Québec (Procureur général) c. R.C. appliqué — Aide juridique disponible seulement pour la représentation — Ordonnance contournant le régime législatif refusée — Autori"
 },
 {
 "col": "decisions",
@@ -434,7 +507,9 @@
 "Secret professionnel",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a35ff97ade8ac893c"
+"sujets_cle": "b39718103a35ff97ade8ac893c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -487,7 +562,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103acc2c52c630cb5d89"
+"sujets_cle": "b39718103acc2c52c630cb5d89",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1047,7 +1124,15 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a330885ed3f0f6f72"
+"sujets_cle": "b39718103a330885ed3f0f6f72",
+"suites": [
+{
+"ref": "2013 QCCA 1609",
+"titre": "Chrétien c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1609/2013qcca1609.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appel — Sursis d’exécution d’ordonnances accessoires — Intérêt public et confiance du public — Non-contestation par le ministère public — Antécédents inexistants, moyens d’appel non frivoles — La suspension des ordonnances liées à la conduite et aux sanctions pécuniaires est-elle justifiée pendant l’appel? — C.cr., art. 259 — Code de la sécurité routière"
 },
 {
 "col": "decisions",

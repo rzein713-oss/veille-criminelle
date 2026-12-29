@@ -1537,11 +1537,39 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Expert",
 "Appel",
 "Plaidoyers",
-"Inaptitude à subir son procès"
+"Inaptitude à subir son procès",
+"Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103af5c1d3ca2d85bf65"
+"sujets_cle": "b39718103ae2a24db2523130b6",
+"historique": [
+{
+"ref": "2012 QCCA 635",
+"titre": "R.L. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca635/2012qcca635.html"
+},
+{
+"ref": "2011 QCCQ 3086",
+"titre": "R. c. R.L.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq3086/2011qccq3086.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCQ 3086",
+"titre": "R. c. R.L.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq3086/2011qccq3086.html"
+},
+{
+"ref": "2012 QCCA 635",
+"titre": "R.L. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca635/2012qcca635.html"
+}
+],
+"contexte": "Criminal and statutory offences — Fitness to stand trial — Mental disorder — Definition in s. 2 Criminal Code — Whether accused can understand proceedings, consequences, and communicate with counsel — Expert evidence of moderate intellectual deficiency assessed — Ability to conduct defence in a meaningful way considered — Presumption rebutted on balance of probabilities — Accused declared unfit to — Procédure — Appel criminel — Prorogation du délai — Critères de R. c. Lamontagne — Intention d’appeler, moyens sérieux, diligence — Application modulée selon la nature des moyens — L’art. 678(2) C.cr. permet-il de proroger compte tenu de l’inaptitude alléguée? — Circonstances particulières comparées aux erreurs judiciaires classiques — Majorité refuse de reculer l’horloge judiciaire — Prorogation "
 },
 {
 "col": "decisions",
@@ -1864,7 +1892,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a356a897971ae975e"
+"sujets_cle": "b39718103a356a897971ae975e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1893,7 +1923,9 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103a16c924f2a4f757ba"
+"sujets_cle": "b39718103a16c924f2a4f757ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2175,7 +2207,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a22486a8fbb20161f"
+"sujets_cle": "b39718103a22486a8fbb20161f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2203,7 +2237,9 @@
 "Armes à feu",
 "Menaces"
 ],
-"sujets_cle": "b39718103ae469b622b409631f"
+"sujets_cle": "b39718103ae469b622b409631f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2228,7 +2264,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a113a82e880ad2bea"
+"sujets_cle": "b39718103a113a82e880ad2bea",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2253,7 +2291,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a122b0b4c7fd068ae"
+"sujets_cle": "b39718103a122b0b4c7fd068ae",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2281,7 +2321,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a5e06b9d2d6c3557d"
+"sujets_cle": "b39718103a5e06b9d2d6c3557d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2488,10 +2530,34 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Lésions",
+"Crédibilité (W.(D.))",
 "Appel",
-"Peine (principes)"
+"Contrainte",
+"Voies de fait",
+"Agression sexuelle",
+"Vol",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103abc2c5dd4f194350b"
+"sujets_cle": "b39718103a4e041ce001450ecd",
+"historique": [
+{
+"ref": "2011 QCCQ 16087",
+"titre": "R. c. Doucet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq16087/2011qccq16087.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCQ 16087",
+"titre": "R. c. Doucet",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq16087/2011qccq16087.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Déclarations de culpabilité multiples — Agression sexuelle, séquestration, voies de fait, vol — Requalification du vol qualifié, éléments non prouvés de la violence préalable — Les infractions reprochées sont-elles établies selon le fardeau applicable? — Code criminel, art. 271(1)a), 334(b)i), 343, 344 — Constat de culpabilité sur plusieurs chefs, Acquit"
 },
 {
 "col": "decisions",
@@ -2516,9 +2582,27 @@
 "sujets": [
 "Appel",
 "Armes à feu",
-"Possession"
+"Drogue",
+"Possession",
+"Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ad72bfac07f5f2e68"
+"sujets_cle": "b39718103a586e25c47acdaa5d",
+"historique": [
+{
+"ref": "2010 QCCQ 5726",
+"titre": "R. c. Joubert",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq5726/2010qccq5726.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCQ 5726",
+"titre": "R. c. Joubert",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq5726/2010qccq5726.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Complot — Participation au complot de trafic — Discussions sur échanges cannabis contre cocaïne — Ententes ponctuelles avec transport organisé — La preuve établit-elle l’inclusion de l’accusé dans le complot principal? — Papalia c. R. appliqué — R. c. Douglas, R. v. Paterson, R. c. Ackworth — LRCDAS, art. 2, art. 5 — Acquittement sur le chef de complot |"
 },
 {
 "col": "decisions",
@@ -2545,7 +2629,9 @@
 "Appel",
 "Armes à feu"
 ],
-"sujets_cle": "b39718103ab9d6a6630ef2748d"
+"sujets_cle": "b39718103ab9d6a6630ef2748d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2571,7 +2657,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103ab2c190750b3a3f22"
+"sujets_cle": "b39718103ab2c190750b3a3f22",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2599,7 +2687,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a8c234d86b52b915a"
+"sujets_cle": "b39718103a8c234d86b52b915a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2739,7 +2829,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0f3cea01107b4ddb"
+"sujets_cle": "b39718103a0f3cea01107b4ddb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2762,19 +2854,27 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 11 (délais)",
 "Biens infractionnels",
 "Preuve vidéo et numérique",
 "Communication de la preuve (Stinchcombe)",
 "Appel",
 "Arrêt des procédures",
+"Plaidoyers",
 "Jury",
+"Remise",
 "Langue du procès (530)",
 "Extradition",
+"Autrefois acquit / convict, Kienapple",
 "Drogue",
+"Possession",
 "Crime organisé",
-"Peine (principes)"
+"Participation, complot, tentative",
+"Peine (principes)",
+"Sursis",
+"Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103ac4949a8b2b3b90f1",
+"sujets_cle": "b39718103ad5967352ef6b202f",
 "suites": [
 {
 "ref": "2015 QCCS 5490",
@@ -2782,7 +2882,42 @@
 "url": "https://www.canlii.org/en/qc/qccs/doc/2015/2015qccs5490/2015qccs5490.html"
 }
 ],
-"contexte": "Rights and freedoms — Charter — Trial within a reasonable time — Charter, s. 11(b) — Was the right to be tried within a reasonable time infringed? — Liberty, security of the person, full answer and defence — Inferred versus actual prejudice considered — Strong societal interest in trials on the merits emphasised — Absence of demonstrated actual prejudice to defence — Motions for a stay of proceedi"
+"contexte": "Procédure — Changement de venue — Critères de l’art. 599(1) — Publicité du dossier, langue, disponibilité des salles — Comparaison des districts de Longueuil, Saint‑Hyacinthe, Saint‑Jean‑sur‑Richelieu et Sherbrooke — Quel district est « utile aux fins de la justice »? — Application de Code criminel, art. 599(1), 599(3) — Ordonnance de renvoi vers Sherbrooke | Droits et libertés — Procès dans un dé — Procedure — Criminal procedure — Disclosure motions — Admissibility of motion for disclosure seeking subpoenas on a stay of proceedings for abuse of process — Whether subpoenas may issue to support abuse of process allegations before trial — Court not a commission of inquiry — Motion for disclosure not tied to determination of guilt or innocence — Motion for disclosure dismissed | Procedure — Res  — Infractions criminelles et réglementaires — Peine — Cannabis, organisation criminelle — Production, trafic, complot et possession en vue de trafic — Principes de dénonciation et dissuasion — Peines globales modulées selon le rôle et les quantités — La peine reflète-t-elle l’ampleur de l’opération et l’appât du gain? — Loi réglementant certaines drogues et autres substances, art. 5(3)a), 7(2)",
+"historique": [
+{
+"ref": "2010 QCCS 4845",
+"titre": "Bordo c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2010/2010qccs4845/2010qccs4845.html"
+},
+{
+"ref": "2009 QCCS 5324",
+"titre": "R. c. Bordo",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2009/2009qccs5324/2009qccs5324.html"
+},
+{
+"ref": "2011 QCCS 3129",
+"titre": "R. c. Bordo",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2011/2011qccs3129/2011qccs3129.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2009 QCCS 5324",
+"titre": "R. c. Bordo",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2009/2009qccs5324/2009qccs5324.html"
+},
+{
+"ref": "2010 QCCS 4845",
+"titre": "Bordo c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2010/2010qccs4845/2010qccs4845.html"
+},
+{
+"ref": "2011 QCCS 3129",
+"titre": "R. c. Bordo",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2011/2011qccs3129/2011qccs3129.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -2811,7 +2946,9 @@
 "Langue du procès (530)",
 "Consentement"
 ],
-"sujets_cle": "b39718103af1ead1bb69b2ae9f"
+"sujets_cle": "b39718103af1ead1bb69b2ae9f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2836,7 +2973,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad3e967f31aaa9f80"
+"sujets_cle": "b39718103ad3e967f31aaa9f80",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2859,13 +2998,58 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Charte 8 (fouilles, perquisitions, mandats)",
+"Charte 24(2) (exclusion de la preuve)",
+"Écoute électronique",
+"Crédibilité (W.(D.))",
+"Voir-dire",
 "Preuve vidéo et numérique",
 "Appel",
 "Jury",
 "Langue du procès (530)",
-"Drogue"
+"Extradition",
+"Drogue",
+"Crime organisé",
+"Peine (principes)",
+"Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a34a0318573ed2920"
+"sujets_cle": "b39718103aeb39f185fc61caa7",
+"historique": [
+{
+"ref": "2008 QCCS 2792",
+"titre": "Clohosy c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2008/2008qccs2792/2008qccs2792.html"
+},
+{
+"ref": "2008 QCCS 6419",
+"titre": "R. c. Clohosy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2008/2008qccs6419/2008qccs6419.html"
+},
+{
+"ref": "2008 QCCS 2795",
+"titre": "R. c. Clohosy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2008/2008qccs2795/2008qccs2795.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2008 QCCS 2792",
+"titre": "Clohosy c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2008/2008qccs2792/2008qccs2792.html"
+},
+{
+"ref": "2008 QCCS 2795",
+"titre": "R. c. Clohosy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2008/2008qccs2795/2008qccs2795.html"
+},
+{
+"ref": "2008 QCCS 6419",
+"titre": "R. c. Clohosy",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2008/2008qccs6419/2008qccs6419.html"
+}
+],
+"contexte": "Procedure — Criminal proceedings — Language of trial — Application to conduct proceedings in English under s. 530.1 and s. 530(1) — Whether joint trial before a bilingual judge and jury should proceed — Prior motions and voir dire heard without difficulty — Bilingual jurors, counsels and judge available — Applicants’ motions dismissed | Statutory interpretation — Criminal Code — Language rights in — Procédure — Révision d’une autorisation — Interceptions de communications privées — Rôle du juge réviseur défini — Le juge devait-il se demander s’il existait un fondement raisonnable appuyé par des renseignements dignes de foi? — Cadre de Garofoli, synthèse dans Araujo, référence à Hiscock et Bisson — Code criminel, art. 185 — Autorisation maintenue — Requête rejetée | Infractions criminelles et  — Criminal and statutory offences — Sentencing — Charter relief at sentence — Whether reduction of sentence may be granted for an unjustified arrest and detention unrelated to Canadian offences — Trafficking in cannabis convictions following Provincial Crown prosecution — Extradition proceedings distinct — Motion for dismissal granted — Petition for Charter relief at sentence dismissed | Right"
 },
 {
 "col": "decisions",
@@ -2892,7 +3076,9 @@
 "Biens infractionnels",
 "Appel"
 ],
-"sujets_cle": "b39718103a91e344d44915941a"
+"sujets_cle": "b39718103a91e344d44915941a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3194,7 +3380,9 @@
 "Amnésie / blackout / GHB",
 "Non-responsabilité criminelle (troubles mentaux)"
 ],
-"sujets_cle": "b39718103a68863619e49e006f"
+"sujets_cle": "b39718103a68863619e49e006f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3219,7 +3407,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abe1519e3296888ac"
+"sujets_cle": "b39718103abe1519e3296888ac",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3244,7 +3434,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103afe4120fbc9b08faf"
+"sujets_cle": "b39718103afe4120fbc9b08faf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3269,7 +3461,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a53980f6f1ebf74cf"
+"sujets_cle": "b39718103a53980f6f1ebf74cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3369,7 +3563,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a6043ba1a449a361e"
+"sujets_cle": "b39718103a6043ba1a449a361e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3397,7 +3593,9 @@
 "Retrait de plaidoyer",
 "Menaces"
 ],
-"sujets_cle": "b39718103ae1d5b268801474f1"
+"sujets_cle": "b39718103ae1d5b268801474f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3422,7 +3620,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abf85d0e5237f243a"
+"sujets_cle": "b39718103abf85d0e5237f243a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3452,7 +3652,9 @@
 "Appel",
 "Erreur de droit / erreur provoquée par une personne en autorité"
 ],
-"sujets_cle": "b39718103ac64278a38a63ae8d"
+"sujets_cle": "b39718103ac64278a38a63ae8d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3481,7 +3683,9 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103a6a9e3fddd5b5647c"
+"sujets_cle": "b39718103a6a9e3fddd5b5647c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3508,7 +3712,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103afe36b7cd1e424646"
+"sujets_cle": "b39718103afe36b7cd1e424646",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3535,7 +3741,9 @@
 "Armes à feu",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103ac21355342280c2f2"
+"sujets_cle": "b39718103ac21355342280c2f2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3614,7 +3822,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a2cb8ac6fef229ec2"
+"sujets_cle": "b39718103a2cb8ac6fef229ec2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3641,7 +3851,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a00871d581d4cbcff"
+"sujets_cle": "b39718103a00871d581d4cbcff",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3810,7 +4022,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ab087165060695bf4"
+"sujets_cle": "b39718103ab087165060695bf4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3835,7 +4049,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a57b2e9a7acc9abf5"
+"sujets_cle": "b39718103a57b2e9a7acc9abf5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4048,7 +4264,9 @@
 "Appel",
 "Consommation après la conduite (320.14(5))"
 ],
-"sujets_cle": "b39718103aae621505803fa093"
+"sujets_cle": "b39718103aae621505803fa093",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4160,7 +4378,9 @@
 "Appel",
 "Récusation"
 ],
-"sujets_cle": "b39718103ac7d57333aff25b76"
+"sujets_cle": "b39718103ac7d57333aff25b76",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
