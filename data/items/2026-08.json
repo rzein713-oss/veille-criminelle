@@ -7,18 +7,18 @@
 "reference": "2026 QCCQ 4346",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-31",
-"resume": "La Cour du Québec se prononce en matière de conduite avec capacités affaiblies (conduite d’un moyen de transport, alcool). Éléments de contexte : appareil de détection approuvé, échantillon d’haleine; droits et libertés; assistance d’un avocat.",
+"resume": "M. Bacon est poursuivi pour conduite d'un moyen de transport avec les capacités affaiblies par l'alcool. Lors des interventions policières et de la demande d'un échantillon d'haleine au moyen d'un appareil de détection approuvé, un délai de 15 minutes a été observé en raison d'une cigarette. L'accusé demande l'exclusion de la preuve en invoquant une détention arbitraire et la violation de son droit à l'assistance d'un avocat.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4346/2026qccq4346.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4346",
 "trouve_le": "2026-08-31",
 "source_resume": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Requête en exclusion de preuve — Conduite d’un moyen de transport, alcool — Appareil de détection approuvé, échantillon d’haleine — Les violations alléguées entraînent-elles l’exclusion? — Charte des droits et libertés, art. 10 b) — Analyse de la détention et de l’accès à l’avocat, Requête en exclusion de preuve rejetée | Droits et libertés — Détention — Détention arbitraire — Délai de 15 minutes avant le test — Cigarette, croyance raisonnable — La détention liée à l’attente rend-elle la détention arbitraire? — R. c. Bernshaw — Droit à l’avocat suspendu avant l’appareil, R. c. Piazza — Détention non arbitraire retenue, Requête en exclusion de preuve rejetée | Droits et libertés — Charte — Assistance d’un avocat — Avocat de son choix, liste d’avocats — Accès à un téléphone, devoir proactif — Les policiers devaient-ils laisser un message et donner une mise en garde de type Prosper? — R. c. Bartle, R. c. Taylor — R. c. Giroux, Freddi c. R., R. c. Willier — Respect de l’art. 10 b) retenu, Requête en exclusion de preuve rejetée | Procédure — Preuve — Voir-dire et exclusion — Art. 669.2, verdict sur notes sténographiques — Accord des parties, impossibilité du juge du procès — Le Tribunal peut-il prononcer le verdict à partir des notes sténographiques et décider la requête? — Code criminel, art. 669.2 — Charte des droits et libertés, art. 24 (2) non analysé — Requête en exclusion de preuve rejetée",
-"questions": "Les violations alléguées entraînent-elles l’exclusion? La détention liée à l’attente rend-elle la détention arbitraire? Les policiers devaient-ils laisser un message et donner une mise en garde de type Prosper? Le Tribunal peut-il prononcer le verdict à partir des notes sténographiques et décider la requête?",
-"resultat": "Requête en exclusion de preuve; Requête en exclusion de preuve rejetée; Droit à l’avocat suspendu avant l’appareil; Voir-dire et exclusion",
+"questions": "Les violations alléguées des droits constitutionnels de M. Bacon lors du prélèvement d'échantillons d'haleine entraînent-elles l'exclusion de la preuve? Le Tribunal peut-il statuer sur la requête en exclusion et prononcer le verdict à partir des notes sténographiques conformément à l'article 669.2 du Code criminel?",
+"resultat": "La requête en exclusion de preuve est rejetée.",
 "dispositions": "Charte des droits et libertés, art. 10 b); Charte; Art. 669.2, verdict sur notes sténographiques; Code criminel, art. 669.2; Charte des droits et libertés, art. 24 (2) non analysé",
-"faits": "La Cour du Québec se prononce en matière de conduite avec capacités affaiblies (conduite d’un moyen de transport, alcool). Éléments de contexte : appareil de détection approuvé, échantillon d’haleine; droits et libertés; assistance d’un avocat.",
-"motifs": "Délai de 15 minutes avant le test. Cigarette, croyance raisonnable. Jurisprudence appliquée : R. c. Bernshaw; R. c. Piazza; R. c. Bartle; R. c. Taylor.",
+"faits": "M. Bacon est poursuivi pour conduite d'un moyen de transport avec les capacités affaiblies par l'alcool. Lors des interventions policières et de la demande d'un échantillon d'haleine au moyen d'un appareil de détection approuvé, un délai de 15 minutes a été observé en raison d'une cigarette. L'accusé demande l'exclusion de la preuve en invoquant une détention arbitraire et la violation de son droit à l'assistance d'un avocat.",
+"motifs": "Le Tribunal estime que la détention liée au délai de 15 minutes n'était pas arbitraire, conformément à la jurisprudence issue des affaires R. c. Bernshaw et R. c. Piazza. De plus, les policiers ont dûment respecté l'article 10 b) de la Charte quant à l'accès à un téléphone et au choix de l'avocat. Enfin, en raison de l'impossibilité d'agir du juge du procès et avec l'accord des parties, l'article 669.2 du Code criminel permet au Tribunal de décider de la requête et de rendre le verdict sur la base des notes sténographiques.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -28,9 +28,17 @@
 "Facultés affaiblies (symptômes)",
 "ADA (appareil de détection approuvé)",
 "Échantillons d'haleine",
-"Voir-dire"
+"Voir-dire",
+"Impossibilité d'agir"
 ],
-"sujets_cle": "b39718103a420663f37469dce8"
+"sujets_cle": "b39718103a004afe8c68f6454d",
+"en": {
+"questions": "Do the alleged violations of Mr. Bacon's constitutional rights during the taking of breath samples warrant the exclusion of evidence? Can the Court decide the motion for exclusion and render a verdict based on stenographic notes pursuant to section 669.2 of the Criminal Code?",
+"faits": "Mr. Bacon was charged with operating a conveyance while impaired by alcohol. Following a demand for a breath sample using an approved screening device, a 15-minute delay was observed due to a cigarette. The accused applied for the exclusion of evidence, alleging arbitrary detention and a violation of his right to counsel.",
+"motifs": "The Court found that the detention related to the 15-minute delay was not arbitrary, in accordance with the principles in R. v. Bernshaw and R. v. Piazza. Furthermore, the police officers satisfied their duties under section 10(b) of the Charter regarding telephone access and the choice of counsel. Finally, due to the trial judge's inability to act and with the consent of the parties, section 669.2 of the Criminal Code allows the Court to decide the motion and render a verdict based on the stenographic notes.",
+"resultat": "The application for the exclusion of evidence is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -38,18 +46,18 @@
 "reference": "2026 QCCQ 4237",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-31",
-"resume": "La Cour du Québec se prononce en matière de droits et libertés (fouilles, perquisitions ou saisies abusives). Éléments de contexte : inventaire après mise en fourrière; mise en fourrière; pouvoir discrétionnaire de saisir et mettre en fourrière.",
+"resume": "M. Reddick a vu son véhicule mis en fourrière en vertu du Code de la sécurité routière. Lors de la fouille d'inventaire consécutive à cette mise en fourrière, les policiers ont ouvert le coffre, le compartiment de la roue de secours et des sacs noués, y découvrant des stupéfiants. M. Reddick a déposé une requête en exclusion de cette preuve.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4237/2026qccq4237.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4237",
 "trouve_le": "2026-08-31",
 "source_resume": "Droits et libertés — Charte canadienne — Fouilles, perquisitions ou saisies abusives — Charte canadienne des droits et libertés, art. 8 — Inventaire après mise en fourrière — La fouille a-t-elle perdu son caractère administratif pour devenir une fouille à des fins d’enquête? — Analyse objective du véritable objectif — R. c. Collins, R. c. Caslake, R. v. Wint — Requête en exclusion rejetée | Infractions criminelles et réglementaires — Code de la sécurité routière — Mise en fourrière — Code de la sécurité routière, art. 209.2 — Pouvoir discrétionnaire de saisir et mettre en fourrière — Le pouvoir de mise en fourrière fondait-il un pouvoir accessoire d’inventaire? — Code de la sécurité routière, art. 209.6 — Distinction d’avec R. v. Harflett — Mise en fourrière jugée valide | Droits et libertés — Charte canadienne — Caractère raisonnable de la fouille — Ouverture du coffre — Compartiment de la roue de secours — Ouverture successive de sacs noués — L’ampleur de la fouille et l’absence de fiche d’inventaire ou de politique écrite rendaient-elles la fouille abusive? — R. v. Ellis, R. v. Strilec, R. v. Russell — Fouille jugée raisonnable | Preuve — Exclusion — Déconsidération de l’administration de la justice — Charte canadienne des droits et libertés, par. 24(2) — Cadre de R. c. Grant — La preuve devait-elle être exclue si une violation de l’art. 8 était établie? — Question déclarée sans objet après conclusion d’absence de violation — Stupéfiants admis en preuve — Requête rejetée",
-"questions": "La fouille a-t-elle perdu son caractère administratif pour devenir une fouille à des fins d’enquête? Le pouvoir de mise en fourrière fondait-il un pouvoir accessoire d’inventaire? L’ampleur de la fouille et l’absence de fiche d’inventaire ou de politique écrite rendaient-elles la fouille abusive? La preuve devait-elle être exclue si une violation de l’art. 8 était établie?",
-"resultat": "Requête en exclusion rejetée; Exclusion; Requête rejetée",
+"questions": "La mise en fourrière du véhicule de M. Reddick et la fouille d'inventaire effectuée par les policiers ont-elles violé son droit d'être protégé contre les fouilles abusives garanti par l'article 8 de la Charte canadienne des droits et libertés? Dans l'affirmative, la preuve de stupéfiants découverts doit-elle être exclue en vertu du paragraphe 24(2) de la Charte?",
+"resultat": "La requête en exclusion de la preuve est rejetée.",
 "dispositions": "Charte canadienne; Charte canadienne des droits et libertés, art. 8; Code de la sécurité routière; Code de la sécurité routière, art. 209.2; Code de la sécurité routière, art. 209.6; Charte canadienne des droits et libertés, par. 24(2)",
-"faits": "La Cour du Québec se prononce en matière de droits et libertés (fouilles, perquisitions ou saisies abusives). Éléments de contexte : inventaire après mise en fourrière; mise en fourrière; pouvoir discrétionnaire de saisir et mettre en fourrière.",
-"motifs": "Analyse objective du véritable objectif. Caractère raisonnable de la fouille. Fouille jugée raisonnable. Déconsidération de l’administration de la justice. Jurisprudence appliquée : R. c. Collins; R. c. Caslake; R. v. Wint; R. v. Harflett.",
+"faits": "M. Reddick a vu son véhicule mis en fourrière en vertu du Code de la sécurité routière. Lors de la fouille d'inventaire consécutive à cette mise en fourrière, les policiers ont ouvert le coffre, le compartiment de la roue de secours et des sacs noués, y découvrant des stupéfiants. M. Reddick a déposé une requête en exclusion de cette preuve.",
+"motifs": "Le tribunal conclut que le pouvoir de mise en fourrière fondait un pouvoir accessoire d'inventaire et que la fouille a conservé son caractère administratif sans devenir une fouille à des fins d'enquête. Malgré son ampleur et l'absence de fiche d'inventaire ou de politique écrite, la fouille demeure raisonnable au sens des arrêts R. c. Collins, R. c. Caslake, R. v. Wint, R. v. Ellis, R. v. Strilec et R. v. Russell. En l'absence de violation de l'article 8 de la Charte, l'analyse sous le paragraphe 24(2) (R. c. Grant) est déclarée sans objet et les stupéfiants sont admis en preuve.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -58,7 +66,14 @@
 "Délais remorqueuse (saisie du véhicule)",
 "Drogue"
 ],
-"sujets_cle": "b39718103a680d7cb619de0a85"
+"sujets_cle": "b39718103a5ce4556f04a30a60",
+"en": {
+"questions": "Did the impoundment of Mr. Reddick's vehicle and the inventory search conducted by the police violate his right to be secure against unreasonable search or seizure under section 8 of the Canadian Charter of Rights and Freedoms? If so, should the discovered drug evidence be excluded under subsection 24(2) of the Charter?",
+"faits": "Mr. Reddick had his vehicle impounded pursuant to the Highway Safety Code. During the inventory search following the impoundment, police opened the trunk, the spare tire compartment, and tied bags, discovering drugs. Mr. Reddick filed an application to exclude this evidence.",
+"motifs": "The court held that the power to impound grounded an incidental inventory power and that the search retained its administrative character rather than turning into an investigative search. Despite its scope and the absence of an inventory sheet or written policy, the search remained reasonable under R. v. Collins, R. v. Caslake, R. v. Wint, R. v. Ellis, R. v. Strilec, and R. v. Russell. Finding no section 8 Charter breach, the analysis under subsection 24(2) (R. v. Grant) is moot, and the drugs are admitted into evidence.",
+"resultat": "The application to exclude evidence is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -66,18 +81,18 @@
 "reference": "2026 QCCA 1151",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-08-31",
-"resume": "La Cour d'appel du Québec se prononce en matière d’appel (mise en liberté). Éléments de contexte : requête modifiée sous les par. 683(5) et (5.1) C.cr; ordonnance de mise en liberté pendant l’appel, conditions jointement proposées; requête non contestée par le poursuivant.",
+"resume": "L'accusé présente une requête modifiée afin d'obtenir sa mise en liberté pendant l'appel, la suspension d'une ordonnance de sursis et la suspension d'une autorisation de prélèvement d'échantillons de substances corporelles pour analyse génétique. La poursuite ne conteste pas la demande de mise en liberté, mais réclame des conditions additionnelles liées aux mineurs pour la sécurité du public.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1151/2026qcca1151.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1151",
 "trouve_le": "2026-08-31",
 "source_resume": "Procédure — Appel — Mise en liberté — Requête modifiée sous les par. 683(5) et (5.1) C.cr. — Ordonnance de mise en liberté pendant l’appel, conditions jointement proposées — Intérêt de la justice retenu — Une suspension d’exécution et une mise en liberté pendant l’appel sont-elles justifiées? — Engagements ordonnés, Requête accueillie | Procédure — Peine — Suspension d’exécution — Art. 742.1 C.cr., suspension de l’ordonnance de sursis — Requête non contestée par le poursuivant — Conditions de résidence et de déplacement, dépôt de passeport — La suspension de l’ordonnance de sursis pendant l’appel devait-elle être ordonnée? — Suspension ordonnée, Mise en liberté accordée | Procédure — Conditions de mise en liberté — Protection du public — Conditions additionnelles réclamées par le poursuivant — Sécurité du public, restrictions quant aux mineurs — Référence à l’absence d’ordonnance sous l’art. 161 C.cr. — Devait-on interdire présence auprès de mineurs et contacts avec moins de 16 ans? — Conditions additionnelles imposées | Procédure — Mesures accessoires — Suspension — Autorisation de prélèvement pour analyse génétique — Ordonnance visant des échantillons de substances corporelles — Mesure suspendue pendant l’appel, en parallèle à la mise en liberté — La suspension de l’autorisation de prélèvement devait-elle être prononcée? — Suspension ordonnée, Mise en liberté maintenue sous conditions",
-"questions": "Une suspension d’exécution et une mise en liberté pendant l’appel sont-elles justifiées? La suspension de l’ordonnance de sursis pendant l’appel devait-elle être ordonnée? Devait-on interdire présence auprès de mineurs et contacts avec moins de 16 ans? La suspension de l’autorisation de prélèvement devait-elle être prononcée?",
-"resultat": "Engagements ordonnés; Requête accueillie; Suspension ordonnée; Mise en liberté accordée; Conditions additionnelles imposées; Mesure suspendue pendant l’appel; Mise en liberté maintenue sous conditions",
+"questions": "Une suspension d'exécution de la peine et du prélèvement pour analyse génétique, ainsi qu'une mise en liberté pendant l'appel, sont-elles justifiées dans l'intérêt de la justice? Y a-t-il lieu d'imposer des conditions additionnelles restreignant la présence auprès de mineurs et les contacts avec les personnes de moins de 16 ans pour la protection du public?",
+"resultat": "La requête modifiée est accueillie, la suspension d'exécution des ordonnances est prononcée et la mise en liberté pendant l'appel est ordonnée sous conditions.",
 "dispositions": "Art. 742.1 C.cr., suspension de l’ordonnance de sursis",
-"faits": "La Cour d'appel du Québec se prononce en matière d’appel (mise en liberté). Éléments de contexte : requête modifiée sous les par. 683(5) et (5.1) C.cr; ordonnance de mise en liberté pendant l’appel, conditions jointement proposées; requête non contestée par le poursuivant.",
-"motifs": "Intérêt de la justice retenu. Autorisation de prélèvement pour analyse génétique.",
+"faits": "L'accusé présente une requête modifiée afin d'obtenir sa mise en liberté pendant l'appel, la suspension d'une ordonnance de sursis et la suspension d'une autorisation de prélèvement d'échantillons de substances corporelles pour analyse génétique. La poursuite ne conteste pas la demande de mise en liberté, mais réclame des conditions additionnelles liées aux mineurs pour la sécurité du public.",
+"motifs": "La Cour conclut que la suspension d'exécution de l'ordonnance de sursis et de l'autorisation de prélèvement génétique, tout comme la mise en liberté pendant l'appel, sont justifiées dans l'intérêt de la justice. Afin d'assurer la sécurité du public en l'absence d'ordonnance sous l'article 161 C.cr., la Cour impose les conditions additionnelles sollicitées par le poursuivant interdisant la présence auprès des mineurs et les contacts avec les personnes de moins de 16 ans. La mise en liberté est ordonnée moyennant des engagements assortis de conditions de résidence, de déplacement et de dépôt de passeport.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -88,7 +103,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a37bd28bd75e9ce39"
+"sujets_cle": "b39718103a961ffd10f564a1e6",
+"en": {
+"questions": "Are a stay of execution of the sentence and of the DNA sampling order, as well as release pending appeal, justified in the interest of justice? Should additional conditions restricting presence near minors and contact with persons under 16 years of age be imposed for public safety?",
+"faits": "The accused filed a modified application seeking release pending appeal, a stay of a conditional sentence order, and a stay of an order authorizing bodily substance sampling for DNA analysis. The Crown did not contest the release application, but requested additional conditions regarding minors for public safety.",
+"motifs": "The Court concluded that a stay of execution of the conditional sentence order and the DNA sampling authorization, as well as release pending appeal, were justified in the interest of justice. To ensure public safety in the absence of an order under section 161 Cr.C., the Court imposed the additional conditions requested by the Crown prohibiting presence near minors and contact with persons under 16 years of age. Release was granted on undertakings with conditions including residence, travel restrictions, and passport surrender.",
+"resultat": "The modified application is granted, execution of the orders is stayed, and release pending appeal is ordered subject to conditions."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
