@@ -27,7 +27,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a1c7a7c7825e4ca17"
+"sujets_cle": "b39718103a1c7a7c7825e4ca17",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -58,7 +60,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103aef404cd80863fea1"
+"sujets_cle": "b39718103aef404cd80863fea1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -87,7 +91,9 @@
 "Consentement",
 "Erreur de droit / erreur provoquée par une personne en autorité"
 ],
-"sujets_cle": "b39718103a58d4ebdf79c18ffe"
+"sujets_cle": "b39718103a58d4ebdf79c18ffe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -206,7 +212,23 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ad2709787f9c76c02"
+"sujets_cle": "b39718103ade10ac02bcfac05b",
+"historique": [
+{
+"ref": "2013 QCCA 1013",
+"titre": "Tremblay c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1013/2013qcca1013.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 1013",
+"titre": "Tremblay c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1013/2013qcca1013.html"
+}
+],
+"contexte": "mixtes — questions — culpabilité — appeler — représentations"
 },
 {
 "col": "decisions",
@@ -428,7 +450,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ae81f074f769163ba"
+"sujets_cle": "b39718103ae81f074f769163ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -511,7 +535,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a3c04926f3297a3cb"
+"sujets_cle": "b39718103a3c04926f3297a3cb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -534,13 +560,41 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Appel",
+"Drogue",
 "Violence conjugale",
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a1e125630e973be4d"
+"sujets_cle": "b39718103a903d26df5c64954f",
+"historique": [
+{
+"ref": "2013 QCCA 544",
+"titre": "Fillion c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca544/2013qcca544.html"
+},
+{
+"ref": "2013 QCCA 73",
+"titre": "Fillion c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca73/2013qcca73.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 544",
+"titre": "Fillion c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca544/2013qcca544.html"
+},
+{
+"ref": "2013 QCCA 73",
+"titre": "Fillion c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca73/2013qcca73.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Code criminel, art. 679(1) — Requête non contestée — Conditions négociées et consignées — La Cour devait-elle ordonner la remise en liberté sous engagement? — Paramètres de l’art. 679(1) appliqués — Interdictions de contact, abstinence, armes, couvre-feu — Engagement devant juge de paix requis — Mise en liberté ordonnée | Procé — facilitation pénale — adresse — informe — conjointe — prononcé"
 },
 {
 "col": "decisions",
@@ -565,7 +619,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6ff9ea50826953cc"
+"sujets_cle": "b39718103a6ff9ea50826953cc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -594,7 +650,9 @@
 "Menaces",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a16ff4aeb9ee0927f"
+"sujets_cle": "b39718103a16ff4aeb9ee0927f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -624,7 +682,9 @@
 "Violence conjugale",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a06324e8898245b44"
+"sujets_cle": "b39718103a06324e8898245b44",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -651,7 +711,9 @@
 "Appel",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103adbbcc01ad32cd983"
+"sujets_cle": "b39718103adbbcc01ad32cd983",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -845,7 +907,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a7f0584e4e7886774"
+"sujets_cle": "b39718103a7f0584e4e7886774",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -870,7 +934,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a49f426e784f661e6"
+"sujets_cle": "b39718103a49f426e784f661e6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -896,7 +962,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103ad5ec5fe7ef82fa1b"
+"sujets_cle": "b39718103ad5ec5fe7ef82fa1b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1010,7 +1078,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103ac9808618bafaec2a"
+"sujets_cle": "b39718103ac9808618bafaec2a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1037,7 +1107,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103a4fb96b955b0e7b60"
+"sujets_cle": "b39718103a4fb96b955b0e7b60",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1065,7 +1137,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a162de7a0773ee3ef"
+"sujets_cle": "b39718103a162de7a0773ee3ef",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1091,7 +1165,9 @@
 "Appel",
 "Possession"
 ],
-"sujets_cle": "b39718103a64804a0a6e70360e"
+"sujets_cle": "b39718103a64804a0a6e70360e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1175,7 +1251,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a45ee64c82bc9f02f"
+"sujets_cle": "b39718103a45ee64c82bc9f02f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1200,7 +1278,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af9af40d699b6981d"
+"sujets_cle": "b39718103af9af40d699b6981d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1226,7 +1306,9 @@
 "Crédibilité (W.(D.))",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a6cadfa43026a2b6c"
+"sujets_cle": "b39718103a6cadfa43026a2b6c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1257,7 +1339,15 @@
 "Réouverture d'enquête",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ab71f185a8ef70524"
+"sujets_cle": "b39718103ab71f185a8ef70524",
+"suites": [
+{
+"ref": "2014 QCCA 622",
+"titre": "Borris c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca622/2014qcca622.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels — Remise en liberté en attendant l’appel — Code criminel, art. 679(3) — Conditions cumulatives et fardeau — Conditions interactives selon Delisle c. R. et R. c. Garneau — Le juge a-t-il correctement appliqué les trois critères à la demande? — Appréciation globale des facteurs — Pouvoir discrétionnaire exercé — Remise en liberté refusée | Infractio"
 },
 {
 "col": "decisions",
@@ -1339,7 +1429,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ab88eb3e77561dc18"
+"sujets_cle": "b39718103ab88eb3e77561dc18",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1365,7 +1457,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a1a5c841bcaf95a93"
+"sujets_cle": "b39718103a1a5c841bcaf95a93",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1390,7 +1484,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9f63f7621598170d"
+"sujets_cle": "b39718103a9f63f7621598170d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1416,7 +1512,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5dcd747beebcd4d7"
+"sujets_cle": "b39718103a5dcd747beebcd4d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1700,7 +1798,15 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a2c15a02fe65ea301"
+"sujets_cle": "b39718103a2c15a02fe65ea301",
+"suites": [
+{
+"ref": "2014 QCCA 524",
+"titre": "Wellman c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca524/2014qcca524.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Facteurs atténuants — Pathologie de jeu — La dépendance au jeu compulsif atténue-t-elle la responsabilité à l’étape de la peine? — Rapports d’expertise reconnus — Considération effective par le juge — Références à Lévesque c. Québec, R. c. Juteau — Conscience des gestes retenue — Aucune majoration d’effet atténuant imposée — A"
 },
 {
 "col": "decisions",
@@ -3224,12 +3330,17 @@
 "sujets_cle": "b39718103a39fb36afe78b2bd5",
 "suites": [
 {
+"ref": "2014 QCCA 1061",
+"titre": "Lacasse c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1061/2014qcca1061.html"
+},
+{
 "ref": "2015 CSC 64",
 "titre": "R. c. Lacasse",
 "url": "https://www.canlii.org/fr/ca/csc/doc/2015/2015csc64/2015csc64.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Appels — Code criminel, art. 687 — La Cour d’appel pouvait-elle substituer la peine en raison d’un écart à une fourchette? — Fourchettes et catégories de peines, lignes directrices — Erreur de principe et peine manifestement non indiquée — R. c. Shropshire, R. c. Nasogaluak — Pourvoi accueilli, Peine d’emprisonnement rétablie "
+"contexte": "Infractions criminelles et réglementaires — Peine — Conduite avec capacité affaiblie causant la mort — Proportionnalité — Les art. 718 à 718.2 ont-ils été mal appliqués? — Fourchettes R. c. Comeau validées, distinction d’avec Paré — Facteurs personnels favorables, dissuasion nuancée — Peine initiale jugée excessive — Substitution à 47 mois et interdiction de conduire 48 mois — Appel accueilli, Pei — Infractions criminelles et réglementaires — Détermination de la peine — Appels — Code criminel, art. 687 — La Cour d’appel pouvait-elle substituer la peine en raison d’un écart à une fourchette? — Fourchettes et catégories de peines, lignes directrices — Erreur de principe et peine manifestement non indiquée — R. c. Shropshire, R. c. Nasogaluak — Pourvoi accueilli, Peine d’emprisonnement rétablie "
 },
 {
 "col": "decisions",

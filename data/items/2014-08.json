@@ -1809,7 +1809,9 @@
 "Drogue",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aaff0188678bfef05"
+"sujets_cle": "b39718103aaff0188678bfef05",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1832,9 +1834,120 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Appel"
+"Charte 8 (fouilles, perquisitions, mandats)",
+"ADN",
+"Lésions",
+"Crédibilité (W.(D.))",
+"Appel",
+"Remise",
+"Consentement",
+"Amnésie / blackout / GHB",
+"Drogue",
+"Possession",
+"Voies de fait",
+"Homicide / meurtre",
+"Participation, complot, tentative",
+"Peine (principes)",
+"Crédit pour détention présentencielle",
+"Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a11cada0985ad4fe2"
+"sujets_cle": "b39718103ae93cc24eb69c9e35",
+"historique": [
+{
+"ref": "2011 QCCQ 6969",
+"titre": "R. c. Zugravescu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq6969/2011qccq6969.html"
+},
+{
+"ref": "2012 QCCQ 345",
+"titre": "R. c. Zugravescu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq345/2012qccq345.html"
+},
+{
+"ref": "2012 QCCA 403",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca403/2012qcca403.html"
+},
+{
+"ref": "2013 QCCA 1287",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1287/2013qcca1287.html"
+},
+{
+"ref": "2013 QCCA 1381",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1381/2013qcca1381.html"
+},
+{
+"ref": "2014 QCCA 65",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca65/2014qcca65.html"
+},
+{
+"ref": "2014 QCCA 781",
+"titre": "Zugrâvescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca781/2014qcca781.html"
+},
+{
+"ref": "2014 QCCA 782",
+"titre": "Zugrâvescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca782/2014qcca782.html"
+},
+{
+"ref": "2014 QCCA 783",
+"titre": "Zugrâvescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca783/2014qcca783.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCQ 6969",
+"titre": "R. c. Zugravescu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq6969/2011qccq6969.html"
+},
+{
+"ref": "2012 QCCA 403",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca403/2012qcca403.html"
+},
+{
+"ref": "2012 QCCQ 345",
+"titre": "R. c. Zugravescu",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq345/2012qccq345.html"
+},
+{
+"ref": "2013 QCCA 1287",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1287/2013qcca1287.html"
+},
+{
+"ref": "2013 QCCA 1381",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1381/2013qcca1381.html"
+},
+{
+"ref": "2014 QCCA 65",
+"titre": "Zugravescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca65/2014qcca65.html"
+},
+{
+"ref": "2014 QCCA 781",
+"titre": "Zugrâvescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca781/2014qcca781.html"
+},
+{
+"ref": "2014 QCCA 782",
+"titre": "Zugrâvescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca782/2014qcca782.html"
+},
+{
+"ref": "2014 QCCA 783",
+"titre": "Zugrâvescu c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca783/2014qcca783.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Tentative de meurtre — Intention spécifique — Séquence d’attaque au couteau dans un escalier — Coups multiples à la tête — Déclarations postérieures incriminantes de l’accusée — L’intention de causer la mort ressort-elle des circonstances objectives? — Référence à R. c. Ancio — Absence de pertinence des blessures légères pour l’actus reus — Culpabilité c — peine — culpabilité — contestée — pénales — annonce — Infractions criminelles et réglementaires — Peines — Tentative de meurtre — Contexte conjugal — Comment fixer une peine proportionnelle en vertu des art. 718, 718.1 et 718.2b) C.cr.? — Dénonciation et dissuasion mises de l’avant, R. c. Logan et Roy c. R. considérés — Blessures mineures, absence de séquelles, individualisation de la peine, R. c. L.M. — Peine de sept ans réduite par crédit, Emprison — Procédure — Appel criminel — Transcriptions et aide juridique — Droit d’obtenir la transcription aux frais publics lors de l’admissibilité à l’aide juridique — Règles de la Cour d’appel en matière criminelle, art. 79, 97 — La Cour pouvait‑elle ordonner la transcription pour l’appelante détenue? — Code criminel, art. 684 mentionné — Dépôt "
 },
 {
 "col": "decisions",
@@ -1861,7 +1974,9 @@
 "Remise",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a2150309140f0b698"
+"sujets_cle": "b39718103a2150309140f0b698",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1948,7 +2063,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a5aef12ea1a8bcb51"
+"sujets_cle": "b39718103a5aef12ea1a8bcb51",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1974,7 +2091,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103a6bc427ed07b11a6e"
+"sujets_cle": "b39718103a6bc427ed07b11a6e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2006,7 +2125,9 @@
 "Sursis",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a5ebd58a92eb48850"
+"sujets_cle": "b39718103a5ebd58a92eb48850",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2031,7 +2152,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a56cd198ee6fd2f9f"
+"sujets_cle": "b39718103a56cd198ee6fd2f9f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2059,7 +2182,9 @@
 "LSJPA (adolescents)",
 "Menaces"
 ],
-"sujets_cle": "b39718103a7d8404c58546007b"
+"sujets_cle": "b39718103a7d8404c58546007b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2087,7 +2212,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a4895d69688f27baf"
+"sujets_cle": "b39718103a4895d69688f27baf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2173,7 +2300,23 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac17573f7f08c68f4"
+"sujets_cle": "b39718103ace39a07b55eb35be",
+"historique": [
+{
+"ref": "2014 QCCA 733",
+"titre": "Lebreux c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca733/2014qcca733.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCA 733",
+"titre": "Lebreux c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca733/2014qcca733.html"
+}
+],
+"contexte": "Procédure — Appels — Délais d’appel — Requête en prorogation du délai d’appel des peines — Diligence reconnue, intérêt de justice — La prorogation du délai est-elle justifiée? — Gestion d’instance et consignation des échéances — Dépôts exigés par les art. 57, 58, 59 des Règles — Affaire portée au rôle pour audition sans mémoire — Prorogation accordée, Directives procédurales ordonnées | Infraction"
 },
 {
 "col": "decisions",
@@ -2202,7 +2345,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103ab0a2cb0505cd9b59"
+"sujets_cle": "b39718103ab0a2cb0505cd9b59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2231,7 +2376,9 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ac552c357419199fe"
+"sujets_cle": "b39718103ac552c357419199fe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2396,7 +2543,9 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103a6f614cccef6c5de1"
+"sujets_cle": "b39718103a6f614cccef6c5de1",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
