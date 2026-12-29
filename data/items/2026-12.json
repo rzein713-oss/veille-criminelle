@@ -4,6 +4,58 @@
 {
 "col": "presse",
 "categorie": "Police et enquêtes",
+"titre": "La police utilise une arme à feu : un mort à Edmonton",
+"date": "2026-12-29",
+"resume": "L'organisme de surveillance de la police de l'Alberta a déclenché une enquête.",
+"url": "https://ici.radio-canada.ca/article/info/2309997/police-edmonton-mort-arme",
+"source": "Radio-Canada",
+"id": "presse:la police utilise une arme à feu un mort à edmonton",
+"trouve_le": "2026-12-28",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Un homme recherché pour viol sur mineure arrêté à la frontière canado-américaine",
+"date": "2026-12-28",
+"resume": "Un Américain de 36 ans qui était recherché pour viol sur mineur a été arrêté dimanche à la frontière canado-américaine.",
+"url": "https://www.journaldemontreal.com/2026/12/28/un-homme-recherche-pour-viol-sur-mineure-arrete-a-la-frontiere-canado-americaine",
+"source": "Journal de Montréal",
+"id": "presse:un homme recherché pour viol sur mineure arrêté à la frontière canado américaine",
+"trouve_le": "2026-12-28",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Un Canadien retrouvé mort au Mexique et trois Canadiens arrêtés",
+"date": "2026-12-28",
+"resume": "La date du décès et des arrestations n’a pas été communiquée.",
+"url": "https://ici.radio-canada.ca/article/info/2309946/mexique-canadien-mort-trois-canadiens-arretes",
+"source": "Radio-Canada",
+"id": "presse:un canadien retrouvé mort au mexique et trois canadiens arrêtés",
+"trouve_le": "2026-12-28",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Crimes et procès",
+"titre": "Montréal | Trois personnes tuées dans une collision routière",
+"date": "2026-12-28",
+"resume": "Un homme âgé de 85 ans a happé mortellement un père et sa fillette d’un an lundi dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce, à Montréal. Toutes les personnes impliquées dans cette collision routière sont décédées, puisque le conducteur a aussi succombé à ses blessures.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-28/montreal/trois-personnes-tuees-dans-une-collision-routiere.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:montréal trois personnes tuées dans une collision routière",
+"trouve_le": "2026-12-28",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
 "titre": "Le cannabis au volant dans la mire des policiers",
 "date": "2026-12-28",
 "resume": "L'alcool au volant est un fléau sur les routes, mais la consommation de cannabis aussi.",
@@ -26,6 +78,19 @@
 "trouve_le": "2026-12-28",
 "domaine": "criminel",
 "route": false
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Délit de fuite à Montréal: un automobiliste finit sa course dans les eaux de la rivière des Prairies",
+"date": "2026-12-28",
+"resume": "Un automobiliste de 33 ans qui a terminé sa course folle dans la rivière des Prairies, après un délit de fuite, a été arrêté dimanche soir.",
+"url": "https://www.journaldemontreal.com/2026/12/28/delit-de-fuite-a-montreal-un-automobiliste-finit-sa-course-dans-les-eaux-de-la-riviere-des-prairies",
+"source": "Journal de Montréal",
+"id": "presse:délit de fuite à montréal un automobiliste finit sa course dans les eaux de la rivière des",
+"trouve_le": "2026-12-28",
+"domaine": "criminel",
+"route": true
 },
 {
 "col": "presse",

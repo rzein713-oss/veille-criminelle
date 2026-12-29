@@ -124,7 +124,9 @@
 "Jury",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a1623c6304030af19"
+"sujets_cle": "b39718103a1623c6304030af19",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -147,14 +149,35 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"ADN",
+"Biens saisis",
+"Lésions",
 "Appel",
+"Plaidoyers",
 "Entrave",
+"Agression sexuelle",
 "Infractions sexuelles envers les enfants",
 "Peine (principes)",
 "Ordonnances accessoires",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103ac8d1d0aec86022a5"
+"sujets_cle": "b39718103aff5193da48eb06bf",
+"historique": [
+{
+"ref": "2013 QCCQ 19976",
+"titre": "R. c. J.V.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq19976/2013qccq19976.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCQ 19976",
+"titre": "R. c. J.V.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq19976/2013qccq19976.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Infractions sexuelles contre un enfant — Agression sexuelle causant des lésions, incitation et contacts sexuels — Facteurs aggravants nombreux, remords et plaidoyer de culpabilité examinés — La peine est-elle proportionnelle au degré de responsabilité et à la gravité objective? — Référence à R. c. Nasogaluak — Comparaison avec R. c. Fortin, G.D."
 },
 {
 "col": "decisions",
@@ -329,7 +352,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a96e2649e8ef14cf2"
+"sujets_cle": "b39718103a96e2649e8ef14cf2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -364,7 +389,9 @@
 "Provocation policière (piège)",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103abf132be81693a84c"
+"sujets_cle": "b39718103abf132be81693a84c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -496,7 +523,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103aa146bf46965854a1"
+"sujets_cle": "b39718103aa146bf46965854a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -521,7 +550,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5958b16fb4cd8fc9"
+"sujets_cle": "b39718103a5958b16fb4cd8fc9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -549,7 +580,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a4cb65837d4347e45"
+"sujets_cle": "b39718103a4cb65837d4347e45",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -577,7 +610,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a322d1dc851929e60"
+"sujets_cle": "b39718103a322d1dc851929e60",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -602,7 +637,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6fba1e9631e86670"
+"sujets_cle": "b39718103a6fba1e9631e86670",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -630,7 +667,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a84f77ab7f2b1b101"
+"sujets_cle": "b39718103a84f77ab7f2b1b101",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1124,7 +1163,9 @@
 "Infractions sexuelles envers les enfants",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a2e7ea8572bfe7454"
+"sujets_cle": "b39718103a2e7ea8572bfe7454",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1152,7 +1193,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103a950b292552a7b3af"
+"sujets_cle": "b39718103a950b292552a7b3af",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1178,7 +1221,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a024a300efd20fe61"
+"sujets_cle": "b39718103a024a300efd20fe61",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1204,7 +1249,9 @@
 "Facultés affaiblies (symptômes)",
 "Appel"
 ],
-"sujets_cle": "b39718103a04c7bf6963209168"
+"sujets_cle": "b39718103a04c7bf6963209168",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1227,11 +1274,38 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Enquête caution",
 "Crédibilité (W.(D.))",
 "Appel",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103aacffeb932efc23f7"
+"sujets_cle": "b39718103a75d359f0e033ccec",
+"historique": [
+{
+"ref": "2014 QCCA 283",
+"titre": "Houssaini c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca283/2014qcca283.html"
+},
+{
+"ref": "2012 QCCA 1541",
+"titre": "Houssaini c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca1541/2012qcca1541.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCA 1541",
+"titre": "Houssaini c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca1541/2012qcca1541.html"
+},
+{
+"ref": "2014 QCCA 283",
+"titre": "Houssaini c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca283/2014qcca283.html"
+}
+],
+"contexte": "pénales — prorogation — délai — criminelles — poursuites — Procédure — Appel criminel — Mémoire d’appel — Ajout d’un moyen constitutionnel — Bedford s’applique-t-il à l’art. 212(2) C.cr. visant les mineurs? — Cadre d’autorisation pour soulever une nouvelle question de droit — Dossier factuel requis, absence de préjudice non déterminante — Boisclair c. R. résumé et appliqué — Requête d’amendement rejetée | Procédure — Appel criminel — Mise en liberté en ap"
 },
 {
 "col": "decisions",
@@ -1266,7 +1340,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1989/2014qcca1989.html"
 }
 ],
-"contexte": "Procédure — Appels criminels — Prorogation de délai — Demande présentée au deuxième niveau d’appel — Nécessité d’exposer une question de droit déterminée — La diligence de l’appelante suffit-elle sans question identifiable? — Procédure lacunaire quant aux moyens d’appel — Examen sommaire de la viabilité du pourvoi — Pouvoir discrétionnaire exercé — Requête en prorogation rejetée | Procédure — Appe"
+"contexte": "Procédure — Appels criminels — Prorogation de délai — Demande présentée au deuxième niveau d’appel — Nécessité d’exposer une question de droit déterminée — La diligence de l’appelante suffit-elle sans question identifiable? — Procédure lacunaire quant aux moyens d’appel — Examen sommaire de la viabilité du pourvoi — Pouvoir discrétionnaire exercé — Requête en prorogation rejetée | Procédure — Appe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1299,7 +1375,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a40994670cf516daf"
+"sujets_cle": "b39718103a40994670cf516daf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1469,7 +1547,9 @@
 "Détention",
 "Appel"
 ],
-"sujets_cle": "b39718103a3277ae9b6754ff39"
+"sujets_cle": "b39718103a3277ae9b6754ff39",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1497,7 +1577,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abc7bdee6a1303a9d"
+"sujets_cle": "b39718103abc7bdee6a1303a9d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1522,7 +1604,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a332c6e9d7461ae46"
+"sujets_cle": "b39718103a332c6e9d7461ae46",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1611,7 +1695,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1000/2015qcca1000.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel de déclarations de culpabilité — Verdict déraisonnable — Preuve circonstancielle, langage codé « bees », « honey » — R. c. W.H., R. c. R.P., R. c. Beaudry cités — Le verdict pouvait-il raisonnablement s’appuyer sur la filature et l’écoute électronique? — Cohérence des inférences confirmée — Connaissance du complot et participation établies — Appel "
+"contexte": "Infractions criminelles et réglementaires — Appel de déclarations de culpabilité — Verdict déraisonnable — Preuve circonstancielle, langage codé « bees », « honey » — R. c. W.H., R. c. R.P., R. c. Beaudry cités — Le verdict pouvait-il raisonnablement s’appuyer sur la filature et l’écoute électronique? — Cohérence des inférences confirmée — Connaissance du complot et participation établies — Appel ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1645,7 +1731,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1800/2018qcca1800.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Incompétence de l’avocat — Norme de R. c. G.D.B. — L’incompétence alléguée a-t-elle compromis l’équité ou la fiabilité du procès? — Analyse du préjudice en vertu de l’art. 686(1)b)iii) C.cr. — Force de la preuve incriminante, éléments corroboratifs multiples — Application de W. (D.) et appréciation de la crédibilité — Appel rejeté | Pr"
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Incompétence de l’avocat — Norme de R. c. G.D.B. — L’incompétence alléguée a-t-elle compromis l’équité ou la fiabilité du procès? — Analyse du préjudice en vertu de l’art. 686(1)b)iii) C.cr. — Force de la preuve incriminante, éléments corroboratifs multiples — Application de W. (D.) et appréciation de la crédibilité — Appel rejeté | Pr",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1670,7 +1758,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6fded2f03194cb99"
+"sujets_cle": "b39718103a6fded2f03194cb99",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1695,7 +1785,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaeda1f3cd446e7a2"
+"sujets_cle": "b39718103aaeda1f3cd446e7a2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1724,7 +1816,23 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a160358db1d1ca383"
+"sujets_cle": "b39718103af51d2ef702fb4dd5",
+"historique": [
+{
+"ref": "2013 QCCQ 15094",
+"titre": "R. c. Poulin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq15094/2013qccq15094.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCQ 15094",
+"titre": "R. c. Poulin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2013/2013qccq15094/2013qccq15094.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Infractions sexuelles contre un enfant — Éléments des infractions — Code criminel, art. 151, 152 — La preuve établit-elle les éléments matériels et fautifs des chefs? — Témoignage de la victime jugé crédible — Conduite de l’accusé et contexte probant analysés — Appréciation globale de la preuve et seuil hors de tout doute raisonnable — Déclarations de cu"
 },
 {
 "col": "decisions",
@@ -1752,7 +1860,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ad0880e70234b3d2f"
+"sujets_cle": "b39718103ad0880e70234b3d2f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1783,7 +1893,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103ad9cc39f91c6cec8e"
+"sujets_cle": "b39718103ad9cc39f91c6cec8e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1889,7 +2001,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a4233c97808193d18"
+"sujets_cle": "b39718103a4233c97808193d18",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2093,7 +2207,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a3946c968f9186c4a"
+"sujets_cle": "b39718103a3946c968f9186c4a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2121,7 +2237,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103acfd822924ef3113f"
+"sujets_cle": "b39718103acfd822924ef3113f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2226,9 +2344,13 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Appel"
+"Charte 24(2) (exclusion de la preuve)",
+"Appel",
+"Arrêt des procédures",
+"Jury",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a3cfa35b57d870b25",
+"sujets_cle": "b39718103a38dafe0dda73253f",
 "suites": [
 {
 "ref": "2015 QCCA 1266",
@@ -2236,7 +2358,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1266/2015qcca1266.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdict du jury — Preuve d’ADN et identification — Norme Biniaris et W.H. appliquée — Le verdict était-il de ceux qu’un jury judicieusement instruit pouvait raisonnablement rendre? — Preuve circonstancielle évaluée globalement — Code criminel, art. 344a), 279(2)a) — Chaîne de possession examinée — Appel rejeté | Droits et libertés — Ch"
+"contexte": "Procédure — Appel criminel — Gestion de l’instance — Règles de la Cour d’appel du Québec en matière criminelle, art. 71e) — Limite de 30 pages — Clarté, concision, précision — Le juge peut-il autoriser un exposé excédant 30 pages? — Articles 69.1, 69.3, 69.4, 69.6, 69.8 mentionnés — Jurisprudence comparative citée, Fontaine c. R., R. c. Candir, R. c. Cliche — Requête accueillie | Procédure — Appel — Infractions criminelles et réglementaires — Appels criminels — Verdict du jury — Preuve d’ADN et identification — Norme Biniaris et W.H. appliquée — Le verdict était-il de ceux qu’un jury judicieusement instruit pouvait raisonnablement rendre? — Preuve circonstancielle évaluée globalement — Code criminel, art. 344a), 279(2)a) — Chaîne de possession examinée — Appel rejeté | Droits et libertés — Ch",
+"historique": [
+{
+"ref": "2013 QCCA 2238",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2238/2013qcca2238.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 2238",
+"titre": "Simard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca2238/2013qcca2238.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -2260,13 +2397,66 @@
 "route": false,
 "sujets": [
 "Charte 7 (silence, justice fondamentale)",
+"Charte 10b) (droit à l'avocat)",
+"Enquête caution",
 "Ouï-dire / déclarations antérieures (KGB)",
+"Voir-dire",
 "Expert",
 "Appel",
+"Enquête préliminaire",
+"Violence conjugale",
 "Harcèlement criminel",
-"Homicide / meurtre"
+"Homicide / meurtre",
+"Peine (principes)",
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a25fec7d3fd9c2381"
+"sujets_cle": "b39718103a87ac19c69e873fc4",
+"historique": [
+{
+"ref": "2010 QCCS 5627",
+"titre": "Meunier c. Morin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2010/2010qccs5627/2010qccs5627.html"
+},
+{
+"ref": "2011 QCCA 907",
+"titre": "Meunier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca907/2011qcca907.html"
+},
+{
+"ref": "2011 QCCS 4741",
+"titre": "Meunier c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2011/2011qccs4741/2011qccs4741.html"
+},
+{
+"ref": "2011 QCCS 4739",
+"titre": "R. c. Meunier",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2011/2011qccs4739/2011qccs4739.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCS 5627",
+"titre": "Meunier c. Morin",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2010/2010qccs5627/2010qccs5627.html"
+},
+{
+"ref": "2011 QCCA 907",
+"titre": "Meunier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca907/2011qcca907.html"
+},
+{
+"ref": "2011 QCCS 4739",
+"titre": "R. c. Meunier",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2011/2011qccs4739/2011qccs4739.html"
+},
+{
+"ref": "2011 QCCS 4741",
+"titre": "Meunier c. R.",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2011/2011qccs4741/2011qccs4741.html"
+}
+],
+"contexte": "Procédure — Détention avant procès — Révision en vertu de l’art. 680 C.cr. — Faits nouveaux — Critère applicable examiné — Une formation pourrait-elle raisonnablement arriver à une conclusion différente? — Pondération des éléments disculpatoires et aggravants relevés — Ordonnances antérieures de détention sous l’art. 522 C.cr. prises en compte — Aucune base pour modifier l’ordonnance — Révision re — Preuve — Ouï-dire — Déclarations d’un enfant décédé — Nécessité et fiabilité — La déclaration relatée est-elle admissible selon la méthode d’analyse raisonnée? — Auteur indisponible, nécessité établie — Cadre de Hawkins rappelé — Circonstances de bain, spontanéité, absence de contrainte — Marques corporelles corroborantes — Déclarations répétées identifiant l’accusée — Déclarations admissibles | P — Constitution — Charte canadienne des droits et libertés — Code criminel, art. 231(6) — Portée illimitée et imprécision alléguées — Articles 7, 9, 12 invoqués — L’art. 231(6) viole-t-il les garanties de la Charte? — Principe de « domination illégale » et classification de la peine — R. c. Arkell, R. c. Paré, R. c. Pritchard cités — Requête en invalidité constitutionnelle rejetée | Interprétat"
 },
 {
 "col": "decisions",
@@ -2300,7 +2490,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca567/2016qcca567.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire — Intégration obligatoire à toute peine — La suramende de l’art. 737 C.cr. fait-elle partie de la peine? — Alignement avec les objectifs de l’art. 718 C.cr. — Référence à R. c. Crowell et R. c. Rodgers — Ajustements de la peine sans neutraliser le minimum légal — Appel accueilli en partie | Infractions "
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Suramende compensatoire — Intégration obligatoire à toute peine — La suramende de l’art. 737 C.cr. fait-elle partie de la peine? — Alignement avec les objectifs de l’art. 718 C.cr. — Référence à R. c. Crowell et R. c. Rodgers — Ajustements de la peine sans neutraliser le minimum légal — Appel accueilli en partie | Infractions ",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2508,7 +2700,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a2d75030f144cf3bf"
+"sujets_cle": "b39718103a2d75030f144cf3bf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2533,7 +2727,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a685bf6183057cbbe"
+"sujets_cle": "b39718103a685bf6183057cbbe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2560,7 +2756,9 @@
 "Appel",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a54234815d8dfde24"
+"sujets_cle": "b39718103a54234815d8dfde24",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2594,7 +2792,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca1515/2015qcca1515.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Conséquences en immigration — R. c. Pham appliqué — La peine demeure-t‑elle proportionnelle malgré les conséquences de la LIPR? — Gravité de la cocaïne‑crack et engagement antérieur considérés — Fourchette pertinente confirmée — LIPR, art. 36(1), 64 évoqués — Réduction à six mois moins un jour refusée — Appel rejeté | Procédur"
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Conséquences en immigration — R. c. Pham appliqué — La peine demeure-t‑elle proportionnelle malgré les conséquences de la LIPR? — Gravité de la cocaïne‑crack et engagement antérieur considérés — Fourchette pertinente confirmée — LIPR, art. 36(1), 64 évoqués — Réduction à six mois moins un jour refusée — Appel rejeté | Procédur",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2622,7 +2822,9 @@
 "Peine (principes)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103aba823dadade8584c"
+"sujets_cle": "b39718103aba823dadade8584c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2649,7 +2851,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a7e40c2c40e020f29"
+"sujets_cle": "b39718103a7e40c2c40e020f29",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2854,7 +3058,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a6968d6485ef6b39b"
+"sujets_cle": "b39718103a6968d6485ef6b39b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2879,7 +3085,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103adb1af6301254fd96"
+"sujets_cle": "b39718103adb1af6301254fd96",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2906,7 +3114,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abb3e7c485991e664"
+"sujets_cle": "b39718103abb3e7c485991e664",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2933,7 +3143,9 @@
 "Garde et contrôle",
 "Appel"
 ],
-"sujets_cle": "b39718103a8d9ddf21b43aa268"
+"sujets_cle": "b39718103a8d9ddf21b43aa268",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3344,7 +3556,9 @@
 "LSJPA (adolescents)",
 "Drogue"
 ],
-"sujets_cle": "b39718103af3c83aead7abc126"
+"sujets_cle": "b39718103af3c83aead7abc126",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3370,7 +3584,9 @@
 "Appel",
 "Intoxication / intoxication extrême"
 ],
-"sujets_cle": "b39718103ab8932366e118dbfd"
+"sujets_cle": "b39718103ab8932366e118dbfd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3398,7 +3614,9 @@
 "Peine (principes)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103a119b759c14381104"
+"sujets_cle": "b39718103a119b759c14381104",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3426,7 +3644,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103aa0d17ea19f9a56d2"
+"sujets_cle": "b39718103aa0d17ea19f9a56d2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3454,7 +3674,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a62ff76c7c4bd427d"
+"sujets_cle": "b39718103a62ff76c7c4bd427d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3693,7 +3915,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca2083/2014qcca2083.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels — Détermination de la peine — Agression sexuelle avec la participation d’une autre personne — Code criminel, art. 272(1)(d), 272(2)(b) — Application du contrôle d’appel de R. c. M.(C.A.) — La peine de 18 mois est‑elle manifestement non indiquée? — Fourchette pertinente appréciée — R. c. E.S. et R. c. Cloutier cités — Permission d’appeler accordée,"
+"contexte": "Infractions criminelles et réglementaires — Appels — Détermination de la peine — Agression sexuelle avec la participation d’une autre personne — Code criminel, art. 272(1)(d), 272(2)(b) — Application du contrôle d’appel de R. c. M.(C.A.) — La peine de 18 mois est‑elle manifestement non indiquée? — Fourchette pertinente appréciée — R. c. E.S. et R. c. Cloutier cités — Permission d’appeler accordée,",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3719,7 +3943,9 @@
 "Biens infractionnels",
 "Appel"
 ],
-"sujets_cle": "b39718103a6e86f2674ab9bf90"
+"sujets_cle": "b39718103a6e86f2674ab9bf90",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3748,7 +3974,9 @@
 "Peine (principes)",
 "Sentence – conduite dangereuse"
 ],
-"sujets_cle": "b39718103a47728e99142162f9"
+"sujets_cle": "b39718103a47728e99142162f9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3779,7 +4007,33 @@
 "Peine (principes)",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a82d1322c8a312a24"
+"sujets_cle": "b39718103aea46a33128859f59",
+"historique": [
+{
+"ref": "2013 QCCA 120",
+"titre": "Lyna c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca120/2013qcca120.html"
+},
+{
+"ref": "2013 QCCA 121",
+"titre": "Lyna c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca121/2013qcca121.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 120",
+"titre": "Lyna c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca120/2013qcca120.html"
+},
+{
+"ref": "2013 QCCA 121",
+"titre": "Lyna c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca121/2013qcca121.html"
+}
+],
+"contexte": "permission d appeler — appeler des questions mixtes énoncées — mise en liberté — relativement — peine — Infractions criminelles et réglementaires — Appels criminels — Permission d’appeler de la peine — Y a-t-il lieu d’accorder la permission d’appeler de la peine? — Motifs suffisants relevés par la juge d’appel — Pourvoi renvoyé à une formation pour audition — Exercice du pouvoir discrétionnaire à l’étape de l’autorisation — Cadre de gestion de l’instance d’appel mentionné — Permission accordée | Inf"
 },
 {
 "col": "decisions",
@@ -4010,7 +4264,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a09e87411b04958bf"
+"sujets_cle": "b39718103a09e87411b04958bf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4036,7 +4292,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a978dbb7cc7f5bd00"
+"sujets_cle": "b39718103a978dbb7cc7f5bd00",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4201,7 +4459,9 @@
 "LSJPA (adolescents)",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a8205a4ced01cfbe8"
+"sujets_cle": "b39718103a8205a4ced01cfbe8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4232,7 +4492,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a31a0f9070618109b"
+"sujets_cle": "b39718103a31a0f9070618109b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4259,7 +4521,9 @@
 "Appel",
 "Plaidoyers"
 ],
-"sujets_cle": "b39718103a0ffa31c4642640a0"
+"sujets_cle": "b39718103a0ffa31c4642640a0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4393,7 +4657,9 @@
 "Appel",
 "Vol"
 ],
-"sujets_cle": "b39718103aeab59f0fe49e64e4"
+"sujets_cle": "b39718103aeab59f0fe49e64e4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4418,7 +4684,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeba2480146e7b47a"
+"sujets_cle": "b39718103aeba2480146e7b47a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4443,7 +4711,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a268d029fb2c2493a"
+"sujets_cle": "b39718103a268d029fb2c2493a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4469,7 +4739,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0f5971701d613185"
+"sujets_cle": "b39718103a0f5971701d613185",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4495,7 +4767,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a00c29797eafee409"
+"sujets_cle": "b39718103a00c29797eafee409",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4520,7 +4794,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8932565acaa91ea5"
+"sujets_cle": "b39718103a8932565acaa91ea5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4572,7 +4848,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0da7de2bd67bed39"
+"sujets_cle": "b39718103a0da7de2bd67bed39",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4598,7 +4876,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103af12839fe8681ce4b"
+"sujets_cle": "b39718103af12839fe8681ce4b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4627,7 +4907,9 @@
 "Appel",
 "Contrainte"
 ],
-"sujets_cle": "b39718103aa2f51d17da16a30e"
+"sujets_cle": "b39718103aa2f51d17da16a30e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4656,7 +4938,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103af0ed87086cef0a4a"
+"sujets_cle": "b39718103af0ed87086cef0a4a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4804,7 +5088,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a926a1f6c209bc282"
+"sujets_cle": "b39718103a926a1f6c209bc282",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4834,7 +5120,9 @@
 "Consentement",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103ab9d6589461b8a1ca"
+"sujets_cle": "b39718103ab9d6589461b8a1ca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4863,7 +5151,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a49b03474f846ef9e"
+"sujets_cle": "b39718103a49b03474f846ef9e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5011,7 +5301,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a43c9de95b7d2d176"
+"sujets_cle": "b39718103a43c9de95b7d2d176",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5158,13 +5450,32 @@
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
+"Faits similaires / preuve de caractère",
+"Voir-dire",
 "Expert",
 "Appel",
 "Jury",
+"Contrainte",
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a8f27c5c42fa11b83"
+"sujets_cle": "b39718103aad8f4fa0dc5c28b4",
+"historique": [
+{
+"ref": "2012 QCCS 400",
+"titre": "R. c. Tremblay",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs400/2012qccs400.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCS 400",
+"titre": "R. c. Tremblay",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs400/2012qccs400.html"
+}
+],
+"contexte": "Preuve — Preuve d’expert — Défense de contrainte — Critères de R. c. Mohan, pertinence logique et juridique — Nécessité au sens de R. c. Abbey et R. c. J.-L. J. — L’expertise aide-t‑elle réellement le jury à apprécier la contrainte? — Profil de personnalité non concluant, risque d’usurpation du rôle du jury — Témoignage d’expert exclu | Infractions criminelles et réglementaires — Moyens de défense"
 }
 ]
 }

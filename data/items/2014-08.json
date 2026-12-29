@@ -124,10 +124,29 @@
 "Faits similaires / preuve de caractère",
 "Appel",
 "Jury",
+"Drogue",
+"Homicide / meurtre",
 "Participation, complot, tentative",
-"Peine (principes)"
+"Peine (principes)",
+"Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a1aa58b97968a7f67"
+"sujets_cle": "b39718103aa1f1d60b9c818ca3",
+"historique": [
+{
+"ref": "2009 QCCS 3204",
+"titre": "R. c. Merceus",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2009/2009qccs3204/2009qccs3204.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2009 QCCS 3204",
+"titre": "R. c. Merceus",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2009/2009qccs3204/2009qccs3204.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Meurtre au deuxième degré — Jury sans recommandation (art. 745.2) — La cour peut-elle fixer des périodes d’inéligibilité distinctes? — Vie privée de la victime, violence extrême, démembrement — Code criminel, art. 745.4 — Facteurs circonstanciels retenus — Distinction entre coaccusés motivée — Emprisonnement à perpétuité, Péri"
 },
 {
 "col": "decisions",
@@ -301,9 +320,33 @@
 "route": false,
 "sujets": [
 "Identification",
-"Appel"
+"Confessions",
+"Crédibilité (W.(D.))",
+"Faits similaires / preuve de caractère",
+"Appel",
+"Croyance sincère au consentement (273.2)",
+"Consentement",
+"Drogue",
+"Voies de fait",
+"Agression sexuelle"
 ],
-"sujets_cle": "b39718103ac451b3fb27a4d4e9"
+"sujets_cle": "b39718103a0a404efd2217eed6",
+"historique": [
+{
+"ref": "2014 QCCQ 3268",
+"titre": "R. c. Simard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq3268/2014qccq3268.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2014 QCCQ 3268",
+"titre": "R. c. Simard",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2014/2014qccq3268/2014qccq3268.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agressions sexuelles et stupéfiants — Multiplicité de chefs sous le Code criminel et la LRCDAS — Consentement, croyance sincère, aveuglement volontaire — Évaluation globale de la crédibilité et de la preuve scientifique et testimoniale — Le schéma de culpabilité varie-t-il selon les chefs? — Acquittement sur certains chefs, Déclarations de culpabilité mu"
 },
 {
 "col": "decisions",
@@ -474,7 +517,9 @@
 "Détention",
 "Appel"
 ],
-"sujets_cle": "b39718103af9a564c6c205131c"
+"sujets_cle": "b39718103af9a564c6c205131c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -508,7 +553,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca642/2016qcca642.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appel criminel — Conduite dangereuse et négligence criminelle — Norme de l’écart marqué rappelée — Code criminel, art. 249(1)a), 219, 220, 221 — Beatty, Roy appliqués — La Cour d’appel pouvait-elle substituer des acquittements après avoir accueilli l’appel? — Mens rea non prouvée — Actus reus et élément moral non établis — Appel accueilli, Verdicts cassé"
+"contexte": "Infractions criminelles et réglementaires — Appel criminel — Conduite dangereuse et négligence criminelle — Norme de l’écart marqué rappelée — Code criminel, art. 249(1)a), 219, 220, 221 — Beatty, Roy appliqués — La Cour d’appel pouvait-elle substituer des acquittements après avoir accueilli l’appel? — Mens rea non prouvée — Actus reus et élément moral non établis — Appel accueilli, Verdicts cassé",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -534,7 +581,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a745268968d8d9b55"
+"sujets_cle": "b39718103a745268968d8d9b55",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -703,7 +752,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aebfaf273de190ad6"
+"sujets_cle": "b39718103aebfaf273de190ad6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -730,7 +781,9 @@
 "Remise",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a0efe58c53a8040bf"
+"sujets_cle": "b39718103a0efe58c53a8040bf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -760,7 +813,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a5a12d1d0cb90438b"
+"sujets_cle": "b39718103a5a12d1d0cb90438b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -812,7 +867,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a83eb057d5b31f172"
+"sujets_cle": "b39718103a83eb057d5b31f172",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -837,7 +894,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3685d7a5edbc9ce1"
+"sujets_cle": "b39718103a3685d7a5edbc9ce1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -865,7 +924,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a7ca4586088a94022"
+"sujets_cle": "b39718103a7ca4586088a94022",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -890,7 +951,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac2da295f741c5be6"
+"sujets_cle": "b39718103ac2da295f741c5be6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1028,7 +1091,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103af977b951daa999c6"
+"sujets_cle": "b39718103af977b951daa999c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1063,7 +1128,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca568/2016qcca568.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Suramende compensatoire — Renonciation au délai — Le juge pouvait-il abroger le délai de 45 jours et ordonner l’incarcération immédiate? — Code criminel, art. 734.3, 734.7, 736, 737(8) — Principes de Wu et Lavigne rappelés — Responsabilisation et mesures alternatives examinées — Absence d’intervention en appel sur le fond — Cour sans compétence pour réfo"
+"contexte": "Infractions criminelles et réglementaires — Suramende compensatoire — Renonciation au délai — Le juge pouvait-il abroger le délai de 45 jours et ordonner l’incarcération immédiate? — Code criminel, art. 734.3, 734.7, 736, 737(8) — Principes de Wu et Lavigne rappelés — Responsabilisation et mesures alternatives examinées — Absence d’intervention en appel sur le fond — Cour sans compétence pour réfo",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1088,7 +1155,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2391c034fe55397a"
+"sujets_cle": "b39718103a2391c034fe55397a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1113,7 +1182,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a37a01bf42572929a"
+"sujets_cle": "b39718103a37a01bf42572929a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1228,7 +1299,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a3fab0c1cf7e62e32"
+"sujets_cle": "b39718103a3fab0c1cf7e62e32",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1414,7 +1487,9 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Appel"
 ],
-"sujets_cle": "b39718103a2b1dee37a8eee4fe"
+"sujets_cle": "b39718103a2b1dee37a8eee4fe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1469,7 +1544,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ad75f1bff3e1b2831"
+"sujets_cle": "b39718103ad75f1bff3e1b2831",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1526,7 +1603,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a73f27b9a455f96fc"
+"sujets_cle": "b39718103a73f27b9a455f96fc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
