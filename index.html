@@ -461,7 +461,7 @@ body.locked { overflow: hidden; }
 
 <script>
 (function () {
-  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: new Set(["30 derniers jours"]), limit: 100, q: "", route: false };
+  const state = { col: "decisions", dom: "criminel", items: [], cat: new Set(), range: new Set(["30 derniers jours"]), limit: 100, slimit: 20, q: "", route: false };
   const domOf = (i) => i.domaine === "penal" ? "penal" : "criminel";
   const $ = (id) => document.getElementById(id);
   const el = (tag, cls, txt) => { const e = document.createElement(tag); if (cls) e.className = cls; if (txt != null) e.textContent = txt; return e; };
@@ -655,6 +655,44 @@ body.locked { overflow: hidden; }
     const h = flat(hay);
     return words.every(w => h.includes(/ /.test(w) || /^\d+$/.test(w) || w.length < 3 ? " " + w + " " : w));
   };
+  /* Index de recherche des décisions : data/recherche/dir.json (numérotation) et data/recherche/t/xx.json
+     (pour chaque mot, les numéros des décisions qui le contiennent). Seuls les morceaux utiles sont téléchargés. */
+  const RECH = { dir: null, shards: new Map() };
+  const rechDir = () => RECH.dir || (RECH.dir = fetch("data/recherche/dir.json", { cache: "no-cache" }).then(r => r.json()).catch(e => { RECH.dir = null; throw e; }));
+  function shard(k) {
+    if (!RECH.shards.has(k)) RECH.shards.set(k, fetch("data/recherche/t/" + encodeURIComponent(k) + ".json", { cache: "no-cache" })
+      .then(r => r.ok ? r.json() : {}).catch(() => { RECH.shards.delete(k); return {}; }));
+    return RECH.shards.get(k);
+  }
+  const decode = (s) => { const out = []; let v = 0; for (const p of s.split(".")) { v += parseInt(p, 36); out.push(v); } return out; };
+  /* Numéros des décisions qui contiennent tous les mots (du plus récent au plus ancien), ou null sans mot utile.
+     Un mot de 3 lettres ou plus trouve aussi les mots qui commencent par lui (« girou » → « giroux »). */
+  async function searchIds(words) {
+    const ws = [...new Set(words.map(w => w.replace(/ /g, "_")).filter(w => w.length >= 2 || /^\d+$/.test(w)))];
+    if (!ws.length) return null;
+    const sets = await Promise.all(ws.map(async (w) => {
+      const sh = await shard(w.slice(0, 2)), ids = new Set();
+      if (w.includes("_") || /^\d+$/.test(w) || w.length < 3) { if (sh[w]) decode(sh[w]).forEach(i => ids.add(i)); }
+      else for (const k in sh) if (k.startsWith(w)) decode(sh[k]).forEach(i => ids.add(i));
+      return ids;
+    }));
+    sets.sort((a, b) => a.size - b.size);
+    return [...sets[0]].filter(i => sets.every(x => x.has(i))).sort((a, b) => a - b);
+  }
+  async function rowOf(gid) {
+    const d = await rechDir();
+    for (const [y, start, n] of d.annees) if (gid >= start && gid < start + n) {
+      const i = gid - start;
+      return proYears.has(y) ? (await proYear(y))[i] || null : (await proBloc(y, Math.floor(i / d.bloc)))[i % d.bloc] || null;
+    }
+    return null;
+  }
+  /* Fiches abrégées des numéros trouvés, dans l'ordre, jusqu'à `need` fiches retenues par `keep` */
+  async function collectRows(ids, keep, need) {
+    const rows = []; let k = 0;
+    for (; k < ids.length && rows.length < need; k++) { const r = await rowOf(ids[k]); if (r && keep(r)) rows.push(r); }
+    return { rows, more: k < ids.length };
+  }
   function multi(id, options, selected, onChange, allLabel = "Tous") {
     const box = $(id), btn = box.querySelector(".multi-btn"), pop = box.querySelector(".multi-pop");
     for (const v of [...selected]) if (!options.includes(v)) selected.delete(v);
@@ -748,19 +786,32 @@ body.locked { overflow: hidden; }
     $("cat-label").textContent = t(state.col === "decisions" ? "Tribunal" : "Catégorie");
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
     multi("cat", cats, state.cat, rerender);
-    multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], annees), state.range, rerender, "Tout l'historique");
+    multi("range", periodOptions(["7 derniers jours", "30 derniers jours"], Object.keys(parAnnee())), state.range, rerender, "Tout l'historique");
     const words = terms(state.q);
+    // recherche dans les décisions : par l'index (seules les fiches trouvées sont téléchargées)
+    if (state.col === "decisions" && words.some(w => w.length >= 2 || /^\d+$/.test(w))) { renderSearch(words); return; }
     const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
       && matches([i.titre, i.reference, i.tribunal, i.categorie, i.resume, i.source_resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, i.contexte, ...(i.chaine || []).map(h => h.ref + " " + h.titre), ...(i.suites || []).map(h => h.ref), ...(i.sujets || []), ...(i.sujets || []).map(t), ...Object.values(i.en || {})].join(" "), words));
     // du plus récent au plus ancien, peu importe l'ordre d'arrivée des fichiers mensuels
-    shown.sort((a, b) => (b.trouve_le || "").localeCompare(a.trouve_le || "") || (b.date || "").localeCompare(a.date || ""));
-    const rest = neededMonths().filter(m => !loaded.has(m));
+    const direct = (i) => matches((i.titre || "") + " " + (i.reference || ""), words) ? 0 : 1;
+    // à date égale, les décisions dont l'intitulé ou la référence correspond à la recherche d'abord
+    shown.sort((a, b) => (b.trouve_le || "").localeCompare(a.trouve_le || "") || (b.date || "").localeCompare(a.date || "") || (words.length ? direct(a) - direct(b) : 0));
+    const rest = neededMonths().filter(m => !loaded.has(state.col + "/" + m));
     if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
     $("status").textContent = shown.length.toLocaleString(LOC()) + (rest.length ? "+" : "") + (LANG === "en" ? (shown.length > 1 ? " items" : " item") : (shown.length > 1 ? " éléments" : " élément"));
     const list = $("list"); list.replaceChildren();
     if (!shown.length) { list.append(el("div", "empty", t(items.length ? "Aucun élément pour ces filtres." : "Aucun élément pour l'instant. La prochaine collecte en ajoutera."))); return; }
+    drawDays(shown.slice(0, state.limit));
+    if (shown.length > state.limit || rest.length) {
+      const b = el("button", "more", t("Afficher plus")); b.type = "button";
+      b.addEventListener("click", () => { b.disabled = true; state.limit += 100; render(); });
+      list.append(b);
+    }
+  }
+  function drawDays(arr0) {
+    const list = $("list");
     const byDay = new Map();
-    for (const i of shown.slice(0, state.limit)) { const k = i.trouve_le || "—"; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(i); }
+    for (const i of arr0) { const k = i.trouve_le || "—"; if (!byDay.has(k)) byDay.set(k, []); byDay.get(k).push(i); }
     for (const [day, arr] of byDay) {
       const sec = el("section", "day"), h = el("h2", null, fmtDay(day));
       h.append(el("span", "count", arr.length + (LANG === "en" ? (arr.length > 1 ? " added" : " added") : (arr.length > 1 ? " ajouts" : " ajout"))));
@@ -769,46 +820,80 @@ body.locked { overflow: hidden; }
       sec.append(h, cards);
       list.append(sec);
     }
-    if (shown.length > state.limit || rest.length) {
-      const b = el("button", "more", t("Afficher plus")); b.type = "button";
-      b.addEventListener("click", () => { b.disabled = true; state.limit += 100; render(); });
-      list.append(b);
+  }
+  /* Recherche de l'étudiant dans les décisions, par l'index de recherche */
+  let stRun = 0;
+  async function renderSearch(words) {
+    const run = ++stRun, list = $("list");
+    $("status").textContent = t("Recherche…");
+    try {
+      const ids = await searchIds(words);
+      if (run !== stRun) return;
+      const cut = (o) => new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 10);
+      const keep = (r) => ((r.dm === "p") === (state.dom === "penal")) && (!state.route || r.ro) && (!state.cat.size || state.cat.has(r.tb))
+        && (!state.range.size || [...state.range].some(o => RECENT[o] ? (r.m || "") >= cut(o).slice(0, 7) : (r.d || "").slice(0, 4) === o));
+      const lim = state.slimit;
+      const { rows, more } = await collectRows(ids || [], keep, lim + 1);
+      if (run !== stRun) return;
+      await Promise.all([...new Set(rows.slice(0, lim).map(r => r.m))].map(m => fetchMonth(m, "decisions")));
+      if (run !== stRun) return;
+      const byId = new Map(state.items.filter(i => i.col === "decisions").map(i => [i.id, i]));
+      const direct = (i) => matches((i.titre || "") + " " + (i.reference || ""), words) ? 0 : 1;
+      const shown = rows.slice(0, lim).map(r => byId.get(r.id)).filter(Boolean)
+        .filter(i => inPeriod(i, state.range, x => x.trouve_le))
+        .sort((a, b) => (b.trouve_le || "").localeCompare(a.trouve_le || "") || (b.date || "").localeCompare(a.date || "") || direct(a) - direct(b));
+      const n = shown.length, plus = more || rows.length > lim;
+      $("status").textContent = n.toLocaleString(LOC()) + (plus ? "+" : "") + (LANG === "en" ? (n > 1 ? " items" : " item") : (n > 1 ? " éléments" : " élément"));
+      list.replaceChildren();
+      if (!n) { list.append(el("div", "empty", t("Aucun élément pour ces filtres."))); return; }
+      drawDays(shown);
+      if (plus) {
+        const b = el("button", "more", t("Afficher plus")); b.type = "button";
+        b.addEventListener("click", () => { b.disabled = true; state.slimit = lim + 20; render(); });
+        list.append(b);
+      }
+    } catch (e) {
+      if (run === stRun) $("status").textContent = t("Archives indisponibles");
     }
   }
 
   document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () => {
-    state.col = t.dataset.col; state.dom = t.dataset.dom; state.cat.clear(); state.limit = 100;
+    state.col = t.dataset.col; state.dom = t.dataset.dom; state.cat.clear(); state.limit = 100; state.slimit = 20;
     document.querySelectorAll(".tab").forEach(x => x.setAttribute("aria-selected", String(x === t)));
     render();
   }));
-  function rerender() { state.limit = 100; render(); }
+  function rerender() { state.limit = 100; state.slimit = 20; render(); }
   let qTimer = 0;
   $("q").addEventListener("input", e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; rerender(); }, 250); });
   $("route").addEventListener("change", e => { state.route = e.target.checked; rerender(); });
 
   /* Données : un fichier par année, chargé au besoin (historique conservé à vie) */
-  const loaded = new Set(), loading = new Set();
-  let mois = [], annees = [], parAnnee = {}, comptes = {};
-  function fetchMonth(m) {
-    if (loaded.has(m) || loading.has(m)) return Promise.resolve();
-    loading.add(m);
-    return fetch("data/items/" + m + ".json", { cache: "no-cache" }).then(r => r.json())
-      .then(d => { state.items = state.items.concat(d.items || []); loaded.add(m); })
-      .finally(() => loading.delete(m));
+  const loaded = new Set(), loading = new Map();
+  let MOIS = {}, ANNEES = {}, comptes = {};
+  const mois = () => MOIS[state.col] || [];
+  const parAnnee = () => ANNEES[state.col] || {};
+  /* un fichier par section et par mois : data/items/<section>/AAAA-MM.json */
+  function fetchMonth(m, col = state.col) {
+    const k = col + "/" + m;
+    if (loaded.has(k)) return Promise.resolve();
+    if (!loading.has(k)) loading.set(k, fetch("data/items/" + k + ".json", { cache: "no-cache" }).then(r => r.json())
+      .then(d => { state.items = state.items.concat(d.items || []); loaded.add(k); })
+      .finally(() => loading.delete(k)));
+    return loading.get(k);
   }
   /* Mois à télécharger pour la période choisie (du plus récent au plus ancien) */
   function neededMonths() {
-    if (!state.range.size) return mois;
+    if (!state.range.size) return mois();
     const out = new Set();
     for (const o of state.range) {
-      if (RECENT[o]) { const cut = new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 7); mois.filter(m => m >= cut).forEach(m => out.add(m)); }
-      else (parAnnee[o] || []).forEach(m => out.add(m));
+      if (RECENT[o]) { const cut = new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 7); mois().filter(m => m >= cut).forEach(m => out.add(m)); }
+      else (parAnnee()[o] || []).forEach(m => out.add(m));
     }
-    return mois.filter(m => out.has(m));
+    return mois().filter(m => out.has(m));
   }
   function loadMonths(list) {
     $("status").textContent = t("Chargement…");
-    Promise.all(list.map(fetchMonth)).then(render).catch(() => { $("status").textContent = t("Archives indisponibles"); });
+    Promise.all(list.map(m => fetchMonth(m))).then(render).catch(() => { $("status").textContent = t("Archives indisponibles"); });
   }
   let lastIndex = null;
   function stamp() {
@@ -822,8 +907,7 @@ body.locked { overflow: hidden; }
   }
   function load() {
     fetch("data/index.json", { cache: "no-cache" }).then(r => r.json()).then(ix => {
-      mois = (ix.mois || []).map(a => a.m); comptes = ix.comptes || {};
-      parAnnee = ix.annees || {}; annees = Object.keys(parAnnee);
+      MOIS = ix.mois || {}; ANNEES = ix.annees || {}; comptes = ix.comptes || {};
       lastIndex = ix; stamp();
       render();
     }).catch(() => { $("stamp-date").textContent = t("Données indisponibles"); $("list").replaceChildren(el("div", "empty", t("Impossible de charger les données pour le moment."))); });
@@ -868,22 +952,21 @@ body.locked { overflow: hidden; }
     if (ys.length) years = ys.concat(years.filter(y => !ys.includes(y)));  // l'année d'une référence neutre d'abord
     $("pro-res-status").textContent = t("Recherche…");
     (async () => {
-      const found = []; let k = 0;
-      while (k < years.length && found.length <= ps.limit) {
-        const rows = await proYear(years[k]);
-        if (run !== searchRun) return;
-        found.push(...rows.filter(r => matches(rowHay(r), words)));
-        k++;
-      }
+      let ids;
+      try { ids = await searchIds(words); } catch (e) { ids = []; }
+      if (run !== searchRun) return;
+      ids = ids || [];
+      const { rows } = await collectRows(ids, () => true, ps.limit + 1);
+      if (run !== searchRun) return;
       // du plus récent au plus ancien; à date égale, les décisions dont l'intitulé ou la référence correspond d'abord
       const direct = (r) => matches(r.t + " " + r.r, words) ? 0 : 1;
-      found.sort((a, b) => (b.d || "").localeCompare(a.d || "") || direct(a) - direct(b));
-      const n = found.length, more = k < years.length;
-      $("pro-res-status").textContent = n.toLocaleString(LOC()) + (more && n > ps.limit ? "+" : "") + (LANG === "en" ? (n > 1 ? " decisions" : " decision") : (n > 1 ? " décisions" : " décision"));
+      rows.sort((a, b) => (b.d || "").localeCompare(a.d || "") || direct(a) - direct(b));
+      const n = ids.length;
+      $("pro-res-status").textContent = n.toLocaleString(LOC()) + (LANG === "en" ? (n > 1 ? " decisions" : " decision") : (n > 1 ? " décisions" : " décision"));
       list.replaceChildren();
       if (!n) { list.append(el("div", "empty", t("Aucune décision ne correspond à cette recherche."))); return; }
-      for (const r of found.slice(0, ps.limit)) list.append(pcard(r));
-      if (n > ps.limit || more) {
+      for (const r of rows.slice(0, ps.limit)) list.append(pcard(r));
+      if (n > ps.limit) {
         const b = el("button", "more", t("Afficher plus")); b.type = "button";
         b.addEventListener("click", () => { b.disabled = true; ps.limit += 30; proSearch(); });
         list.append(b);
@@ -900,12 +983,22 @@ body.locked { overflow: hidden; }
     })
       .catch(() => { proLoaded = false; $("pro-groups").replaceChildren(el("div", "empty", t("Impossible de charger les sujets pour le moment."))); });
   }
+  /* fiches abrégées : data/praticien/AAAA-NN.json, blocs de dir.bloc décisions */
+  const blocs = new Map();
+  function proBloc(y, k) {
+    const key = y + "-" + String(k).padStart(2, "0");
+    if (!blocs.has(key)) blocs.set(key, fetch("data/praticien/" + key + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.decisions || []).catch(() => { blocs.delete(key); return []; }));
+    return blocs.get(key);
+  }
   function proYear(y) {
-    if (!proYears.has(y)) proYears.set(y, fetch("data/praticien/" + y + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.decisions || []).catch(() => { proYears.delete(y); return []; }));
+    if (!proYears.has(y)) proYears.set(y, rechDir().then(d => {
+      const a = d.annees.find(x => x[0] === y); if (!a) return [];
+      return Promise.all(Array.from({ length: Math.ceil(a[2] / d.bloc) }, (_, k) => proBloc(y, k))).then(parts => parts.flat());
+    }).catch(() => { proYears.delete(y); return []; }));
     return proYears.get(y);
   }
   function monthFile(m) {
-    if (!monthCache.has(m)) monthCache.set(m, fetch("data/items/" + m + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.items || []).catch(() => { monthCache.delete(m); return []; }));
+    if (!monthCache.has(m)) monthCache.set(m, fetch("data/items/decisions/" + m + ".json", { cache: "no-cache" }).then(r => r.json()).then(d => d.items || []).catch(() => { monthCache.delete(m); return []; }));
     return monthCache.get(m);
   }
   function renderProHome() {
@@ -982,8 +1075,18 @@ body.locked { overflow: hidden; }
     const words = terms($("pro-sq").value);
     const keep = r => r.s.includes(sujet.id) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date) && matches(rowHay(r), words);
     (async () => {
-      const list = []; let k = 0;
-      while (k < years.length && list.length <= pro.limit) { list.push(...(await proYear(years[k])).filter(keep)); k++; }
+      const list = []; let k = 0, viaIndex = false;
+      if (words.some(w => w.length >= 2 || /^\d+$/.test(w))) {
+        // recherche dans le sujet : par l'index, puis filtre sujet / tribunal / période
+        viaIndex = true;
+        let ids = [];
+        try { ids = (await searchIds(words)) || []; } catch (e) { ids = []; }
+        if (run !== proRun) return;
+        const got = await collectRows(ids, keep, pro.limit + 1);
+        list.push(...got.rows); k = got.more ? 0 : years.length;
+      } else {
+        while (k < years.length && list.length <= pro.limit) { list.push(...(await proYear(years[k])).filter(keep)); k++; }
+      }
       const direct = (r) => matches(r.t + " " + r.r, words) ? 0 : 1;
       // du plus récent au plus ancien; à date égale, les décisions dont l'intitulé ou la référence correspond d'abord
       list.sort((a, b) => (b.d || "").localeCompare(a.d || "") || (words.length ? direct(a) - direct(b) : 0));
