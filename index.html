@@ -752,6 +752,8 @@ body.locked { overflow: hidden; }
     const words = terms(state.q);
     const shown = items.filter(i => (!state.route || i.route) && (!state.cat.size || state.cat.has(catOf(i))) && inPeriod(i, state.range, x => x.trouve_le)
       && matches([i.titre, i.reference, i.tribunal, i.categorie, i.resume, i.source_resume, i.faits, i.motifs, i.questions, i.resultat, i.dispositions, i.source, i.contexte, ...(i.chaine || []).map(h => h.ref + " " + h.titre), ...(i.suites || []).map(h => h.ref), ...(i.sujets || []), ...(i.sujets || []).map(t), ...Object.values(i.en || {})].join(" "), words));
+    // du plus récent au plus ancien, peu importe l'ordre d'arrivée des fichiers mensuels
+    shown.sort((a, b) => (b.trouve_le || "").localeCompare(a.trouve_le || "") || (b.date || "").localeCompare(a.date || ""));
     const rest = neededMonths().filter(m => !loaded.has(m));
     if (shown.length < state.limit && rest.length) { loadMonths(rest.slice(0, 6)); return; }
     $("status").textContent = shown.length.toLocaleString(LOC()) + (rest.length ? "+" : "") + (LANG === "en" ? (shown.length > 1 ? " items" : " item") : (shown.length > 1 ? " éléments" : " élément"));
