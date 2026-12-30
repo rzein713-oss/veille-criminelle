@@ -52,7 +52,9 @@
 "LSJPA (adolescents)",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103a184c934327d9958a"
+"sujets_cle": "b39718103a184c934327d9958a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -195,7 +197,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a4e6ab239f5a2e4d6"
+"sujets_cle": "b39718103a4e6ab239f5a2e4d6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -223,7 +227,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ae3322fc4e8d321ad"
+"sujets_cle": "b39718103ae3322fc4e8d321ad",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -248,7 +254,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aaa25151145f5dbd6"
+"sujets_cle": "b39718103aaa25151145f5dbd6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -365,7 +373,9 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a20b11f4ddb9da29a"
+"sujets_cle": "b39718103a20b11f4ddb9da29a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -390,7 +400,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a339b31f75b559838"
+"sujets_cle": "b39718103a339b31f75b559838",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -415,7 +427,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8293eee5bd1ca16e"
+"sujets_cle": "b39718103a8293eee5bd1ca16e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -442,7 +456,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a8cb6705442902e1b"
+"sujets_cle": "b39718103a8cb6705442902e1b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -469,7 +485,9 @@
 "Erreur de droit / erreur provoquée par une personne en autorité",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103ad01c10499bac7aea"
+"sujets_cle": "b39718103ad01c10499bac7aea",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -500,7 +518,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aad6849f4d16a02e0"
+"sujets_cle": "b39718103aad6849f4d16a02e0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -679,7 +699,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ad931edcf732039a4"
+"sujets_cle": "b39718103ad931edcf732039a4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -706,7 +728,9 @@
 "Fraude",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aec4714b26a5812c4"
+"sujets_cle": "b39718103aec4714b26a5812c4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -731,9 +755,37 @@
 "sujets": [
 "Facultés affaiblies (symptômes)",
 "Garde et contrôle",
-"Appel"
+"Échantillons d'haleine",
+"Appel",
+"Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103aa6378912639dc92e"
+"sujets_cle": "b39718103ad2cc7f483bf6b5fd",
+"historique": [
+{
+"ref": "2011 QCCA 2071",
+"titre": "R. c. Boudreault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca2071/2011qcca2071.html"
+},
+{
+"ref": "2010 QCCQ 11443",
+"titre": "R. c. Boudreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq11443/2010qccq11443.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCQ 11443",
+"titre": "R. c. Boudreault",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq11443/2010qccq11443.html"
+},
+{
+"ref": "2011 QCCA 2071",
+"titre": "R. c. Boudreault",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca2071/2011qcca2071.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Alcool au volant — Présomption de garde ou contrôle — Code criminel, art. 258(1)a) — Accusé au volant endormi, moteur en marche, taxi attendu, dénonciation du chauffeur — La présomption légale est-elle renversée? — R. c. Olivier et preuve concordante favorisent l’absence d’intention de départ — Présomption renversée | Infractions criminelles et réglement — Infractions criminelles et réglementaires — Conduite avec facultés affaiblies — Garde ou contrôle — Intention — La preuve de l’intention de conduire est-elle requise ou le risque suffit-il? — Code criminel, art. 253, 258(1)a) — Sergerie c. R. appliqué — R. c. Ford, R. c. Toews cités — Possibilité de mise en mouvement évaluée objectivement — Norme axée sur le risque public — Appel accueilli, Déclar"
 },
 {
 "col": "decisions",
@@ -879,7 +931,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2318e0586d19c57d"
+"sujets_cle": "b39718103a2318e0586d19c57d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -904,7 +958,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a51e7a7c42ba84b63"
+"sujets_cle": "b39718103a51e7a7c42ba84b63",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1042,7 +1098,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a95591bcb7b2b4842"
+"sujets_cle": "b39718103a95591bcb7b2b4842",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1069,7 +1127,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af024b364eb46bbe9"
+"sujets_cle": "b39718103af024b364eb46bbe9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1149,7 +1209,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6ba05e6962f064f3"
+"sujets_cle": "b39718103a6ba05e6962f064f3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1205,7 +1267,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af75aec65b20cfa68"
+"sujets_cle": "b39718103af75aec65b20cfa68",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1424,7 +1488,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acf499201aab27f74"
+"sujets_cle": "b39718103acf499201aab27f74",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1459,7 +1525,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1372/2014qcca1372.html"
 }
 ],
-"contexte": "Procédure — Appel criminel — Requête pour déposer une pièce manquante — La Cour peut-elle autoriser le dépôt tardif d’un document manquant? — Consentement du ministère public noté, absence d’erreur du greffe — Renonciation à l’ampliatif par l’appelant — Gestion du dossier d’appel et délai fixé pour le dépôt — Ordonnance d’autorisation limitée — Requête accueillie en partie | Procédure — Appel crim"
+"contexte": "Procédure — Appel criminel — Requête pour déposer une pièce manquante — La Cour peut-elle autoriser le dépôt tardif d’un document manquant? — Consentement du ministère public noté, absence d’erreur du greffe — Renonciation à l’ampliatif par l’appelant — Gestion du dossier d’appel et délai fixé pour le dépôt — Ordonnance d’autorisation limitée — Requête accueillie en partie | Procédure — Appel crim",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1485,7 +1553,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a1405b8e2e0ce156e"
+"sujets_cle": "b39718103a1405b8e2e0ce156e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1513,7 +1583,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a13916199dd73e1c6"
+"sujets_cle": "b39718103a13916199dd73e1c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1545,7 +1617,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a0cb11067e64a2687"
+"sujets_cle": "b39718103a0cb11067e64a2687",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1571,7 +1645,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a53178d03afb6ed78"
+"sujets_cle": "b39718103a53178d03afb6ed78",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1763,7 +1839,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ab3c9a522d87e3498"
+"sujets_cle": "b39718103ab3c9a522d87e3498",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1792,7 +1870,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103ad8111f5e57707050"
+"sujets_cle": "b39718103ad8111f5e57707050",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2116,7 +2196,9 @@
 "Plaidoyers",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aaf7e3cdbc5a210de"
+"sujets_cle": "b39718103aaf7e3cdbc5a210de",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2176,7 +2258,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a78c5665373ba91ff"
+"sujets_cle": "b39718103a78c5665373ba91ff",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2390,7 +2474,9 @@
 "Peine (principes)",
 "Délinquants dangereux"
 ],
-"sujets_cle": "b39718103a9877adb3acc312f1"
+"sujets_cle": "b39718103a9877adb3acc312f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2414,9 +2500,41 @@
 "route": false,
 "sujets": [
 "Appel",
-"Participation, complot, tentative"
+"Consentement",
+"Drogue",
+"Possession",
+"Possession conjointe",
+"Violence conjugale",
+"Participation, complot, tentative",
+"Délinquants autochtones (Gladue)"
 ],
-"sujets_cle": "b39718103ad6a456d4fa32641f"
+"sujets_cle": "b39718103ae551a3628c92d8d4",
+"historique": [
+{
+"ref": "2008 QCCQ 7960",
+"titre": "R. c. Rochon",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2008/2008qccq7960/2008qccq7960.html"
+},
+{
+"ref": "2011 QCCA 2012",
+"titre": "Rochon c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca2012/2011qcca2012.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2008 QCCQ 7960",
+"titre": "R. c. Rochon",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2008/2008qccq7960/2008qccq7960.html"
+},
+{
+"ref": "2011 QCCA 2012",
+"titre": "Rochon c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca2012/2011qcca2012.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Cannabis — Production et possession en vue de trafic — Saisie de plants et de cannabis en vrac — Connaissance de l’illégalité admise — Le maintien sur les lieux et l’inaction équivalent-ils à un consentement à l’infraction? — Référence à la LRCDAS, art. 2(1), et au C.cr., art. 21(1), art. 4(3) — Déclarée coupable aux deux chefs | Infractions criminelles  — Infractions criminelles et réglementaires — Participation criminelle — Complicité par omission — Art. 21(1)b) C.cr. — Un devoir légal d’agir est-il requis pour l’inaction coupable? — Distinction entre simple présence et aide, Dunlop et Sylvester c. R. — Analyse des arrêts Marc, Michaud, M.D., R. v. Dooley, R. v. Nixon — Inaction du propriétaire et contrôle des lieux évalués — Appel accueilli, Verd"
 },
 {
 "col": "decisions",
@@ -2443,7 +2561,9 @@
 "Appel",
 "Absolution"
 ],
-"sujets_cle": "b39718103afbadcd5afb4f9764"
+"sujets_cle": "b39718103afbadcd5afb4f9764",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2469,7 +2589,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a156a5296f7cbb3f6"
+"sujets_cle": "b39718103a156a5296f7cbb3f6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2556,7 +2678,9 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103ae5709ee22ad4b19b"
+"sujets_cle": "b39718103ae5709ee22ad4b19b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2581,7 +2705,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa541a27384ef1505"
+"sujets_cle": "b39718103aa541a27384ef1505",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2611,7 +2737,9 @@
 "Voies de fait",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a405fe634bd8ded59"
+"sujets_cle": "b39718103a405fe634bd8ded59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2641,7 +2769,9 @@
 "Fraude",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103aacf974f4d089ed59"
+"sujets_cle": "b39718103aacf974f4d089ed59",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2728,7 +2858,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1124/2014qcca1124.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdict déraisonnable — Vol au sein d’un organisme — Norme d’intervention appliquée selon R. c. Beaudry — La preuve permettait‑elle au juge de conclure hors de tout doute raisonnable? — Preuve circonstancielle cohérente avec l’implication de la dirigeante — Opportunité exclusive invoquée mais non retenue — Autorisation accordée puis ex"
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdict déraisonnable — Vol au sein d’un organisme — Norme d’intervention appliquée selon R. c. Beaudry — La preuve permettait‑elle au juge de conclure hors de tout doute raisonnable? — Preuve circonstancielle cohérente avec l’implication de la dirigeante — Opportunité exclusive invoquée mais non retenue — Autorisation accordée puis ex",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2757,7 +2889,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103affab84cb36f51029"
+"sujets_cle": "b39718103affab84cb36f51029",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2785,7 +2919,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a7c79804ce5a9b5b0"
+"sujets_cle": "b39718103a7c79804ce5a9b5b0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2811,7 +2947,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a077aaf3299ac1ba1"
+"sujets_cle": "b39718103a077aaf3299ac1ba1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2983,7 +3121,9 @@
 "Homicide / meurtre",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a17985cf365206daf"
+"sujets_cle": "b39718103a17985cf365206daf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3010,7 +3150,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0d60ce0507741784"
+"sujets_cle": "b39718103a0d60ce0507741784",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3038,7 +3180,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a9e308f74a4953d78"
+"sujets_cle": "b39718103a9e308f74a4953d78",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3064,7 +3208,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a41e0d5efbfd80cd4"
+"sujets_cle": "b39718103a41e0d5efbfd80cd4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3145,7 +3291,9 @@
 "Plaidoyers",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a07ddd09f07f57ed4"
+"sujets_cle": "b39718103a07ddd09f07f57ed4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3171,7 +3319,9 @@
 "Appel",
 "Non-responsabilité criminelle (troubles mentaux)"
 ],
-"sujets_cle": "b39718103ae5d901b007f58d33"
+"sujets_cle": "b39718103ae5d901b007f58d33",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3368,7 +3518,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a69d7590089ac4454"
+"sujets_cle": "b39718103a69d7590089ac4454",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3394,7 +3546,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a124202670fec3c78"
+"sujets_cle": "b39718103a124202670fec3c78",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3422,7 +3576,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a92baa4561814e600"
+"sujets_cle": "b39718103a92baa4561814e600",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3448,7 +3604,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a20635b45e7904513"
+"sujets_cle": "b39718103a20635b45e7904513",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3471,15 +3629,44 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Lésions",
 "Ouï-dire / déclarations antérieures (KGB)",
 "Crédibilité (W.(D.))",
+"Communication de la preuve (Stinchcombe)",
+"Secret professionnel",
 "Appel",
 "Consentement",
 "Voies de fait",
 "Agression sexuelle",
 "Fraude"
 ],
-"sujets_cle": "b39718103a88a255fcee03473b"
+"sujets_cle": "b39718103a662d0aeb9a71e99e",
+"historique": [
+{
+"ref": "2010 QCCA 2289",
+"titre": "D.C. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca2289/2010qcca2289.html"
+},
+{
+"ref": "2008 QCCQ 629",
+"titre": "R. c. D.C.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2008/2008qccq629/2008qccq629.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2008 QCCQ 629",
+"titre": "R. c. D.C.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2008/2008qccq629/2008qccq629.html"
+},
+{
+"ref": "2010 QCCA 2289",
+"titre": "D.C. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca2289/2010qcca2289.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Agressions sexuelles — Consentement vicié par fraude — Code criminel, art. 265, 271(1)a) — Application de R. c. Cuerrier — La non-divulgation de la séropositivité invalide-t-elle le consentement préalable? — Facteur pertinent essentiel non communiqué — Absence de consentement véritable établie — Le partenaire n’aurait pas consenti informé — Agression sex — Infractions criminelles et réglementaires — Agression sexuelle — Fraude et consentement — Code criminel, art. 265(3)c) — R. c. Cuerrier appliqué, R. c. Williams cité — La non-divulgation en présence d’une charge virale indétectable vicie-t-elle le consentement? — Mesure du « risque important de préjudice grave » — Témoignages médicaux sur risque « très faible » — R. v. Mabior considéré — Appel acc"
 },
 {
 "col": "decisions",
@@ -3512,7 +3699,9 @@
 "Agression sexuelle",
 "Fraude"
 ],
-"sujets_cle": "b39718103a14bbf3e8e23ee17b"
+"sujets_cle": "b39718103a14bbf3e8e23ee17b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3598,7 +3787,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103acf1a6785dffea514"
+"sujets_cle": "b39718103acf1a6785dffea514",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3626,7 +3817,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a760cc9e78f187b07"
+"sujets_cle": "b39718103a760cc9e78f187b07",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3820,7 +4013,9 @@
 "Participation, complot, tentative",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa1018735b0cc5a22"
+"sujets_cle": "b39718103aa1018735b0cc5a22",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3962,7 +4157,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8c033c095e337b1c"
+"sujets_cle": "b39718103a8c033c095e337b1c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4048,7 +4245,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aced66608d6e3df4f"
+"sujets_cle": "b39718103aced66608d6e3df4f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4073,7 +4272,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aecab3e538551e75d"
+"sujets_cle": "b39718103aecab3e538551e75d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4098,7 +4299,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0b231174c07e61bd"
+"sujets_cle": "b39718103a0b231174c07e61bd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4124,7 +4327,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a768ce0d2f4257e87"
+"sujets_cle": "b39718103a768ce0d2f4257e87",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4151,7 +4356,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af4a1669930d8828a"
+"sujets_cle": "b39718103af4a1669930d8828a",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

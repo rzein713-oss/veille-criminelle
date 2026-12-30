@@ -52,7 +52,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a256ef6ebe9c80e0b"
+"sujets_cle": "b39718103a256ef6ebe9c80e0b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -174,7 +176,9 @@
 "Appel",
 "Menaces"
 ],
-"sujets_cle": "b39718103ae52e2c0e73289f0f"
+"sujets_cle": "b39718103ae52e2c0e73289f0f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -263,7 +267,17 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a43244bd9bf599a0b"
+"sujets_cle": "b39718103a43244bd9bf599a0b",
+"historique": [],
+"historique_v": 2,
+"suites": [
+{
+"ref": "2012 QCCA 2041",
+"titre": "Mitchell c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca2041/2012qcca2041.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Compétence territoriale — Menaces par courriel — Application des règles de poursuites sommaires — Le tribunal du lieu de réception avait-il compétence? — Code criminel, art. 795, 504 a) — Infraction complétée au lieu où le message est reçu — Application confirmée par les juridictions supérieures — Autorisation d’appel sollicitée contre le rejet — Compéte"
 },
 {
 "col": "decisions",
@@ -290,7 +304,9 @@
 "Diligence raisonnable",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a43f1ca030b5a6316"
+"sujets_cle": "b39718103a43f1ca030b5a6316",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -426,7 +442,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ac9bbad51cd5362a6"
+"sujets_cle": "b39718103ac9bbad51cd5362a6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -454,7 +472,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1cb56b6aaf05af1d"
+"sujets_cle": "b39718103a1cb56b6aaf05af1d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -480,7 +500,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103a465647a85a3242ff"
+"sujets_cle": "b39718103a465647a85a3242ff",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -562,7 +584,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a7a87182f44b91136"
+"sujets_cle": "b39718103a7a87182f44b91136",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -593,7 +617,9 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103a4ef69ae45f2c97cc"
+"sujets_cle": "b39718103a4ef69ae45f2c97cc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -618,7 +644,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad5f1611c6a105e0a"
+"sujets_cle": "b39718103ad5f1611c6a105e0a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",

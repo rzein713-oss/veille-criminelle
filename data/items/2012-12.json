@@ -53,7 +53,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a22b7c76d13e9b1c5"
+"sujets_cle": "b39718103a22b7c76d13e9b1c5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -142,7 +144,9 @@
 "Détention",
 "Appel"
 ],
-"sujets_cle": "b39718103af71d0bd1eb5db713"
+"sujets_cle": "b39718103af71d0bd1eb5db713",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -170,7 +174,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a4e7af99aedd98d5e"
+"sujets_cle": "b39718103a4e7af99aedd98d5e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -361,9 +367,32 @@
 "route": false,
 "sujets": [
 "Appel",
-"Peine (principes)"
+"Plaidoyers",
+"Drogue",
+"Possession",
+"Peine (principes)",
+"Suggestion commune (Anthony-Cook)",
+"Sentence – possession de stupéfiants",
+"Sentence – trafic de stupéfiants",
+"Sentence – production de stupéfiants"
 ],
-"sujets_cle": "b39718103afa55a21419c29ef5"
+"sujets_cle": "b39718103aa401e4c143ea1a7f",
+"historique": [
+{
+"ref": "2008 QCCA 1508",
+"titre": "Moreau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2008/2008qcca1508/2008qcca1508.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2008 QCCA 1508",
+"titre": "Moreau c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2008/2008qcca1508/2008qcca1508.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peine — Appel — Production de cannabis et possession en vue de trafic de cannabis et de cocaïne — Peine est-elle nettement déraisonnable? — Quantités importantes, rôle de surveillance et d’entretien, balance électronique — Référence à Nguyen c. La Reine — Gamme de peines confirmée par Valiquette c. R. et Parenteau c. R. — Appel rejeté | Infractions crimi"
 },
 {
 "col": "decisions",
@@ -391,7 +420,9 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103a747b3ebe1025844c"
+"sujets_cle": "b39718103a747b3ebe1025844c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -418,7 +449,9 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103a0dc7b4a39e105cf4"
+"sujets_cle": "b39718103a0dc7b4a39e105cf4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -447,7 +480,9 @@
 "Jury",
 "Récusation"
 ],
-"sujets_cle": "b39718103adc3d3629c926ac23"
+"sujets_cle": "b39718103adc3d3629c926ac23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -527,7 +562,9 @@
 "Arrêt des procédures",
 "Récusation"
 ],
-"sujets_cle": "b39718103a1a77cb2526c1c027"
+"sujets_cle": "b39718103a1a77cb2526c1c027",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -694,7 +731,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a6a96299c45a70ace"
+"sujets_cle": "b39718103a6a96299c45a70ace",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -719,7 +758,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa202251e2f490eb4"
+"sujets_cle": "b39718103aa202251e2f490eb4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -747,7 +788,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103aee65db8052269e6e"
+"sujets_cle": "b39718103aee65db8052269e6e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -774,7 +817,9 @@
 "Biens infractionnels",
 "Appel"
 ],
-"sujets_cle": "b39718103a5ea84211ce558b80"
+"sujets_cle": "b39718103a5ea84211ce558b80",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -802,7 +847,9 @@
 "Appel",
 "Enquête préliminaire"
 ],
-"sujets_cle": "b39718103a45bbc5267dd301ac"
+"sujets_cle": "b39718103a45bbc5267dd301ac",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -832,7 +879,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a6ac12cbb3c5ddf8e"
+"sujets_cle": "b39718103a6ac12cbb3c5ddf8e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1048,7 +1097,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4cb8b0cf006e272d"
+"sujets_cle": "b39718103a4cb8b0cf006e272d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1076,7 +1127,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a42e89f5bb618eedd"
+"sujets_cle": "b39718103a42e89f5bb618eedd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1104,7 +1157,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103aff0534e2663afd56"
+"sujets_cle": "b39718103aff0534e2663afd56",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1135,7 +1190,9 @@
 "Vol",
 "Fraude"
 ],
-"sujets_cle": "b39718103acf10f423e8663ebe"
+"sujets_cle": "b39718103acf10f423e8663ebe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1164,7 +1221,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0e73f83c247c0966"
+"sujets_cle": "b39718103a0e73f83c247c0966",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1335,7 +1394,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0594417358b12869"
+"sujets_cle": "b39718103a0594417358b12869",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1362,7 +1423,9 @@
 "Consentement",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0570390a49542b9f"
+"sujets_cle": "b39718103a0570390a49542b9f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1389,7 +1452,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac43fba44478cae1e"
+"sujets_cle": "b39718103ac43fba44478cae1e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1414,7 +1479,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a48a258bc8110d999"
+"sujets_cle": "b39718103a48a258bc8110d999",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1442,7 +1509,9 @@
 "Appel",
 "Fraude"
 ],
-"sujets_cle": "b39718103a388c4fb8077200d7"
+"sujets_cle": "b39718103a388c4fb8077200d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1526,7 +1595,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a3fb31976a65a692a"
+"sujets_cle": "b39718103a3fb31976a65a692a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1551,7 +1622,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af9c9dee469427703"
+"sujets_cle": "b39718103af9c9dee469427703",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1728,7 +1801,9 @@
 "Introduction par effraction",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a8112f2486a10c46e"
+"sujets_cle": "b39718103a8112f2486a10c46e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1751,13 +1826,31 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"ADN",
 "Biens saisis",
 "Preuve vidéo et numérique",
 "Appel",
 "Infractions sexuelles envers les enfants",
-"Peine (principes)"
+"Peine (principes)",
+"Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a87e7731085bfef4a"
+"sujets_cle": "b39718103ae4496e13002ea6f2",
+"historique": [
+{
+"ref": "2012 QCCQ 6932",
+"titre": "R. c. Daoust",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq6932/2012qccq6932.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCQ 6932",
+"titre": "R. c. Daoust",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq6932/2012qccq6932.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Détermination de la peine — Infractions sexuelles contre une personne mineure — Peine proportionnée pour art. 151 et 152 C.cr. — Art. 718, 718.1 et 718.01 C.cr. appliqués — Dénonciation, dissuasion et réhabilitation analysées — Les facteurs individualisés justifient-ils un abaissement par rapport aux repères jurisprudentiels? — R. c. L. (J.-J.), R. c. A."
 },
 {
 "col": "decisions",
@@ -1788,7 +1881,9 @@
 "Sentence – possession de stupéfiants",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a7f30b321025f5ff4"
+"sujets_cle": "b39718103a7f30b321025f5ff4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1816,7 +1911,9 @@
 "Menaces",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a043174dcd5aec52e"
+"sujets_cle": "b39718103a043174dcd5aec52e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2110,7 +2207,9 @@
 "Crédit pour détention présentencielle",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a6079a1c6571f2f13"
+"sujets_cle": "b39718103a6079a1c6571f2f13",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2134,12 +2233,41 @@
 "route": false,
 "sujets": [
 "Appel",
+"Consentement",
+"Non-responsabilité criminelle (troubles mentaux)",
+"Drogue",
 "Homicide / meurtre",
 "Participation, complot, tentative",
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a222c8e879bbb4723"
+"sujets_cle": "b39718103a078dd71049a480af",
+"historique": [
+{
+"ref": "2012 QCCA 676",
+"titre": "R. c. Martin",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca676/2012qcca676.html"
+},
+{
+"ref": "2012 QCCQ 3834",
+"titre": "R. c. Martin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq3834/2012qccq3834.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCA 676",
+"titre": "R. c. Martin",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca676/2012qcca676.html"
+},
+{
+"ref": "2012 QCCQ 3834",
+"titre": "R. c. Martin",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq3834/2012qccq3834.html"
+}
+],
+"contexte": "Procédure — Appels criminels — Autorisation d’appeler d’une peine — Article 676(1)d) C.cr. — Requête non contestée, consentement de l’intimé — La permission d’en appeler d’une peine doit-elle être déférée à la Cour? — Nature et libellé des motifs de la sentence considérés — R. c. Martin mentionné — Requête déférée | Procédure — Gestion d’instance — Déférer l’audition — Règles de la Cour d’appel du — Infractions criminelles et réglementaires — Détermination de la peine — Tentative de meurtre — Application des art. 718, 718.1, 718.2 C. cr. — Comment concilier dénonciation, dissuasion, réhabilitation et proportionnalité? — R. c. Nasogaluak cité — Circonstances atténuantes et aggravantes mises en balance — Peine individualisée privilégiant la réinsertion déjà amorcée — Emprisonnement de six mois "
 },
 {
 "col": "decisions",
@@ -2167,7 +2295,9 @@
 "Appel",
 "Menaces"
 ],
-"sujets_cle": "b39718103aa1c0294813a8a7b0"
+"sujets_cle": "b39718103aa1c0294813a8a7b0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2486,7 +2616,9 @@
 "Plaidoyers",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a67f72d994a4aa29d"
+"sujets_cle": "b39718103a67f72d994a4aa29d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2513,7 +2645,9 @@
 "Enquête préliminaire",
 "Sursis"
 ],
-"sujets_cle": "b39718103a2980fd12313c2d9c"
+"sujets_cle": "b39718103a2980fd12313c2d9c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2539,7 +2673,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a57aee9b13d0bd851"
+"sujets_cle": "b39718103a57aee9b13d0bd851",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2678,7 +2814,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a0a53cd7c8be8c05b"
+"sujets_cle": "b39718103a0a53cd7c8be8c05b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2707,7 +2845,9 @@
 "Armes à feu",
 "Possession"
 ],
-"sujets_cle": "b39718103a437f6f4a59d10605"
+"sujets_cle": "b39718103a437f6f4a59d10605",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2734,7 +2874,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a0ae83ebdb7e8dc3c"
+"sujets_cle": "b39718103a0ae83ebdb7e8dc3c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2760,7 +2902,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a49b9fe9a206a79ca"
+"sujets_cle": "b39718103a49b9fe9a206a79ca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2818,7 +2962,9 @@
 "ADA (appareil de détection approuvé)",
 "Appel"
 ],
-"sujets_cle": "b39718103a44f2cb2f9fe203db"
+"sujets_cle": "b39718103a44f2cb2f9fe203db",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2997,7 +3143,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6e2939cc1b343af0"
+"sujets_cle": "b39718103a6e2939cc1b343af0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3022,7 +3170,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4ef049646ea259ff"
+"sujets_cle": "b39718103a4ef049646ea259ff",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3226,7 +3376,9 @@
 "Crédit pour détention présentencielle",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a3aca0be73fe6a593"
+"sujets_cle": "b39718103a3aca0be73fe6a593",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3257,7 +3409,9 @@
 "Sursis",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a1e1ac51034baec1c"
+"sujets_cle": "b39718103a1e1ac51034baec1c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3467,7 +3621,9 @@
 "Erreur de fait",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103a9554d4b2fa55b1ea"
+"sujets_cle": "b39718103a9554d4b2fa55b1ea",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3492,7 +3648,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af7ce3363d51bfea1"
+"sujets_cle": "b39718103af7ce3363d51bfea1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3737,9 +3895,27 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Facultés affaiblies (symptômes)",
+"Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a60b249cd9eab7b92"
+"sujets_cle": "b39718103a9811d79b585ac0e3",
+"historique": [
+{
+"ref": "2010 QCCA 1872",
+"titre": "R. c. Loiseau",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca1872/2010qcca1872.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCA 1872",
+"titre": "R. c. Loiseau",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca1872/2010qcca1872.html"
+}
+],
+"contexte": "Interprétation législative — Effet temporel — Amendements à l’art. 258(1) C.cr. — Loi sur la lutte contre les crimes violents — Les modifications sont-elles procédurales et d’application rétrospective aux poursuites en cours? — Distinction fond, procédure et preuve — R. c. Dineley suivi à titre persuasif — Wildman c. La Reine, R. c. Ali considérés — Appel accueilli, Application rétrospective confi"
 },
 {
 "col": "decisions",
@@ -3764,7 +3940,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a29eac4ed8af4fda7"
+"sujets_cle": "b39718103a29eac4ed8af4fda7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3790,7 +3968,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6f95c3d8402f5f0e"
+"sujets_cle": "b39718103a6f95c3d8402f5f0e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3899,7 +4079,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a432f58339ad88e5f"
+"sujets_cle": "b39718103a432f58339ad88e5f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4139,7 +4321,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4130aa039bfbefce"
+"sujets_cle": "b39718103a4130aa039bfbefce",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4164,7 +4348,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac76f79a157c0cc7d"
+"sujets_cle": "b39718103ac76f79a157c0cc7d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4189,7 +4375,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5a7316bd808db769"
+"sujets_cle": "b39718103a5a7316bd808db769",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
