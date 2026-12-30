@@ -801,18 +801,18 @@
 "reference": "2026 QCCQ 3970",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-21",
-"resume": "La Cour du Québec se prononce en matière de voir-dire (requête fondée sur les art. 7, 8, 24(2) Charte). Éléments de contexte : droits et libertés; fouilles, perquisitions et saisies; urine prélevée sans autorisation judiciaire, art. 8 Charte.",
+"resume": "Accusé de conduite avec les facultés affaiblies par la drogue, M. Binette s'est vu ordonner de fournir un échantillon d'urine. Il a présenté une requête fondées sur les articles 7, 8 et 24(2) de la Charte afin de faire exclure de la preuve cet échantillon d'urine prélevé sans autorisation judiciaire ainsi que ses déclarations. L'accusé soutenait l'absence de motifs raisonnables pour l'ordre de prélèvement d'urine et une atteinte à son droit au silence.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3970/2026qccq3970.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3970",
 "trouve_le": "2026-08-21",
 "source_resume": "Procédure — Requête en exclusion de la preuve — Voir-dire — Requête fondée sur les art. 7, 8, 24(2) Charte — Fardeau du requérant, prépondérance des probabilités — Norme des motifs raisonnables examinée dans le cadre d’une requête — Analyse contextuelle des violations alléguées — Requête en exclusion de la preuve rejetée | Droits et libertés — Fouilles, perquisitions et saisies — Motifs raisonnables de croire — Code criminel, art. 320.28(4), 320.28(5) — L’ordre d’urine reposait-il sur des motifs subjectifs et objectivement raisonnables? — Seuil distinct des simples soupçons, R. c. Beaver — Urine prélevée sans autorisation judiciaire, art. 8 Charte — Aucune violation, requête rejetée | Preuve — Exclusion d’éléments de preuve — Charte, art. 24(2) — R. c. Grant — La violation alléguée de l’art. 8 mène-t-elle à l’exclusion? — Gravité de la conduite de l’État, incidence sur les intérêts de l’accusé — Intérêt de la société à un jugement au fond — Analyse écartée faute de violation établie — Exclusion refusée | Droits et libertés — Vie, liberté et sécurité — Droit au silence — Charte, art. 7 — R. c. Singh, R. c. Hebert, R. c. Oickle — Les déclarations ont-elles été obtenues en contravention du droit au silence? — Interrelation avec la règle des confessions — Caractère libre et volontaire confirmé au voir-dire — Aucune violation retenue | Infractions criminelles et réglementaires — Conduite avec les facultés affaiblies par la drogue — Évaluation et prélèvement — Code criminel, art.…",
-"questions": "L’ordre d’urine reposait-il sur des motifs subjectifs et objectivement raisonnables? La violation alléguée de l’art. 8 mène-t-elle à l’exclusion? Les déclarations ont-elles été obtenues en contravention du droit au silence?",
-"resultat": "Requête en exclusion de la preuve; Requête en exclusion de la preuve rejetée; Aucune violation; requête rejetée; Exclusion d’éléments de preuve; Exclusion refusée; Caractère libre et volontaire confirmé au voir-dire; Aucune violation retenue",
+"questions": "L'ordre de fournir un échantillon d'urine donné à M. Binette reposait-il sur des motifs raisonnables de croire et ses déclarations ont-elles été obtenues en violation de son droit au silence garanti par l'article 7 de la Charte?",
+"resultat": "La requête en exclusion de la preuve de M. Binette est rejetée.",
 "dispositions": "Code criminel, art. 320.28(4), 320.28(5); Charte, art. 24(2); Charte, art. 7",
-"faits": "La Cour du Québec se prononce en matière de voir-dire (requête fondée sur les art. 7, 8, 24(2) Charte). Éléments de contexte : droits et libertés; fouilles, perquisitions et saisies; urine prélevée sans autorisation judiciaire, art. 8 Charte.",
-"motifs": "Fardeau du requérant, prépondérance des probabilités. Norme des motifs raisonnables examinée dans le cadre d’une requête. Analyse contextuelle des violations alléguées. Motifs raisonnables de croire. Jurisprudence appliquée : R. c. Beaver; R. c. Grant; R. c. Singh; R. c. Hebert.",
+"faits": "Accusé de conduite avec les facultés affaiblies par la drogue, M. Binette s'est vu ordonner de fournir un échantillon d'urine. Il a présenté une requête fondées sur les articles 7, 8 et 24(2) de la Charte afin de faire exclure de la preuve cet échantillon d'urine prélevé sans autorisation judiciaire ainsi que ses déclarations. L'accusé soutenait l'absence de motifs raisonnables pour l'ordre de prélèvement d'urine et une atteinte à son droit au silence.",
+"motifs": "La Cour juge que l'ordre de prélèvement d'urine reposait sur des motifs subjectifs et objectivement raisonnables selon les articles 320.28(4) et (5) du Code criminel, dépassant le seuil de la simple suspicion conformément à l'arrêt R. c. Beaver, ce qui écarte toute violation de l'article 8 de la Charte. S'agissant de l'article 7 de la Charte, le caractère libre et volontaire des déclarations de l'accusé a été confirmé lors du voir-dire, respectant les principes arrêtés dans R. c. Singh, R. c. Hebert et R. c. Oickle. En l'absence de violation constitutionnelle établie selon la prépondérance des probabilités, l'analyse d'exclusion de la preuve sous l'article 24(2) de la Charte (R. c. Grant) est écartée.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -824,10 +824,18 @@
 "Dépistage obligatoire (320.27-320.28)",
 "Drogue au volant (ERD)",
 "Confessions",
+"Déclarations",
 "Voir-dire",
 "Drogue"
 ],
-"sujets_cle": "b39718103a19e6d560506e547a"
+"sujets_cle": "b39718103aea9a504b16bb5b95",
+"en": {
+"questions": "Did the order for Mr. Binette to provide a urine sample rest on reasonable grounds to believe, and were his statements obtained in violation of his right to silence guaranteed under section 7 of the Charter?",
+"faits": "Accused of drug-impaired driving, Mr. Binette was ordered to provide a urine sample. He brought an application under sections 7, 8, and 24(2) of the Charter to exclude the warrantless urine sample and his statements from evidence. The accused argued that the order lacked reasonable grounds and that his right to silence had been infringed.",
+"motifs": "The Court found that the order to provide a urine sample was based on subjectively and objectively reasonable grounds under subsections 320.28(4) and (5) of the Criminal Code, exceeding mere suspicion in accordance with R. v. Beaver, thus ruling out any breach of section 8 of the Charter. Regarding section 7 of the Charter, the free and voluntary nature of the accused's statements was confirmed during the voir dire, adhering to R. v. Singh, R. v. Hebert, and R. v. Oickle. In the absence of an established constitutional violation on a balance of probabilities, the analysis for exclusion of evidence under section 24(2) of the Charter (R. v. Grant) was unnecessary.",
+"resultat": "Mr. Binette's application for the exclusion of evidence is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -835,18 +843,18 @@
 "reference": "2026 QCCQ 3969",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-21",
-"resume": "La Cour du Québec se prononce en matière de preuve (confessions). Éléments de contexte : voir-dire de common law; déclarations aux policiers et à l’agente évaluatrice; enregistrement vidéo (VD-3) comme meilleure preuve.",
+"resume": "M. Binette a fait des déclarations aux policiers et à une agente évaluatrice dans le cadre d'une évaluation visant à déterminer si sa capacité de conduire était affaiblie. La poursuite a présenté une requête dans le cadre d'un voir-dire afin de faire admettre ces déclarations en preuve. L'admissibilité des déclarations a été contestée, soulevant des questions relatives au caractère volontaire des propos et au respect du droit au silence.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3969/2026qccq3969.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3969",
 "trouve_le": "2026-08-21",
 "source_resume": "Preuve — Confessions — Admissibilité — Voir-dire de common law — Déclarations aux policiers et à l’agente évaluatrice — Enregistrement vidéo (VD-3) comme meilleure preuve — Encadrement souple et contextuel de la règle — R. c. Oickle, R. c. Singh, R. c. Tessier, R. c. Beaver — Déclarations admissibles | Preuve — Confessions — Volontarité — Personne en situation d’autorité — Absence de promesse, menace, oppression ou ruse — Capacité de faire le choix de parler ou non — L’accusé a-t-il renoncé volontairement à son droit au silence ? — Lecture répétée des droits et accès à l’avocat — R. c. Oickle, R. c. Horvath — Admissibilité confirmée | Droits et libertés — Charte — Droit au silence — Charte, art. 7 — Interaction lors de l’évaluation visant à déterminer si la capacité de conduire est affaiblie — Mise en garde reliée au droit au silence — Persistance de l’État malgré l’invocation du silence — R. c. Hebert, R. c. Singh — Le droit au silence a-t-il été contrecarré ? — Respect retenu | Procédure — Voir-dire — Fardeau de preuve — Poursuivant tenu de démontrer hors de tout doute raisonnable — Voir-dire requis lorsque la poursuite entend se servir d’une confession — Examen de l’ensemble des facteurs pertinents — Déclarations inculpatoires ou disculpatoires — R. c. Hodgson, R. c. S.G.T. — Le poursuivant s’est-il déchargé de son fardeau ? — Fardeau satisfait | Preuve — Exclusion de preuve — Remède — Exclusion complète et totale en cas de violation — Déclarations vraies ou non,…",
-"questions": "L’accusé a-t-il renoncé volontairement à son droit au silence? Le droit au silence a-t-il été contrecarré? Le poursuivant s’est-il déchargé de son fardeau?",
-"resultat": "Admissibilité confirmée; Exclusion de preuve; Exclusion complète et totale en cas de violation",
+"questions": "La poursuite s'est-elle déchargée de son fardeau de prouver hors de tout doute raisonnable le caractère libre et volontaire des déclarations de M. Binette? Le droit au silence de l'accusé, garanti par l'article 7 de la Charte, a-t-il été respecté lors de l'évaluation concernant sa capacité de conduire?",
+"resultat": "Les déclarations de M. Binette faites aux policiers et à l'agente évaluatrice sont déclarées admissibles.",
 "dispositions": "Charte; Charte, art. 7",
-"faits": "La Cour du Québec se prononce en matière de preuve (confessions). Éléments de contexte : voir-dire de common law; déclarations aux policiers et à l’agente évaluatrice; enregistrement vidéo (VD-3) comme meilleure preuve.",
-"motifs": "Absence de promesse, menace, oppression ou ruse. Fardeau de preuve. Poursuivant tenu de démontrer hors de tout doute raisonnable. Examen de l’ensemble des facteurs pertinents. Jurisprudence appliquée : R. c. Oickle; R. c. Singh; R. c. Tessier; R. c. Beaver.",
+"faits": "M. Binette a fait des déclarations aux policiers et à une agente évaluatrice dans le cadre d'une évaluation visant à déterminer si sa capacité de conduire était affaiblie. La poursuite a présenté une requête dans le cadre d'un voir-dire afin de faire admettre ces déclarations en preuve. L'admissibilité des déclarations a été contestée, soulevant des questions relatives au caractère volontaire des propos et au respect du droit au silence.",
+"motifs": "S'appuyant sur l'enregistrement vidéo et la jurisprudence applicable (notamment R. c. Oickle, R. c. Singh et R. c. Tessier), le tribunal conclut à l'absence de promesses, de menaces, d'oppression ou de ruse de la part des personnes en situation d'autorité. M. Binette a reçu une lecture répétée de ses droits, a eu accès à un avocat et possédait la capacité de choisir de parler ou de garder le silence sans que l'État ne contrecarre son droit. La poursuite a démontré hors de tout doute raisonnable que les déclarations étaient libres et volontaires.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -857,7 +865,14 @@
 "Preuve vidéo et numérique",
 "Menaces"
 ],
-"sujets_cle": "b39718103aeae956db04e6df61"
+"sujets_cle": "b39718103a5dd9615a8a5fdb0c",
+"en": {
+"questions": "Did the Crown discharge its burden of proving beyond a reasonable doubt the free and voluntary nature of Mr. Binette's statements? Was the accused's right to silence under section 7 of the Charter respected during the evaluation regarding his ability to drive?",
+"faits": "Mr. Binette made statements to police officers and an evaluating officer during an evaluation to determine if his ability to drive was impaired. The Crown sought a voir dire to have these statements admitted into evidence. The admissibility of the statements was challenged based on issues surrounding voluntariness and the right to silence.",
+"motifs": "Relying on the video recording and applicable jurisprudence (including R. v. Oickle, R. v. Singh, and R. v. Tessier), the court found no threats, promises, oppression, or trickery by persons in authority. Mr. Binette received repeated rights cautions, had access to counsel, and maintained the capacity to choose whether to speak or remain silent without state interference. The Crown established beyond a reasonable doubt that the statements were free and voluntary.",
+"resultat": "Mr. Binette's statements to the police officers and the evaluating officer are declared admissible."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -865,18 +880,18 @@
 "reference": "2026 QCCA 1139",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-08-21",
-"resume": "La Cour d'appel du Québec se prononce en matière d’armes à feu (possession prohibée). Éléments de contexte : arme à feu prohibée, munitions facilement accessibles; possession dans un véhicule, contrôle et connaissance; verdict contesté en appel d’une déclaration de culpabilité.",
+"resume": "M. Fleurilien a été déclaré coupable d'infractions relatives à la possession d'une arme à feu prohibée et de munitions facilement accessibles dans un véhicule. Il conteste son verdict de culpabilité en appel, soutenant que son arrestation lors d'un arrêt au feu rouge était illégale, que la fouille subséquente a violé ses droits et que le consentement nécessaire à la possession n'a pas été adéquatement analysé.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1139/2026qcca1139.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1139",
 "trouve_le": "2026-08-21",
 "source_resume": "Infractions criminelles et réglementaires — Armes à feu — Possession prohibée — Code criminel, art. 95(2)a) — Arme à feu prohibée, munitions facilement accessibles — Possession dans un véhicule, contrôle et connaissance — Verdict contesté en appel d’une déclaration de culpabilité — Appel accueilli en partie, Arrêt conditionnel ordonné sur un chef | Droits et libertés — Charte canadienne — Fouille et saisie — Charte canadienne des droits et libertés, art. 8 et 24(2) — Fouille accessoire à l’arrestation, art. 74 C.p.p. — L’arrestation était-elle légale malgré le débat sur l’art. 396 C.s.r. ? — R. c. Stairs appliqué — R. c. Caslake appliqué — Exclusion refusée, Appel rejeté sur ce moyen | Interprétation législative — Méthode moderne — Code de la sécurité routière — Code de la sécurité routière, art. 396 — « Véhicule routier en mouvement » inclut-il un arrêt au feu rouge ? — Reed-Vermette c. Directeur des poursuites criminelles et pénales suivi — Piekut c. Canada (Revenu national) cité — Motifs raisonnables confirmés — Arrestation en vertu de l’art. 74 C.p.p. jugée légale, Moyen rejeté | Infractions criminelles et réglementaires — Possession — Consentement — Code criminel, par. 4(3)b) — Omission d’analyser le consentement, erreur de droit alléguée — Le consentement peut-il être inféré de la proximité et du contrôle ? — Pilon c. R. appliqué — R. v. Anny cité — Sous-al. 686(1)b)(iii) discuté — Verdict maintenu, Appel rejeté sur ce volet | Procédure — Condamnations multiples —…",
-"questions": "L’arrestation était-elle légale malgré le débat sur l’art. 396 C.s.r.? « Véhicule routier en mouvement » inclut-il un arrêt au feu rouge? Le consentement peut-il être inféré de la proximité et du contrôle?",
-"resultat": "Appel accueilli en partie; Arrêt conditionnel ordonné sur un chef; Exclusion refusée; Appel rejeté sur ce moyen; Motifs raisonnables confirmés; Moyen rejeté; Verdict maintenu; Appel rejeté sur ce volet",
+"questions": "L'arrestation de M. Fleurilien en vertu de l'article 74 du Code de procédure pénale était-elle légale et l'expression « véhicule routier en mouvement » de l'article 396 du Code de la sécurité routière inclut-elle un arrêt au feu rouge? Le juge a-t-il commis une erreur de droit concernant l'analyse du consentement aux fins de la possession selon le paragraphe 4(3)b) du Code criminel?",
+"resultat": "L'appel est accueilli en partie afin d'ordonner un arrêt conditionnel sur un chef d'accusation et est rejeté pour le reste.",
 "dispositions": "Code criminel, art. 95(2)a); Charte canadienne; Charte canadienne des droits et libertés, art. 8 et 24(2); Code de la sécurité routière; Code de la sécurité routière, art. 396; Code criminel, par. 4(3)b)",
-"faits": "La Cour d'appel du Québec se prononce en matière d’armes à feu (possession prohibée). Éléments de contexte : arme à feu prohibée, munitions facilement accessibles; possession dans un véhicule, contrôle et connaissance; verdict contesté en appel d’une déclaration de culpabilité.",
-"motifs": "Omission d’analyser le consentement, erreur de droit alléguée. Jurisprudence appliquée : R. c. Stairs appliqué; R. c. Caslake appliqué; Reed-Vermette c. Directeur des poursuites criminelles et pénales suivi; Piekut c. Canada (Revenu national).",
+"faits": "M. Fleurilien a été déclaré coupable d'infractions relatives à la possession d'une arme à feu prohibée et de munitions facilement accessibles dans un véhicule. Il conteste son verdict de culpabilité en appel, soutenant que son arrestation lors d'un arrêt au feu rouge était illégale, que la fouille subséquente a violé ses droits et que le consentement nécessaire à la possession n'a pas été adéquatement analysé.",
+"motifs": "La Cour d'appel confirme qu'un véhicule arrêté à un feu rouge est un véhicule en mouvement au sens de l'article 396 du Code de la sécurité routière, rendant l'arrestation légale et la fouille accessoire conforme à l'article 8 de la Charte canadienne des droits et libertés. De plus, elle conclut que le consentement requis pour établir la possession au sens du paragraphe 4(3)b) du Code criminel peut être inféré de la proximité et du contrôle de l'accusé sur l'objet.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -918,7 +933,14 @@
 }
 ],
 "contexte": "Infractions criminelles et réglementaires — Appels — Permission d’appeler — Appel d’un jugement rendu en cours d’instance — Moyens fondés sur des questions de droit, de fait ou mixtes — La permission d’appel est-elle requise selon la nature des questions soulevées? — Clarification entre questions de droit et questions de fait — Démarche de l’appelant non représenté examinée — Autorisation requise  — Procédure — Appels criminels — Prorogation de délai — Règles de la Cour d’appel du Québec en matière criminelle, art. 23 — La Cour pouvait-elle proroger un délai d’appel non contesté? — Requête tardive reconnue — Facteur d’absence d’opposition du ministère public — Pouvoir discrétionnaire exercé par un juge unique — Prorogation accordée | Procédure — Appels criminels — Gestion de l’instance — Deux",
-"sujets_cle": "b39718103a0ba1edbff1267035"
+"sujets_cle": "b39718103aadca0bc658f8b354",
+"en": {
+"questions": "Was Mr. Fleurilien's arrest under section 74 of the Code of Penal Procedure lawful, and does the phrase \"road vehicle in motion\" under section 396 of the Highway Safety Code include a vehicle stopped at a red light? Did the trial judge commit an error of law regarding the analysis of consent for the purpose of possession under paragraph 4(3)(b) of the Criminal Code?",
+"faits": "Mr. Fleurilien was convicted of offences related to the possession of a prohibited firearm and readily accessible ammunition in a vehicle. He appealed his conviction, arguing that his arrest while stopped at a red light was unlawful, that the subsequent search violated his rights, and that the consent required for possession was not properly analyzed.",
+"motifs": "The Court of Appeal confirms that a vehicle stopped at a red light constitutes a vehicle in motion under section 396 of the Highway Safety Code, making the arrest lawful and the incidental search compliant with section 8 of the Canadian Charter of Rights and Freedoms. Furthermore, it concludes that the consent required to establish possession under paragraph 4(3)(b) of the Criminal Code can be inferred from the accused's proximity and control over the item.",
+"resultat": "The appeal is allowed in part to order a conditional stay on one count and is dismissed on all other grounds."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -926,18 +948,18 @@
 "reference": "2026 QCCA 1134",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-08-21",
-"resume": "La Cour d'appel du Québec se prononce en matière de mise en liberté en attendant l’appel (appréciation des critères après déclaration de culpabilité). Éléments de contexte : concessions du ministère public sur non-futilité, fuite et sécurité; caractère non futile; moyens invoqués en légitime défense, comportement postérieur, co-auteur et causalité.",
+"resume": "À la suite d'une déclaration de culpabilité pour homicide involontaire, M. Khirat a présenté une requête pour mise en liberté provisoire en attendant l'issue de son appel. Il a invoqué des moyens d'appel portant notamment sur la légitime défense, le comportement postérieur, la notion de co-auteur et la causalité, tout en faisant valoir son respect antérieur de ses obligations judiciaires et ses attaches professionnelles et familiales.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1134/2026qcca1134.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1134",
 "trouve_le": "2026-08-21",
 "source_resume": "Procédure — Mise en liberté en attendant l’appel — Code criminel, art. 679(3) — Appréciation des critères après déclaration de culpabilité — Référence à R. c. Oland — Concessions du ministère public sur non-futilité, fuite et sécurité — Conditions de mise en liberté imposées — Requête pour mise en liberté provisoire accueillie | Procédure — Intérêt public — Code criminel, art. 679(3)c) — Sécurité publique et confiance du public considérées — Application des facteurs de l’art. 515(10)c) C.cr. avec adaptations — La détention est-elle nécessaire dans l’intérêt public malgré l’absence de risque? — R. c. Oland appliqué — Mise en liberté ordonnée | Procédure — Caractère non futile — Code criminel, art. 679(3)a) — Appréciation préliminaire de la solidité de l’appel — Moyens invoqués en légitime défense, comportement postérieur, co-auteur et causalité — Les moyens d’appel vont-ils clairement au-delà de la non-futilité? — R. c. Oland, examen plus poussé — Mise en liberté accordée | Procédure — Risque de fuite — Code criminel, art. 679(3)b) — Respect antérieur des obligations judiciaires — Liens familiaux, entreprise et passeport déposé au greffe — Le demandeur se livrera-t-il en conformité avec les termes de l’ordonnance? — Concessions du ministère public acceptées — Engagement et conditions strictes imposés — Mise en liberté accordée | Procédure — Confiance du public — Code criminel, art. 515(10)c) — Perspective du membre raisonnable du public — Gravité de l’homicide involontaire…",
-"questions": "La détention est-elle nécessaire dans l’intérêt public malgré l’absence de risque? Les moyens d’appel vont-ils clairement au-delà de la non-futilité? Le demandeur se livrera-t-il en conformité avec les termes de l’ordonnance?",
-"resultat": "Conditions de mise en liberté imposées; Requête pour mise en liberté provisoire accueillie; Mise en liberté ordonnée; Mise en liberté accordée; Engagement et conditions strictes imposés",
+"questions": "Les moyens d'appel soulevés par M. Khirat vont-ils au-delà du caractère non futile, se livrera-t-il en conformité avec l'ordonnance et sa détention est-elle nécessaire dans l'intérêt public aux termes de l'article 679(3) du Code criminel?",
+"resultat": "La requête pour mise en liberté provisoire en attendant l'appel est accueillie.",
 "dispositions": "Code criminel, art. 679(3); Code criminel, art. 679(3)c); Code criminel, art. 679(3)a); Code criminel, art. 679(3)b); Code criminel, art. 515(10)c)",
-"faits": "La Cour d'appel du Québec se prononce en matière de mise en liberté en attendant l’appel (appréciation des critères après déclaration de culpabilité). Éléments de contexte : concessions du ministère public sur non-futilité, fuite et sécurité; caractère non futile; moyens invoqués en légitime défense, comportement postérieur, co-auteur et causalité.",
-"motifs": "Appréciation des critères après déclaration de culpabilité. Sécurité publique et confiance du public considérées. Application des facteurs de l’art. 515(10)c) C.cr. avec adaptations. Appréciation préliminaire de la solidité de l’appel. Jurisprudence appliquée : R. c. Oland; R. c. Oland appliqué.",
+"faits": "À la suite d'une déclaration de culpabilité pour homicide involontaire, M. Khirat a présenté une requête pour mise en liberté provisoire en attendant l'issue de son appel. Il a invoqué des moyens d'appel portant notamment sur la légitime défense, le comportement postérieur, la notion de co-auteur et la causalité, tout en faisant valoir son respect antérieur de ses obligations judiciaires et ses attaches professionnelles et familiales.",
+"motifs": "En vertu des principes énoncés dans l'arrêt R. c. Oland et compte tenu des concessions du ministère public, la Cour d'appel conclut que les moyens d'appel vont au-delà de la simple non-futilité. De plus, le risque de fuite étant écarté en raison des garanties présentées et du dépôt du passeport, et la sécurité publique n'étant pas compromise, la détention de M. Khirat n'est pas nécessaire dans l'intérêt public sous réserve de l'imposition de conditions strictes.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -992,7 +1014,14 @@
 }
 ],
 "contexte": "culpabilité comportant une question — dispensées — criminel — déférer — saisie — Infractions criminelles et réglementaires — Légitime défense — Art. 34 C.cr. — Rejet de la défense — Évaluation du caractère raisonnable selon les facteurs de l’art. 34(2) — R. c. Khill appliqué — La riposte visait-elle réellement la protection contre une menace imminente? — Conduite post-délictuelle incompatible avec la crainte — Vidéo objective contredit la version — Légitime défense écartée | I — Infractions criminelles et réglementaires — Détermination de la peine — Homicide involontaire coupable — Arts. 718, 236 C.cr. — Gravité objective et subjective — Parité subordonnée à la proportionnalité — La peine de 8 ans est‑elle proportionnelle? — R. c. M.(C.A.), R. c. Friesen, R. c. Vallée cités — Catégorisation entre quasi‑accident et quasi‑meurtre — Culpabilité morale élevée retenue — Peine ",
-"sujets_cle": "b39718103adafc776ab55a6e88"
+"sujets_cle": "b39718103a1f6998326066cd38",
+"en": {
+"questions": "Do M. Khirat's grounds of appeal go beyond being non-frivolous, will he surrender himself into custody in accordance with the order, and is his detention necessary in the public interest under section 679(3) of the Criminal Code?",
+"faits": "Following a conviction for manslaughter, M. Khirat filed an application for release pending appeal. He raised grounds of appeal concerning self-defence, post-offence conduct, co-perpetrator liability, and causation, while highlighting his prior compliance with court obligations, family ties, and business ties.",
+"motifs": "Applying the principles from R. v. Oland and taking note of the Crown's concessions, the Court of Appeal concluded that the grounds of appeal go beyond mere non-frivolousness. Furthermore, as flight risk is negated by the offered guarantees and the deposit of his passport, and public safety is not at risk, M. Khirat's detention is not necessary in the public interest, subject to strict conditions.",
+"resultat": "The application for release pending appeal is granted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
