@@ -875,9 +875,8 @@ body.locked { overflow: hidden; }
         found.push(...rows.filter(r => matches(rowHay(r), words)));
         k++;
       }
-      // les décisions dont l'intitulé ou la référence correspond viennent en premier
-      const direct = (r) => matches(r.t + " " + r.r, words) ? 0 : 1;
-      found.sort((a, b) => direct(a) - direct(b));
+      // du plus récent au plus ancien
+      found.sort((a, b) => (b.d || "").localeCompare(a.d || ""));
       const n = found.length, more = k < years.length;
       $("pro-res-status").textContent = n.toLocaleString(LOC()) + (more && n > ps.limit ? "+" : "") + (LANG === "en" ? (n > 1 ? " decisions" : " decision") : (n > 1 ? " décisions" : " décision"));
       list.replaceChildren();
@@ -984,6 +983,7 @@ body.locked { overflow: hidden; }
     (async () => {
       const list = []; let k = 0;
       while (k < years.length && list.length <= pro.limit) { list.push(...(await proYear(years[k])).filter(keep)); k++; }
+      list.sort((a, b) => (b.d || "").localeCompare(a.d || ""));  // du plus récent au plus ancien
       if (run !== proRun) return;
       const more = list.length > pro.limit || k < years.length;
       const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size && !words.length ? (sujet.ans[y] || 0) : 0), 0);
