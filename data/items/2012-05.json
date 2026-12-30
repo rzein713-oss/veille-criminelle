@@ -171,7 +171,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3364a305aa921bc9"
+"sujets_cle": "b39718103a3364a305aa921bc9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -314,7 +316,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a670f61e68747e433"
+"sujets_cle": "b39718103a670f61e68747e433",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -401,7 +405,9 @@
 "Facultés affaiblies (symptômes)",
 "Appel"
 ],
-"sujets_cle": "b39718103ae92e5ce42b1aacfd"
+"sujets_cle": "b39718103ae92e5ce42b1aacfd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -459,7 +465,9 @@
 "Ordonnances accessoires",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103aac48ed9a64aff949"
+"sujets_cle": "b39718103aac48ed9a64aff949",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -488,7 +496,9 @@
 "Possession",
 "Possession conjointe"
 ],
-"sujets_cle": "b39718103a1fcf016bcf512ad4"
+"sujets_cle": "b39718103a1fcf016bcf512ad4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -513,7 +523,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a200ac23e094f48ba"
+"sujets_cle": "b39718103a200ac23e094f48ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1082,7 +1094,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca4/2013qcca4.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Droit criminel — Meurtre au deuxième degré — Accusé reconnu coupable — Pourvoi contre la confirmation en appel — Le pourvoi impose-t-il un nouveau procès? — Incidence des directives du juge de première instance sur l’équité du procès — Nouveau procès ordonné — Pourvoi accueilli | Procédure — Procès — Directives au jury — Exposé au jury, équité — Résumé d — Infractions criminelles et réglementaires — Appels criminels — Mise en liberté en attendant l’appel — Art. 679(3) C.cr. — La détention est-elle nécessaire dans l’intérêt public? — Gravité du meurtre et confiance du public — Antécédents et risque de récidive évalués — Proximité de l’audience considérée — R. c. Demyen, R. c. Farinacci cités — Remise en liberté refusée | Procédure — Mesures provisoir"
+"contexte": "Infractions criminelles et réglementaires — Droit criminel — Meurtre au deuxième degré — Accusé reconnu coupable — Pourvoi contre la confirmation en appel — Le pourvoi impose-t-il un nouveau procès? — Incidence des directives du juge de première instance sur l’équité du procès — Nouveau procès ordonné — Pourvoi accueilli | Procédure — Procès — Directives au jury — Exposé au jury, équité — Résumé d — Infractions criminelles et réglementaires — Appels criminels — Mise en liberté en attendant l’appel — Art. 679(3) C.cr. — La détention est-elle nécessaire dans l’intérêt public? — Gravité du meurtre et confiance du public — Antécédents et risque de récidive évalués — Proximité de l’audience considérée — R. c. Demyen, R. c. Farinacci cités — Remise en liberté refusée | Procédure — Mesures provisoir",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1135,6 +1149,7 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Code de procédure pénale",
 "Confessions",
 "Déclarations",
 "Crédibilité (W.(D.))",
@@ -1147,7 +1162,23 @@
 "Violence conjugale",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a1a731c5f5c6a3a6f"
+"sujets_cle": "b39718103a6d74d6f07f1a5f3e",
+"historique": [
+{
+"ref": "2010 QCCA 1415",
+"titre": "Paré c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca1415/2010qcca1415.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCA 1415",
+"titre": "Paré c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca1415/2010qcca1415.html"
+}
+],
+"contexte": "Procédure — Jury — Directives correctrices — Exposé final du ministère public — Inexactitude sur la prescription civile — Le juge devait-il corriger l’erreur pour assurer un procès équitable? — R. c. Rose rappelé, pouvoir et devoir de correction — Impact sur la crédibilité de l’appelant et l’appréciation du jury — Verdicts entachés — Nouveau procès ordonné | Procédure — Appels criminels — Disposit"
 },
 {
 "col": "decisions",
@@ -1174,7 +1205,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103af7481f7e42cc70cf"
+"sujets_cle": "b39718103af7481f7e42cc70cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1313,7 +1346,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a7be676feb21af1f8"
+"sujets_cle": "b39718103a7be676feb21af1f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1341,7 +1376,9 @@
 "Voies de fait",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103a37b6df4a45bbd4a0"
+"sujets_cle": "b39718103a37b6df4a45bbd4a0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1367,7 +1404,9 @@
 "Appel",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103af21d95517a236f23"
+"sujets_cle": "b39718103af21d95517a236f23",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1395,7 +1434,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ac3365d3dbf7d543c"
+"sujets_cle": "b39718103ac3365d3dbf7d543c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1426,7 +1467,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ada28f7ca8e26161b"
+"sujets_cle": "b39718103ada28f7ca8e26161b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1571,7 +1614,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a7e85aa14689001fd"
+"sujets_cle": "b39718103a7e85aa14689001fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1597,7 +1642,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ab9fcbaca683c65d9"
+"sujets_cle": "b39718103ab9fcbaca683c65d9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1624,7 +1671,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6d6cdeb68f056376"
+"sujets_cle": "b39718103a6d6cdeb68f056376",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1767,7 +1816,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103af9eacde5e62297a8"
+"sujets_cle": "b39718103af9eacde5e62297a8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1800,7 +1851,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103a2f4698232f9d9fb6"
+"sujets_cle": "b39718103a2f4698232f9d9fb6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1913,7 +1966,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a1ba87f3fba27eec9"
+"sujets_cle": "b39718103a1ba87f3fba27eec9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1952,7 +2007,9 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2013/2013csc27/2013csc27.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Droit criminel — Moyens de défense — Provocation, meurtre au deuxième degré — Refus de soumettre la provocation au jury malgré la demande — Code criminel, art. 232(1), (2) — Le juge du procès a-t-il erré en écartant la provocation? — Verdict de culpabilité écarté — Nouveau procès ordonné | Interprétation législative — Droit criminel — Critère de vraisemb"
+"contexte": "Infractions criminelles et réglementaires — Droit criminel — Moyens de défense — Provocation, meurtre au deuxième degré — Refus de soumettre la provocation au jury malgré la demande — Code criminel, art. 232(1), (2) — Le juge du procès a-t-il erré en écartant la provocation? — Verdict de culpabilité écarté — Nouveau procès ordonné | Interprétation législative — Droit criminel — Critère de vraisemb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1983,7 +2040,9 @@
 "Sentence – possession de stupéfiants",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a4a5fc53b2ae37f40"
+"sujets_cle": "b39718103a4a5fc53b2ae37f40",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2071,7 +2130,9 @@
 "Légitime défense",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ab76aa4efd758bc58"
+"sujets_cle": "b39718103ab76aa4efd758bc58",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2218,7 +2279,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a576e6f8541ae0532"
+"sujets_cle": "b39718103a576e6f8541ae0532",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2243,7 +2306,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a66d265e08f7d7bad"
+"sujets_cle": "b39718103a66d265e08f7d7bad",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2270,7 +2335,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a90902e0110eb0357"
+"sujets_cle": "b39718103a90902e0110eb0357",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2299,7 +2366,9 @@
 "Drogue",
 "Vol"
 ],
-"sujets_cle": "b39718103a8a4c88ea0bc21a53"
+"sujets_cle": "b39718103a8a4c88ea0bc21a53",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2325,7 +2394,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a8418e9aa0a72eea2"
+"sujets_cle": "b39718103a8418e9aa0a72eea2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2470,7 +2541,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a696bf094af07709d"
+"sujets_cle": "b39718103a696bf094af07709d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2616,7 +2689,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103acb8be974012e8f2f"
+"sujets_cle": "b39718103acb8be974012e8f2f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2644,7 +2719,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103ad7530c519d75e2b6"
+"sujets_cle": "b39718103ad7530c519d75e2b6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2673,7 +2750,9 @@
 "Peine (principes)",
 "Sentence – facultés affaiblies causant des lésions"
 ],
-"sujets_cle": "b39718103a8cdc3f688157a29e"
+"sujets_cle": "b39718103a8cdc3f688157a29e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2701,7 +2780,9 @@
 "Appel",
 "Autrefois acquit / convict, Kienapple"
 ],
-"sujets_cle": "b39718103a46682170bf6ec8ee"
+"sujets_cle": "b39718103a46682170bf6ec8ee",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2729,7 +2810,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af97be755b893c989"
+"sujets_cle": "b39718103af97be755b893c989",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2757,7 +2840,9 @@
 "Peine (principes)",
 "Sentence – armes"
 ],
-"sujets_cle": "b39718103aca1aeb5759875690"
+"sujets_cle": "b39718103aca1aeb5759875690",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2785,7 +2870,9 @@
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a795455de2b52e2d7"
+"sujets_cle": "b39718103a795455de2b52e2d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2808,10 +2895,28 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Confessions",
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103ae8c06115d5fe7e48"
+"sujets_cle": "b39718103ab64745e095551a0a",
+"historique": [
+{
+"ref": "2010 QCCA 2237",
+"titre": "R.P. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca2237/2010qcca2237.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCA 2237",
+"titre": "R.P. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca2237/2010qcca2237.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdict déraisonnable — Code criminel, art. 149 — Application de R. c. W. (D.) et de R. c. C.L.Y. — L’évaluation globale de la preuve laissait-elle subsister un doute raisonnable quant à la culpabilité? — Contexte d’allégations d’attentat à la pudeur sur plusieurs années — Déclaration de culpabilité infirmée — Appel accueilli, Verdict "
 },
 {
 "col": "decisions",
@@ -2958,7 +3063,9 @@
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a47897a900bd63b6c"
+"sujets_cle": "b39718103a47897a900bd63b6c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2985,7 +3092,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac226a284c74c5f28"
+"sujets_cle": "b39718103ac226a284c74c5f28",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3011,7 +3120,9 @@
 "Appel",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a14169d4b8cf92514"
+"sujets_cle": "b39718103a14169d4b8cf92514",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3037,7 +3148,9 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Appel"
 ],
-"sujets_cle": "b39718103a12265e22d3ecc731"
+"sujets_cle": "b39718103a12265e22d3ecc731",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
