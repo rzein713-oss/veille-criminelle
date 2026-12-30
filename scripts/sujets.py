@@ -189,9 +189,55 @@ def slug(nom):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+# Mots-clés anglais des cours d'appel des autres provinces → termes français reconnus par les sujets
+EN_FR = [
+    (r"right to counsel|s\.\s*10\s*\(b\)", "droit à l'avocat 10b)"), (r"s\.\s*10\s*\(a\)", "10a)"),
+    (r"unreasonable delay|s\.\s*11\s*\(b\)|\bJordan\b", "délais déraisonnables 11b)"),
+    (r"search and seizure|\bsearch(es)?\b|warrant", "fouille perquisition mandat"), (r"s\.\s*24\s*\(2\)|exclusion of evidence|exclude[ds]? (the )?evidence", "24(2) exclusion de la preuve"),
+    (r"arbitrary detention|s\.\s*9\b", "détention arbitraire"), (r"investigative detention", "détention pour fins d'enquête"),
+    (r"reasonable suspicion", "soupçons raisonnables"), (r"s\.\s*7\b|right to silence|fundamental justice", "droit au silence principes de justice fondamentale"),
+    (r"cruel and unusual|s\.\s*12\b", "peines cruelles"), (r"\bbail\b|judicial interim release", "mise en liberté provisoire"),
+    (r"bail review|ss?\.\s*52[015]", "révision de la détention"), (r"breach of (an? )?(undertaking|release order|probation|conditions)|s\.\s*145", "bris de conditions"),
+    (r"sentenc(e|ing)", "détermination de la peine"), (r"conditional sentence", "sursis 742.1"), (r"conditional discharge|absolute discharge", "absolution"),
+    (r"joint submission", "suggestion commune"), (r"mandatory minimum", "peine minimale obligatoire"), (r"\bGladue\b|Indigenous offender", "gladue autochtone"),
+    (r"pre-?sentence custody", "détention présentencielle crédit"), (r"dangerous offender|long-term offender", "délinquants dangereux"),
+    (r"impaired|over 80|blood alcohol", "facultés affaiblies"), (r"care (or|and) control", "garde et contrôle"),
+    (r"approved screening device|\bASD\b", "appareil de détection approuvé"), (r"breath samples?|breathalyzer|approved instrument", "échantillons d'haleine"),
+    (r"blood samples?", "échantillons de sang"), (r"refus(al|ed|e) to (provide|comply)", "refus de fournir"),
+    (r"dangerous (driving|operation)", "conduite dangereuse"), (r"fail(ure|ing)? to stop", "délit de fuite"),
+    (r"criminal negligence", "négligence criminelle"), (r"causing death", "causant la mort"), (r"bodily harm", "lésions corporelles"),
+    (r"confession|voluntariness", "confessions caractère libre et volontaire"), (r"hearsay|K\.?G\.?B\.?", "ouï-dire"),
+    (r"credibility|W\.\s?\(D\.\)", "crédibilité"), (r"similar fact|bad character|propensity", "faits similaires"), (r"voir dire", "voir-dire"),
+    (r"expert evidence|expert witness", "expert"), (r"disclosure|Stinchcombe", "communication de la preuve"), (r"third[- ]party records|O'Connor|Mills", "dossiers de tiers"),
+    (r"privilege", "secret professionnel"), (r"alibi", "alibi"), (r"stay of proceedings|abuse of process", "arrêt des procédures"),
+    (r"guilty plea|plea", "plaidoyer"), (r"preliminary inquiry", "enquête préliminaire"), (r"\bjury\b|jury charge", "jury"),
+    (r"adjournment", "ajournement"), (r"recusal|reasonable apprehension of bias", "récusation"), (r"extradition", "extradition"),
+    (r"Youth Criminal Justice|young person", "LSJPA adolescents"), (r"self-defen[cs]e|defence of (the )?person", "légitime défense"),
+    (r"defence of property", "défense des biens"), (r"necessity", "défense de nécessité"), (r"duress", "défense de contrainte"),
+    (r"automatism", "automatisme"), (r"provocation", "provocation"), (r"mistake of fact", "erreur de fait"),
+    (r"honest but mistaken belief|reasonable steps to ascertain", "croyance sincère mais erronée au consentement"), (r"\bconsent\b", "consentement"),
+    (r"mistake of law|officially induced error", "erreur provoquée"), (r"colour of right", "apparence de droit"), (r"due diligence|strict liability", "diligence raisonnable"),
+    (r"entrapment", "provocation policière"), (r"intoxication", "intoxication"), (r"not criminally responsible|mental disorder", "troubles mentaux non-responsabilité"),
+    (r"unfit to stand trial", "inaptitude à subir"), (r"firearms?|prohibited weapon|restricted weapon", "armes à feu"),
+    (r"drugs?|cocaine|fentanyl|methamphetamine|cannabis|CDSA|Controlled Drugs", "drogue stupéfiant"), (r"traffick", "trafic"),
+    (r"\bpossession\b", "possession"), (r"organized crime|criminal organization", "organisation criminelle"), (r"uttering threats|\bthreats?\b", "menaces"),
+    (r"\bassault\b", "voies de fait"), (r"sexual assault", "agression sexuelle"), (r"sexual interference|invitation to sexual touching|luring|child pornography|sexual exploitation", "contacts sexuels leurre pornographie juvénile"),
+    (r"indecent act|exposure", "action indécente"), (r"intimate partner|domestic violence", "violence conjugale"), (r"criminal harassment", "harcèlement criminel"),
+    (r"murder|manslaughter|homicide", "meurtre homicide"), (r"\btheft\b", "vol"), (r"fraud", "fraude"), (r"break and enter", "introduction par effraction"),
+    (r"conspiracy|attempt|party to|aiding|abetting", "complot tentative participation"), (r"wiretap|intercept(ed|ion) of (private )?communications|Part VI", "écoute électronique"),
+    (r"informer privilege|confidential informant", "informateur"), (r"identification", "identification"), (r"\bDNA\b", "adn"),
+    (r"chain of custody|continuity", "chaîne de possession"), (r"forfeiture|proceeds of crime|offence-related property", "biens infractionnels confiscation"),
+    (r"peace bond|s\.\s*810", "engagement de ne pas troubler l'ordre public"), (r"ancillary order|weapons prohibition|DNA order|driving prohibition", "ordonnance d'interdiction"),
+]
+_EN_FR = [(re.compile(a, re.I), b) for a, b in EN_FR]
+
+
 def texte(item):
     champs = ("titre", "source_resume", "questions", "faits", "motifs", "resultat", "dispositions", "resume")
-    return " — ".join(str(item.get(k, "")) for k in champs if item.get(k))
+    t = " — ".join(str(item.get(k, "")) for k in champs if item.get(k))
+    if item.get("hors_qc"):  # mots-clés anglais : on ajoute les termes français correspondants
+        t += " — " + " — ".join(fr for rx, fr in _EN_FR if rx.search(t))
+    return t
 
 
 def classer(item, extra=""):
@@ -201,7 +247,7 @@ def classer(item, extra=""):
     for groupe, nom, rx, avec, sauf in _COMPILED:
         if rx.search(t) and (avec is None or avec.search(t)) and not (sauf and sauf.search(t)):
             out.append(nom)
-    if item.get("tribunal") in ("Cour d'appel du Québec", "Cour suprême du Canada") and "Appel" not in out:
+    if (item.get("tribunal") in ("Cour d'appel du Québec", "Cour suprême du Canada") or item.get("hors_qc")) and "Appel" not in out:
         out.append("Appel")
     return out
 
@@ -213,15 +259,19 @@ def noms():
 
 def catalogue(items):
     """Structure des sujets pour le site : nombre de décisions par sujet, par année, et tribunaux présents."""
-    n, ans, trib = {}, {}, {}
+    n, ans, trib, nq, ansq = {}, {}, {}, {}, {}
     for i in items:
         y = (i.get("date") or i.get("trouve_le") or "0000")[:4]
         for s in i.get("sujets", []):
             n[s] = n.get(s, 0) + 1
             ans.setdefault(s, {})[y] = ans.setdefault(s, {}).get(y, 0) + 1
+            if not i.get("hors_qc"):  # sans les cours d'appel des autres provinces (affichage par défaut)
+                nq[s] = nq.get(s, 0) + 1
+                ansq.setdefault(s, {})[y] = ansq.setdefault(s, {}).get(y, 0) + 1
             if i.get("tribunal"):
                 trib.setdefault(s, set()).add(i["tribunal"])
     return {"groupes": [{"nom": g, "sujets": [{"nom": nom, "id": k, "slug": slug(nom), "n": n.get(nom, 0),
                                                "ans": dict(sorted(ans.get(nom, {}).items(), reverse=True)),
+                                               "nq": nq.get(nom, 0), "ansq": dict(sorted(ansq.get(nom, {}).items(), reverse=True)),
                                                "tb": sorted(trib.get(nom, ()))}
                                               for k, (gg, nom, *_r) in enumerate(SUJETS) if gg == g]} for g in GROUPES]}

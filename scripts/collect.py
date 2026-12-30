@@ -243,6 +243,35 @@ API_DBS = [
     ("qccm", "Cour municipale"),
     ("qcca", "Cour d'appel du Québec"),
 ]
+# Cours d'appel des autres provinces et territoires : droit criminel seulement (décisions en anglais, sauf exception)
+AUTRES_DBS = [  # (base CanLII, tribunal, code de juridiction dans les adresses CanLII)
+    ("onca", "Cour d'appel de l'Ontario", "on"),
+    ("bcca", "Cour d'appel de la Colombie-Britannique", "bc"),
+    ("abca", "Cour d'appel de l'Alberta", "ab"),
+    ("skca", "Cour d'appel de la Saskatchewan", "sk"),
+    ("mbca", "Cour d'appel du Manitoba", "mb"),
+    ("nbca", "Cour d'appel du Nouveau-Brunswick", "nb"),
+    ("nsca", "Cour d'appel de la Nouvelle-Écosse", "ns"),
+    ("nlca", "Cour d'appel de Terre-Neuve-et-Labrador", "nl"),
+    ("pescad", "Cour d'appel de l'Île-du-Prince-Édouard", "pe"),
+    ("peca", "Cour d'appel de l'Île-du-Prince-Édouard", "pe"),
+    ("ykca", "Cour d'appel du Yukon", "yk"),
+    ("ntca", "Cour d'appel des Territoires du Nord-Ouest", "nt"),
+    ("nuca", "Cour d'appel du Nunavut", "nu"),
+]
+AUTRES = {db for db, _, _ in AUTRES_DBS}
+JURI = {"csc-scc": "ca", **{db: j for db, _, j in AUTRES_DBS}}  # toutes les autres bases : Québec
+API_TITLE_EN = re.compile(r"(^|\s)R\.? v\.|\bv\. R\.?\s*$|His Majesty|Her Majesty|\bRegina\b|\bv\. The (King|Queen)\b|^The (King|Queen) v\.|R\. c\.|c\. R\.\s*$", re.I)
+
+
+def titre_criminel(db, titre):
+    return (API_TITLE_EN if db in AUTRES else API_TITLE).search(titre or "")
+
+
+def langue(db):
+    return "en" if db in AUTRES else "fr"
+
+
 API_TITLE = re.compile(
     r"(^|\s)R\. c\.|c\. R\.\s*$|LSJPA|Directeur des poursuites criminelles|Sa Majesté|"
     r"^(Ville|Municipalité|Cité|Village|Paroisse|Procureur général du Québec|Agence du revenu du Québec|Société de l.assurance automobile)\b.* c\.",
@@ -261,28 +290,29 @@ def from_canlii_api(known_refs):
     after = (TODAY - dt.timedelta(days=days)).isoformat()
     out = []
 
-    def api(path, **params):
+    def api(path, lang="fr", **params):
         time.sleep(0.6)
         q = urllib.parse.urlencode({**params, "api_key": key})
-        return json.loads(fetch(f"https://api.canlii.org/v1/caseBrowse/fr/{path}?{q}"))
+        return json.loads(fetch(f"https://api.canlii.org/v1/caseBrowse/{lang}/{path}?{q}"))
 
-    for db, court in API_DBS:
+    for db, court in API_DBS + [(d, c) for d, c, _ in AUTRES_DBS]:
+        lang = langue(db)
         try:
-            cases = api(f"{db}/", offset=0, resultCount=1000, publishedAfter=after).get("cases", [])
+            cases = api(f"{db}/", lang, offset=0, resultCount=1000, publishedAfter=after).get("cases", [])
         except Exception as e:  # noqa: BLE001
             log("API CanLII", db, "échec:", type(e).__name__)
             continue
         for c in cases:
             title = c.get("title", "")
             ref = re.sub(r"\s*\(CanLII\)\s*$", "", c.get("citation", ""))
-            if not API_TITLE.search(title) or ref in known_refs:
+            if not titre_criminel(db, title) or ref in known_refs:
                 continue
             cid = c.get("caseId")
-            case_id = (cid.get("fr") or next(iter(cid.values()), "")) if isinstance(cid, dict) else cid
+            case_id = (cid.get(lang) or next(iter(cid.values()), "")) if isinstance(cid, dict) else cid
             if not case_id:
                 continue
             try:
-                meta = api(f"{db}/{case_id}/")
+                meta = api(f"{db}/{case_id}/", lang)
             except Exception as e:  # noqa: BLE001
                 log("API CanLII métadonnées", ref, "échec:", type(e).__name__)
                 continue
@@ -292,6 +322,7 @@ def from_canlii_api(known_refs):
                 "col": "decisions", "titre": title, "reference": ref, "tribunal": tribunal,
                 "date": meta.get("decisionDate", ""), "resume": cut(classification, 1500),
                 "url": meta.get("longUrl") or c.get("longUrl", ""), "source": "CanLII",
+                **({"hors_qc": True} if db in AUTRES else {}),
             })
             known_refs.add(ref)
     log(f"API CanLII : {len(out)} décisions criminelles ou pénales ajoutées")
@@ -321,15 +352,15 @@ def parties(titre):
 
 def ids_canlii(url):
     """(base, identifiant) CanLII d'une décision à partir de son adresse."""
-    m = re.search(r"/(?:fr|en)/(ca|qc)/([a-z]+)/doc/\d{4}/([^/]+)/", url or "")
+    m = re.search(r"/(?:fr|en)/([a-z]{2})/([a-z]+)/doc/\d{4}/([^/]+)/", url or "")
     if not m:
         return None, None
     return ("csc-scc" if m.group(2) == "csc" else m.group(2)), m.group(3)
 
 
 def url_canlii(db, case_id):
-    juri, d = ("ca", "csc") if db == "csc-scc" else ("qc", db)
-    return f"https://www.canlii.org/fr/{juri}/{d}/doc/{case_id[:4]}/{case_id}/{case_id}.html"
+    juri, d = JURI.get(db, "qc"), ("csc" if db == "csc-scc" else db)
+    return f"https://www.canlii.org/{langue(db)}/{juri}/{d}/doc/{case_id[:4]}/{case_id}/{case_id}.html"
 
 
 class QuotaCanlii(Exception):
@@ -343,7 +374,7 @@ def a_historique(i):
     """Décisions d'appel dont on cherche l'historique : Cour suprême, Cour d'appel, et Cour supérieure siégeant en appel."""
     if i.get("col") != "decisions" or i.get("historique_v") == HISTORIQUE_V:
         return False
-    if i.get("tribunal") in ("Cour suprême du Canada", "Cour d'appel du Québec"):
+    if i.get("tribunal") in ("Cour suprême du Canada", "Cour d'appel du Québec") or i.get("hors_qc"):
         return True
     return bool(i.get("tribunal") == "Cour supérieure" and re.search(r"\bappel|pourvoi", " ".join(str(i.get(k, "")) for k in ("source_resume", "resume")), re.I))
 
@@ -379,7 +410,7 @@ def lier_historique(items, api, limite):
             cdb = c.get("databaseId", "")
             ccid = c.get("caseId", {})
             ccid = (ccid.get("fr") or next(iter(ccid.values()), "")) if isinstance(ccid, dict) else ccid
-            if not ccid or cdb not in ("qccq", "qccs", "qccm", "qcca", "qctp", "csc-scc"):
+            if not ccid or (cdb not in ("qccq", "qccs", "qccm", "qcca", "qctp", "csc-scc") and cdb not in AUTRES):
                 continue
             ref = re.sub(r"\s*\(CanLII\)\s*$", "", c.get("citation", ""))
             if ref:
@@ -850,6 +881,8 @@ def domaine(item):
         return "criminel"
     if item["col"] == "decisions":
         if re.search(r"(^|\s)R\. c\.|c\. R\.\s*$|LSJPA|c\. Sa Majesté", titre) or re.search(r"Code criminel|\bC\.\s?cr\.|LSJPA|drogues", texte):
+            return "criminel"
+        if item.get("hors_qc") and (API_TITLE_EN.search(titre) or re.search(r"Criminal Code|Youth Criminal Justice|Charter|Controlled Drugs", texte)):
             return "criminel"
         if PENAL_RE.search(texte):
             return "penal"

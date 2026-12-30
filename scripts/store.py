@@ -185,7 +185,7 @@ def save(store, changed=True):
         by_year.setdefault(y, []).append({
             "id": i["id"], "m": mois(i), "t": i.get("titre", ""), "r": i.get("reference", ""),
             "tb": i.get("tribunal", ""), "d": i.get("date", ""), "u": i.get("url", ""),
-            "ro": 1 if i.get("route") else 0, **({"dm": "p"} if i.get("domaine") == "penal" else {}), "s": [noms[s] for s in i["sujets"] if s in noms],
+            "ro": 1 if i.get("route") else 0, **({"dm": "p"} if i.get("domaine") == "penal" else {}), **({"pv": 1} if i.get("hors_qc") else {}), "s": [noms[s] for s in i["sujets"] if s in noms],
             "res": i.get("resultat", ""), "q": i.get("questions", ""),
             # mots-clés pour la recherche (classification SOQUIJ/CanLII et dispositions citées)
             "k": " ".join(x for x in (i.get("source_resume") or i.get("resume", ""), i.get("dispositions", "")) if x)[:500]

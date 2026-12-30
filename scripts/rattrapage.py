@@ -23,7 +23,9 @@ ETAT = os.path.join(datastore.DATA_DIR, "rattrapage.json")
 DEBUT = os.environ.get("RATTRAPAGE_DEBUT", "1877-01-01")
 BUDGET = int(os.environ.get("RATTRAPAGE_BUDGET", "3500"))
 PART_HISTORIQUE = 0.2  # part du budget réservée à l'historique judiciaire des décisions d'appel
-DBS = collect.API_DBS
+DBS = collect.API_DBS + [(d, c) for d, c, _ in collect.AUTRES_DBS]
+# les cours d'appel des autres provinces : quelques années seulement (depuis l'arrêt Jordan, 2016)
+AUTRES_DEBUT = os.environ.get("RATTRAPAGE_AUTRES_DEBUT", "2016-01-01")
 log = collect.log
 
 
@@ -40,9 +42,10 @@ def main():
     etat.setdefault("debut", DEBUT)
     lancement = etat.setdefault("lancement", collect.TODAY.isoformat())
     curseurs = etat.setdefault("tribunaux", {})
+    debut_de = lambda d: AUTRES_DEBUT if d in collect.AUTRES else etat["debut"]  # noqa: E731
     for db, _ in DBS:
-        curseurs.setdefault(db, {"avant": lancement, "offset": 0, "vus": []})
-    restants = [db for db, _ in DBS if curseurs[db]["avant"] > etat["debut"]]
+        curseurs.setdefault(db, {"avant": collect.TODAY.isoformat() if db in collect.AUTRES else lancement, "offset": 0, "vus": []})
+    restants = [db for db, _ in DBS if curseurs[db]["avant"] > debut_de(db)]
     if not restants:
         log("Rattrapage terminé : tout l'historique depuis", etat["debut"], "est récupéré.")
         return
@@ -61,7 +64,7 @@ def main():
         time.sleep(0.6)
         q = urllib.parse.urlencode({**params, "api_key": key})
         try:
-            return json.loads(collect.fetch(f"https://api.canlii.org/v1/caseBrowse/fr/{path}?{q}", tries=2))
+            return json.loads(collect.fetch(f"https://api.canlii.org/v1/caseBrowse/{collect.langue(path.split('/')[0])}/{path}?{q}", tries=2))
         except Exception as e:  # noqa: BLE001
             if getattr(e, "code", None) in (401, 403, 429):
                 raise Epuise() from e  # quota quotidien de CanLII atteint ou clé refusée : on s'arrête et on reprendra demain
@@ -82,25 +85,36 @@ def main():
     courts = dict(DBS)
     try:
         while True:
-            restants = [db for db, _ in DBS if curseurs[db]["avant"] > etat["debut"]]
+            restants = [db for db, _ in DBS if curseurs[db]["avant"] > debut_de(db)]
             if not restants:
                 break
-            # le tribunal le moins avancé d'abord : tous remontent le temps ensemble
-            db = max(restants, key=lambda d: curseurs[d]["avant"])
+            # le Québec et la Cour suprême d'abord, puis les autres provinces;
+            # dans chaque groupe, le tribunal le moins avancé d'abord : tous remontent le temps ensemble
+            groupe = [d for d in restants if d not in collect.AUTRES] or restants
+            db = max(groupe, key=lambda d: curseurs[d]["avant"])
             c = curseurs[db]
             fin = dt.date.fromisoformat(c["avant"])
-            debut = max(dt.date(fin.year - 1, fin.month, min(fin.day, 28)), dt.date.fromisoformat(etat["debut"]))
-            page = api(f"{db}/", offset=c["offset"], resultCount=10000,
-                       decisionDateAfter=(debut - dt.timedelta(days=1)).isoformat(), decisionDateBefore=fin.isoformat())
+            debut = max(dt.date(fin.year - 1, fin.month, min(fin.day, 28)), dt.date.fromisoformat(debut_de(db)))
+            try:
+                page = api(f"{db}/", offset=c["offset"], resultCount=10000,
+                           decisionDateAfter=(debut - dt.timedelta(days=1)).isoformat(), decisionDateBefore=fin.isoformat())
+            except Epuise:
+                raise
+            except Exception as e:  # noqa: BLE001
+                if getattr(e, "code", None) in (400, 404):  # base inexistante chez CanLII : on la met de côté
+                    log(courts[db], f"({db}) : base introuvable chez CanLII, ignorée")
+                    c.update(avant=debut_de(db), offset=0, vus=[])
+                    continue
+                raise
             cases = page.get("cases", [])
             vus = set(c["vus"])
             for case in cases:
                 title = case.get("title", "")
                 ref = re.sub(r"\s*\(CanLII\)\s*$", "", case.get("citation", ""))
-                if not collect.API_TITLE.search(title) or ref in refs or ref in vus:
+                if not collect.titre_criminel(db, title) or ref in refs or ref in vus:
                     continue
                 cid = case.get("caseId")
-                case_id = (cid.get("fr") or next(iter(cid.values()), "")) if isinstance(cid, dict) else cid
+                case_id = (cid.get(collect.langue(db)) or next(iter(cid.values()), "")) if isinstance(cid, dict) else cid
                 if not case_id:
                     continue
                 try:
@@ -123,7 +137,7 @@ def main():
                 date = meta.get("decisionDate", "") or debut.isoformat()
                 item = {"col": "decisions", "titre": title, "reference": ref, "tribunal": tribunal, "date": date,
                         "resume": collect.cut(classification, 1500), "url": meta.get("longUrl") or case.get("longUrl", ""),
-                        "source": "CanLII", "archive": True}
+                        "source": "CanLII", "archive": True, **({"hors_qc": True} if db in collect.AUTRES else {})}
                 iid = "decisions:" + collect.ident(item)
                 if iid in known:
                     continue

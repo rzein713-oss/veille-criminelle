@@ -131,7 +131,8 @@ details.src { font-size: 12.5px; color: var(--faint); }
 details.src summary { cursor: pointer; }
 details.src p { margin: 8px 0 0; }
 .pro-res { margin: 30px 0 10px; }
-.pro-res .res-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
+.pro-res .res-head .toggle { margin-left: auto; }
+.pro-res .res-head { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin: 0 0 12px; }
 .pro-res h2 { font-family: var(--f-display); font-weight: 600; font-size: 24px; margin: 0; color: var(--navy); }
 #pro-res-list { display: grid; gap: 14px; }
 .sujet-search { margin: 0 0 14px; }
@@ -361,7 +362,7 @@ body.locked { overflow: hidden; }
     </div>
     <div id="pro-groups"><div class="empty">Chargement des sujets…</div></div>
     <section id="pro-res" class="pro-res" hidden>
-      <div class="res-head"><h2>Décisions</h2><span class="status" id="pro-res-status"></span></div>
+      <div class="res-head"><h2>Décisions</h2><label class="toggle"><input type="checkbox" id="pro-res-autres" data-autres> Autres provinces</label><span class="status" id="pro-res-status"></span></div>
       <div id="pro-res-list"></div>
     </section>
   </section>
@@ -377,6 +378,7 @@ body.locked { overflow: hidden; }
     </div>
     <div class="filters">
       <div class="field multi" id="pro-trib"><span>Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
+      <label class="toggle"><input type="checkbox" id="pro-autres" data-autres> Autres provinces</label>
       <div class="field multi" id="pro-range"><span>Période</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tout l'historique</button><div class="multi-pop" hidden></div></div>
       <span class="status" id="pro-status"></span>
     </div>
@@ -443,6 +445,7 @@ body.locked { overflow: hidden; }
       <div class="field multi" id="cat"><span id="cat-label">Tribunal</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">Tous</button><div class="multi-pop" hidden></div></div>
       <div class="field multi" id="range"><span>Période</span><button type="button" class="multi-btn" aria-haspopup="true" aria-expanded="false">30 derniers jours</button><div class="multi-pop" hidden></div></div>
       <label class="toggle"><input type="checkbox" id="route"> Sécurité routière</label>
+      <label class="toggle"><input type="checkbox" id="autres" data-autres> Autres provinces</label>
       <span class="status" id="status"></span>
     </div>
   </div>
@@ -499,7 +502,13 @@ body.locked { overflow: hidden; }
     "Décisions": "Decisions", "Législations et Barreau": "Legislation and the Bar", "Revue de presse": "Press review",
     "Criminel": "Criminal", "Pénal": "Penal",
     "Rechercher : Jordan, 10b), LSJPA, cinémomètre…": "Search: Jordan, 10(b), YCJA, radar…", "Rechercher": "Search",
-    "Sécurité routière": "Road safety", "Chargement des éléments…": "Loading items…",
+    "Sécurité routière": "Road safety", "Autres provinces": "Other provinces",
+    "Cour d'appel de l'Ontario": "Court of Appeal for Ontario", "Cour d'appel de la Colombie-Britannique": "Court of Appeal for British Columbia",
+    "Cour d'appel de l'Alberta": "Court of Appeal of Alberta", "Cour d'appel de la Saskatchewan": "Court of Appeal for Saskatchewan",
+    "Cour d'appel du Manitoba": "Court of Appeal of Manitoba", "Cour d'appel du Nouveau-Brunswick": "Court of Appeal of New Brunswick",
+    "Cour d'appel de la Nouvelle-Écosse": "Nova Scotia Court of Appeal", "Cour d'appel de Terre-Neuve-et-Labrador": "Court of Appeal of Newfoundland and Labrador",
+    "Cour d'appel de l'Île-du-Prince-Édouard": "Prince Edward Island Court of Appeal", "Cour d'appel du Yukon": "Court of Appeal of Yukon",
+    "Cour d'appel des Territoires du Nord-Ouest": "Court of Appeal for the Northwest Territories", "Cour d'appel du Nunavut": "Court of Appeal of Nunavut", "Chargement des éléments…": "Loading items…",
     "Logo Sub Rosa Connect : balance de la justice surmontée d'une rose": "Sub Rosa Connect logo: scales of justice topped with a rose",
     "Logo Sub Rosa Connect": "Sub Rosa Connect logo",
     "Afficher plus": "Show more", "Archives indisponibles": "Archives unavailable", "Mise à jour : ": "Updated: ",
@@ -632,6 +641,12 @@ body.locked { overflow: hidden; }
   /* Filtre à choix multiples (cases à cocher dans un menu déroulant) */
   /* Période : jours récents (selon la date d'ajout) ou années (selon la date de la décision ou de la publication) */
   const RECENT = { "7 derniers jours": 7, "30 derniers jours": 30 };
+  /* Cours d'appel des autres provinces : masquées par défaut, affichées avec la case « Autres provinces » */
+  const HORS_QC = new Set(["Cour d'appel de l'Ontario", "Cour d'appel de la Colombie-Britannique", "Cour d'appel de l'Alberta", "Cour d'appel de la Saskatchewan",
+    "Cour d'appel du Manitoba", "Cour d'appel du Nouveau-Brunswick", "Cour d'appel de la Nouvelle-Écosse", "Cour d'appel de Terre-Neuve-et-Labrador",
+    "Cour d'appel de l'Île-du-Prince-Édouard", "Cour d'appel du Yukon", "Cour d'appel des Territoires du Nord-Ouest", "Cour d'appel du Nunavut"]);
+  let AUTRES = false;
+  const okProv = (horsQc) => AUTRES || !horsQc;
   const yearOf = i => (i.date || i.trouve_le || "").slice(0, 4);
   function periodOptions(recents, years) {
     return recents.concat([...new Set(years)].filter(y => /^\d{4}$/.test(y)).sort().reverse());
@@ -782,7 +797,7 @@ body.locked { overflow: hidden; }
   function render() {
     for (const c of ["decisions", "juridique", "presse"]) for (const d of ["criminel", "penal"])
       $("n-" + c + "-" + d).textContent = (comptes[c + "-" + (d === "penal" ? "penal" : "criminel")] || 0);
-    const items = state.items.filter(i => i.col === state.col && domOf(i) === state.dom);
+    const items = state.items.filter(i => i.col === state.col && domOf(i) === state.dom && okProv(i.hors_qc));
     $("cat-label").textContent = t(state.col === "decisions" ? "Tribunal" : "Catégorie");
     const cats = [...new Set(items.map(catOf).filter(Boolean))].sort();
     multi("cat", cats, state.cat, rerender);
@@ -830,7 +845,7 @@ body.locked { overflow: hidden; }
       const ids = await searchIds(words);
       if (run !== stRun) return;
       const cut = (o) => new Date(Date.now() - RECENT[o] * 864e5).toISOString().slice(0, 10);
-      const keep = (r) => ((r.dm === "p") === (state.dom === "penal")) && (!state.route || r.ro) && (!state.cat.size || state.cat.has(r.tb))
+      const keep = (r) => ((r.dm === "p") === (state.dom === "penal")) && okProv(r.pv) && (!state.route || r.ro) && (!state.cat.size || state.cat.has(r.tb))
         && (!state.range.size || [...state.range].some(o => RECENT[o] ? (r.m || "") >= cut(o).slice(0, 7) : (r.d || "").slice(0, 4) === o));
       const lim = state.slimit;
       const { rows, more } = await collectRows(ids || [], keep, lim + 1);
@@ -866,6 +881,12 @@ body.locked { overflow: hidden; }
   let qTimer = 0;
   $("q").addEventListener("input", e => { clearTimeout(qTimer); qTimer = setTimeout(() => { state.q = e.target.value; rerender(); }, 250); });
   $("route").addEventListener("change", e => { state.route = e.target.checked; rerender(); });
+  document.querySelectorAll("[data-autres]").forEach(cb => cb.addEventListener("change", () => {
+    AUTRES = cb.checked;
+    document.querySelectorAll("[data-autres]").forEach(x => { x.checked = AUTRES; });
+    if (!$("app").hidden) rerender();
+    if (!$("pro").hidden && cat) { if (proSlug) proRerender(); else { renderProHome(); ps.limit = 30; proSearch(); } }
+  }));
 
   /* Données : un fichier par année, chargé au besoin (historique conservé à vie) */
   const loaded = new Set(), loading = new Map();
@@ -956,17 +977,17 @@ body.locked { overflow: hidden; }
       try { ids = await searchIds(words); } catch (e) { ids = []; }
       if (run !== searchRun) return;
       ids = ids || [];
-      const { rows } = await collectRows(ids, () => true, ps.limit + 1);
+      const { rows, more } = await collectRows(ids, (r) => okProv(r.pv), ps.limit + 1);
       if (run !== searchRun) return;
       // du plus récent au plus ancien; à date égale, les décisions dont l'intitulé ou la référence correspond d'abord
       const direct = (r) => matches(r.t + " " + r.r, words) ? 0 : 1;
       rows.sort((a, b) => (b.d || "").localeCompare(a.d || "") || direct(a) - direct(b));
-      const n = ids.length;
-      $("pro-res-status").textContent = n.toLocaleString(LOC()) + (LANG === "en" ? (n > 1 ? " decisions" : " decision") : (n > 1 ? " décisions" : " décision"));
+      const n = AUTRES ? ids.length : rows.length, plusN = !AUTRES && more;
+      $("pro-res-status").textContent = n.toLocaleString(LOC()) + (plusN ? "+" : "") + (LANG === "en" ? (n > 1 ? " decisions" : " decision") : (n > 1 ? " décisions" : " décision"));
       list.replaceChildren();
       if (!n) { list.append(el("div", "empty", t("Aucune décision ne correspond à cette recherche."))); return; }
       for (const r of rows.slice(0, ps.limit)) list.append(pcard(r));
-      if (n > ps.limit) {
+      if (n > ps.limit || plusN) {
         const b = el("button", "more", t("Afficher plus")); b.type = "button";
         b.addEventListener("click", () => { b.disabled = true; ps.limit += 30; proSearch(); });
         list.append(b);
@@ -1012,7 +1033,9 @@ body.locked { overflow: hidden; }
       const sec = el("section", "grp"), h = el("h2", null, t(g.nom)), wrap = el("div", "bubbles");
       for (const x of subs) {
         const b = el("button", "bubble" + (x.n ? "" : " vide")); b.type = "button";
-        b.append(el("span", null, t(x.nom)), el("span", "n", x.n.toLocaleString(LOC())));
+        const nn = AUTRES ? x.n : (x.nq ?? x.n);
+        b.className = "bubble" + (nn ? "" : " vide");
+        b.append(el("span", null, t(x.nom)), el("span", "n", nn.toLocaleString(LOC())));
         b.addEventListener("click", () => go("praticien/" + x.slug));
         wrap.append(b); shown++;
       }
@@ -1057,8 +1080,9 @@ body.locked { overflow: hidden; }
     for (const g of (cat ? cat.groupes : [])) for (const x of g.sujets) if (x.slug === proSlug) { sujet = x; groupe = g.nom; }
     if (!sujet) { $("pro-titre").textContent = t("Sujet introuvable"); $("pro-list").replaceChildren(); return; }
     $("pro-groupe").textContent = t(groupe); $("pro-titre").textContent = t(sujet.nom);
-    const ans = Object.keys(sujet.ans || {}).sort().reverse();
-    multi("pro-trib", sujet.tb || [], pro.trib, proRerender);
+    const parAn = AUTRES ? (sujet.ans || {}) : (sujet.ansq || sujet.ans || {});
+    const ans = Object.keys(parAn).sort().reverse();
+    multi("pro-trib", (sujet.tb || []).filter(x => okProv(HORS_QC.has(x))), pro.trib, proRerender);
     multi("pro-range", periodOptions(["30 derniers jours"], ans), pro.range, proRerender, "Tout l'historique");
     // années à parcourir pour la période choisie
     let years = ans;
@@ -1073,7 +1097,7 @@ body.locked { overflow: hidden; }
     const run = ++proRun, box = $("pro-list");
     $("pro-status").textContent = t("Chargement…");
     const words = terms($("pro-sq").value);
-    const keep = r => r.s.includes(sujet.id) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date) && matches(rowHay(r), words);
+    const keep = r => r.s.includes(sujet.id) && okProv(r.pv) && (!pro.trib.size || pro.trib.has(r.tb)) && inPeriod({ date: r.d }, pro.range, x => x.date) && matches(rowHay(r), words);
     (async () => {
       const list = []; let k = 0, viaIndex = false;
       if (words.some(w => w.length >= 2 || /^\d+$/.test(w))) {
@@ -1092,7 +1116,7 @@ body.locked { overflow: hidden; }
       list.sort((a, b) => (b.d || "").localeCompare(a.d || "") || (words.length ? direct(a) - direct(b) : 0));
       if (run !== proRun) return;
       const more = list.length > pro.limit || k < years.length;
-      const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size && !words.length ? (sujet.ans[y] || 0) : 0), 0);
+      const total = years.reduce((n, y) => n + (!pro.trib.size && !pro.range.size && !words.length ? (parAn[y] || 0) : 0), 0);
       const nn = total || list.length;
       $("pro-status").textContent = nn.toLocaleString(LOC()) + (k < years.length && !total ? "+" : "") + (LANG === "en" ? (nn > 1 ? " decisions" : " decision") : (nn > 1 ? " décisions" : " décision"));
       box.replaceChildren();
