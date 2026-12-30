@@ -51,7 +51,9 @@
 "Appel",
 "Fraude"
 ],
-"sujets_cle": "b39718103a0b209d8fc18901e6"
+"sujets_cle": "b39718103a0b209d8fc18901e6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -251,7 +253,9 @@
 "Autrefois acquit / convict, Kienapple",
 "Drogue"
 ],
-"sujets_cle": "b39718103af16c50657c63fe58"
+"sujets_cle": "b39718103af16c50657c63fe58",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -357,7 +361,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ab89c76c3a13763f3"
+"sujets_cle": "b39718103ab89c76c3a13763f3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -382,7 +388,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a06841e9fa9d4aafa"
+"sujets_cle": "b39718103a06841e9fa9d4aafa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -408,7 +416,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103a64d7b398b054d756"
+"sujets_cle": "b39718103a64d7b398b054d756",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -436,7 +446,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a0a1264b7308bb9cb"
+"sujets_cle": "b39718103a0a1264b7308bb9cb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -463,7 +475,9 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103ab11cf9978832ec1c"
+"sujets_cle": "b39718103ab11cf9978832ec1c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -494,7 +508,9 @@
 "Jury",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103aa3383afe09339d69"
+"sujets_cle": "b39718103aa3383afe09339d69",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -524,7 +540,33 @@
 "Remise",
 "Consentement"
 ],
-"sujets_cle": "b39718103a8568a5a13924aebb"
+"sujets_cle": "b39718103a5cacbad32a10045f",
+"historique": [
+{
+"ref": "2012 QCCS 365",
+"titre": "Gagnon c. Duceppe",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs365/2012qccs365.html"
+},
+{
+"ref": "2012 QCCQ 5748",
+"titre": "R. c. Gagnon",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq5748/2012qccq5748.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCQ 5748",
+"titre": "R. c. Gagnon",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq5748/2012qccq5748.html"
+},
+{
+"ref": "2012 QCCS 365",
+"titre": "Gagnon c. Duceppe",
+"url": "https://www.canlii.org/fr/qc/qccs/doc/2012/2012qccs365/2012qccs365.html"
+}
+],
+"contexte": "Droits et libertés — Charte canadienne — Délai raisonnable — Abus de délais — Seuils de Morin appliqués en cour provinciale — Ressources institutionnelles, actes de la Couronne et de l’accusé évalués — Le délai est-il déraisonnable au sens de l’art. 11B? — Références à R. v. Morin, Godin, R. v. Smith — Préjudice considéré globalement — Arrêt des procédures ordonné | Procédure — Délais — Attributio"
 },
 {
 "col": "decisions",
@@ -613,7 +655,9 @@
 "Non-responsabilité criminelle (troubles mentaux)",
 "Inaptitude à subir son procès"
 ],
-"sujets_cle": "b39718103a5643f0f5a083138e"
+"sujets_cle": "b39718103a5643f0f5a083138e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -932,7 +976,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a02333794ecae861d"
+"sujets_cle": "b39718103a02333794ecae861d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -960,7 +1006,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a923b06d60f271620"
+"sujets_cle": "b39718103a923b06d60f271620",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -985,9 +1033,36 @@
 "sujets": [
 "Confessions",
 "Crédibilité (W.(D.))",
+"Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103a9719d179cd2fd657"
+"sujets_cle": "b39718103ab579a61c6ebec5db",
+"historique": [
+{
+"ref": "2012 CSC 22 (CanLII), [2012] 1 RCS 746",
+"titre": "R. c. R.P.",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2012/2012csc22/2012csc22.html"
+},
+{
+"ref": "2010 QCCA 2237",
+"titre": "R.P. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca2237/2010qcca2237.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCA 2237",
+"titre": "R.P. c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2010/2010qcca2237/2010qcca2237.html"
+},
+{
+"ref": "2012 CSC 22 (CanLII), [2012] 1 RCS 746",
+"titre": "R. c. R.P.",
+"url": "https://www.canlii.org/fr/ca/csc/doc/2012/2012csc22/2012csc22.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Verdict déraisonnable — Code criminel, art. 149 — Application de R. c. W. (D.) et de R. c. C.L.Y. — L’évaluation globale de la preuve laissait-elle subsister un doute raisonnable quant à la culpabilité? — Contexte d’allégations d’attentat à la pudeur sur plusieurs années — Déclaration de culpabilité infirmée — Appel accueilli, Verdict "
 },
 {
 "col": "decisions",
@@ -1012,7 +1087,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a98790f7daba1fdcf"
+"sujets_cle": "b39718103a98790f7daba1fdcf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1040,7 +1117,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a374c0b24c08ef0e2"
+"sujets_cle": "b39718103a374c0b24c08ef0e2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1065,7 +1144,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac9b5bf973cdcaae3"
+"sujets_cle": "b39718103ac9b5bf973cdcaae3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1092,7 +1173,9 @@
 "Révision de la mise en liberté (520-521)",
 "Appel"
 ],
-"sujets_cle": "b39718103ae5f73cb87ed441cf"
+"sujets_cle": "b39718103ae5f73cb87ed441cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1213,7 +1296,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa824d354091ad41d"
+"sujets_cle": "b39718103aa824d354091ad41d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1238,7 +1323,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ab23d916ce2944df3"
+"sujets_cle": "b39718103ab23d916ce2944df3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1263,7 +1350,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af3d7346409e7f924"
+"sujets_cle": "b39718103af3d7346409e7f924",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1514,7 +1603,9 @@
 "Appel",
 "Plaidoyers"
 ],
-"sujets_cle": "b39718103a3e8265cdc9e0c299"
+"sujets_cle": "b39718103a3e8265cdc9e0c299",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1541,7 +1632,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103abd500e01fb8856e5"
+"sujets_cle": "b39718103abd500e01fb8856e5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1566,7 +1659,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac6ec2950089431f3"
+"sujets_cle": "b39718103ac6ec2950089431f3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1595,7 +1690,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a86a2b756b8b625a1"
+"sujets_cle": "b39718103a86a2b756b8b625a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1702,7 +1799,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103affffa9abe5064620"
+"sujets_cle": "b39718103affffa9abe5064620",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1727,7 +1826,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a66977906b7e4b51a"
+"sujets_cle": "b39718103a66977906b7e4b51a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1754,7 +1855,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a04f103979f9faba8"
+"sujets_cle": "b39718103a04f103979f9faba8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1781,7 +1884,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103a29a6f267e3f344a6"
+"sujets_cle": "b39718103a29a6f267e3f344a6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1812,7 +1917,9 @@
 "Sursis",
 "Sentence – possession de stupéfiants"
 ],
-"sujets_cle": "b39718103ae0b0686b91399762"
+"sujets_cle": "b39718103ae0b0686b91399762",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1901,7 +2008,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a53d5e0dd2bc1defc"
+"sujets_cle": "b39718103a53d5e0dd2bc1defc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1927,7 +2036,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103ab37f87e3d5d09a8d"
+"sujets_cle": "b39718103ab37f87e3d5d09a8d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1955,7 +2066,23 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103afb95ade0e7fac096"
+"sujets_cle": "b39718103abee636e56d2d8321",
+"historique": [
+{
+"ref": "2013 QCCA 1012",
+"titre": "Ménard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1012/2013qcca1012.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2013 QCCA 1012",
+"titre": "Ménard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1012/2013qcca1012.html"
+}
+],
+"contexte": "dépôt — déclarants — permission d appeler — preuve nouvelle — cueillette"
 },
 {
 "col": "decisions",
@@ -1980,7 +2107,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af48bd742a0054140"
+"sujets_cle": "b39718103af48bd742a0054140",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2010,7 +2139,9 @@
 "Délinquants autochtones (Gladue)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a30d6061e72eab3c9"
+"sujets_cle": "b39718103a30d6061e72eab3c9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2038,7 +2169,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aa3867d820fafebb3"
+"sujets_cle": "b39718103aa3867d820fafebb3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2196,7 +2329,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103a9e4d9b5a322ca124"
+"sujets_cle": "b39718103a9e4d9b5a322ca124",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2221,7 +2356,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac72d3c98472163f2"
+"sujets_cle": "b39718103ac72d3c98472163f2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2422,9 +2559,29 @@
 "sujets": [
 "Enquête caution",
 "Crédibilité (W.(D.))",
-"Appel"
+"Appel",
+"Arrêt des procédures",
+"Consentement",
+"Autrefois acquit / convict, Kienapple",
+"Agression sexuelle"
 ],
-"sujets_cle": "b39718103a09387bc093bfe969"
+"sujets_cle": "b39718103a5f738c52c25294d0",
+"historique": [
+{
+"ref": "2012 QCCQ 15272",
+"titre": "R. c. Boisvert",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq15272/2012qccq15272.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2012 QCCQ 15272",
+"titre": "R. c. Boisvert",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2012/2012qccq15272/2012qccq15272.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Infractions sexuelles — Attentat à la pudeur, grossière indécence, agression sexuelle, inceste — Code criminel, art. 141, 157, 246.1(1)a), 150(2), 155(2) — Les éléments matériels et mentaux sont-ils prouvés hors de tout doute raisonnable? — Témoignage de la plaignante jugé crédible — Lettres et conduites corroborantes — Arrêt des procédures pour condamna"
 },
 {
 "col": "decisions",
@@ -2453,7 +2610,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a7484c708addefcb3"
+"sujets_cle": "b39718103a7484c708addefcb3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2480,7 +2639,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a6f377eb87218cd70"
+"sujets_cle": "b39718103a6f377eb87218cd70",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2509,7 +2670,9 @@
 "Remise",
 "Possession"
 ],
-"sujets_cle": "b39718103a417ee2fd224567a1"
+"sujets_cle": "b39718103a417ee2fd224567a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2650,7 +2813,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103abb3153e0ae9814da"
+"sujets_cle": "b39718103abb3153e0ae9814da",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2675,7 +2840,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a34b8df1c1edc4417"
+"sujets_cle": "b39718103a34b8df1c1edc4417",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2702,7 +2869,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103af1c5cd6f91257c1c"
+"sujets_cle": "b39718103af1c5cd6f91257c1c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2841,7 +3010,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a33ec4614ad776700"
+"sujets_cle": "b39718103a33ec4614ad776700",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2867,7 +3038,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa8fa58423fc3dbaf"
+"sujets_cle": "b39718103aa8fa58423fc3dbaf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",

@@ -329,7 +329,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a2422b5f87acbd6d9"
+"sujets_cle": "b39718103a2422b5f87acbd6d9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -356,7 +358,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a988f84448a578b08"
+"sujets_cle": "b39718103a988f84448a578b08",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -383,7 +387,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a1daefaac6f2cef0a"
+"sujets_cle": "b39718103a1daefaac6f2cef0a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -411,7 +417,9 @@
 "Agression sexuelle",
 "Infractions sexuelles envers les enfants"
 ],
-"sujets_cle": "b39718103ae797c9d89a9f3c20"
+"sujets_cle": "b39718103ae797c9d89a9f3c20",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -466,7 +474,9 @@
 "Remise",
 "Vol"
 ],
-"sujets_cle": "b39718103a7f6731e5f2a86805"
+"sujets_cle": "b39718103a7f6731e5f2a86805",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -579,7 +589,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103aa3f5dc721467ffaf"
+"sujets_cle": "b39718103aa3f5dc721467ffaf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -604,7 +616,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8e01821dd39aff7f"
+"sujets_cle": "b39718103a8e01821dd39aff7f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -631,7 +645,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a0b7be27d6bf5af90"
+"sujets_cle": "b39718103a0b7be27d6bf5af90",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -658,7 +674,9 @@
 "Retrait de plaidoyer",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a82f0bfd8727e2e13"
+"sujets_cle": "b39718103a82f0bfd8727e2e13",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -683,7 +701,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0c2915038e8935e0"
+"sujets_cle": "b39718103a0c2915038e8935e0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -937,7 +957,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a5e126ac05e2db1c6"
+"sujets_cle": "b39718103a5e126ac05e2db1c6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -967,7 +989,9 @@
 "Erreur de droit / erreur provoquée par une personne en autorité",
 "Sursis"
 ],
-"sujets_cle": "b39718103a2c7a638d14c5bde5"
+"sujets_cle": "b39718103a2c7a638d14c5bde5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1029,7 +1053,9 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a45f4e1659b0f015c"
+"sujets_cle": "b39718103a45f4e1659b0f015c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1207,7 +1233,9 @@
 "Sursis",
 "Délinquants autochtones (Gladue)"
 ],
-"sujets_cle": "b39718103aa2d608863e8eed52"
+"sujets_cle": "b39718103aa2d608863e8eed52",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1387,7 +1415,9 @@
 "Drogue",
 "Possession"
 ],
-"sujets_cle": "b39718103a3117eebce564567a"
+"sujets_cle": "b39718103a3117eebce564567a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1412,7 +1442,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad2edc25236fc0c24"
+"sujets_cle": "b39718103ad2edc25236fc0c24",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1600,10 +1632,29 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Code de procédure pénale",
 "Appel",
-"Possession conjointe"
+"Remise",
+"Possession conjointe",
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103aed3fb2d6e542736e"
+"sujets_cle": "b39718103a478748b81df38249",
+"historique": [
+{
+"ref": "2011 QCCM 329",
+"titre": "R. c. Demontigny",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2011/2011canlii81139/2011canlii81139.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCM 329",
+"titre": "R. c. Demontigny",
+"url": "https://www.canlii.org/fr/qc/qccm/doc/2011/2011canlii81139/2011canlii81139.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Peines — Travaux compensatoires — Art. 736 C.cr. et Chapitre XIII C.p.p. — Art. 734, 734.4(3)a), 737 C.cr. — Le délinquant peut-il payer l’amende par travaux compensatoires? — Conditions d’admissibilité au programme provincial examinées — Distinction entre amendes, frais et suramende — Agence des Douanes et du Revenu du Canada c. Gendron considérée — Dem"
 },
 {
 "col": "decisions",
@@ -1659,7 +1710,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103ad04ab4b52fa5149e"
+"sujets_cle": "b39718103ad04ab4b52fa5149e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1842,7 +1895,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a6d7b3c3ffee48547"
+"sujets_cle": "b39718103a6d7b3c3ffee48547",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1868,7 +1923,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a433f8f115c08c77d"
+"sujets_cle": "b39718103a433f8f115c08c77d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1893,7 +1950,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeb2b85a5b643fa6c"
+"sujets_cle": "b39718103aeb2b85a5b643fa6c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1918,7 +1977,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae96c9e3f3b374105"
+"sujets_cle": "b39718103ae96c9e3f3b374105",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1946,7 +2007,9 @@
 "Peine (principes)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103a83f3c2668084791e"
+"sujets_cle": "b39718103a83f3c2668084791e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1971,7 +2034,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ac54ddcf2b7845fde"
+"sujets_cle": "b39718103ac54ddcf2b7845fde",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2029,7 +2094,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a67df3b5c719db547"
+"sujets_cle": "b39718103a67df3b5c719db547",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2082,7 +2149,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103ab8c0437646fe5778"
+"sujets_cle": "b39718103ab8c0437646fe5778",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2108,7 +2177,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103aa7ff2bdfd49293f5"
+"sujets_cle": "b39718103aa7ff2bdfd49293f5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2243,7 +2314,9 @@
 "Remise",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a0ea6ee8012848237"
+"sujets_cle": "b39718103a0ea6ee8012848237",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2268,7 +2341,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a0a1097817c154992"
+"sujets_cle": "b39718103a0a1097817c154992",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2306,7 +2381,9 @@
 "url": "https://www.canlii.org/fr/qc/qccs/doc/2017/2017qccs3942/2017qccs3942.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Concurrence — Complot pour fixation des prix — Loi sur la concurrence, art. 45(1)c) — Intention subjective et intention objective précisées — La participation et la connaissance des modalités de l’entente sont-elles établies? — R. c. Nova Scotia Pharmaceutical Society appliqué — Conduites de parallélisme conscient distinguées — Verdicts opposés selon la  — Infractions criminelles et réglementaires — Complot — Loi sur la concurrence, art. 45(1)c) — Nouveau procès ordonné par la cour d’appel — Requête en arrêt des procédures fondée sur la Charte — Délais allégués, s. 7 et 11 b) — Le contexte criminel et la gestion des délais justifient-ils l’arrêt? — Périodes d’appel qualifiées de neutres — Requête rejetée | Procédure — Abus de procédure — Pouvoir dis"
+"contexte": "Infractions criminelles et réglementaires — Concurrence — Complot pour fixation des prix — Loi sur la concurrence, art. 45(1)c) — Intention subjective et intention objective précisées — La participation et la connaissance des modalités de l’entente sont-elles établies? — R. c. Nova Scotia Pharmaceutical Society appliqué — Conduites de parallélisme conscient distinguées — Verdicts opposés selon la  — Infractions criminelles et réglementaires — Complot — Loi sur la concurrence, art. 45(1)c) — Nouveau procès ordonné par la cour d’appel — Requête en arrêt des procédures fondée sur la Charte — Délais allégués, s. 7 et 11 b) — Le contexte criminel et la gestion des délais justifient-ils l’arrêt? — Périodes d’appel qualifiées de neutres — Requête rejetée | Procédure — Abus de procédure — Pouvoir dis",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2335,7 +2412,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103a34242cd8d8c0c1e4"
+"sujets_cle": "b39718103a34242cd8d8c0c1e4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2416,7 +2495,9 @@
 "Remise",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a08526da54b038e67"
+"sujets_cle": "b39718103a08526da54b038e67",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2442,7 +2523,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a907e2efdce12867b"
+"sujets_cle": "b39718103a907e2efdce12867b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2554,7 +2637,9 @@
 "Peine (principes)",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103a0b1d5de79ec4fac4"
+"sujets_cle": "b39718103a0b1d5de79ec4fac4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2581,7 +2666,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a64dcfce93d6ebf2a"
+"sujets_cle": "b39718103a64dcfce93d6ebf2a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2607,7 +2694,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103af0a3723c2b313d27"
+"sujets_cle": "b39718103af0a3723c2b313d27",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2632,7 +2721,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae488f45aaec74754"
+"sujets_cle": "b39718103ae488f45aaec74754",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2657,7 +2748,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aac899fb044b6e9b0"
+"sujets_cle": "b39718103aac899fb044b6e9b0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2683,7 +2776,9 @@
 "Appel",
 "Plaidoyers"
 ],
-"sujets_cle": "b39718103a09700cbaa0e6d8a4"
+"sujets_cle": "b39718103a09700cbaa0e6d8a4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2708,7 +2803,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8aa41b3176d662f0"
+"sujets_cle": "b39718103a8aa41b3176d662f0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2841,11 +2938,30 @@
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 24(2) (exclusion de la preuve)",
+"Détention pour fins d'enquête",
+"Fouille incidente à l'arrestation",
 "Appel",
 "Armes à feu",
-"Possession"
+"Possession",
+"Menaces"
 ],
-"sujets_cle": "b39718103a9152c7dbd2075fdb"
+"sujets_cle": "b39718103ae4cc1a8394ead1a0",
+"historique": [
+{
+"ref": "2010 QCCQ 3514",
+"titre": "R. c. Virgo",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq3514/2010qccq3514.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCQ 3514",
+"titre": "R. c. Virgo",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq3514/2010qccq3514.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Armes à feu — Fouille et saisie — Intervention policière nocturne près d’un bar — Menaces de revenir avec un « morceau » — La fouille du véhicule dans un contexte d’infraction liée aux armes à feu était-elle légale? — art. 117.02 C.cr. appliqué — R. c. Clayton mentionné pour l’urgence et la sécurité — Requête rejetée | Interprétation législative — Pouvoi"
 },
 {
 "col": "decisions",
@@ -2870,7 +2986,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af1ced0409bcaca58"
+"sujets_cle": "b39718103af1ced0409bcaca58",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2909,7 +3027,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca369/2016qcca369.html"
 }
 ],
-"contexte": "Interprétation législative — Appels criminels — Code criminel, art. 675(4) — Portée du mécanisme pour faire statuer la cour après un refus d’autorisation — Délai de sept jours non prorogeable par la Cour — Le paragraphe 675(4) s’applique-t-il à une décision rendue sous l’art. 678(2)? — Finalité des jugements et compétence épuisée — Requêtes rejetées | Procédure — Appels criminels — Prorogation de  — Procédure — Appel criminel — Gestion des délais — Prorogation — Critères applicables sous l’art. 678 C.cr. — Intention d’appeler dans le délai, diligence raisonnable, moyens soutenables — Le retard important et l’absence de moyens défendables justifient-ils le refus? — Plaidoyer de culpabilité enregistré, démarches antérieures infructueuses — Demandes conjointes tranchées à l’audience — Requêtes r"
+"contexte": "Interprétation législative — Appels criminels — Code criminel, art. 675(4) — Portée du mécanisme pour faire statuer la cour après un refus d’autorisation — Délai de sept jours non prorogeable par la Cour — Le paragraphe 675(4) s’applique-t-il à une décision rendue sous l’art. 678(2)? — Finalité des jugements et compétence épuisée — Requêtes rejetées | Procédure — Appels criminels — Prorogation de  — Procédure — Appel criminel — Gestion des délais — Prorogation — Critères applicables sous l’art. 678 C.cr. — Intention d’appeler dans le délai, diligence raisonnable, moyens soutenables — Le retard important et l’absence de moyens défendables justifient-ils le refus? — Plaidoyer de culpabilité enregistré, démarches antérieures infructueuses — Demandes conjointes tranchées à l’audience — Requêtes r",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2936,7 +3056,9 @@
 "Retrait de plaidoyer",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a69e20a0bec4701fc"
+"sujets_cle": "b39718103a69e20a0bec4701fc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2963,7 +3085,9 @@
 "Retrait de plaidoyer",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a5f237402a63576f8"
+"sujets_cle": "b39718103a5f237402a63576f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2986,10 +3110,28 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Voir-dire",
 "Appel",
+"Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ad61df3d0726596f1"
+"sujets_cle": "b39718103a2f07fc86e49e4d39",
+"historique": [
+{
+"ref": "2011 QCCA 1395",
+"titre": "Gauthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca1395/2011qcca1395.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCA 1395",
+"titre": "Gauthier c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2011/2011qcca1395/2011qcca1395.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Meurtre — Participation criminelle — Code criminel, art. 222(5)a, 21(1)b — Définition de l’« acte illégal » et omission d’agir — Application de R. c. Briscoe et R. c. Simpson — Le juge a‑t‑il confondu l’art. 21(1) et 21(2)? — Lettres incriminantes, achat de médicaments, intention d’aider — Appel rejeté | Procédure — Jury — Demandes en délibéré — Contenu "
 },
 {
 "col": "decisions",
@@ -3219,7 +3361,9 @@
 "Appel",
 "Langue du procès (530)"
 ],
-"sujets_cle": "b39718103a47f1c49e9cafa48e"
+"sujets_cle": "b39718103a47f1c49e9cafa48e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3247,7 +3391,9 @@
 "Enquête préliminaire",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103afd2ce17874325c78"
+"sujets_cle": "b39718103afd2ce17874325c78",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3465,7 +3611,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2014/2014qcca1524/2014qcca1524.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Code criminel, art. 679(3) — Application des critères cumulatifs — Gravité des infractions et contexte factuel retenus — L’appelante satisfait-elle aux exigences de l’art. 679(3)? — Considérations liées à la préparation de l’appel en détention — Pondération entre projet de sortie et risques identifiés — Requête rejetée | Infrac"
+"contexte": "Infractions criminelles et réglementaires — Mise en liberté en appel — Code criminel, art. 679(3) — Application des critères cumulatifs — Gravité des infractions et contexte factuel retenus — L’appelante satisfait-elle aux exigences de l’art. 679(3)? — Considérations liées à la préparation de l’appel en détention — Pondération entre projet de sortie et risques identifiés — Requête rejetée | Infrac",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3493,7 +3641,9 @@
 "Légitime défense",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103aeedd2dbe85fba673"
+"sujets_cle": "b39718103aeedd2dbe85fba673",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3518,7 +3668,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a15fd5bacd4a2349f"
+"sujets_cle": "b39718103a15fd5bacd4a2349f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3938,6 +4090,11 @@
 "route": false,
 "suites": [
 {
+"ref": "2013 QCCA 1215",
+"titre": "Ménard c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1215/2013qcca1215.html"
+},
+{
 "ref": "2013 QCCA 1490",
 "titre": "Ménard c. R.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2013/2013qcca1490/2013qcca1490.html"
@@ -3948,7 +4105,7 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2018/2018qcca1800/2018qcca1800.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Appels — Remise en liberté en attendant appel — Code criminel, art. 679(1)a), 679(3) — Le juge d’appel peut-il ordonner la mise en liberté pendant l’appel? — Autorisation d’appel obtenue, appel non futile, garanties de représentation reconnues — Distinction avec Paquet c. R. — Cadre jurisprudentiel appliqué, Raîche c. R., R. c. Do — Remise en liberté acc — Infractions criminelles et réglementaires — Appels criminels — Incompétence de l’avocat — Norme de R. c. G.D.B. — L’incompétence alléguée a-t-elle compromis l’équité ou la fiabilité du procès? — Analyse du préjudice en vertu de l’art. 686(1)b)iii) C.cr. — Force de la preuve incriminante, éléments corroboratifs multiples — Application de W. (D.) et appréciation de la crédibilité — Appel rejeté | Pr",
+"contexte": "Infractions criminelles et réglementaires — Appels criminels — Mise en liberté provisoire avant la peine — Code criminel, art. 679(1)a), 679(3) — La remise en liberté avant le prononcé de la peine exige-t-elle des circonstances exceptionnelles? — Piccini c. R., Dufour c. R., Larouche c. R., Imbeault c. R., L.D. c. R., D.I. Du.B. c. R. — Arguments ordinaires jugés insuffisants — Remise en liberté r — Infractions criminelles et réglementaires — Appels — Remise en liberté en attendant appel — Code criminel, art. 679(1)a), 679(3) — Le juge d’appel peut-il ordonner la mise en liberté pendant l’appel? — Autorisation d’appel obtenue, appel non futile, garanties de représentation reconnues — Distinction avec Paquet c. R. — Cadre jurisprudentiel appliqué, Raîche c. R., R. c. Do — Remise en liberté acc — Infractions criminelles et réglementaires — Appels criminels — Incompétence de l’avocat — Norme de R. c. G.D.B. — L’incompétence alléguée a-t-elle compromis l’équité ou la fiabilité du procès? — Analyse du préjudice en vertu de l’art. 686(1)b)iii) C.cr. — Force de la preuve incriminante, éléments corroboratifs multiples — Application de W. (D.) et appréciation de la crédibilité — Appel rejet",
 "sujets": [
 "Appel"
 ],
