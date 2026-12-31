@@ -1863,18 +1863,18 @@
 "reference": "2026 QCCQ 4278",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-17",
-"resume": "La Cour du Québec se prononce en matière d’armes à feu (possession). Éléments de contexte : possession réelle, imputée ou conjointe; contrôle sur la BMW, fouille accessoire à l’arrestation; déclaration de culpabilité.",
+"resume": "M. Oulamara a fait l'objet d'un contrôle alors qu'il se trouvait dans un véhicule BMW. Lors d'une fouille accessoire à l'arrestation, les policiers ont découvert une arme à feu et un dispositif prohibé (chargeur grande capacité), et un tégument pileux coincé dans la glissière de la zone de chargement de l'arme a révélé son ADN. Il lui est reproché d'avoir eu la possession réelle, imputée ou conjointe de l'arme et du chargeur, ainsi que d'avoir su qu'ils se trouvaient dans le véhicule.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4278/2026qccq4278.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4278",
 "trouve_le": "2026-08-17",
 "source_resume": "Infractions criminelles et réglementaires — Armes à feu — Possession — Code criminel, art. 95(2)a) — Code criminel, art. 92(2)(3) — Possession réelle, imputée ou conjointe — La preuve établit-elle la possession de l’arme et du chargeur grande capacité? — Contrôle sur la BMW, fouille accessoire à l’arrestation — Déclaration de culpabilité | Preuve — Preuve circonstancielle — ADN — Rapport d’expertise en biologie/ADN — Transfert d’ADN, impossibilité de datation — La preuve permet-elle d’écarter un transfert secondaire ou un dépôt antérieur? — Zone de chargement, tégument pileux coincé dans la glissière — R. c. Villaroman — Hypothèse alternative rejetée, Preuve retenue | Infractions criminelles et réglementaires — Armes à feu — Connaissance — Code criminel, art. 94(1)(2)a) — Occupation d’un véhicule — La preuve établit-elle que l’accusé savait qu’une arme et un dispositif prohibé étaient dans la BMW? — Inférence découlant de la possession retenue — Témoignages de policiers, vidéo — Déclaration de culpabilité | Procédure — Appréciation de la preuve — Crédibilité — R. c. W. (D.) — Témoignages contradictoires — Le Tribunal devait-il retenir les portions disculpatoires ou conclure à un doute raisonnable? — Crédibilité et fiabilité des témoins de la défense rejetées — Doute raisonnable écarté, Déclaration de culpabilité",
-"questions": "La preuve établit-elle la possession de l’arme et du chargeur grande capacité? La preuve permet-elle d’écarter un transfert secondaire ou un dépôt antérieur? La preuve établit-elle que l’accusé savait qu’une arme et un dispositif prohibé étaient dans la BMW? Le Tribunal devait-il retenir les portions disculpatoires ou conclure à un doute raisonnable?",
-"resultat": "Hypothèse alternative rejetée; Crédibilité et fiabilité des témoins de la défense rejetées",
+"questions": "La preuve établit-elle hors de tout doute raisonnable la possession et la connaissance par M. Oulamara de l'arme à feu et du chargeur grande capacité trouvés dans le véhicule BMW, et l'hypothèse d'un transfert d'ADN secondaire ou d'un dépôt antérieur doit-elle être écartée?",
+"resultat": "Déclaration de culpabilité de M. Oulamara.",
 "dispositions": "Code criminel, art. 95(2)a); Code criminel, art. 92(2)(3); Code criminel, art. 94(1)(2)a)",
-"faits": "La Cour du Québec se prononce en matière d’armes à feu (possession). Éléments de contexte : possession réelle, imputée ou conjointe; contrôle sur la BMW, fouille accessoire à l’arrestation; déclaration de culpabilité.",
-"motifs": "Inférence découlant de la possession retenue. Appréciation de la preuve. Doute raisonnable écarté, Déclaration de culpabilité. Jurisprudence appliquée : R. c. Villaroman; R. c. W. (D.).",
+"faits": "M. Oulamara a fait l'objet d'un contrôle alors qu'il se trouvait dans un véhicule BMW. Lors d'une fouille accessoire à l'arrestation, les policiers ont découvert une arme à feu et un dispositif prohibé (chargeur grande capacité), et un tégument pileux coincé dans la glissière de la zone de chargement de l'arme a révélé son ADN. Il lui est reproché d'avoir eu la possession réelle, imputée ou conjointe de l'arme et du chargeur, ainsi que d'avoir su qu'ils se trouvaient dans le véhicule.",
+"motifs": "Le Tribunal conclut que la preuve circonstancielle liée à l'ADN permet d'écarter toute hypothèse alternative raisonnable de transfert secondaire ou de dépôt antérieur, conformément aux principes de l'arrêt R. c. Villaroman. De plus, l'inférence découlant de la possession établie, combinée aux témoignages des policiers et à la preuve vidéo, prouve que l'accusé connaissait la présence de l'arme et du dispositif prohibé. En appliquant la grille d'analyse de R. c. W. (D.), le Tribunal rejette la crédibilité et la fiabilité des témoins de la défense et conclut à l'absence de doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1888,7 +1888,14 @@
 "Possession",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103ab3e7fc636cdf9085"
+"sujets_cle": "b39718103adbba3247bf712a60",
+"en": {
+"questions": "Does the evidence establish beyond a reasonable doubt that Mr. Oulamara possessed and had knowledge of the firearm and high-capacity magazine found in the BMW vehicle, and should the hypothesis of secondary DNA transfer or prior deposit be ruled out?",
+"faits": "Mr. Oulamara was intercepted while in a BMW vehicle. During a search incident to arrest, police discovered a firearm and a prohibited device (high-capacity magazine), and hair tissue caught in the slide of the loading area matched his DNA. He is charged with actual, constructive, or joint possession of the firearm and magazine, as well as knowing they were inside the vehicle.",
+"motifs": "The Court concluded that the circumstantial DNA evidence rules out any reasonable alternative hypothesis of secondary transfer or prior deposit, in accordance with R. v. Villaroman. Furthermore, the inference arising from established possession, combined with police testimony and video evidence, proves the accused knew of the presence of the weapon and prohibited device. Applying R. v. W. (D.), the Court rejected the credibility and reliability of the defense witnesses and found no reasonable doubt.",
+"resultat": "Finding of guilt against Mr. Oulamara."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1896,18 +1903,18 @@
 "reference": "2026 QCCQ 3973",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-17",
-"resume": "La Cour du Québec se prononce en matière de procès (déclaration de culpabilité). Éléments de contexte : voies de fait sur un balcon alléguées; arme (pic) brandie; menace de mort proférée.",
+"resume": "M. Paquette est accusé d'avoir commis des voies de fait sur un balcon, brandi une arme (un pic) et proféré des menaces de mort envers la victime. Il lui est également reproché d'avoir adressé des propos à la victime malgré une promesse lui interdisant toute communication. La preuve repose sur l'évaluation des témoignages opposés de l'accusé et de la victime.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3973/2026qccq3973.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3973",
 "trouve_le": "2026-08-17",
 "source_resume": "Infractions criminelles et réglementaires — Procès — Déclaration de culpabilité — Code criminel, art. 266b), art. 267a), art. 264.1(1)a)(2)b) — Voies de fait sur un balcon alléguées — Arme (pic) brandie — Menace de mort proférée — Les infractions sont-elles prouvées hors de tout doute raisonnable ? — Déclaration de culpabilité | Infractions criminelles et réglementaires — Conditions de mise en liberté — Omission de se conformer — Code criminel, art. 145(4)a) — Promesse interdisant toute communication — Propos adressés à la victime allégués — L’accusé a-t-il communiqué malgré l’interdiction ? — Preuve du geste et des paroles évaluée — Déclaration de culpabilité | Preuve — Appréciation de la crédibilité — Doute raisonnable — R. c. W.(D.) — R. c. Kruk — Témoignage de l’accusé jugé problématique — Contradictions et logique du récit examinées — Témoignage de la victime jugé crédible et corroboré en partie — Le cadre de R. c. W.(D.) mène-t-il au rejet de la version de l’accusé ? — Déclaration de culpabilité",
-"questions": "Les infractions sont-elles prouvées hors de tout doute raisonnable? L’accusé a-t-il communiqué malgré l’interdiction? Le cadre de R. c. W.(D.) mène-t-il au rejet de la version de l’accusé?",
-"resultat": "",
+"questions": "La preuve établit-elle hors de tout doute raisonnable que M. Paquette a commis des voies de fait, brandi une arme, proféré des menaces de mort et communiqué avec la victime au mépris d'une promesse?",
+"resultat": "Déclaration de culpabilité de M. Paquette.",
 "dispositions": "Code criminel, art. 266b), art. 267a), art. 264.1(1)a)(2)b); Code criminel, art. 145(4)a)",
-"faits": "La Cour du Québec se prononce en matière de procès (déclaration de culpabilité). Éléments de contexte : voies de fait sur un balcon alléguées; arme (pic) brandie; menace de mort proférée.",
-"motifs": "Appréciation de la crédibilité. Jurisprudence appliquée : R. c. W.(D.); R. c. Kruk.",
+"faits": "M. Paquette est accusé d'avoir commis des voies de fait sur un balcon, brandi une arme (un pic) et proféré des menaces de mort envers la victime. Il lui est également reproché d'avoir adressé des propos à la victime malgré une promesse lui interdisant toute communication. La preuve repose sur l'évaluation des témoignages opposés de l'accusé et de la victime.",
+"motifs": "Le tribunal applique le cadre d'analyse de l'arrêt R. c. W.(D.) et la jurisprudence R. c. Kruk pour évaluer la crédibilité des témoins. Le témoignage de M. Paquette est jugé problématique en raison de contradictions et de failles logiques dans son récit, ce qui mène à son rejet. En contrepartie, le témoignage de la victime est estimé crédible et partiellement corroboré, permettant d'établir la preuve des gestes et des paroles reprochés hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1917,7 +1924,14 @@
 "Menaces",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a39433e0e8753fd4c"
+"sujets_cle": "b39718103a29ab7667de14deb3",
+"en": {
+"questions": "Does the evidence establish beyond a reasonable doubt that Mr. Paquette committed assault, brandished a weapon, uttered death threats, and communicated with the victim in breach of an undertaking?",
+"faits": "Mr. Paquette is accused of committing assault on a balcony, brandishing a weapon (a pick), and uttering death threats against the victim. He is also charged with addressing remarks to the victim despite an undertaking prohibiting any communication. The evidence relies on the evaluation of conflicting testimony from the accused and the victim.",
+"motifs": "The court applies the analytical framework of R. v. W.(D.) and R. v. Kruk to assess witness credibility. Mr. Paquette's testimony is found problematic due to contradictions and logical flaws in his account, leading to its rejection. Conversely, the victim's testimony is deemed credible and partially corroborated, establishing proof of the alleged acts and statements beyond a reasonable doubt.",
+"resultat": "Finding of guilt against Mr. Paquette."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1925,18 +1939,18 @@
 "reference": "2026 QCCQ 3813",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-17",
-"resume": "La Cour du Québec se prononce en matière de voies de fait et manquements (voies de fait et violations d’ordonnances de mise en liberté et de probation). Éléments de contexte : déclarations de culpabilité prononcées; déclaration de culpabilité prononcée; sens de « molester » et « importuner ».",
+"resume": "M. Sivuarapik fait face à des accusations de voies de fait ainsi que de violations d'ordonnances de mise en liberté et de probation. L'affaire repose principalement sur une preuve testimoniale comportant des versions contradictoires relatives à des événements survenus le 20 octobre, envers lesquelles M. Sivuarapik opère une dénégation générale.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3813/2026qccq3813.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3813",
 "trouve_le": "2026-08-17",
 "source_resume": "Infractions criminelles et réglementaires — Voies de fait et manquements — Code criminel, al. 266b) — Code criminel, al. 145(5)a) et al. 733.1(1)b) — Voies de fait et violations d’ordonnances de mise en liberté et de probation — Infractions prouvées hors de tout doute raisonnable — Déclarations de culpabilité prononcées | Preuve — Crédibilité — Témoignages contradictoires — R. c. W. (D.) — Appréciation de la crédibilité et de la fiabilité dans une preuve presque entièrement testimoniale — La poursuite a-t-elle prouvé les voies de fait du 20 octobre hors de tout doute raisonnable ? — Photographies des blessures considérées — Dénégation générale rejetée — Déclaration de culpabilité prononcée | Interprétation législative — Conditions d’ordonnance — Sens de « molester » et « importuner » — R. c. Zora — Wilson c. R. — La poursuite a-t-elle prouvé la mens rea subjective d’un manquement malgré une condition rédigée en langage vieilli ? — Doute raisonnable sur « molester » — Manquement retenu sur « importuner » — Déclaration de culpabilité prononcée | Preuve — Crédibilité — Incidence des manquements avoués — R. c. Hussein — Les manquements à des conditions pouvaient-ils diminuer la crédibilité du témoignage sans raisonnement fondé sur la propension ? — Manquements répétés considérés strictement pour l’appréciation du serment — Contradictions intrinsèques relevées — Témoignage de l’accusé peu fiable — Déclarations de culpabilité prononcées",
-"questions": "La poursuite a-t-elle prouvé les voies de fait du 20 octobre hors de tout doute raisonnable? La poursuite a-t-elle prouvé la mens rea subjective d’un manquement malgré une condition rédigée en langage vieilli? Les manquements à des conditions pouvaient-ils diminuer la crédibilité du témoignage sans raisonnement fondé sur la propension?",
-"resultat": "Dénégation générale rejetée",
+"questions": "La poursuite a-t-elle prouvé hors de tout doute raisonnable les accusations de voies de fait du 20 octobre et de manquements à des ordonnances de mise en liberté et de probation? A-t-elle établi la mens rea subjective requise pour le manquement lié aux conditions de ne pas « molester » ou « importuner »?",
+"resultat": "M. Sivuarapik est déclaré coupable des infractions de voies de fait et de manquements à des ordonnances.",
 "dispositions": "Code criminel, al. 266b); Code criminel, al. 145(5)a) et al. 733.1(1)b)",
-"faits": "La Cour du Québec se prononce en matière de voies de fait et manquements (voies de fait et violations d’ordonnances de mise en liberté et de probation). Éléments de contexte : déclarations de culpabilité prononcées; déclaration de culpabilité prononcée; sens de « molester » et « importuner ».",
-"motifs": "Infractions prouvées hors de tout doute raisonnable. Appréciation de la crédibilité et de la fiabilité dans une preuve presque entièrement testimoniale. Photographies des blessures considérées. Doute raisonnable sur « molester ». Jurisprudence appliquée : R. c. W. (D.); R. c. Zora; R. c. Hussein.",
+"faits": "M. Sivuarapik fait face à des accusations de voies de fait ainsi que de violations d'ordonnances de mise en liberté et de probation. L'affaire repose principalement sur une preuve testimoniale comportant des versions contradictoires relatives à des événements survenus le 20 octobre, envers lesquelles M. Sivuarapik opère une dénégation générale.",
+"motifs": "En appliquant le cadre de l'arrêt R. c. W. (D.), le tribunal rejette le témoignage peu fiable de M. Sivuarapik en raison de ses contradictions intrinsèques et de l'incidence de ses manquements avoués sur son serment (R. c. Hussein), le tout corroboré par des photographies de blessures. Concernant l'interprétation des conditions d'ordonnance rédigées en langage vieilli (R. c. Zora), bien qu'un doute subsiste quant au sens de « molester », la poursuite a prouvé la mens rea subjective quant au fait d'« importuner ».",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -1947,7 +1961,14 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aed39bdbd53bc382c"
+"sujets_cle": "b39718103a89a32108f34a8418",
+"en": {
+"questions": "Did the Crown prove beyond a reasonable doubt the charges of assault from October 20 and breach of release and probation orders? Did it establish the required subjective mens rea for the breach related to the conditions not to 'molest' or 'bother'?",
+"faits": "Mr. Sivuarapik was charged with assault as well as breach of release and probation orders. The case relies primarily on contradictory testimonial evidence regarding events on October 20, to which Mr. Sivuarapik offered a general denial.",
+"motifs": "Applying the framework from R. v. W. (D.), the court rejected Mr. Sivuarapik's unreliable testimony due to intrinsic contradictions and the impact of his admitted breaches on his oath (R. v. Hussein), supported by photographs of injuries. Regarding the interpretation of order conditions drafted in dated language (R. v. Zora), while reasonable doubt remained as to the term 'molest', the Crown established subjective mens rea regarding the term 'bother'.",
+"resultat": "Mr. Sivuarapik is found guilty of assault and breach of order charges."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -1955,18 +1976,18 @@
 "reference": "2026 QCCQ 4326",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-14",
-"resume": "La Cour du Québec se prononce en matière de conduite avec capacités affaiblies (échantillons d’haleine et déclarations contestés). Éléments de contexte : délai et détention arbitraire invoqués; arrestation sans mandat; odeur d’alcool, yeux injectés de sang.",
+"resume": "M. Delgado Garcia faisait face à des accusations de conduite avec capacités affaiblies en vertu du Code criminel. Lors de son interception, constatant une odeur d'alcool et des yeux injectés de sang, les policiers l'ont arrêté, menotté et lui ont ordonné de fournir des échantillons d'haleine. L'accusé a présenté une requête en exclusion de la preuve en contestant la légalité de son arrestation, son menottage, le délai dans le prélèvement des échantillons d'haleine ainsi que ses déclarations.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq4326/2026qccq4326.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 4326",
 "trouve_le": "2026-08-14",
 "source_resume": "Infractions criminelles et réglementaires — Conduite avec capacités affaiblies — Requête en exclusion — Charte, art. 8, art. 9, par. 24(2) — Code criminel, al. 320.14(1)a), al. 320.14(1)b) — Échantillons d’haleine et déclarations contestés — Délai et détention arbitraire invoqués — Exclusion de la preuve ordonnée, Requête accueillie | Infractions criminelles et réglementaires — Arrestation sans mandat — Motifs raisonnables et probables — Code criminel, par. 495(1), par. 320.28(1) — R. c. Beaver — Odeur d’alcool, yeux injectés de sang — Motifs subjectifs et objectifs établis — L’arrestation et l’ordre d’échantillons étaient-ils justifiés? — Motifs raisonnables confirmés, Violation écartée | Droits et libertés — Détention et usage de la force — Menottage — Charte, art. 7, art. 9 — Fleming c. Ontario — Kosoian c. Société de transport de Montréal — Godin c. City of Montréal — Menottage non systématique, sécurité sur autoroute — Le menottage était-il injustifié? — Aucune détention abusive retenue, Violation écartée | Infractions criminelles et réglementaires — Échantillons d’haleine — Meilleurs délais — Code criminel, al. 320.28(1)a) — R. c. Girard — R. c. Rajotte — Absence de proactivité, retard du technicien qualifié — Les prélèvements ont-ils été faits dans les meilleurs délais? — Art. 8 et 9 violés, Saisie abusive conclue | Preuve — Exclusion — Charte, par. 24(2) — R. c. Grant — R. c. Tim — R. c. Le — R. c. Singer — Gravité de la conduite de l’État, incidence sur la…",
-"questions": "L’arrestation et l’ordre d’échantillons étaient-ils justifiés? Le menottage était-il injustifié? Les prélèvements ont-ils été faits dans les meilleurs délais?",
-"resultat": "Requête en exclusion; Exclusion de la preuve ordonnée; Requête accueillie; Motifs raisonnables confirmés; Exclusion",
+"questions": "L'arrestation de M. Delgado Garcia, son menottage et le prélèvement des échantillons d'haleine ont-ils respecté ses droits garantis par les articles 7, 8 et 9 de la Charte canadienne des droits et libertés, et la preuve doit-elle être exclue en vertu du paragraphe 24(2)?",
+"resultat": "La requête en exclusion de la preuve est accueillie.",
 "dispositions": "Charte, art. 8, art. 9, par. 24(2); Code criminel, al. 320.14(1)a), al. 320.14(1)b); Code criminel, par. 495(1), par. 320.28(1); Charte, art. 7, art. 9; Code criminel, al. 320.28(1)a); Art. 8 et 9 violés, Saisie abusive conclue; Charte, par. 24(2)",
-"faits": "La Cour du Québec se prononce en matière de conduite avec capacités affaiblies (échantillons d’haleine et déclarations contestés). Éléments de contexte : délai et détention arbitraire invoqués; arrestation sans mandat; odeur d’alcool, yeux injectés de sang.",
-"motifs": "Motifs raisonnables et probables. Motifs subjectifs et objectifs établis. Aucune détention abusive retenue, Violation écartée. Absence de proactivité, retard du technicien qualifié. Jurisprudence appliquée : R. c. Beaver; Fleming c. Ontario; Kosoian c. Société de transport de Montréal; Godin c. City of Montréal.",
+"faits": "M. Delgado Garcia faisait face à des accusations de conduite avec capacités affaiblies en vertu du Code criminel. Lors de son interception, constatant une odeur d'alcool et des yeux injectés de sang, les policiers l'ont arrêté, menotté et lui ont ordonné de fournir des échantillons d'haleine. L'accusé a présenté une requête en exclusion de la preuve en contestant la légalité de son arrestation, son menottage, le délai dans le prélèvement des échantillons d'haleine ainsi que ses déclarations.",
+"motifs": "Le tribunal conclut que l'arrestation et l'ordre de fournir des échantillons d'haleine reposaient sur des motifs raisonnables et probables, et que le menottage était justifié pour la sécurité sur l'autoroute. Cependant, le tribunal constate un manque de proactivité des policiers et un retard du technicien qualifié, concluant que les prélèvements n'ont pas été effectués dans les meilleurs délais au sens de l'alinéa 320.28(1)a) du Code criminel. S'appuyant sur l'arrêt R. c. Grant et la jurisprudence applicable (Girard, Rajotte), le tribunal retient une violation des articles 8 et 9 de la Charte et ordonne l'exclusion de la preuve au titre du paragraphe 24(2).",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -1974,12 +1995,20 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 9 (détention arbitraire, motifs)",
 "Charte 24(2) (exclusion de la preuve)",
+"Interception (636 C.s.r. et common law)",
 "Plain view / plain smell",
 "Facultés affaiblies (symptômes)",
 "Échantillons d'haleine",
 "Dépistage obligatoire (320.27-320.28)"
 ],
-"sujets_cle": "b39718103ab3873948cc8848b4"
+"sujets_cle": "b39718103a83332ee912b0089e",
+"en": {
+"questions": "Did Mr. Delgado Garcia's arrest, handcuffing, and the taking of breath samples comply with his rights under sections 7, 8, and 9 of the Canadian Charter of Rights and Freedoms, and should the evidence be excluded under subsection 24(2)?",
+"faits": "Mr. Delgado Garcia was charged with impaired driving offences under the Criminal Code. Upon intercepting him, observing an odour of alcohol and bloodshot eyes, police officers arrested him, handcuffed him, and ordered him to provide breath samples. The accused filed an application for the exclusion of evidence, challenging the lawfulness of his arrest, his handcuffing, the delay in taking breath samples, and his statements.",
+"motifs": "The court concludes that the arrest and the breath sample demand were based on reasonable and probable grounds, and that the handcuffing was justified by highway safety. However, the court finds a lack of proactivity by the police officers and a delay by the qualified technician, determining that the samples were not taken as soon as practicable within the meaning of paragraph 320.28(1)(a) of the Criminal Code. Relying on R. v. Grant and relevant case law (Girard, Rajotte), the court finds a breach of sections 8 and 9 of the Charter and orders the exclusion of the evidence under subsection 24(2).",
+"resultat": "The application for exclusion of evidence is granted."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -1987,18 +2016,18 @@
 "reference": "2026 QCCA 1107",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-08-14",
-"resume": "La Cour d'appel du Québec se prononce en matière de preuve (expertises). Éléments de contexte : STR-MIX mis à jour; mise à jour des calculs de probabilité; admissibilité au second procès contestée.",
+"resume": "M. Theus a fait l'objet d'un second procès au cours duquel la poursuite a présenté une mise à jour des calculs de probabilité découlant d'une expertise d'ADN probabiliste (STR-MIX). Il a contesté l'admissibilité de cette preuve en raison d'une communication tardive et a invoqué un incident survenu en salle de délibération concernant la présence de boîtes. M. Theus s'est pourvu en appel du verdict en plaidant l'atteinte à son droit à une défense pleine et entière et l'iniquité du procès.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1107/2026qcca1107.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1107",
 "trouve_le": "2026-08-14",
 "source_resume": "Preuve — Expertises — ADN probabiliste — STR-MIX mis à jour — Mise à jour des calculs de probabilité — Admissibilité au second procès contestée — Le renforcement de MP4 rendait-il le procès inéquitable? — R. c. Richard appliqué — Agence du revenu du Québec c. Février distingué — Preuve déjà en dossier aux premiers débats — Absence de colmatage de brèche — Verdict confirmé | Droits et libertés — Charte — Réparations — Communication tardive — Droit à une défense pleine et entière — Application de l’art. 24(1) de la Charte — L’exclusion était-elle nécessaire pour réparer un préjudice important? — R. c. Bjelland, paragr. 26, test de la réparation — R. c. O’Connor, R. c. Rose cités — Fardeau non rencontré par l’appelant — Appel rejeté | Procédure — Jury — Enquête judiciaire — Incident des boîtes en salle de délibération — Portée et suffisance de l’enquête — L’enquête a-t-elle préservé l’impartialité et l’intégrité du procès? — Gabriel c. R., cadre et objectifs — R. v. Belleus, exigences procédurales — R. v. Cunningham, réponses des jurés acceptées — R. c. Pan, limites du secret des délibérations — Appel rejeté | Procédure — Redressements — Avortement du procès — Directives additionnelles — Choix discrétionnaire du juge du procès — Les directives suffisaient-elles à dissiper toute apparence d’iniquité? — Denis c. R., efficacité des directives — R. v. Chiasson, déférence en appel — R. c. Lessard, position privilégiée du juge — Risque de préjudice jugé inexistant — Verdict maintenu",
-"questions": "Le renforcement de MP4 rendait-il le procès inéquitable? L’exclusion était-elle nécessaire pour réparer un préjudice important? L’enquête a-t-elle préservé l’impartialité et l’intégrité du procès? Les directives suffisaient-elles à dissiper toute apparence d’iniquité?",
-"resultat": "Verdict confirmé; Appel rejeté; Incident des boîtes en salle de délibération; limites du secret des délibérations; Verdict maintenu",
+"questions": "L'admissibilité de la mise à jour de la preuve d'ADN probabiliste (STR-MIX) rendait-elle le procès inéquitable? La communication tardive de cette preuve nécessitait-elle son exclusion en vertu de l'article 24(1) de la Charte? L'enquête judiciaire sur l'incident des boîtes dans la salle de délibération du jury et les directives du juge suffisaient-elles à préservé l'impartialité et l'équité du procès?",
+"resultat": "L'appel est rejeté et le verdict est confirmé.",
 "dispositions": "Charte",
-"faits": "La Cour d'appel du Québec se prononce en matière de preuve (expertises). Éléments de contexte : STR-MIX mis à jour; mise à jour des calculs de probabilité; admissibilité au second procès contestée.",
-"motifs": "Absence de colmatage de brèche. Fardeau non rencontré par l’appelant. Portée et suffisance de l’enquête. Jurisprudence appliquée : R. c. Richard appliqué; Québec c. Février distingué; R. c. Bjelland; R. c. O’Connor.",
+"faits": "M. Theus a fait l'objet d'un second procès au cours duquel la poursuite a présenté une mise à jour des calculs de probabilité découlant d'une expertise d'ADN probabiliste (STR-MIX). Il a contesté l'admissibilité de cette preuve en raison d'une communication tardive et a invoqué un incident survenu en salle de délibération concernant la présence de boîtes. M. Theus s'est pourvu en appel du verdict en plaidant l'atteinte à son droit à une défense pleine et entière et l'iniquité du procès.",
+"motifs": "La Cour d'appel retient que la preuve d'ADN était déjà au dossier lors des premiers débats et qu'il n'y a pas eu de colmatage de brèche, en faisant application de l'arrêt R. c. Richard. Concernant la communication tardive, l'appelant n'a pas satisfait au fardeau du test de réparation énoncé dans R. c. Bjelland, rendant l'exclusion de la preuve non nécessaire sous l'article 24(1) de la Charte. Enfin, l'enquête judiciaire menée sur l'incident des boîtes et les directives discrétionnaires du juge du procès étaient suffisantes pour écarter tout risque de préjudice et préserver l'impartialité du jury.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2049,7 +2078,14 @@
 }
 ],
 "contexte": "Preuve — Admissibilité — Association antérieure — Preuve d’association entre l’accusé et deux tiers reliés à l’arme — Pertinence contextuelle pour éviter une impression trompeuse — Le lien antérieur suffit-il à établir une pertinence minimale? — Inférences réservées au jury — Requête pour exclusion de preuve rejetée — Preuve d’association avec les deux individus liés à l’arme admise | Preuve — Pré — Infractions criminelles et réglementaires — Appel criminel — Nouveau procès — Admission d’une preuve de conduite indigne — R. c. Handy appliqué — Portée des comportements postérieurs à l’infraction — L’admissibilité fondée sur la seule propension était-elle erronée? — R. c. Calnen cité — R. c. Pickton distingué — Restriction des directives au jury jugée insuffisante — Condamnation annulée — Nouvea — accusé — contributeurs — attribuer un poids statistique — prélèvement — preuve",
-"sujets_cle": "b39718103ac70e240ca6fa4337"
+"sujets_cle": "b39718103a16951c3cd38a7528",
+"en": {
+"questions": "Did the admissibility of the updated probabilistic DNA evidence (STR-MIX) render the trial unfair? Did the late disclosure of this evidence require its exclusion under s. 24(1) of the Charter? Were the judicial inquiry into the incident involving boxes in the jury room and the trial judge's instructions sufficient to preserve jury impartiality and trial fairness?",
+"faits": "Mr. Theus underwent a second trial during which the Crown submitted updated probability calculations from probabilistic DNA analysis (STR-MIX). He challenged the admissibility of this evidence due to late disclosure and raised an incident involving boxes in the jury deliberation room. Mr. Theus appealed the verdict, arguing an infringement of his right to make full answer and defence and trial unfairness.",
+"motifs": "The Court of Appeal held that the DNA evidence was already in the record of the initial proceedings and did not constitute case-splitting, applying R. v. Richard. Regarding the late disclosure, the appellant failed to meet the burden of the remedy test set out in R. v. Bjelland, making exclusion of the evidence under s. 24(1) of the Charter unnecessary. Finally, the judicial inquiry into the box incident and the trial judge's discretionary jury instructions were sufficient to eliminate any risk of prejudice and preserve jury impartiality.",
+"resultat": "The appeal is dismissed and the verdict is affirmed."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
@@ -2057,18 +2093,18 @@
 "reference": "2026 QCCA 1104",
 "tribunal": "Cour d'appel du Québec",
 "date": "2026-08-13",
-"resume": "La Cour d'appel du Québec se prononce en matière de détermination de la peine (crédit pour détention préventive). Éléments de contexte : suggestion commune entérinée; début de la détention préventive erroné; peine globale et résiduelle réévaluées.",
+"resume": "Une suggestion commune quant à la peine comprenant un crédit pour détention préventive de 1,5 pour 1 a été entérinée, mais la date de début de la détention comportait une erreur. Face au risque de purger l'intégralité de sa peine résiduelle avant l'audition de l'appel, M. Grenier Di Tomasso sollicite l'autorisation d'en appeler de la peine, sa mise en liberté provisoire et le traitement de son dossier par voie accélérée.",
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2026/2026qcca1104/2026qcca1104.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCA 1104",
 "trouve_le": "2026-08-13",
 "source_resume": "Infractions criminelles et réglementaires — Détermination de la peine — Crédit pour détention préventive — Suggestion commune entérinée — Crédit 1,5 pour 1 appliqué — Début de la détention préventive erroné — L’erreur de calcul du crédit justifie-t-elle l’autorisation d’appeler? — Code criminel, art. 675(1)b) — Peine globale et résiduelle réévaluées — Risque que la peine soit déjà purgée — Autorisation d’appel accordée | Procédure — Appel en matière criminelle — Mise en liberté provisoire — Critères de l’art. 679(4) C.cr. examinés — Consentement du ministère public et conditions convenues — L’appelant satisfait-il aux critères de mise en liberté pendant l’appel? — Code criminel, art. 679(1), 679(4) — Risque d’avoir purgé la peine avant l’audition — Conditions strictes imposées — Mise en liberté provisoire ordonnée | Procédure — Appel en matière criminelle — Voie accélérée — Poursuite sans mémoire ordonnée — Gestion déférée au greffe — La Cour pouvait-elle imposer la voie accélérée prévue aux règles? — R.C.a.Q.m.c., art. 13, 64, 65, 67 — Exposés exigés et échéancier à établir — Mesures de célérité compte tenu de la peine en cause — Procédure accélérée ordonnée, Gestion au greffe",
-"questions": "L’erreur de calcul du crédit justifie-t-elle l’autorisation d’appeler? L’appelant satisfait-il aux critères de mise en liberté pendant l’appel? La Cour pouvait-elle imposer la voie accélérée prévue aux règles?",
-"resultat": "Autorisation d’appel accordée; Conditions strictes imposées; Mise en liberté provisoire ordonnée; Poursuite sans mémoire ordonnée; Procédure accélérée ordonnée",
+"questions": "L'erreur dans le calcul du crédit pour détention préventive justifie-t-elle l'autorisation d'appeler de la peine? M. Grenier Di Tomasso satisfait-il aux critères de mise en liberté provisoire pendant l'appel? La Cour doit-elle ordonner la poursuite de l'appel selon la voie accélérée sans mémoire?",
+"resultat": "L'autorisation d'appeler de la peine et la mise en liberté provisoire sous conditions sont accordées à M. Grenier Di Tomasso, et la poursuite de l'appel sans mémoire selon la voie accélérée est ordonnée.",
 "dispositions": "Code criminel, art. 675(1)b); Code criminel, art. 679(1), 679(4)",
-"faits": "La Cour d'appel du Québec se prononce en matière de détermination de la peine (crédit pour détention préventive). Éléments de contexte : suggestion commune entérinée; début de la détention préventive erroné; peine globale et résiduelle réévaluées.",
-"motifs": "Crédit 1,5 pour 1 appliqué. Critères de l’art. 679(4) C.cr. examinés. Exposés exigés et échéancier à établir.",
+"faits": "Une suggestion commune quant à la peine comprenant un crédit pour détention préventive de 1,5 pour 1 a été entérinée, mais la date de début de la détention comportait une erreur. Face au risque de purger l'intégralité de sa peine résiduelle avant l'audition de l'appel, M. Grenier Di Tomasso sollicite l'autorisation d'en appeler de la peine, sa mise en liberté provisoire et le traitement de son dossier par voie accélérée.",
+"motifs": "L'erreur quant au début de la détention préventive justifie de réévaluer la peine globale et résiduelle et d'accorder l'autorisation d'appeler en vertu de l'article 675(1)b) C.cr. Compte tenu du risque que la peine soit déjà purgée avant l'audience et du consentement du ministère public aux conditions convenues, M. Grenier Di Tomasso satisfait aux critères de l'article 679(4) C.cr. pour obtenir sa mise en liberté provisoire sous de strictes conditions. De plus, les mesures de célérité imposées par la durée de la peine justifient d'ordonner la poursuite de l'appel sans mémoire selon la voie accélérée prévue par les Règles de la Cour d'appel du Québec en matière criminelle.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2082,7 +2118,14 @@
 ],
 "historique": [],
 "historique_v": 2,
-"sujets_cle": "b39718103a4ac03d84a28c279d"
+"sujets_cle": "b39718103a7cf45a8571614c29",
+"en": {
+"questions": "Does the error in calculating pre-sentence custody credit justify granting leave to appeal the sentence? Does Mr. Grenier Di Tomasso meet the criteria for interim release pending appeal? Should the Court order the appeal to proceed on an expedited basis without factums?",
+"faits": "A joint submission on sentence incorporating a 1.5 to 1 pre-sentence custody credit was endorsed, but the start date of the custody was erroneous. Facing the risk of serving his entire remaining sentence before the appeal hearing, Mr. Grenier Di Tomasso seeks leave to appeal his sentence, interim release, and the processing of the appeal on an expedited basis.",
+"motifs": "The error regarding the start of pre-sentence custody warrants re-evaluating the global and remaining sentence, justifying leave to appeal under section 675(1)(b) Cr.C. Given the risk of the sentence being served prior to the hearing and the Crown's consent to agreed-upon terms, Mr. Grenier Di Tomasso meets the criteria under section 679(4) Cr.C. for interim release under strict conditions. Furthermore, the need for expedition given the sentence involved justifies ordering the appeal to proceed without factums under the expedited track pursuant to the Rules of the Court of Appeal of Quebec in Criminal Matters.",
+"resultat": "Leave to appeal sentence and interim release under conditions are granted to Mr. Grenier Di Tomasso, and the appeal is ordered to proceed on an expedited basis without factums."
+},
+"ia_libre": "gemini-3.5-flash"
 },
 {
 "col": "decisions",
