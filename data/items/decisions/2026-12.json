@@ -7,7 +7,7 @@
 "reference": "2026 ONCA 972",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-29",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : first degree murder; conviction appeal focused on first degree murder; appellant did not challenge murder finding.",
+"resume": "M. Osman a été déclaré coupable de meurtre au premier degré en vertu de la théorie de la poursuite relative au meurtre commis lors d'une séquestration illégale. Il a interjeté appel de sa condamnation pour meurtre au premier degré sans contester la conclusion de meurtre, contestant plutôt l'application de l'infraction sous-jacente de séquestration et l'appréciation de la preuve circonstancielle.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca972/2026onca972.html",
 "source": "CanLII",
 "hors_qc": true,
@@ -16,18 +16,26 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeals — First degree murder — Conviction appeal focused on first degree murder — Appellant did not challenge murder finding — Crown theory of murder while unlawfully confining under Criminal Code, s. 231(5)(e) — Trial judge found guilt as charged — Appeal dismissed | Criminal and statutory offences — Homicide — Criminal Code, s. 231(5)(e) — Whether unlawful confinement was distinct from the act causing death — Principle that underlying offence cannot be “consumed in the very act of killing” (R. v. Sundman, R. v. Pritchard) — Multiple restraints and circumstances supported confinement distinct from neck ligature — Appeal dismissed | Evidence — Circumstantial evidence — Alternative reasonable possibilities — Whether victim was alive when tied up and unlawfully confined — Trial judge relied on subcutaneous hemorrhaging at wrists, absence of defensive injuries, and pathologist evidence on hyoid fracture — Speculative “mistaken belief” theory rejected applying R. v. Villaroman — Appeal dismissed | Procedure — Appeals — Issues not raised at trial — Whether trial judge could be faulted for not addressing a scenario not advanced at trial — Alternative theory not put by trial counsel — Appellate deference to factual findings and record-based review applied — No basis to interfere with findings — Appeal dismissed",
-"questions": "",
-"resultat": "",
+"questions": "L'infraction sous-jacente de séquestration illégale était-elle distincte de l'acte causer la mort pour l'application de l'article 231(5)(e) du Code criminel? Le juge du procès pouvait-il conclure, sur la base de la preuve circonstancielle, que la victime était vivante au moment d'être ligotée et séquestrée?",
+"resultat": "L'appel a été rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : first degree murder; conviction appeal focused on first degree murder; appellant did not challenge murder finding.",
-"motifs": "Jurisprudence appliquée : R. v. Pritchard); R. v. Villaroman.",
+"faits": "M. Osman a été déclaré coupable de meurtre au premier degré en vertu de la théorie de la poursuite relative au meurtre commis lors d'une séquestration illégale. Il a interjeté appel de sa condamnation pour meurtre au premier degré sans contester la conclusion de meurtre, contestant plutôt l'application de l'infraction sous-jacente de séquestration et l'appréciation de la preuve circonstancielle.",
+"motifs": "La Cour d'appel a rejeté l'appel en concluant que les multiples entraves et les circonstances soutenaient une séquestration distincte de la ligature au cou, respectant le principe selon lequel l'infraction sous-jacente ne peut être consommée dans l'acte même du meurtre. Le juge du procès pouvait raisonnablement écarter les hypothèses spéculatives à la lumière de la preuve médico-légale et de l'absence de blessures de défense, conformément à la jurisprudence applicable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Homicide / meurtre",
-"Appel"
+"Appel",
+"Entrave",
+"Homicide / meurtre"
 ],
-"sujets_cle": "b39718103aab6e6e2b68486a34"
+"sujets_cle": "b39718103a8da32ddd4d114b61",
+"en": {
+"questions": "Was the underlying offence of unlawful confinement distinct from the act causing death for the purpose of section 231(5)(e) of the Criminal Code? Could the trial judge conclude, based on circumstantial evidence, that the victim was alive when tied up and unlawfully confined?",
+"faits": "Mr. Osman was convicted of first degree murder under the Crown's theory of murder committed while unlawfully confining the victim. He appealed his first degree murder conviction without challenging the finding of murder, instead challenging the application of the underlying confinement offence and the assessment of circumstantial evidence.",
+"motifs": "The Court of Appeal dismissed the appeal, holding that the multiple restraints and circumstances supported a confinement distinct from the neck ligature, satisfying the principle that the underlying offence cannot be consumed in the very act of killing. The trial judge was entitled to reject speculative hypotheses in light of the forensic evidence and the absence of defensive injuries, in accordance with applicable jurisprudence.",
+"resultat": "The appeal was dismissed."
+},
+"ia_libre": "gemini-3.5-flash-lite"
 },
 {
 "col": "decisions",
