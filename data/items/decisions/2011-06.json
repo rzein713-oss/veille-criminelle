@@ -27,7 +27,9 @@
 "Appel",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103afd3de18fc345ad47"
+"sujets_cle": "b39718103afd3de18fc345ad47",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -256,7 +258,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ab9770bb1e95d98cf"
+"sujets_cle": "b39718103ab9770bb1e95d98cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -285,7 +289,9 @@
 "Appel",
 "Violence conjugale"
 ],
-"sujets_cle": "b39718103aab69b29e23b6c6fc"
+"sujets_cle": "b39718103aab69b29e23b6c6fc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -430,7 +436,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a9a84b032636b4662"
+"sujets_cle": "b39718103a9a84b032636b4662",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -455,7 +463,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a75543ecb853d261c"
+"sujets_cle": "b39718103a75543ecb853d261c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -802,7 +812,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a76bccfed44e16350"
+"sujets_cle": "b39718103a76bccfed44e16350",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -831,7 +843,9 @@
 "Arrêt des procédures",
 "Plaidoyers"
 ],
-"sujets_cle": "b39718103a939b6350a9dbe5d0"
+"sujets_cle": "b39718103a939b6350a9dbe5d0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1010,7 +1024,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3f076e37c4bc086e"
+"sujets_cle": "b39718103a3f076e37c4bc086e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1038,7 +1054,9 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Appel"
 ],
-"sujets_cle": "b39718103a436e1f21eca3a081"
+"sujets_cle": "b39718103a436e1f21eca3a081",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1281,7 +1299,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ae738b746c897aa72"
+"sujets_cle": "b39718103ae738b746c897aa72",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1307,7 +1327,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac0e4728b4810b21f"
+"sujets_cle": "b39718103ac0e4728b4810b21f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1332,7 +1354,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a94b3f2505e745357"
+"sujets_cle": "b39718103a94b3f2505e745357",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1364,7 +1388,9 @@
 "Jury",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a16373a4ccaff3270"
+"sujets_cle": "b39718103a16373a4ccaff3270",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1392,7 +1418,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103ac76c0326aac4ba39"
+"sujets_cle": "b39718103ac76c0326aac4ba39",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1534,7 +1562,9 @@
 "Code de procédure pénale",
 "Appel"
 ],
-"sujets_cle": "b39718103a2e66a68728c5f8fd"
+"sujets_cle": "b39718103a2e66a68728c5f8fd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1561,7 +1591,9 @@
 "Appel",
 "Menaces"
 ],
-"sujets_cle": "b39718103a683e6ab24f938d31"
+"sujets_cle": "b39718103a683e6ab24f938d31",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1676,7 +1708,9 @@
 "Sentence – conduite dangereuse",
 "Sentence – délit de fuite"
 ],
-"sujets_cle": "b39718103a630a2b0c1dbc022c"
+"sujets_cle": "b39718103a630a2b0c1dbc022c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1702,10 +1736,28 @@
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Charte 9 (détention arbitraire, motifs)",
 "Charte 24(2) (exclusion de la preuve)",
+"Facultés affaiblies (symptômes)",
 "Garde et contrôle",
+"Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a48a65ae2b9ad34bb"
+"sujets_cle": "b39718103a3715998b0e4c1cd2",
+"historique": [
+{
+"ref": "2010 QCCQ 9900",
+"titre": "Delisle c. R.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq9900/2010qccq9900.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCQ 9900",
+"titre": "Delisle c. R.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq9900/2010qccq9900.html"
+}
+],
+"contexte": "Droits et libertés — Charte canadienne — Remèdes constitutionnels — Application du par. 24(2) — Cadre de R. c. Grant retenu — Gravité de la conduite étatique appréciée — Atteinte aux droits évaluée — L’intérêt public commande-t-il l’utilisation de la preuve? — Contexte de garde et contrôle, moteur en marche — Échantillons d’haleine fiables — Administration de la justice préservée — Preuve admise |"
 },
 {
 "col": "decisions",
@@ -1871,7 +1923,9 @@
 "Fraude",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a72f6b2b69300b381"
+"sujets_cle": "b39718103a72f6b2b69300b381",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1900,7 +1954,9 @@
 "Sursis",
 "Sentence – production de stupéfiants"
 ],
-"sujets_cle": "b39718103af4f165db81399e93"
+"sujets_cle": "b39718103af4f165db81399e93",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1926,7 +1982,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ab03d5ea1f8ff249e"
+"sujets_cle": "b39718103ab03d5ea1f8ff249e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1954,7 +2012,9 @@
 "Remise",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a85dc918a8982ea14"
+"sujets_cle": "b39718103a85dc918a8982ea14",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2116,7 +2176,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a03ce56b710ab532a"
+"sujets_cle": "b39718103a03ce56b710ab532a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2232,7 +2294,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a5037e7b21f62d71a"
+"sujets_cle": "b39718103a5037e7b21f62d71a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2257,7 +2321,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aa01b2397700819ca"
+"sujets_cle": "b39718103aa01b2397700819ca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2282,7 +2348,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae751555bbb56c84b"
+"sujets_cle": "b39718103ae751555bbb56c84b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2308,7 +2376,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103aaae22a04a7b1804a"
+"sujets_cle": "b39718103aaae22a04a7b1804a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2334,7 +2404,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103a896c109de84ae6f2"
+"sujets_cle": "b39718103a896c109de84ae6f2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2359,7 +2431,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3446481aaadff8f5"
+"sujets_cle": "b39718103a3446481aaadff8f5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2384,7 +2458,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aeff33486b531774a"
+"sujets_cle": "b39718103aeff33486b531774a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2414,7 +2490,9 @@
 "Conduite durant interdiction",
 "Appel"
 ],
-"sujets_cle": "b39718103a3d41361a1ccbe402"
+"sujets_cle": "b39718103a3d41361a1ccbe402",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2442,7 +2520,9 @@
 "Voir-dire",
 "Appel"
 ],
-"sujets_cle": "b39718103a7be4225890a63624"
+"sujets_cle": "b39718103a7be4225890a63624",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2576,7 +2656,9 @@
 "Remise",
 "Drogue"
 ],
-"sujets_cle": "b39718103a896bcb464ef9dc37"
+"sujets_cle": "b39718103a896bcb464ef9dc37",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2602,7 +2684,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af6a1529344a2a774"
+"sujets_cle": "b39718103af6a1529344a2a774",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2630,7 +2714,9 @@
 "Jury",
 "Diligence raisonnable"
 ],
-"sujets_cle": "b39718103a581db6445d1d8c0d"
+"sujets_cle": "b39718103a581db6445d1d8c0d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2713,7 +2799,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103ae5a70ba15b8e2f5b"
+"sujets_cle": "b39718103ae5a70ba15b8e2f5b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2738,7 +2826,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103adeef56c4d0dbb9b6"
+"sujets_cle": "b39718103adeef56c4d0dbb9b6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2763,7 +2853,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5388f0c52cb9d5f1"
+"sujets_cle": "b39718103a5388f0c52cb9d5f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2792,7 +2884,9 @@
 "Violence conjugale",
 "Harcèlement criminel"
 ],
-"sujets_cle": "b39718103ada647f029665be22"
+"sujets_cle": "b39718103ada647f029665be22",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2818,7 +2912,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103accaf187cdcc07427"
+"sujets_cle": "b39718103accaf187cdcc07427",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2846,7 +2942,9 @@
 "Légitime défense",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103aa395138555b9ee50"
+"sujets_cle": "b39718103aa395138555b9ee50",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2931,7 +3029,9 @@
 "Appel",
 "Apparence de droit"
 ],
-"sujets_cle": "b39718103ac1182bdf9167dcce"
+"sujets_cle": "b39718103ac1182bdf9167dcce",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2959,7 +3059,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a94973482958156a9"
+"sujets_cle": "b39718103a94973482958156a9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2991,7 +3093,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ab39a1368b8e82900"
+"sujets_cle": "b39718103ab39a1368b8e82900",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3079,7 +3183,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a1b19a6e2aa0b7e77"
+"sujets_cle": "b39718103a1b19a6e2aa0b7e77",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3108,7 +3214,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aeb4ae9acfe5fa97e"
+"sujets_cle": "b39718103aeb4ae9acfe5fa97e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3136,7 +3244,9 @@
 "Peine (principes)",
 "Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103af81e86299c486c56"
+"sujets_cle": "b39718103af81e86299c486c56",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3166,7 +3276,9 @@
 "Jury",
 "Vol"
 ],
-"sujets_cle": "b39718103a8d7b9afdcbfbaf02"
+"sujets_cle": "b39718103a8d7b9afdcbfbaf02",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3195,7 +3307,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103acb3d008fb0aff492"
+"sujets_cle": "b39718103acb3d008fb0aff492",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3340,7 +3454,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103af5bd9a4f7ec87722"
+"sujets_cle": "b39718103af5bd9a4f7ec87722",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3367,7 +3483,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a31314794454ac01b"
+"sujets_cle": "b39718103a31314794454ac01b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3778,10 +3896,28 @@
 "sujets": [
 "Appel",
 "Jury",
+"Entrave",
+"Langue du procès (530)",
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a7ea8154051f72aa8"
+"sujets_cle": "b39718103a4630b260f62c6b96",
+"historique": [
+{
+"ref": "2007 QCCA 1301",
+"titre": "Denver-Lambert c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2007/2007qcca1301/2007qcca1301.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2007 QCCA 1301",
+"titre": "Denver-Lambert c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2007/2007qcca1301/2007qcca1301.html"
+}
+],
+"contexte": "Droits et libertés — Droits linguistiques — Procès en anglais, art. 530(4) C.cr. — Fardeau incombant au ministère public pour justifier le rejet d’une demande tardive — Inconvénients supplémentaires non démontrés — Le juge pouvait‑il rejeter la demande en l’absence de preuve d’entrave concrète? — Beaulac appliqué, caractère réparateur confirmé — Demande tardive avant la formation du jury — Appel a"
 },
 {
 "col": "decisions",
@@ -3812,7 +3948,7 @@
 "Homicide / meurtre",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a62c68c252e19413b",
+"sujets_cle": "b39718103a832a597e777ba006",
 "suites": [
 {
 "ref": "2013 CSC 20",
@@ -3825,7 +3961,22 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2016/2016qcca760/2016qcca760.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Meurtre au premier degré — Participation criminelle — Code criminel, art. 21(2) — Code criminel, art. 231(5) — La condamnation pour meurtre au premier degré peut-elle reposer sur le par. 231(5) et le par. 21(2) ? — Question soulevée par la nature des accusations — Verdict de culpabilité annulé, Nouveau procès ordonné | Procédure — Exposé au jury — Direct — Infractions criminelles et réglementaires — Appels criminels — Demande de nouveau procès — Verdicts de meurtre au premier degré et d’homicide involontaire coupable — Nécessité d’une mise en garde de type Vetrovec? — Pertinence du témoignage du complice appréciée — Directive non requise selon le contexte — Présomption d’observance des directives du juge — R. c. Corbett citée — Appel rejeté | Preuve"
+"contexte": "Infractions criminelles et réglementaires — Appel criminel — Meurtre au premier degré — Complicité — Directives erronées sur la prévisibilité — Le jury pouvait-il être correctement dirigé sur le par. 21(2) C.cr. et l’art. 231(5)? — R. c. Logan appliqué — Sous-al. 686(1)b)(iii) C.cr. discuté — Verdicts cassés — Nouveau procès ordonné | Infractions criminelles et réglementaires — Participation crimi — Infractions criminelles et réglementaires — Meurtre au premier degré — Participation criminelle — Code criminel, art. 21(2) — Code criminel, art. 231(5) — La condamnation pour meurtre au premier degré peut-elle reposer sur le par. 231(5) et le par. 21(2) ? — Question soulevée par la nature des accusations — Verdict de culpabilité annulé, Nouveau procès ordonné | Procédure — Exposé au jury — Direct — Infractions criminelles et réglementaires — Appels criminels — Demande de nouveau procès — Verdicts de meurtre au premier degré et d’homicide involontaire coupable — Nécessité d’une mise en garde de type Vetrovec? — Pertinence du témoignage du complice appréciée — Directive non requise selon le contexte — Présomption d’observance des directives du juge — R. c. Corbett citée — Appel rejeté | ",
+"historique": [
+{
+"ref": "2007 QCCA 1291",
+"titre": "Lévesque c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2007/2007qcca1291/2007qcca1291.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2007 QCCA 1291",
+"titre": "Lévesque c. R.",
+"url": "https://www.canlii.org/fr/qc/qcca/doc/2007/2007qcca1291/2007qcca1291.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3851,7 +4002,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a93738256ed4d1777"
+"sujets_cle": "b39718103a93738256ed4d1777",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3929,7 +4082,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa6d809ee8b3b89f1"
+"sujets_cle": "b39718103aa6d809ee8b3b89f1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3956,7 +4111,9 @@
 "Consentement",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a7242e23ef53f1b0e"
+"sujets_cle": "b39718103a7242e23ef53f1b0e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3982,7 +4139,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a9e3538568e0e62e1"
+"sujets_cle": "b39718103a9e3538568e0e62e1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4042,7 +4201,9 @@
 "Peine (principes)",
 "Sentence – trafic de stupéfiants"
 ],
-"sujets_cle": "b39718103a40ccdb3f66278b15"
+"sujets_cle": "b39718103a40ccdb3f66278b15",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4068,7 +4229,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a48e282eae68c73d7"
+"sujets_cle": "b39718103a48e282eae68c73d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4334,7 +4497,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103aacc5258f5e74b698"
+"sujets_cle": "b39718103aacc5258f5e74b698",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4362,7 +4527,9 @@
 "Introduction par effraction",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a402c929afb56d933"
+"sujets_cle": "b39718103a402c929afb56d933",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4388,7 +4555,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103ab6ada9b8c6bd08ca"
+"sujets_cle": "b39718103ab6ada9b8c6bd08ca",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4413,7 +4582,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5129dbb9575ff99e"
+"sujets_cle": "b39718103a5129dbb9575ff99e",
+"historique": [],
+"historique_v": 2
 }
 ]
 }
