@@ -3,6 +3,34 @@
 "items": [
 {
 "col": "decisions",
+"titre": "R. v. Osman",
+"reference": "2026 ONCA 972",
+"tribunal": "Cour d'appel de l'Ontario",
+"date": "2026-12-29",
+"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : first degree murder; conviction appeal focused on first degree murder; appellant did not challenge murder finding.",
+"url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca972/2026onca972.html",
+"source": "CanLII",
+"hors_qc": true,
+"id": "decisions:2026 ONCA 972",
+"trouve_le": "2026-12-30",
+"historique": [],
+"historique_v": 2,
+"source_resume": "Criminal and statutory offences — Appeals — First degree murder — Conviction appeal focused on first degree murder — Appellant did not challenge murder finding — Crown theory of murder while unlawfully confining under Criminal Code, s. 231(5)(e) — Trial judge found guilt as charged — Appeal dismissed | Criminal and statutory offences — Homicide — Criminal Code, s. 231(5)(e) — Whether unlawful confinement was distinct from the act causing death — Principle that underlying offence cannot be “consumed in the very act of killing” (R. v. Sundman, R. v. Pritchard) — Multiple restraints and circumstances supported confinement distinct from neck ligature — Appeal dismissed | Evidence — Circumstantial evidence — Alternative reasonable possibilities — Whether victim was alive when tied up and unlawfully confined — Trial judge relied on subcutaneous hemorrhaging at wrists, absence of defensive injuries, and pathologist evidence on hyoid fracture — Speculative “mistaken belief” theory rejected applying R. v. Villaroman — Appeal dismissed | Procedure — Appeals — Issues not raised at trial — Whether trial judge could be faulted for not addressing a scenario not advanced at trial — Alternative theory not put by trial counsel — Appellate deference to factual findings and record-based review applied — No basis to interfere with findings — Appeal dismissed",
+"questions": "",
+"resultat": "",
+"dispositions": "",
+"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : first degree murder; conviction appeal focused on first degree murder; appellant did not challenge murder finding.",
+"motifs": "Jurisprudence appliquée : R. v. Pritchard); R. v. Villaroman.",
+"domaine": "criminel",
+"route": false,
+"sujets": [
+"Homicide / meurtre",
+"Appel"
+],
+"sujets_cle": "b39718103aab6e6e2b68486a34"
+},
+{
+"col": "decisions",
 "titre": "Marcil c. R.",
 "reference": "2026 QCCQ 7947",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",

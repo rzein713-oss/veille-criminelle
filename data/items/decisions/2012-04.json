@@ -54,7 +54,9 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a04c8d64c5fceb537"
+"sujets_cle": "b39718103a04c8d64c5fceb537",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -248,7 +250,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103a25987047d55de7eb"
+"sujets_cle": "b39718103a25987047d55de7eb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -278,7 +282,9 @@
 "Vol",
 "Fraude"
 ],
-"sujets_cle": "b39718103aaaced0afb7336e1d"
+"sujets_cle": "b39718103aaaced0afb7336e1d",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -304,7 +310,9 @@
 "Identification",
 "Voir-dire"
 ],
-"sujets_cle": "b39718103afc8153774699f5a9"
+"sujets_cle": "b39718103afc8153774699f5a9",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -497,7 +505,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103a5213314613cb5f8e"
+"sujets_cle": "b39718103a5213314613cb5f8e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -530,7 +540,9 @@
 "Suggestion commune (Anthony-Cook)",
 "Sentence – possession de stupéfiants"
 ],
-"sujets_cle": "b39718103ac30ca026a8593d25"
+"sujets_cle": "b39718103ac30ca026a8593d25",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -559,7 +571,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a3ffd9aa17d33b619"
+"sujets_cle": "b39718103a3ffd9aa17d33b619",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -590,7 +604,9 @@
 "Autrefois acquit / convict, Kienapple",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103af91921da8599c9a6"
+"sujets_cle": "b39718103af91921da8599c9a6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -618,7 +634,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103adbdd9b67b3146279"
+"sujets_cle": "b39718103adbdd9b67b3146279",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -727,7 +745,9 @@
 "Violence conjugale",
 "Vol"
 ],
-"sujets_cle": "b39718103ae2b60ce9314b9892"
+"sujets_cle": "b39718103ae2b60ce9314b9892",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -753,7 +773,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a49bdf4af2d9c27dd"
+"sujets_cle": "b39718103a49bdf4af2d9c27dd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -779,7 +801,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a52f6393cb0c4021f"
+"sujets_cle": "b39718103a52f6393cb0c4021f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -810,7 +834,23 @@
 "Échantillons d'haleine",
 "Appel"
 ],
-"sujets_cle": "b39718103a140240d5f0cef75b"
+"sujets_cle": "b39718103a216d68a5ef9931a5",
+"historique": [
+{
+"ref": "2010 QCCQ 9900",
+"titre": "Delisle c. R.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq9900/2010qccq9900.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 QCCQ 9900",
+"titre": "Delisle c. R.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2010/2010qccq9900/2010qccq9900.html"
+}
+],
+"contexte": "Droits et libertés — Charte canadienne — Remèdes constitutionnels — Application du par. 24(2) — Cadre de R. c. Grant retenu — Gravité de la conduite étatique appréciée — Atteinte aux droits évaluée — L’intérêt public commande-t-il l’utilisation de la preuve? — Contexte de garde et contrôle, moteur en marche — Échantillons d’haleine fiables — Administration de la justice préservée — Preuve admise |"
 },
 {
 "col": "decisions",
@@ -906,7 +946,9 @@
 "url": "https://www.canlii.org/en/qc/qcca/doc/2015/2015qcca1109/2015qcca1109.html"
 }
 ],
-"contexte": "Procedure — Trial fairness — Judicial conduct — Reasonable apprehension of bias — Whether judge’s interventions impeded defence or conveyed disbelief — Context and cumulative effect assessed under R. v. S. (R.D.) and R. v. Valley — Management of cross‑examination and trial process reviewed — Detailed written reasons negate bias — Fairness preserved — Appeal dismissed | Evidence — Child witnesses —"
+"contexte": "Procedure — Trial fairness — Judicial conduct — Reasonable apprehension of bias — Whether judge’s interventions impeded defence or conveyed disbelief — Context and cumulative effect assessed under R. v. S. (R.D.) and R. v. Valley — Management of cross‑examination and trial process reviewed — Detailed written reasons negate bias — Fairness preserved — Appeal dismissed | Evidence — Child witnesses —",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -931,7 +973,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acd6a44caf43a5da0"
+"sujets_cle": "b39718103acd6a44caf43a5da0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1018,7 +1062,9 @@
 "Appel",
 "Consentement"
 ],
-"sujets_cle": "b39718103a1c97bf530f7172cf"
+"sujets_cle": "b39718103a1c97bf530f7172cf",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1107,7 +1153,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a149b6f84da6c88a4"
+"sujets_cle": "b39718103a149b6f84da6c88a4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1132,7 +1180,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5b00de86969e029a"
+"sujets_cle": "b39718103a5b00de86969e029a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1190,7 +1240,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5a2bdfde5614a926"
+"sujets_cle": "b39718103a5a2bdfde5614a926",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1498,7 +1550,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103a333d19ebf9844ff2"
+"sujets_cle": "b39718103a333d19ebf9844ff2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1527,7 +1581,9 @@
 "Appel",
 "Voies de fait"
 ],
-"sujets_cle": "b39718103ab5b6aedb5e8cbe9e"
+"sujets_cle": "b39718103ab5b6aedb5e8cbe9e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1552,7 +1608,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2a7739813b098ebe"
+"sujets_cle": "b39718103a2a7739813b098ebe",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1582,7 +1640,9 @@
 "Absolution",
 "Sentence – production de stupéfiants"
 ],
-"sujets_cle": "b39718103a6bb9a1c7377c7a88"
+"sujets_cle": "b39718103a6bb9a1c7377c7a88",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1839,7 +1899,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a2a284c6d80ba89c1"
+"sujets_cle": "b39718103a2a284c6d80ba89c1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1865,7 +1927,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103aa820d9098a6045bc"
+"sujets_cle": "b39718103aa820d9098a6045bc",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1893,7 +1957,9 @@
 "Remise",
 "Récusation"
 ],
-"sujets_cle": "b39718103a87c10c5ffe34fa62"
+"sujets_cle": "b39718103a87c10c5ffe34fa62",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1918,7 +1984,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae88f3d1143868142"
+"sujets_cle": "b39718103ae88f3d1143868142",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1944,7 +2012,9 @@
 "Enquête caution",
 "Appel"
 ],
-"sujets_cle": "b39718103ab1bd675a34af226c"
+"sujets_cle": "b39718103ab1bd675a34af226c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -1970,7 +2040,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a7500ecdc07e2b797"
+"sujets_cle": "b39718103a7500ecdc07e2b797",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2051,7 +2123,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a4df0b5638a0d1e0e"
+"sujets_cle": "b39718103a4df0b5638a0d1e0e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2078,7 +2152,9 @@
 "Appel",
 "Arrêt des procédures"
 ],
-"sujets_cle": "b39718103a2ca42e4d239acb5e"
+"sujets_cle": "b39718103a2ca42e4d239acb5e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2217,7 +2293,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ab7a3bf4643f1221c"
+"sujets_cle": "b39718103ab7a3bf4643f1221c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2243,7 +2321,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a63746cd068e3e9c4"
+"sujets_cle": "b39718103a63746cd068e3e9c4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2273,7 +2353,9 @@
 "Peine (principes)",
 "Suggestion commune (Anthony-Cook)"
 ],
-"sujets_cle": "b39718103a0ca734fc9143478a"
+"sujets_cle": "b39718103a0ca734fc9143478a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2298,7 +2380,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ad212d4fc9cc36bef"
+"sujets_cle": "b39718103ad212d4fc9cc36bef",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2383,7 +2467,9 @@
 "Peine (principes)",
 "Sentence – facultés affaiblies"
 ],
-"sujets_cle": "b39718103a8afebbd33bcaa3b4"
+"sujets_cle": "b39718103a8afebbd33bcaa3b4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2409,7 +2495,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ae4cf998046af4ef1"
+"sujets_cle": "b39718103ae4cf998046af4ef1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2524,7 +2612,9 @@
 "Peine (principes)",
 "Absolution"
 ],
-"sujets_cle": "b39718103a0993a55be21b24c8"
+"sujets_cle": "b39718103a0993a55be21b24c8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2551,7 +2641,9 @@
 "Écoute électronique",
 "Appel"
 ],
-"sujets_cle": "b39718103a894c74f686092ca5"
+"sujets_cle": "b39718103a894c74f686092ca5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2694,7 +2786,9 @@
 "Peine (principes)",
 "Sursis"
 ],
-"sujets_cle": "b39718103a1d10626b8897263f"
+"sujets_cle": "b39718103a1d10626b8897263f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2719,7 +2813,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acbee62ca954219ab"
+"sujets_cle": "b39718103acbee62ca954219ab",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2747,7 +2843,9 @@
 "Drogue",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa7b236c322d38ef0"
+"sujets_cle": "b39718103aa7b236c322d38ef0",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2772,7 +2870,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103aea4277ab9df34321"
+"sujets_cle": "b39718103aea4277ab9df34321",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -2800,7 +2900,9 @@
 "Agression sexuelle",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103af0daa053dbfb425c"
+"sujets_cle": "b39718103af0daa053dbfb425c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3044,7 +3146,9 @@
 "Preuve vidéo et numérique",
 "Appel"
 ],
-"sujets_cle": "b39718103a8c4368b5b7cfd935"
+"sujets_cle": "b39718103a8c4368b5b7cfd935",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3072,7 +3176,9 @@
 "Appel",
 "Amnésie / blackout / GHB"
 ],
-"sujets_cle": "b39718103aa540c29ee14e0c04"
+"sujets_cle": "b39718103aa540c29ee14e0c04",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3098,7 +3204,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a021515b918152630"
+"sujets_cle": "b39718103a021515b918152630",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3153,7 +3261,9 @@
 "Drogue",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103acaa19398d3b0e293"
+"sujets_cle": "b39718103acaa19398d3b0e293",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3296,7 +3406,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103af83e533d3030a614"
+"sujets_cle": "b39718103af83e533d3030a614",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3332,7 +3444,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2012/2012qcca2223/2012qcca2223.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Peines — Santé mentale et proportionnalité — Maladie mentale atténuante, poids réduit à la dissuasion — Le juge pouvait-il privilégier réadaptation et traitement plutôt que dénonciation? — Références à R. v. Peters, R. v. Tremblay, R. v. Belcourt, R. v. Edmunds — Principe de proportionnalité, art. 718.1 C.cr. — Permission accordée, Appel rejeté | Infract"
+"contexte": "Infractions criminelles et réglementaires — Peines — Santé mentale et proportionnalité — Maladie mentale atténuante, poids réduit à la dissuasion — Le juge pouvait-il privilégier réadaptation et traitement plutôt que dénonciation? — Références à R. v. Peters, R. v. Tremblay, R. v. Belcourt, R. v. Edmunds — Principe de proportionnalité, art. 718.1 C.cr. — Permission accordée, Appel rejeté | Infract",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3355,7 +3469,9 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [],
-"sujets_cle": "b39718103a6f8e4fba327bb885"
+"sujets_cle": "b39718103a6f8e4fba327bb885",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3382,7 +3498,9 @@
 "Voies de fait",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103ac5de0e1273c90a28"
+"sujets_cle": "b39718103ac5de0e1273c90a28",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3498,7 +3616,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a668bc7affbba3d14"
+"sujets_cle": "b39718103a668bc7affbba3d14",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3521,10 +3641,12 @@
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Expert",
 "Appel",
-"Plaidoyers"
+"Plaidoyers",
+"Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103ab76e560fca1e2004",
+"sujets_cle": "b39718103a31a2c34c52e10351",
 "suites": [
 {
 "ref": "2013 CSC 54",
@@ -3532,7 +3654,22 @@
 "url": "https://www.canlii.org/fr/ca/csc/doc/2013/2013csc54/2013csc54.html"
 }
 ],
-"contexte": "Infractions criminelles et réglementaires — Droit criminel — Appels — Plaidoyer de culpabilité à plusieurs chefs — Condamnations antérieures contestées — Appelant déclaré inapte à subir un procès — Demande de faire casser des condamnations après déclaration d’inaptitude — Pourvoi rejeté | Procédure — Appels — Prorogation de délai — Requête en prorogation pour en appeler des condamnations — La Cour"
+"contexte": "Criminal and statutory offences — Fitness to stand trial — Mental disorder — Definition in s. 2 Criminal Code — Whether accused can understand proceedings, consequences, and communicate with counsel — Expert evidence of moderate intellectual deficiency assessed — Ability to conduct defence in a meaningful way considered — Presumption rebutted on balance of probabilities — Accused declared unfit to — Infractions criminelles et réglementaires — Droit criminel — Appels — Plaidoyer de culpabilité à plusieurs chefs — Condamnations antérieures contestées — Appelant déclaré inapte à subir un procès — Demande de faire casser des condamnations après déclaration d’inaptitude — Pourvoi rejeté | Procédure — Appels — Prorogation de délai — Requête en prorogation pour en appeler des condamnations — La Cour",
+"historique": [
+{
+"ref": "2011 QCCQ 3086",
+"titre": "R. c. R.L.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq3086/2011qccq3086.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCQ 3086",
+"titre": "R. c. R.L.",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq3086/2011qccq3086.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3562,7 +3699,9 @@
 "Voies de fait",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103a5cc0f3abbc15854f"
+"sujets_cle": "b39718103a5cc0f3abbc15854f",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3587,7 +3726,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103abffbc45b13c90a15"
+"sujets_cle": "b39718103abffbc45b13c90a15",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3616,7 +3757,9 @@
 "Jury",
 "Homicide / meurtre"
 ],
-"sujets_cle": "b39718103a43b7aac7782e66c8"
+"sujets_cle": "b39718103a43b7aac7782e66c8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3645,7 +3788,9 @@
 "Appel",
 "LSJPA (adolescents)"
 ],
-"sujets_cle": "b39718103a0fa4783c6e1ea64a"
+"sujets_cle": "b39718103a0fa4783c6e1ea64a",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3673,7 +3818,9 @@
 "Consentement",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a70e5bda6bfa668d6"
+"sujets_cle": "b39718103a70e5bda6bfa668d6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3819,11 +3966,28 @@
 "route": true,
 "sujets": [
 "Conduite dangereuse",
+"Causant la mort",
 "Crédibilité (W.(D.))",
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103ae250750e8b7b4394"
+"sujets_cle": "b39718103a42d33078a2ad75ae",
+"historique": [
+{
+"ref": "2011 QCCQ 82",
+"titre": "R. c. Landry",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq82/2011qccq82.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2011 QCCQ 82",
+"titre": "R. c. Landry",
+"url": "https://www.canlii.org/fr/qc/qccq/doc/2011/2011qccq82/2011qccq82.html"
+}
+],
+"contexte": "Infractions criminelles et réglementaires — Conduite dangereuse — Conduite d’un véhicule à moteur causant la mort — Code criminel, art. 249(1), 249(4) — La conduite était-elle dangereuse eu égard aux circonstances? — Franchissement d’un feu rouge établi — Poids du véhicule lourd et risque accru — Témoignages concordants et reconstitution — Distinction avec simple inattention — Culpabilité retenue "
 },
 {
 "col": "decisions",
@@ -3850,7 +4014,9 @@
 "Appel",
 "Jury"
 ],
-"sujets_cle": "b39718103abc6fb2520afb7879"
+"sujets_cle": "b39718103abc6fb2520afb7879",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3881,7 +4047,9 @@
 "Drogue",
 "Possession"
 ],
-"sujets_cle": "b39718103af3863d1e4c34b78e"
+"sujets_cle": "b39718103af3863d1e4c34b78e",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3907,7 +4075,9 @@
 "Appel",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a39a739080a850e6c"
+"sujets_cle": "b39718103a39a739080a850e6c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4042,7 +4212,9 @@
 "Consentement",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103acaa137f30d1c9602"
+"sujets_cle": "b39718103acaa137f30d1c9602",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4189,7 +4361,9 @@
 "Appel",
 "Remise"
 ],
-"sujets_cle": "b39718103acc8a963e07b4666b"
+"sujets_cle": "b39718103acc8a963e07b4666b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4217,7 +4391,9 @@
 "Menaces",
 "Introduction par effraction"
 ],
-"sujets_cle": "b39718103a6d55ffd9338563de"
+"sujets_cle": "b39718103a6d55ffd9338563de",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4245,7 +4421,9 @@
 "LSJPA (adolescents)",
 "Drogue"
 ],
-"sujets_cle": "b39718103a0f17f6c9d6c38709"
+"sujets_cle": "b39718103a0f17f6c9d6c38709",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

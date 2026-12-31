@@ -1,13 +1,13 @@
 {
- "mis_a_jour": "2026-12-30T17:56+00:00",
- "total": 41904,
+ "mis_a_jour": "2026-12-31T02:42+00:00",
+ "total": 41912,
  "comptes": {
-  "decisions-criminel": 38177,
+  "presse-criminel": 629,
+  "presse-penal": 46,
+  "decisions-criminel": 38178,
   "decisions-penal": 3019,
   "juridique-criminel": 36,
-  "juridique-penal": 4,
-  "presse-criminel": 622,
-  "presse-penal": 46
+  "juridique-penal": 4
  },
  "mois": {
   "decisions": [
@@ -376,6 +376,12 @@
   "1999"
  ],
  "annees": {
+  "presse": {
+   "2026": [
+    "2026-12",
+    "2026-11"
+   ]
+  },
   "decisions": {
    "2026": [
     "2026-12",
@@ -766,12 +772,6 @@
    ]
   },
   "juridique": {
-   "2026": [
-    "2026-12",
-    "2026-11"
-   ]
-  },
-  "presse": {
    "2026": [
     "2026-12",
     "2026-11"
