@@ -24,8 +24,8 @@ DEBUT = os.environ.get("RATTRAPAGE_DEBUT", "1877-01-01")
 BUDGET = int(os.environ.get("RATTRAPAGE_BUDGET", "3500"))
 PART_HISTORIQUE = 0.2  # part du budget réservée à l'historique judiciaire des décisions d'appel
 DBS = collect.API_DBS + [(d, c) for d, c, _ in collect.AUTRES_DBS]
-# les cours d'appel des autres provinces : quelques années seulement (depuis l'arrêt Jordan, 2016)
-AUTRES_DEBUT = os.environ.get("RATTRAPAGE_AUTRES_DEBUT", "2016-01-01")
+# les cours d'appel des autres provinces : tout l'historique disponible sur CanLII, comme le Québec (après lui)
+AUTRES_DEBUT = os.environ.get("RATTRAPAGE_AUTRES_DEBUT", DEBUT)
 log = collect.log
 
 
