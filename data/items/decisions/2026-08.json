@@ -2133,18 +2133,18 @@
 "reference": "2026 QCCQ 3964",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-12",
-"resume": "La Cour du Québec se prononce en matière de plaidoyer de culpabilité (tabac de contrebande). Éléments de contexte : représentations sur sentence; pouvoir discrétionnaire du juge; ressources institutionnelles limitées.",
+"resume": "Dans le cadre de poursuites relatives à du tabac de contrebande intentées par l'Agence du revenu du Québec, M. Favreau a enregistré un plaidoyer de culpabilité. Lors des représentations sur la sentence, il a déposé une requête en arrêt des procédures fondée sur l'article 24(1) de la Charte canadienne des droits et libertés, invoquant un manquement à la divulgation de la preuve. La poursuite a alors demandé le rejet sommaire de cette requête.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3964/2026qccq3964.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3964",
 "trouve_le": "2026-08-12",
 "source_resume": "Infractions criminelles et réglementaires — Requête en arrêt des procédures — Plaidoyer de culpabilité — Tabac de contrebande — Représentations sur sentence — Arrêt des procédures fondé sur l’art. 24(1) de la Charte — La requête en arrêt des procédures pouvait-elle être accueillie malgré le plaidoyer? — Rejet sommaire accueilli, Requête du défendeur rejetée | Procédure — Requêtes préliminaires — Rejet sommaire — R. c. Cody — Pouvoir discrétionnaire du juge — Procédure frivole, aucune chance raisonnable de succès — Le Tribunal devait-il refuser d’entendre la requête préliminaire? — Ressources institutionnelles limitées — Rejet sommaire confirmé | Droits et libertés — Divulgation de la preuve — Fruits de l’enquête — R. c. Stinchcombe — R. c. Gubbins — Dossiers carcéraux, dossiers médicaux — La poursuite devait-elle divulguer des dossiers non liés à l’enquête policière? — Absence de contrôle de la poursuite sur ces documents alléguée — Manquement à la divulgation écarté | Constitution — Charte canadienne des droits et libertés — Art. 24(1) — Défense pleine et entière — Rose — Mills — Droit applicable avant le verdict de culpabilité — Le défendeur peut-il invoquer une défense pleine et entière après avoir plaidé coupable? — Étape des représentations sur sentence retenue — Arrêt des procédures refusé | Procédure — Avocat d’office — Art. 672.24 C.cr. — Aptitude à subir son procès — Application en matière réglementaire — Doute sur l’aptitude non établi — Le Tribunal pouvait-il…",
-"questions": "La requête en arrêt des procédures pouvait-elle être accueillie malgré le plaidoyer? Le Tribunal devait-il refuser d’entendre la requête préliminaire? La poursuite devait-elle divulguer des dossiers non liés à l’enquête policière? Le défendeur peut-il invoquer une défense pleine et entière après avoir plaidé coupable?",
-"resultat": "Requête en arrêt des procédures; Arrêt des procédures fondé sur l’art. 24(1) de la Charte; Rejet sommaire accueilli; Requête du défendeur rejetée; Rejet sommaire confirmé; Arrêt des procédures refusé",
+"questions": "La requête en arrêt des procédures de M. Favreau fondée sur l'article 24(1) de la Charte pouvait-elle être accueillie après un plaidoyer de culpabilité? La poursuite a-t-elle manqué à son obligation de divulguer la preuve à l'égard de dossiers non liés à l'enquête? Le Tribunal devait-il rejeter sommairement la requête préliminaire du défendeur?",
+"resultat": "La requête en rejet sommaire présentée par la poursuite est accueillie et la requête en arrêt des procédures de M. Favreau est rejetée.",
 "dispositions": "Charte canadienne des droits et libertés; Art. 24(1); Art. 672.24 C.cr",
-"faits": "La Cour du Québec se prononce en matière de plaidoyer de culpabilité (tabac de contrebande). Éléments de contexte : représentations sur sentence; pouvoir discrétionnaire du juge; ressources institutionnelles limitées.",
-"motifs": "Procédure frivole, aucune chance raisonnable de succès. Absence de contrôle de la poursuite sur ces documents alléguée. Manquement à la divulgation écarté. Étape des représentations sur sentence retenue. Jurisprudence appliquée : R. c. Cody; R. c. Stinchcombe; R. c. Gubbins.",
+"faits": "Dans le cadre de poursuites relatives à du tabac de contrebande intentées par l'Agence du revenu du Québec, M. Favreau a enregistré un plaidoyer de culpabilité. Lors des représentations sur la sentence, il a déposé une requête en arrêt des procédures fondée sur l'article 24(1) de la Charte canadienne des droits et libertés, invoquant un manquement à la divulgation de la preuve. La poursuite a alors demandé le rejet sommaire de cette requête.",
+"motifs": "Le Tribunal conclut que la requête en arrêt des procédures est frivole et n'a aucune chance raisonnable de succès, justifiant son rejet sommaire en vertu des principes développés dans l'arrêt R. c. Cody. Conformément aux enseignements des arrêts Stinchcombe et Gubbins, le manquement à la divulgation de la preuve est écarté puisque la poursuite n'a pas le contrôle sur les dossiers carcéraux et médicaux non liés à l'enquête policière. De plus, l'application du droit à une défense pleine et entière s'évalue avant le verdict et ne permet pas d'accorder un arrêt des procédures à l'étape des représentations sur la peine en vertu des arrêts Rose et Mills.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2154,7 +2154,14 @@
 "Plaidoyers",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aa5dda7e8d13eb3d8"
+"sujets_cle": "b39718103a7107abeac7610449",
+"en": {
+"questions": "Could Mr. Favreau's application for a stay of proceedings under s. 24(1) of the Charter be granted following a guilty plea? Did the prosecution fail in its disclosure obligations regarding records unrelated to the police investigation? Was the Court required to summarily dismiss the defendant's preliminary application?",
+"faits": "In the context of prosecution proceedings brought by the Agence du revenu du Québec concerning contraband tobacco, Mr. Favreau entered a guilty plea. At the sentencing stage, he filed an application for a stay of proceedings under s. 24(1) of the Canadian Charter of Rights and Freedoms, alleging a failure to disclose evidence. The prosecution then requested the summary dismissal of this application.",
+"motifs": "The Court concludes that the application for a stay of proceedings is frivolous and has no reasonable prospect of success, justifying its summary dismissal pursuant to R. v. Cody. Relying on Stinchcombe and Gubbins, the non-disclosure claim is rejected because the prosecution lacked control over medical and institutional records unrelated to the police investigation. Furthermore, under Rose and Mills, the right to make full answer and defence applies prior to the verdict and does not warrant a stay of proceedings at the sentencing stage.",
+"resultat": "The prosecution's application for summary dismissal is granted, and Mr. Favreau's application for a stay of proceedings is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2162,18 +2169,18 @@
 "reference": "2026 QCCQ 3899",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-12",
-"resume": "La Cour du Québec se prononce en matière de preuve (confessions). Éléments de contexte : lacune sur les conditions de détention durant la nuit; atmosphère d’oppression, libre arbitre; déclaration jugée inadmissible, Déclaration inadmissible.",
+"resume": "Dans le cadre d'un voir-dire portant sur l'admissibilité de confessions attribuées à M. Angutigirk, la poursuite n'a pas produit les déclarations écrites. De plus, des lacunes entourent la preuve de ses conditions de détention durant la nuit et l'interrogatoire n'a pas été enregistré électroniquement, malgré la disponibilité d'équipements et de caméras corporelles.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3899/2026qccq3899.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3899",
 "trouve_le": "2026-08-12",
 "source_resume": "Preuve — Confessions — Voir-dire — Fardeau de la poursuite — Caractère volontaire hors de tout doute raisonnable — Lacune sur les conditions de détention durant la nuit — Atmosphère d’oppression, libre arbitre — R. c. Oickle cité — Déclaration jugée inadmissible, Déclaration inadmissible | Preuve — Confessions — Pièces au voir-dire — Déclarations écrites non produites — Évaluation impossible des questions, réponses et cohérence interne — Spontanéité et formulation des questions — Menaces, promesses et incitations — R. c. Stinchcombe cité — R. c. Stringer et R. c. Corneillier mentionnés — Déclaration inadmissible | Preuve — Confessions — Enregistrements électroniques — Interrogatoire non enregistré malgré équipement disponible — Caméra corporelle non utilisée — Analyse contextuelle de l’absence d’enregistrement — Bellemare c. R. appliqué — R. c. Oickle cité sur le ton et le langage corporel — Doute raisonnable en contexte cumulatif — Déclaration inadmissible",
-"questions": "",
-"resultat": "",
+"questions": "La poursuite s'est-elle acquittée de son fardeau de prouver hors de tout doute raisonnable le caractère libre et volontaire des déclarations faites par M. Angutigirk?",
+"resultat": "Les déclarations de M. Angutigirk sont déclarées inadmissibles.",
 "dispositions": "",
-"faits": "La Cour du Québec se prononce en matière de preuve (confessions). Éléments de contexte : lacune sur les conditions de détention durant la nuit; atmosphère d’oppression, libre arbitre; déclaration jugée inadmissible, Déclaration inadmissible.",
-"motifs": "Fardeau de la poursuite. Caractère volontaire hors de tout doute raisonnable. Analyse contextuelle de l’absence d’enregistrement. Doute raisonnable en contexte cumulatif. Jurisprudence appliquée : R. c. Oickle; R. c. Stinchcombe; R. c. Stringer et R. c. Corneillier mentionnés; Bellemare c. R. appliqué.",
+"faits": "Dans le cadre d'un voir-dire portant sur l'admissibilité de confessions attribuées à M. Angutigirk, la poursuite n'a pas produit les déclarations écrites. De plus, des lacunes entourent la preuve de ses conditions de détention durant la nuit et l'interrogatoire n'a pas été enregistré électroniquement, malgré la disponibilité d'équipements et de caméras corporelles.",
+"motifs": "S'appuyant sur les principes de l'arrêt R. c. Oickle et l'application de Bellemare c. R., le tribunal retient qu'il existe un doute raisonnable quant au caractère libre et volontaire des déclarations. La non-production des pièces écrites empêche toute évaluation adéquate de la spontanéité, des questions posées et de l'absence de menaces, promesses ou incitations, en contradiction avec R. c. Stinchcombe. De manière cumulative, le défaut d'enregistrement de l'interrogatoire et les incertitudes sur les conditions de détention créent une atmosphère d'oppression qui a compromis le libre arbitre de M. Angutigirk.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -2181,9 +2188,17 @@
 "Voir-dire",
 "Preuve vidéo et numérique",
 "Communication de la preuve (Stinchcombe)",
+"Drogue",
 "Menaces"
 ],
-"sujets_cle": "b39718103a01713cdd2c084a41"
+"sujets_cle": "b39718103aa0873cf0dea72f1f",
+"en": {
+"questions": "Did the Crown discharge its burden of proving beyond a reasonable doubt that the statements made by Mr. Angutigirk were free and voluntary?",
+"faits": "During a voir dire regarding the admissibility of confessions attributed to Mr. Angutigirk, the Crown failed to produce the written statements. Furthermore, there were evidentiary gaps concerning his overnight detention conditions, and the interrogation was not electronically recorded despite available equipment and body-worn cameras.",
+"motifs": "Relying on the principles in R. v. Oickle and the application of Bellemare v. R., the court held that there is a reasonable doubt regarding the voluntariness of the statements. The failure to produce written statements prevents any proper assessment of spontaneity, the nature of the questions asked, or the absence of threats, promises, or inducements pursuant to R. v. Stinchcombe. Cumulatively, the lack of electronic recording and the uncertainties surrounding detention conditions created an atmosphere of oppression that compromised Mr. Angutigirk's operating mind.",
+"resultat": "Mr. Angutigirk's statements are ruled inadmissible."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -2191,18 +2206,18 @@
 "reference": "2026 QCCQ 3645",
 "tribunal": "Cour du Québec – chambre criminelle et pénale",
 "date": "2026-08-12",
-"resume": "La Cour du Québec se prononce en matière d’interprétation législative (portée du « remisage »). Éléments de contexte : distinction saisie et remisage examinée; caslake, Nolet, Nicolosi, Wint et Harflett analysés; mcColman rappelle la primauté du texte législatif.",
+"resume": "Les policiers ont effectué une fouille d'inventaire sans mandat du véhicule de M. Bothelo dans le cadre d'un remisage fondé sur l'article 636.2 du Code de la sécurité routière. M. Bothelo conteste la légalité de cette fouille et demande l'exclusion de la preuve saisie.",
 "url": "https://www.canlii.org/fr/qc/qccq/doc/2026/2026qccq3645/2026qccq3645.html",
 "source": "CanLII",
 "archive": true,
 "id": "decisions:2026 QCCQ 3645",
 "trouve_le": "2026-08-12",
 "source_resume": "Interprétation législative — Codes routiers — C.S.R., art. 636.2 — Portée du « remisage » — Le remisage inclut‑il un pouvoir de fouille d’inventaire? — Méthode moderne d’interprétation appliquée — Distinction saisie et remisage examinée — Caslake, Nolet, Nicolosi, Wint et Harflett analysés — McColman rappelle la primauté du texte législatif — Pouvoir implicite non reconnu — Fouille non autorisée par la loi | Constitution — Charte canadienne — Fouilles, perquisitions et saisies — Fouille de véhicule sans mandat — La fouille respectait‑elle l’art. 8 de la Charte? — Test de Collins et Caslake appliqué — Aucune source légale valable identifiée — Étendue de la fouille déraisonnable — Contexte de remisage insuffisant — Violation de l’art. 8 conclue — Fouille abusive établie | Constitution — Charte canadienne — Recours et réparations — Exclusion de la preuve, par. 24(2) — L’utilisation de la preuve déconsidérerait‑elle l’administration de la justice? — Facteurs de Grant pondérés, Harrison et Beaver cités — Conduite policière fautive mais de bonne foi relative — Atteinte aux intérêts protégés limitée — Preuve matérielle fiable et centrale — Exclusion refusée, Preuve admise",
-"questions": "Le remisage inclut‑il un pouvoir de fouille d’inventaire? La fouille respectait‑elle l’art. 8 de la Charte? L’utilisation de la preuve déconsidérerait‑elle l’administration de la justice?",
-"resultat": "Fouille non autorisée par la loi; Exclusion de la preuve; Exclusion refusée",
+"questions": "Le pouvoir de remisage d'un véhicule prévu à l'article 636.2 du Code de la sécurité routière inclut-il un pouvoir de fouille d'inventaire et la fouille du véhicule de M. Bothelo respectait-elle l'article 8 de la Charte canadienne des droits et libertés? Dans l'affirmative quant à la violation, la preuve doit-elle être exclue en vertu du paragraphe 24(2) de la Charte?",
+"resultat": "La requête en exclusion de la preuve est rejetée et la preuve est admise.",
 "dispositions": "Codes routiers; C.S.R., art. 636.2; Charte canadienne",
-"faits": "La Cour du Québec se prononce en matière d’interprétation législative (portée du « remisage »). Éléments de contexte : distinction saisie et remisage examinée; caslake, Nolet, Nicolosi, Wint et Harflett analysés; mcColman rappelle la primauté du texte législatif.",
-"motifs": "Portée du « remisage ». Méthode moderne d’interprétation appliquée. Test de Collins et Caslake appliqué. Étendue de la fouille déraisonnable.",
+"faits": "Les policiers ont effectué une fouille d'inventaire sans mandat du véhicule de M. Bothelo dans le cadre d'un remisage fondé sur l'article 636.2 du Code de la sécurité routière. M. Bothelo conteste la légalité de cette fouille et demande l'exclusion de la preuve saisie.",
+"motifs": "Le tribunal détermine que l'article 636.2 du C.S.R. ne confère aucun pouvoir implicite de fouille d'inventaire, rendant la fouille sans mandat non autorisée par la loi et contraire à l'article 8 de la Charte. Toutefois, lors de l'analyse fondée sur l'arrêt Grant, le tribunal constate que la conduite policière découle d'une bonne foi relative, que l'impact sur les droits de l'accusé est limité et que la preuve matérielle est essentielle et fiable. La déconsidération de l'administration de la justice n'étant pas établie, l'exclusion de la preuve est refusée.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -2210,7 +2225,14 @@
 "Charte 24(2) (exclusion de la preuve)",
 "Interception (636 C.s.r. et common law)"
 ],
-"sujets_cle": "b39718103a88572840615c9caf"
+"sujets_cle": "b39718103a9021210801b0523d",
+"en": {
+"questions": "Does the power to store a vehicle under section 636.2 of the Highway Safety Code include the power to conduct an inventory search, and did the search of Mr. Bothelo's vehicle comply with section 8 of the Canadian Charter of Rights and Freedoms? If a breach occurred, should the evidence be excluded under subsection 24(2) of the Charter?",
+"faits": "Police officers conducted a warrantless inventory search of Mr. Bothelo's vehicle during a vehicle storage procedure under section 636.2 of the Highway Safety Code. Mr. Bothelo challenged the legality of the search and sought the exclusion of the seized evidence.",
+"motifs": "The court finds that section 636.2 of the Code confers no implicit power to conduct an inventory search, making the warrantless search unauthorized by law and in breach of section 8 of the Charter. However, applying the Grant framework, the court considers that the police misconduct involved relative good faith, the impact on the accused's Charter-protected interests was limited, and the real evidence was reliable and central to the case. Admission of the evidence would not bring the administration of justice into disrepute.",
+"resultat": "The application for exclusion of evidence is dismissed and the evidence is admitted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
