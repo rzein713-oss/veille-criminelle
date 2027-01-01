@@ -1,0 +1,122 @@
+{
+"mois": "2027-01",
+"items": [
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Un réveillon du Jour de l’An occupé pour les policiers de Saguenay",
+"date": "2027-01-01",
+"resume": "Un homme a notamment été arrêté pour conduite avec les facultés affaiblies.",
+"url": "https://ici.radio-canada.ca/article/info/2310780/alcool-conduite-bars-police",
+"source": "Radio-Canada",
+"id": "presse:un réveillon du jour de l an occupé pour les policiers de saguenay",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Police et enquêtes",
+"titre": "Un homme se trouve dans un état critique après une agression à Montréal",
+"date": "2027-01-01",
+"resume": "Le suspect a pris la fuite avant l’arrivée des policiers.",
+"url": "https://www.ledevoir.com/actualites/1035788/homme-trouve-etat-critique-apres-agression-montreal",
+"source": "Le Devoir",
+"id": "presse:un homme se trouve dans un état critique après une agression à montréal",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Montréal | Un homme de 59 ans est hors de danger après une agression",
+"date": "2027-01-01",
+"resume": "Un homme de 59 ans a survécu à une agression employant la force physique survenue très tôt vendredi, dans le quartier de Côte-des-Neiges, à Montréal.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2027-01-01/montreal/un-homme-de-59-ans-est-hors-de-danger-apres-une-agression.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:montréal un homme de 59 ans est hors de danger après une agression",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Facultés affaiblies présumées | Une collision routière fait un mort au Nouvel An",
+"date": "2027-01-01",
+"resume": "Des célébrations de la nouvelle année ont tourné au drame après qu’un automobiliste dans la quarantaine, qui aurait eu les facultés affaiblies, a percuté de plein fouet une famille à Warwick, dans le Centre-du-Québec. Un homme dans la trentaine a perdu la vie.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2027-01-01/facultes-affaiblies-presumees/une-collision-routiere-fait-un-mort-au-nouvel-an.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:facultés affaiblies présumées une collision routière fait un mort au nouvel an",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": true
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Chaudière-Appalaches | Un motoneigiste de 58 ans meurt dans une embardée à Saint-Gervais",
+"date": "2027-01-01",
+"resume": "Un motoneigiste de 58 ans est mort tôt vendredi après une embardée à Saint-Gervais, dans la région de Chaudière-Appalaches.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2027-01-01/chaudiere-appalaches/un-motoneigiste-de-58-ans-meurt-dans-une-embardee-a-saint-gervais.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:chaudière appalaches un motoneigiste de 58 ans meurt dans une embardée à saint gervais",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "Réforme du PJF intégrée au Code de procédure pénale après le vote unanime des députés",
+"date": "2026-12-31",
+"resume": "Il a fallu s’y reprendre à deux reprises. Repoussée en commission le 21 décembre sous le poids des réserves, la réforme du Pool judiciaire financier (PJF) a finalement quitté l’hémicycle, ce mercredi, ...",
+"url": "https://dakar92.com/reforme-du-pjf-integree-au-code-de-procedure-penale-apres-le-vote-unanime-des-deputes/",
+"source": "dakar92",
+"id": "presse:réforme du pjf intégrée au code de procédure pénale après le vote unanime des députés",
+"trouve_le": "2027-01-01",
+"domaine": "penal",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Chaudière-Appalaches | Un skieur de 17 ans meurt au mont Adstock",
+"date": "2026-12-31",
+"resume": "Un jeune homme de 17 ans a perdu la vie jeudi après être entré en collision avec une roche au mont Adstock, près de Thetford Mines.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-31/chaudiere-appalaches/un-skieur-de-17-ans-meurt-au-mont-adstock.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:chaudière appalaches un skieur de 17 ans meurt au mont adstock",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Tendances et société",
+"titre": "Père et fillette happés mortellement près d’un parc | Un malaise pourrait être à l’origine du drame",
+"date": "2026-12-30",
+"resume": "L’homme et sa fillette d’un an happés mortellement lundi dans l’arrondissement de Côte-des-Neiges–Notre-Dame-de-Grâce, à Montréal, venaient tout juste de s’installer au Canada, « avec l’espoir de se construire un avenir meilleur et de commencer une nouvelle vie ». D’après ce que La Presse a appris, la piste du malaise du conducteur est celle privilégiée par les autorités.",
+"url": "https://www.lapresse.ca/actualites/justice-et-faits-divers/2026-12-30/pere-et-fillette-happes-mortellement-pres-d-un-parc/un-malaise-pourrait-etre-a-l-origine-du-drame.php?utm_source=rss&utm_medium=fil&utm_campaign=actualites&utm_content=justice-et-faits-divers",
+"source": "La Presse",
+"id": "presse:père et fillette happés mortellement près d un parc un malaise pourrait être à l origine d",
+"trouve_le": "2027-01-01",
+"domaine": "criminel",
+"route": false
+},
+{
+"col": "presse",
+"categorie": "Sécurité routière et procédure pénale",
+"titre": "CODE DE PROCÉDURE PÉNALE : LE POOL JUDICIAIRE FINANCIER RECENTRE SES COMPÉTENCES",
+"date": "2026-12-29",
+"resume": "Le Pool judiciaire financier (PJF) va connaître une évolution de son cadre juridique. L’Assemblée nationale a adopté, mercredi, à l’unanimité, le projet de loi n°18/2026 modifiant la loi n°65-61 du 21 ...",
+"url": "https://www.rts.sn/actualite/detail/a-la-une/code-de-procedure-penale-le-pool-judiciaire-financier-recentre-ses-competences",
+"source": "RTS",
+"id": "presse:code de procédure pénale le pool judiciaire financier recentre ses compétences",
+"trouve_le": "2027-01-01",
+"domaine": "penal",
+"route": false
+}
+]
+}

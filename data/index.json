@@ -1,10 +1,10 @@
 {
- "mis_a_jour": "2027-01-01T16:17+00:00",
- "total": 46829,
+ "mis_a_jour": "2027-01-01T18:20+00:00",
+ "total": 46835,
  "comptes": {
-  "presse-criminel": 638,
+  "presse-criminel": 642,
+  "presse-penal": 49,
   "decisions-criminel": 43083,
-  "presse-penal": 47,
   "decisions-penal": 3021,
   "juridique-criminel": 36,
   "juridique-penal": 4
@@ -632,6 +632,7 @@
    "2026-11"
   ],
   "presse": [
+   "2027-01",
    "2026-12",
    "2026-11"
   ]
@@ -698,7 +699,11 @@
  ],
  "annees": {
   "presse": {
+   "2027": [
+    "2027-01"
+   ],
    "2026": [
+    "2027-01",
     "2026-12",
     "2026-11"
    ]

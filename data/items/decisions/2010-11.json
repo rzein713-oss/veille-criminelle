@@ -3066,7 +3066,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae01896048b8222eb"
+"sujets_cle": "b39718103ae01896048b8222eb",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3091,7 +3093,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103afcaabc387ea84e0c"
+"sujets_cle": "b39718103afcaabc387ea84e0c",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3152,7 +3156,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103a616bac0c72f268e4"
+"sujets_cle": "b39718103a616bac0c72f268e4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3261,7 +3267,9 @@
 "Appel",
 "Provocation policière (piège)"
 ],
-"sujets_cle": "b39718103a3d7d32e9f37889f8"
+"sujets_cle": "b39718103a3d7d32e9f37889f8",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3316,7 +3324,9 @@
 "Crédibilité (W.(D.))",
 "Appel"
 ],
-"sujets_cle": "b39718103a333e86b6ad962043"
+"sujets_cle": "b39718103a333e86b6ad962043",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3405,7 +3415,9 @@
 "Homicide / meurtre",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103a4869fb39b71515f6"
+"sujets_cle": "b39718103a4869fb39b71515f6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3433,7 +3445,9 @@
 "LSJPA (adolescents)",
 "Peine (principes)"
 ],
-"sujets_cle": "b39718103aaaa9c2cbaefbf9ba"
+"sujets_cle": "b39718103aaaa9c2cbaefbf9ba",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3458,7 +3472,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a57cf5a4a7f1fee44"
+"sujets_cle": "b39718103a57cf5a4a7f1fee44",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3484,7 +3500,22 @@
 "Appel",
 "Agression sexuelle"
 ],
-"sujets_cle": "b39718103a9c0e3177e6b4e41c"
+"sujets_cle": "b39718103a9c0e3177e6b4e41c",
+"historique": [
+{
+"ref": "2010 ONCA 207",
+"titre": "R. c. Lutoslawski",
+"url": "https://www.canlii.org/en/on/onca/doc/2010/2010onca207/2010onca207.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2010 ONCA 207",
+"titre": "R. c. Lutoslawski",
+"url": "https://www.canlii.org/en/on/onca/doc/2010/2010onca207/2010onca207.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -3511,7 +3542,9 @@
 "Expert",
 "Appel"
 ],
-"sujets_cle": "b39718103aaa357ac238e6d011"
+"sujets_cle": "b39718103aaa357ac238e6d011",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3566,7 +3599,9 @@
 "Agression sexuelle",
 "Participation, complot, tentative"
 ],
-"sujets_cle": "b39718103a385bb5b17db36cd1"
+"sujets_cle": "b39718103a385bb5b17db36cd1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3599,7 +3634,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca879/2015qcca879.html"
 }
 ],
-"contexte": "Prescription extinctive — Délais de recours — Mandamus — Art. 507.1(5) C.cr. — Le délai de six mois pour rechercher un mandamus contre un juge de paix est-il de rigueur et prorogeable? — Raîche c. R., 2010 QCCA 1998 et 2010 QCCA 1994 cités — Normand c. R., 2010 QCCA 482 confirmé — Dénonciation réputée ne plus exister — Appel rejeté | Procédure — Autorisation préalable — Plaideur vexatoire — Requêt"
+"contexte": "Prescription extinctive — Délais de recours — Mandamus — Art. 507.1(5) C.cr. — Le délai de six mois pour rechercher un mandamus contre un juge de paix est-il de rigueur et prorogeable? — Raîche c. R., 2010 QCCA 1998 et 2010 QCCA 1994 cités — Normand c. R., 2010 QCCA 482 confirmé — Dénonciation réputée ne plus exister — Appel rejeté | Procédure — Autorisation préalable — Plaideur vexatoire — Requêt",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3627,7 +3664,9 @@
 "Appel",
 "Légitime défense"
 ],
-"sujets_cle": "b39718103ae112b66c0c1b1742"
+"sujets_cle": "b39718103ae112b66c0c1b1742",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3660,7 +3699,9 @@
 "url": "https://www.canlii.org/fr/qc/qcca/doc/2015/2015qcca879/2015qcca879.html"
 }
 ],
-"contexte": "Prescription extinctive — Délais de recours — Mandamus — Art. 507.1(5) C.cr. — Le délai de six mois pour rechercher un mandamus contre un juge de paix est-il de rigueur et prorogeable? — Raîche c. R., 2010 QCCA 1998 et 2010 QCCA 1994 cités — Normand c. R., 2010 QCCA 482 confirmé — Dénonciation réputée ne plus exister — Appel rejeté | Procédure — Autorisation préalable — Plaideur vexatoire — Requêt"
+"contexte": "Prescription extinctive — Délais de recours — Mandamus — Art. 507.1(5) C.cr. — Le délai de six mois pour rechercher un mandamus contre un juge de paix est-il de rigueur et prorogeable? — Raîche c. R., 2010 QCCA 1998 et 2010 QCCA 1994 cités — Normand c. R., 2010 QCCA 482 confirmé — Dénonciation réputée ne plus exister — Appel rejeté | Procédure — Autorisation préalable — Plaideur vexatoire — Requêt",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3748,7 +3789,9 @@
 "Appel",
 "Drogue"
 ],
-"sujets_cle": "b39718103aeb4cdcf6d5139942"
+"sujets_cle": "b39718103aeb4cdcf6d5139942",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3773,7 +3816,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103ae92ff588568488b5"
+"sujets_cle": "b39718103ae92ff588568488b5",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3798,7 +3843,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8b4483c755ea82b3"
+"sujets_cle": "b39718103a8b4483c755ea82b3",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3824,7 +3871,9 @@
 "Confessions",
 "Appel"
 ],
-"sujets_cle": "b39718103a2a10d627e716cada"
+"sujets_cle": "b39718103a2a10d627e716cada",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -3993,7 +4042,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5525e47cfc3016a4"
+"sujets_cle": "b39718103a5525e47cfc3016a4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4018,7 +4069,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a319319fdd08f48fa"
+"sujets_cle": "b39718103a319319fdd08f48fa",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4043,7 +4096,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a5ab10f6c68de3076"
+"sujets_cle": "b39718103a5ab10f6c68de3076",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4074,7 +4129,9 @@
 "Sursis",
 "Ordonnances accessoires"
 ],
-"sujets_cle": "b39718103aba382919d354f6f2"
+"sujets_cle": "b39718103aba382919d354f6f2",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4187,7 +4244,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a13d929d7a19158d7"
+"sujets_cle": "b39718103a13d929d7a19158d7",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4213,7 +4272,9 @@
 "Appel",
 "Sursis"
 ],
-"sujets_cle": "b39718103a5de19613b9be6c71"
+"sujets_cle": "b39718103a5de19613b9be6c71",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4238,7 +4299,9 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a8c718a3cbd1cad73"
+"sujets_cle": "b39718103a8c718a3cbd1cad73",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4266,7 +4329,9 @@
 "Peine (principes)",
 "Sentence – agression sexuelle"
 ],
-"sujets_cle": "b39718103abc6d1ede14ab7809"
+"sujets_cle": "b39718103abc6d1ede14ab7809",
+"historique": [],
+"historique_v": 2
 }
 ]
 }

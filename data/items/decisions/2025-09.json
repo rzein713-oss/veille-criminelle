@@ -4371,7 +4371,9 @@
 "Sentence – trafic de stupéfiants",
 "Appel"
 ],
-"sujets_cle": "b39718103a98449352ddb02bb6"
+"sujets_cle": "b39718103a98449352ddb02bb6",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4399,7 +4401,9 @@
 "Ordonnances accessoires",
 "Appel"
 ],
-"sujets_cle": "b39718103aafe9935d2dd814be"
+"sujets_cle": "b39718103aafe9935d2dd814be",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4428,7 +4432,9 @@
 "Intoxication / intoxication extrême",
 "Appel"
 ],
-"sujets_cle": "b39718103a81663cb6a6e06f46"
+"sujets_cle": "b39718103a81663cb6a6e06f46",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4457,7 +4463,9 @@
 "Peine (principes)",
 "Appel"
 ],
-"sujets_cle": "b39718103a58832f008f70f8dd"
+"sujets_cle": "b39718103a58832f008f70f8dd",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4810,7 +4818,9 @@
 "Charte 11 (délais)",
 "Appel"
 ],
-"sujets_cle": "b39718103a065bb554ed493dd1"
+"sujets_cle": "b39718103a065bb554ed493dd1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4842,7 +4852,9 @@
 "Sentence – armes",
 "Appel"
 ],
-"sujets_cle": "b39718103a745909df6320e8ab"
+"sujets_cle": "b39718103a745909df6320e8ab",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -4869,7 +4881,9 @@
 "ADN",
 "Appel"
 ],
-"sujets_cle": "b39718103a06e3da2b7185628b"
+"sujets_cle": "b39718103a06e3da2b7185628b",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5101,7 +5115,9 @@
 "Sentence – agression sexuelle",
 "Appel"
 ],
-"sujets_cle": "b39718103aa715af1d54b07b76"
+"sujets_cle": "b39718103aa715af1d54b07b76",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5450,7 +5466,22 @@
 "Arrêt des procédures",
 "Appel"
 ],
-"sujets_cle": "b39718103ac0305a63ed07d345"
+"sujets_cle": "b39718103ac0305a63ed07d345",
+"historique": [
+{
+"ref": "2018 ONCA 594",
+"titre": "R. v. Burke",
+"url": "https://www.canlii.org/en/on/onca/doc/2018/2018onca594/2018onca594.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2018 ONCA 594",
+"titre": "R. v. Burke",
+"url": "https://www.canlii.org/en/on/onca/doc/2018/2018onca594/2018onca594.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -5810,7 +5841,42 @@
 "Drogue",
 "Appel"
 ],
-"sujets_cle": "b39718103af9cbda1de4e68382"
+"sujets_cle": "b39718103af9cbda1de4e68382",
+"historique": [
+{
+"ref": "2025 ONCA 117",
+"titre": "R. v. Swaine",
+"url": "https://www.canlii.org/en/on/onca/doc/2025/2025onca117/2025onca117.html"
+},
+{
+"ref": "2025 ONCA 313",
+"titre": "R. v. Swaine",
+"url": "https://www.canlii.org/en/on/onca/doc/2025/2025onca313/2025onca313.html"
+},
+{
+"ref": "2025 ONCA 471",
+"titre": "R. v. Swaine",
+"url": "https://www.canlii.org/en/on/onca/doc/2025/2025onca471/2025onca471.html"
+}
+],
+"historique_v": 2,
+"chaine": [
+{
+"ref": "2025 ONCA 117",
+"titre": "R. v. Swaine",
+"url": "https://www.canlii.org/en/on/onca/doc/2025/2025onca117/2025onca117.html"
+},
+{
+"ref": "2025 ONCA 313",
+"titre": "R. v. Swaine",
+"url": "https://www.canlii.org/en/on/onca/doc/2025/2025onca313/2025onca313.html"
+},
+{
+"ref": "2025 ONCA 471",
+"titre": "R. v. Swaine",
+"url": "https://www.canlii.org/en/on/onca/doc/2025/2025onca471/2025onca471.html"
+}
+]
 },
 {
 "col": "decisions",
@@ -5843,7 +5909,9 @@
 "Participation, complot, tentative",
 "Appel"
 ],
-"sujets_cle": "b39718103a65892f3f25f5d6f4"
+"sujets_cle": "b39718103a65892f3f25f5d6f4",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5874,7 +5942,9 @@
 "Drogue",
 "Appel"
 ],
-"sujets_cle": "b39718103a005582233376af56"
+"sujets_cle": "b39718103a005582233376af56",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
@@ -5903,7 +5973,9 @@
 "Participation, complot, tentative",
 "Appel"
 ],
-"sujets_cle": "b39718103a233fd72bcf7c66a1"
+"sujets_cle": "b39718103a233fd72bcf7c66a1",
+"historique": [],
+"historique_v": 2
 },
 {
 "col": "decisions",
