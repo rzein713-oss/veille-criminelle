@@ -7,7 +7,7 @@
 "reference": "2026 ONCA 978",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-31",
-"resume": "Le tribunal se prononce en matière d’evidence (confessions rule). Éléments de contexte : whether police statements, including a confession, were voluntary and admissible; contextual assessment of threats or promises, oppression, operating mind, trickery, caution; deference to trial judge’s findings on the record.",
+"resume": "M. Kay a fait des déclarations aux policiers, incluant une confession, lors d'interrogatoires menés les 17 et 21 mars. Le 17 mars, bien qu'il ait été un suspect non mis en garde, l'entretien était enregistré, il était libre de partir et n'a subi ni menaces, ni incitations, ni oppression. Pour la déclaration du 21 mars, il soutenait qu'elle était involontaire en raison de l'effet cumulatif de promesses de retour à la maison, d'une mise en garde adoucie, de détresse et d'appels à sa responsabilité paternelle.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca978/2026onca978.html",
 "source": "CanLII",
 "archive": true,
@@ -17,20 +17,27 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Evidence — Confessions rule — Voluntariness — Common law confessions rule, R. v. Beaver — Whether police statements, including a confession, were voluntary and admissible — Contextual assessment of threats or promises, oppression, operating mind, trickery, caution — Deference to trial judge’s findings on the record — Appeal dismissed | Evidence — Confessions rule — Police caution — R. v. Tessier — Whether March 17 statement was voluntary where the accused was a suspect and not cautioned — Prima facie evidence of unfair denial of choice to speak and Crown burden beyond a reasonable doubt — Recorded interview, free to leave, no threats, inducements, oppression, trickery — Appeal dismissed | Evidence — Confessions rule — Inducements — Softened caution and inducement — Whether March 21 statement was involuntary due to cumulative effect of promise he would be going home, caution, appeals to fatherhood and responsibility, and distress — Trial judge considered interview process as a whole and found no reasonable doubt — Statement admitted — Appeal dismissed | Procedure — Appeals — Standard of review — Voluntariness findings — Whether appellate intervention was warranted on the trial judge’s contextual voluntariness analysis — Palpable and overriding error standard applied to confessions rule findings — Trial judge properly understood Beaver and Tessier and relied on the record — No basis for intervention — Appeal dismissed",
-"questions": "",
-"resultat": "",
+"questions": "Les déclarations faites par M. Kay à la police, notamment celles des 17 et 21 mars, étaient-elles volontaires et admissibles en vertu de la règle des confessions? La juge de première instance a-t-elle commis une erreur susceptible de révision dans son analyse du caractère volontaire de ces déclarations?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière d’evidence (confessions rule). Éléments de contexte : whether police statements, including a confession, were voluntary and admissible; contextual assessment of threats or promises, oppression, operating mind, trickery, caution; deference to trial judge’s findings on the record.",
-"motifs": "Jurisprudence appliquée : R. v. Beaver; R. v. Tessier.",
+"faits": "M. Kay a fait des déclarations aux policiers, incluant une confession, lors d'interrogatoires menés les 17 et 21 mars. Le 17 mars, bien qu'il ait été un suspect non mis en garde, l'entretien était enregistré, il était libre de partir et n'a subi ni menaces, ni incitations, ni oppression. Pour la déclaration du 21 mars, il soutenait qu'elle était involontaire en raison de l'effet cumulatif de promesses de retour à la maison, d'une mise en garde adoucie, de détresse et d'appels à sa responsabilité paternelle.",
+"motifs": "La Cour d'appel rappelle que les conclusions de fait quant au caractère volontaire d'une déclaration s'évaluent selon la norme de l'erreur manifeste et déterminante, conformément aux principes développés dans R. c. Beaver et R. c. Tessier. La juge de première instance a correctement appliqué le droit et analysé l'ensemble du processus d'interrogatoire pour conclure hors de tout doute raisonnable au caractère volontaire des déclarations. Rien dans le dossier ne justifie l'intervention de la Cour.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Confessions",
-"Menaces",
-"Appel"
+"Appel",
+"Menaces"
 ],
-"sujets_cle": "b39718103abf6edc543fadcace"
+"sujets_cle": "b39718103a911774bb430d7080",
+"en": {
+"questions": "Were the statements, including a confession, made by Mr. Kay to the police on March 17 and March 21 voluntary and admissible under the confessions rule? Did the trial judge commit a reviewable error in her contextual analysis of the voluntariness of the statements?",
+"faits": "Mr. Kay provided statements to the police, including a confession, during interviews on March 17 and March 21. On March 17, although he was a suspect and not cautioned, the recorded interview took place while he was free to leave, without threats, inducements, oppression, or trickery. Regarding the March 21 statement, he claimed it was involuntary due to the cumulative effect of promises he would go home, a softened caution, distress, and appeals to fatherhood and responsibility.",
+"motifs": "The Court of Appeal held that findings on voluntariness under the confessions rule are subject to the palpable and overriding error standard of review under R. v. Beaver and R. v. Tessier. The trial judge properly understood the governing legal framework, assessed the interview process as a whole, and concluded beyond a reasonable doubt that the statements were voluntary. There is no basis for appellate intervention based on the record.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -74,7 +81,7 @@
 "reference": "2026 ONCA 971",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-24",
-"resume": "Le tribunal se prononce en matière de workplace health and safety (occupational Health and Safety Act). Éléments de contexte : construction Projects Regulation, O. Reg. 213/91; worker charged with failing to work in compliance with s. 37(1) and s. 172(1); no evidence worker’s acts or omissions contributed to regulatory non-compliance.",
+"resume": "M. Benevides, un travailleur, a été inculpé d'avoir omis de travailler conformément aux art. 37(1) et 172(1) du Règlement sur les projets de construction pris en vertu de la Loi sur la santé et la sécurité du travail. À la clôture de la preuve de la Poursuite, la justice de paix a accordé des verdicts dirigés d'acquittement, constatant l'absence de preuve démontrant que les actions de l'accusé avaient contribué au gréement ou au déplacement non sécuritaire d'une charge. La décision d'acquittement a été maintenue en première instance d'appel, et la Poursuite a interjeté appel devant la Cour d'appel.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca971/2026onca971.html",
 "source": "CanLII",
 "archive": true,
@@ -84,17 +91,24 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Workplace health and safety — Occupational Health and Safety Act — Worker duties — Construction Projects Regulation, O. Reg. 213/91 — Worker charged with failing to work in compliance with s. 37(1) and s. 172(1) — No evidence worker’s acts or omissions contributed to regulatory non-compliance — Directed verdicts of acquittal upheld — Appeal dismissed | Statutory interpretation — Modern principle — Occupational Health and Safety Act, s. 28(1)(a) — Meaning of “work” — Whether actus reus requires worker’s act or omission to contribute to regulatory violation — Text, context, and purpose analysed, including worker reporting duties in s. 28(1)(c) and (d) — Crown’s expansive interpretation rejected — Appeal dismissed | Procedure — Directed verdict — Provincial offences appeal — Whether trial justice erred in granting directed verdicts of acquittal after Crown’s case — Limited weighing of evidence and deference on appeal — No evidence worker’s actions contributed to unsafe rigging or moving of load — Appeal judge upheld acquittals — Appeal dismissed | Evidence — Documentary evidence — Workplace roles and assigned tasks — Whether trial justice improperly relied on Tower Crane – Safe Use Agreement to determine safety obligations — Agreement treated as evidence of roles, not as overriding OHSA requirements — Prosecutor entered Agreement and examined witnesses on “swamper” and “rigger” — No legal standard measured against contract — Appeal dismissed",
-"questions": "",
-"resultat": "Directed verdicts of acquittal upheld; Whether trial justice erred in granting directed verdicts of acquittal after Crown’s case; Appeal judge upheld acquittals",
+"questions": "La justice de paix a-t-elle erré en accordant des verdicts dirigés d'acquittement à M. Benevides au motif qu'aucune preuve ne démontrait que ses actes ou omissions avaient contribué au non-respect de la réglementation? L'élément matériel (actus reus) de l'infraction prévue à l'art. 28(1)a) de la Loi sur la santé et la sécurité du travail exige-t-il que les actes ou omissions du travailleur aient contribué à la violation réglementaire? Le tribunal a-t-il commis une erreur en s'appuyant sur l'accord d'utilisation sécuritaire de la grue à tour pour déterminer les obligations de sécurité?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de workplace health and safety (occupational Health and Safety Act). Éléments de contexte : construction Projects Regulation, O. Reg. 213/91; worker charged with failing to work in compliance with s. 37(1) and s. 172(1); no evidence worker’s acts or omissions contributed to regulatory non-compliance.",
-"motifs": "Text, context, and purpose analysed, including worker reporting duties in s. 28(1)(c) and (d).",
+"faits": "M. Benevides, un travailleur, a été inculpé d'avoir omis de travailler conformément aux art. 37(1) et 172(1) du Règlement sur les projets de construction pris en vertu de la Loi sur la santé et la sécurité du travail. À la clôture de la preuve de la Poursuite, la justice de paix a accordé des verdicts dirigés d'acquittement, constatant l'absence de preuve démontrant que les actions de l'accusé avaient contribué au gréement ou au déplacement non sécuritaire d'une charge. La décision d'acquittement a été maintenue en première instance d'appel, et la Poursuite a interjeté appel devant la Cour d'appel.",
+"motifs": "La Cour d'appel confirme le maintien des acquittements et rejette l'interprétation large de l'art. 28(1)a) de la Loi proposée par la Poursuite. En s'appuyant sur les principes d'interprétation moderne des lois (texte, contexte et objet), le tribunal conclut que l'élément matériel (actus reus) exige qu'un acte ou une omission du travailleur ait contribué à la non-conformité réglementaire. De plus, le juge de première instance n'a pas commis d'erreur de droit en utilisant l'accord relatif à la grue à tour comme preuve des rôles et des tâches assignées sur le chantier, plutôt que comme une norme juridique se substituant aux exigences de la Loi.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103acbda05223421933e"
+"sujets_cle": "b39718103a847ac15ddaf6a57e",
+"en": {
+"questions": "Did the trial justice err in granting directed verdicts of acquittal for Mr. Benevides on the basis that there was no evidence his acts or omissions contributed to regulatory non-compliance? Does the actus reus under s. 28(1)(a) of the Occupational Health and Safety Act require a worker's act or omission to contribute to the regulatory violation? Did the trial justice improperly rely on the Tower Crane – Safe Use Agreement to determine safety obligations?",
+"faits": "Mr. Benevides, a worker, was charged with failing to work in compliance with ss. 37(1) and 172(1) of the Construction Projects Regulation under the Occupational Health and Safety Act. Following the Crown's case, the trial justice granted directed verdicts of acquittal as there was no evidence that the accused's actions contributed to the unsafe rigging or moving of a load. The acquittals were upheld on appeal to the provincial offences appeal judge, and the Crown appealed to the Court of Appeal.",
+"motifs": "The Court of Appeal upheld the acquittals and rejected the Crown's expansive interpretation of s. 28(1)(a) of the Act. Applying the modern principle of statutory interpretation (text, context, and purpose), the court held that the actus reus requires a worker's act or omission to contribute to the regulatory non-compliance. Furthermore, the trial justice did not err in treating the Tower Crane – Safe Use Agreement as evidence of workplace roles rather than as a contract overriding statutory requirements.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -102,7 +116,7 @@
 "reference": "2026 ONCA 964",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-23",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : conviction and sentence; police officer convictions for theft, breach of trust, obstruction of justice, possession of property obtained by crime and unauthorized computer use; appeal from conviction dismissed.",
+"resume": "M. Borissov, un agent de police, a été déclaré coupable de vol, d'abus de confiance, d'entrave à la justice, de possession de biens obtenus criminellement et d'utilisation non autorisée d'un ordinateur. Il interjette appel de ses déclarations de culpabilité et sollicite la permission de faire appel de sa peine.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca964/2026onca964.html",
 "source": "CanLII",
 "archive": true,
@@ -112,23 +126,32 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeals — Conviction and sentence — Police officer convictions for theft, breach of trust, obstruction of justice, possession of property obtained by crime and unauthorized computer use — Appeal from conviction dismissed — Leave to appeal sentence granted — Sentence appeal allowed — Global sentence reduced — Conviction appeal dismissed, sentence reduced | Procedure — Appeal — Unreasonable verdict — Whether verdicts were unreasonable due to misapprehension of evidence, failure to consider relevant evidence, or illogical reasoning — Palpable and overriding error standard applied, Housen v. Nikolaisen — Trial judge’s credibility findings and inferences upheld — No basis to re-litigate evidence — Conviction appeal dismissed | Evidence — Similar fact evidence — Cross-examination — Whether count-to-count similar fact evidence was admissible under R. v. Handy — Similarities and prejudice assessed in judge-alone trial — Trial judge found guilt beyond a reasonable doubt without relying on similar fact evidence — Cross-examination on discreditable conduct challenged, R. v. J.A.T. — Evidentiary rulings upheld — Convictions affirmed | Criminal and statutory offences — Parties to offence — Credit card offence — Whether Crown’s theory shift created unfairness where count alleged the accused “did use a credit card” — Crown relied on party liability after partial alibi evidence — s. 21, Criminal Code treated distinction between principal and aider legally…",
-"questions": "",
-"resultat": "",
+"questions": "L'appel de M. Borissov à l'encontre de ses déclarations de culpabilité et de sa peine doit-il être accueilli? Les verdicts étaient-ils déraisonnables ou entachés d'erreurs concernant la preuve de faits similaires et la responsabilité des parties?",
+"resultat": "L'appel quant aux déclarations de culpabilité est rejeté, la permission d'interjeter appel de la peine est accordée, l'appel de la peine est accueilli et la peine globale est réduite.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : conviction and sentence; police officer convictions for theft, breach of trust, obstruction of justice, possession of property obtained by crime and unauthorized computer use; appeal from conviction dismissed.",
-"motifs": "Jurisprudence appliquée : Housen v. Nikolaisen; R. v. Handy; R. v. J.A.T.",
+"faits": "M. Borissov, un agent de police, a été déclaré coupable de vol, d'abus de confiance, d'entrave à la justice, de possession de biens obtenus criminellement et d'utilisation non autorisée d'un ordinateur. Il interjette appel de ses déclarations de culpabilité et sollicite la permission de faire appel de sa peine.",
+"motifs": "La Cour d'appel confirme les déclarations de culpabilité en appliquant la norme de l'erreur manifeste et dominante (Housen c. Nikolaisen) et en maintenant les appréciations de crédibilité du juge de première instance. Le juge n'a pas appuyé le constat de culpabilité hors de tout doute raisonnable sur la preuve de faits similaires (R. c. Handy), et les décisions relatives à la preuve ainsi qu'à la responsabilité de partie (art. 21 du Code criminel) sont confirmées. Cependant, la Cour accorde l'autorisation d'interjeter appel de la peine, accueille l'appel et réduit la peine globale.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
 "Faits similaires / preuve de caractère",
+"Preuve vidéo et numérique",
+"Appel",
+"Entrave",
 "Alibi",
 "Possession",
 "Vol",
-"Peine (principes)",
-"Appel"
+"Peine (principes)"
 ],
-"sujets_cle": "b39718103a05bede2b5570104d"
+"sujets_cle": "b39718103a0a455177a5457cac",
+"en": {
+"questions": "Should Mr. Borissov's appeal against his convictions and sentence be allowed? Were the verdicts unreasonable or affected by errors regarding similar fact evidence and party liability?",
+"faits": "Mr. Borissov, a police officer, was convicted of theft, breach of trust, obstruction of justice, possession of property obtained by crime, and unauthorized computer use. He appeals his convictions and seeks leave to appeal his sentence.",
+"motifs": "The Court of Appeal affirms the convictions by applying the palpable and overriding error standard (Housen v. Nikolaisen) and upholding the trial judge's credibility findings. The trial judge did not rely on similar fact evidence (R. v. Handy) to find guilt beyond a reasonable doubt, and the evidentiary rulings as well as party liability under s. 21 of the Criminal Code are upheld. However, leave to appeal sentence is granted, the sentence appeal is allowed, and the global sentence is reduced.",
+"resultat": "The conviction appeal is dismissed, leave to appeal sentence is granted, the sentence appeal is allowed, and the global sentence is reduced."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1755,7 +1778,7 @@
 "reference": "2026 ONCA 966",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-21",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : sentencing of young persons; youth Criminal Justice Act, s. 72(1), s. 42(2)(o); convictions for manslaughter, aggravated assault and assault with a weapon appealed.",
+"resume": "L'adolescent a été reconnu coupable d'homicide involontaire coupable, de voies de fait graves et de voies de fait armées à la suite d'une bagarre de groupe et d'un embuscade, bien qu'il n'ait pas infligé les blessures mortelles. Le juge de première instance lui a imposé des peines pour adultes. L'adolescent a interjeté appel des déclarations de culpabilité ainsi que des peines imposées.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca966/2026onca966.html",
 "source": "CanLII",
 "archive": true,
@@ -1765,23 +1788,31 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeals — Sentencing of young persons — Youth Criminal Justice Act, s. 72(1), s. 42(2)(o) — Convictions for manslaughter, aggravated assault and assault with a weapon appealed — Sentence appeals allowed and s. 72(1) ruling reconsidered afresh — Adult sentences set aside — Youth sentences substituted | Procedure — Criminal appeal — Reasons for judgment and bias — Whether reasons for conviction are inadequate to permit meaningful appellate review — Alleged troubling pattern of adopting Crown submissions and catchphrases — Presumption of judicial impartiality, reasonable apprehension of bias not established — Conviction reasons held adequate — Conviction appeals dismissed | Criminal and statutory offences — Homicide — Manslaughter in group fight — R. v. Strathdee, “significant contributing cause of death” — Whether trial judge’s findings grounded verdicts where appellants did not deliver fatal wounds — Acting in concert and orchestrating ambush assessed — Factual and credibility findings upheld — Convictions affirmed | Criminal and statutory offences — Youth sentencing — Adult sentence application — Youth Criminal Justice Act, s. 72(1), R. v. I.M. — Whether Crown rebutted diminished moral blameworthiness beyond a reasonable doubt — Developmental age inquiry, adult-like maturity and independent moral judgment — Trial judge’s reasons inadequate and legal framework revised — Adult sentences set aside, youth sentences imposed | Evidence — Appeal —…",
-"questions": "",
-"resultat": "",
+"questions": "Les motifs de déclaration de culpabilité sont-ils insuffisants pour permettre un contrôle d'appel significatif ou établissent-ils une crainte raisonnable de parti pris? Les constatations du juge de première instance appuient-elles les déclarations de culpabilité pour homicide involontaire coupable, voies de fait graves et voies de fait armées? La Poursuite a-t-elle repoussé hors de tout doute raisonnable la présomption de responsabilité morale réduite afin de justifier l'imposition de peines pour adultes en vertu du paragraphe 72(1) de la Loi sur le système de justice pénale pour adolescents?",
+"resultat": "Les appels à l'encontre des déclarations de culpabilité sont rejetés, mais les appels à l'encontre des peines sont accueillis : les peines pour adultes sont annulées et des peines spécifiques aux adolescents y sont substituées.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : sentencing of young persons; youth Criminal Justice Act, s. 72(1), s. 42(2)(o); convictions for manslaughter, aggravated assault and assault with a weapon appealed.",
-"motifs": "Jurisprudence appliquée : R. v. Strathdee; R. v. I.M.",
+"faits": "L'adolescent a été reconnu coupable d'homicide involontaire coupable, de voies de fait graves et de voies de fait armées à la suite d'une bagarre de groupe et d'un embuscade, bien qu'il n'ait pas infligé les blessures mortelles. Le juge de première instance lui a imposé des peines pour adultes. L'adolescent a interjeté appel des déclarations de culpabilité ainsi que des peines imposées.",
+"motifs": "La Cour d'appel rejette l'appel des déclarations de culpabilité, concluant que les motifs du juge de première instance sont suffisants, ne révèlent aucune crainte raisonnable de parti pris et appuient la responsabilité de l'accusé pour avoir agi de concert à titre de cause contributive importante au décès. Quant à la peine, la Cour accueille le pourvoi au motif que l'analyse du juge de première instance était déficiente quant à l'évaluation de la maturité et de la blâmabilité morale réduite en vertu de l'article 72(1) de la Loi sur le système de justice pénale pour adolescents. Réévaluant la question, la Cour d'appel conclut que la Poursuite n'a pas repoussé la blâmabilité morale réduite hors de tout doute raisonnable.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Crédibilité (W.(D.))",
+"Appel",
 "Récusation",
 "LSJPA (adolescents)",
 "Voies de fait",
 "Homicide / meurtre",
 "Peine (principes)",
-"Appel"
+"Sentence – causant la mort"
 ],
-"sujets_cle": "b39718103ac069911757db7520"
+"sujets_cle": "b39718103a7cb9fafa9311ec1e",
+"en": {
+"questions": "Are the trial judge's reasons for conviction inadequate to permit meaningful appellate review or do they establish a reasonable apprehension of bias? Did the trial judge's findings ground convictions for manslaughter, aggravated assault, and assault with a weapon? Did the Crown rebut the presumption of diminished moral blameworthiness beyond a reasonable doubt to justify adult sentences under s. 72(1) of the Youth Criminal Justice Act?",
+"faits": "The young person was convicted of manslaughter, aggravated assault, and assault with a weapon arising from a group fight and ambush, despite not inflicting the fatal wounds. The trial judge imposed adult sentences. The young person appealed both the convictions and the sentences.",
+"motifs": "The Court of Appeal dismissed the conviction appeals, holding that the trial judge's reasons were adequate, did not establish a reasonable apprehension of bias, and properly grounded liability for acting in concert as a significant contributing cause of death. However, the Court allowed the sentence appeals, finding the trial judge's analysis under s. 72(1) of the Youth Criminal Justice Act deficient regarding developmental maturity and diminished moral blameworthiness. Reconsidering the issue afresh, the Court concluded that the Crown failed to rebut the presumption of diminished moral blameworthiness beyond a reasonable doubt.",
+"resultat": "The conviction appeals are dismissed, but the sentence appeals are allowed; the adult sentences are set aside and youth sentences are substituted."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -1789,7 +1820,7 @@
 "reference": "2026 ONCA 960",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-21",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (fraud). Éléments de contexte : trial reasons referring to “knew” and “or he was reckless”; promissory notes said “secured” by APS for a specific unit; whether “recklessness” references undermined a finding of actual knowledge.",
+"resume": "M. Pellerin a été accusé de fraude à la suite de fausses représentations selon lesquelles des billets à ordre étaient « garantis » par des conventions d'achat et de vente pour des unités spécifiques. En réalité, aucune démarche n'a été entreprise pour enregistrer ces sûretés, il n'existait aucune entente avec le constructeur et la même unité a été promise à plusieurs prêteurs.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca960/2026onca960.html",
 "source": "CanLII",
 "archive": true,
@@ -1799,18 +1830,25 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Fraud — Mens rea — R. v. Théroux, [1993] 2 S.C.R. 5 — Whether recklessness is sufficient to establish subjective knowledge of the prohibited act — Trial reasons referring to “knew” and “or he was reckless” — Court finds trial judge did not rely on recklessness for subjective knowledge — Appeal dismissed | Criminal and statutory offences — Fraud — False representations — Promissory notes said “secured” by APS for a specific unit — Whether “recklessness” references undermined a finding of actual knowledge — No steps to register security interests, no builder agreement, multiple lenders promised same unit — References unnecessary, actual knowledge supported — Appeal dismissed",
-"questions": "",
-"resultat": "",
+"questions": "Le juge de première instance a-t-il commis une erreur en se référant à l'insouciance pour établir l'élément moral de la fraude, et ces références ont-elles entaché la conclusion selon laquelle l'accusé avait une connaissance réelle de l'acte interdit?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (fraud). Éléments de contexte : trial reasons referring to “knew” and “or he was reckless”; promissory notes said “secured” by APS for a specific unit; whether “recklessness” references undermined a finding of actual knowledge.",
-"motifs": "Whether recklessness is sufficient to establish subjective knowledge of the prohibited act. Court finds trial judge did not rely on recklessness for subjective knowledge. Jurisprudence appliquée : R. v. Théroux.",
+"faits": "M. Pellerin a été accusé de fraude à la suite de fausses représentations selon lesquelles des billets à ordre étaient « garantis » par des conventions d'achat et de vente pour des unités spécifiques. En réalité, aucune démarche n'a été entreprise pour enregistrer ces sûretés, il n'existait aucune entente avec le constructeur et la même unité a été promise à plusieurs prêteurs.",
+"motifs": "La Cour d'appel, s'appuyant sur l'arrêt R. c. Théroux, conclut que le juge de première instance ne s'est pas fondé sur l'insouciance pour établir la connaissance subjective du caractère frauduleux de l'acte. Même si le juge a fait référence au fait que l'accusé « savait ou a fait preuve d'insouciance », ces mentions étaient superflues puisque la preuve étayait adéquatement l'existence d'une connaissance réelle de sa part.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
-"Fraude",
-"Appel"
+"Appel",
+"Fraude"
 ],
-"sujets_cle": "b39718103a2f83f5fe645e3f99"
+"sujets_cle": "b39718103ad223fd90969c5923",
+"en": {
+"questions": "Did the trial judge err by referring to recklessness to establish the mens rea for fraud, and did those references undermine the finding that the accused had actual knowledge of the prohibited act?",
+"faits": "Mr. Pellerin was charged with fraud involving false representations that promissory notes were \"secured\" by agreements of purchase and sale for specific units. In reality, no steps were taken to register security interests, there was no builder agreement, and multiple lenders were promised the same unit.",
+"motifs": "Applying R. v. Théroux, the Court of Appeal found that the trial judge did not rely on recklessness to establish subjective knowledge of the prohibited act. Although the trial judge referred to the accused knowing \"or being reckless\", these references were unnecessary because the finding of actual knowledge was fully supported by the evidence.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3221,7 +3259,7 @@
 "reference": "2026 ONCA 957",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeal). Éléments de contexte : conviction appeal following jury trial; appellant argued intoxication prevented forming necessary intent; defence theory included self-defence to repel attacks.",
+"resume": "M. Harnack a été déclaré coupable de meurtre au deuxième degré à la suite d'un procès devant jury. Pour sa défense, il invoquait la légitime défense et soutenait que l'intoxication l'avait empêché de former l'intention requise, tandis que la poursuite se fondait sur la gravité et le nombre important de blessures violentes. Après les faits, M. Harnack s'est débarrassé de pipes à crack et a menti au répartiteur du 911, aux premiers répondants ainsi qu'à la police.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca957/2026onca957.html",
 "source": "CanLII",
 "archive": true,
@@ -3231,22 +3269,29 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeal — Second-degree murder — Conviction appeal following jury trial — Appellant argued intoxication prevented forming necessary intent — Defence theory included self-defence to repel attacks — Crown case centred on grave nature and number of violent injuries — Court found no basis to intervene — Appeal dismissed | Procedure — Jury instructions — After-the-fact conduct — Whether jury instructions were insufficient or inconsistent — Directions on uses of after-the-fact conduct in light of intoxication argument — Pre-charge conferences and trial counsel approval noted — No objections after the charge and no repetition requested — Instructions found clear and careful — Appeal dismissed | Evidence — Relevance — After-the-fact conduct — Whether after-the-fact conduct could support consciousness of guilt — Conduct included disposing of crack pipes and lying to 911 operator, first responders, and police — Jury could use conduct if rejecting other explanations inconsistent with consciousness of guilt — Conduct relevant to awareness of unlawfulness, not exact level of culpability — Appeal dismissed | Criminal and statutory offences — Mens rea — Intoxication — Whether jury was properly equipped to consider capacity to form requisite intent — Trial judge instructed on awareness of unlawfulness and the impact of alleged intoxication — Jury expressly told after-the-fact conduct not relevant to awareness of exact level of culpability — Jury question…",
-"questions": "",
-"resultat": "",
+"questions": "Les directives données au jury concernant la conduite postérieure aux faits et l'intoxication étaient-elles suffisantes, et cette conduite pouvait-elle être utilisée pour établir la conscience de l'illégalité du geste?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeal). Éléments de contexte : conviction appeal following jury trial; appellant argued intoxication prevented forming necessary intent; defence theory included self-defence to repel attacks.",
-"motifs": "",
+"faits": "M. Harnack a été déclaré coupable de meurtre au deuxième degré à la suite d'un procès devant jury. Pour sa défense, il invoquait la légitime défense et soutenait que l'intoxication l'avait empêché de former l'intention requise, tandis que la poursuite se fondait sur la gravité et le nombre important de blessures violentes. Après les faits, M. Harnack s'est débarrassé de pipes à crack et a menti au répartiteur du 911, aux premiers répondants ainsi qu'à la police.",
+"motifs": "La Cour d'appel estime qu'il n'y a aucune raison d'intervenir. Les directives du juge du procès étaient claires et minutieuses, ayant été soumises aux avocats lors de conférences préparatoires sans faire l'objet d'aucune objection ultérieure. Le jury a été correctement instruit que la conduite postérieure aux faits était pertinente quant à la conscience de l'illégalité, mais non quant au niveau exact de culpabilité ou à la capacité de former l'intention spécifique au regard de l'intoxication.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Appel",
 "Jury",
 "Légitime défense",
 "Intoxication / intoxication extrême",
 "Drogue",
-"Homicide / meurtre",
-"Appel"
+"Homicide / meurtre"
 ],
-"sujets_cle": "b39718103adeef3fde9419bdba"
+"sujets_cle": "b39718103a223c4df5c17503f1",
+"en": {
+"questions": "Were the jury instructions regarding after-the-fact conduct and intoxication adequate, and could that conduct properly support a consciousness of unlawfulness?",
+"faits": "Mr. Harnack was convicted of second-degree murder following a jury trial. The defence argued self-defence and asserted that intoxication prevented him from forming the requisite intent, while the Crown relied on the severe nature and high number of violent injuries. Following the incident, Mr. Harnack disposed of crack pipes and lied to the 911 operator, first responders, and the police.",
+"motifs": "The Court of Appeal found no basis to intervene. The trial judge's instructions were clear and careful, having been reviewed during pre-charge conferences with no objections raised by trial counsel. The jury was properly instructed that after-the-fact conduct was relevant to awareness of unlawfulness, but not to the exact level of culpability or the capacity to form the specific intent given the intoxication argument.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3254,7 +3299,7 @@
 "reference": "2026 ONCA 955",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeal). Éléments de contexte : sexual assault and assault by choking; convictions based on complainant testimony and physical injury photographs; appellate intervention refused.",
+"resume": "L'accusé a été déclaré coupable d'agression sexuelle et de voies de fait par étranglement, des déclarations de culpabilité reposant sur le témoignage de la plaignante et sur des photographies de blessures physiques. Lors du procès, la théorie de la défense était basée sur le consentement. L'accusé interjette appel de ces déclarations de culpabilité et demande des acquittements ou la tenue d'un nouveau procès.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca955/2026onca955.html",
 "source": "CanLII",
 "archive": true,
@@ -3264,22 +3309,30 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeal — Sexual assault and assault by choking — Whether reversible errors warranted acquittals or a new trial — Convictions based on complainant testimony and physical injury photographs — Appellate intervention refused — Appeal dismissed | Evidence — Credibility — R. v. W.(D.) — Whether trial judge took a piecemeal approach or reversed the burden of proof — Trial judge considered appellant’s evidence in light of all the evidence — Inconsistencies and lies relied on to reject defence evidence — No reasonable doubt found — Appeal dismissed | Evidence — Documentary and communications evidence — Text messages — Whether trial judge misapprehended the appellant’s post-incident texts — Text content not put to complainant considered — Finding that texts were sent to bolster appellant’s version — Assessment within trial judge’s entitlement — Appeal dismissed | Evidence — Witness reliability — Demeanour — Whether post-event demeanour was improperly used to overlook a material discrepancy — Discrepancy about appellant approaching police addressed — Mistaken recollection found understandable due to shock and trauma — Demeanour used as circumstantial evidence within factual matrix — Appeal dismissed | Procedure — Criminal appeals — New issue on appeal — Whether unreasonableness could be grounded in alleged psychosis or panic attack raised for the first time — No expert evidence at trial or fresh evidence on appeal — Trial defence theory was consensual…",
-"questions": "",
-"resultat": "Whether reversible errors warranted acquittals or a new trial",
+"questions": "Le juge du procès a-t-il commis des erreurs révisables justifiant un acquittement ou un nouveau procès dans son analyse de la crédibilité selon l'arrêt R. c. W.(D.), dans son interprétation des messages texte, dans son évaluation du comportement ultérieur de la plaignante ou en s'abstenant de traiter d'une question soulevée pour la première fois en appel?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeal). Éléments de contexte : sexual assault and assault by choking; convictions based on complainant testimony and physical injury photographs; appellate intervention refused.",
-"motifs": "Jurisprudence appliquée : R. v. W.(D.).",
+"faits": "L'accusé a été déclaré coupable d'agression sexuelle et de voies de fait par étranglement, des déclarations de culpabilité reposant sur le témoignage de la plaignante et sur des photographies de blessures physiques. Lors du procès, la théorie de la défense était basée sur le consentement. L'accusé interjette appel de ces déclarations de culpabilité et demande des acquittements ou la tenue d'un nouveau procès.",
+"motifs": "La Cour d'appel estime que le juge du procès n'a pas renversé le fardeau de la preuve ni adopté une approche parcellaire dans son application des principes de R. c. W.(D.). Le juge pouvait légitimement conclure que les messages texte envoyés après l'incident visaient à renforcer la version de l'accusé et il a adéquatement évalué le comportement de la plaignante dans le contexte global de la preuve. De plus, la prétention d'une psychose ou d'une attaque de panique, soulevée pour la première fois en appel, n'est appuyée par aucune preuve d'expert présentée au procès ni par aucune preuve nouvelle.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Crédibilité (W.(D.))",
 "Expert",
+"Appel",
+"Consentement",
 "Voies de fait",
-"Agression sexuelle",
-"Appel"
+"Agression sexuelle"
 ],
-"sujets_cle": "b39718103a60b7dd4aeffcc438"
+"sujets_cle": "b39718103a6b579537d0297fc9",
+"en": {
+"questions": "Did the trial judge commit reversible errors warranting acquittals or a new trial in assessing credibility under R. v. W.(D.), evaluating text messages, analyzing post-event demeanour, or considering an issue raised for the first time on appeal?",
+"faits": "The accused was convicted of sexual assault and assault by choking, convictions based on the complainant's testimony and photographs of physical injuries. At trial, the defence theory was based on consent. The accused appeals these convictions, seeking acquittals or a new trial.",
+"motifs": "The Court of Appeal holds that the trial judge did not reverse the burden of proof or take a piecemeal approach in applying the principles of R. v. W.(D.). The trial judge was entitled to conclude that post-incident text messages were sent to bolster the accused's version and properly evaluated the complainant's post-event demeanour within the context of the evidence. Furthermore, the argument regarding alleged psychosis or a panic attack, raised for the first time on appeal, was unsupported by expert evidence at trial or fresh evidence on appeal.",
+"resultat": "The appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3287,7 +3340,7 @@
 "reference": "2026 ONCA 944",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : first degree murder; whether convictions should be set aside and a new trial ordered; multiple grounds challenging admissibility and use of evidence, jury instructions, and adequacy of the charge in a joint trial.",
+"resume": "M. Vilme a été déclaré coupable de meurtre au premier degré à la suite d'un procès conjoint devant jury. Il interjette appel de ces déclarations de culpabilité en contestant l'admissibilité et l'utilisation de la preuve entourant un dispositif de suivi Trackimo, les directives relatives à l'exception au racontontar pour projet commun, ainsi que l'équité globale de l'exposé au jury.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca944/2026onca944.html",
 "source": "CanLII",
 "archive": true,
@@ -3297,20 +3350,28 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeals — First degree murder — Whether convictions should be set aside and a new trial ordered — Multiple grounds challenging admissibility and use of evidence, jury instructions, and adequacy of the charge in a joint trial — Functional approach to jury charges applied — No reversible error found — Appeals dismissed | Evidence — Hearsay — Common design exception — R. v. Carter — Whether the jury was properly instructed on using acts and declarations in furtherance of an alleged agreement to murder — Three-step Carter framework explained with beyond reasonable doubt and balance of probabilities stages — Instruction found necessary and not confusing — Carter instruction upheld — Appeals dismissed | Procedure — Jury charge — Fairness — Party liability and elements — Whether the charge failed to relate the evidence to the issues, and whether refusal of an Oliver instruction or corrective instructions for closings caused a miscarriage of justice — Functional approach and trial context applied — No unfairness or material misdirection — Relief refused — Appeals dismissed | Evidence — Relevance — Circumstantial evidence — Trackimo tracking device — Whether tracking device evidence was admissible and whether a limiting instruction was required — Evidence admitted as probative of planning and deliberation despite inconclusive linkage — Jury entitled to assign weight after full review of what was and was not shown — No limiting instruction required —…",
-"questions": "",
-"resultat": "",
+"questions": "Le juge de première instance a-t-il correctement instruit le jury sur l'exception relative aux projets communs selon l'arrêt R. c. Carter? L'exposé au jury et l'admissibilité de la preuve circonstancielle liée à un dispositif de suivi Trackimo comportent-ils des erreurs révisables justifiant l'annulation des déclarations de culpabilité de meurtre au premier degré et la tenue d'un nouveau procès?",
+"resultat": "Les appels sont rejetés.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : first degree murder; whether convictions should be set aside and a new trial ordered; multiple grounds challenging admissibility and use of evidence, jury instructions, and adequacy of the charge in a joint trial.",
-"motifs": "Evidence admitted as probative of planning and deliberation despite inconclusive linkage. Jurisprudence appliquée : R. v. Carter.",
+"faits": "M. Vilme a été déclaré coupable de meurtre au premier degré à la suite d'un procès conjoint devant jury. Il interjette appel de ces déclarations de culpabilité en contestant l'admissibilité et l'utilisation de la preuve entourant un dispositif de suivi Trackimo, les directives relatives à l'exception au racontontar pour projet commun, ainsi que l'équité globale de l'exposé au jury.",
+"motifs": "La Cour d'appel applique une approche fonctionnelle pour examiner les directives données au jury. Elle conclut que le juge de première instance a adéquatement expliqué le cadre à trois étapes de l'arrêt Carter sans créer de confusion. De plus, la preuve liée au dispositif Trackimo était admissible pour établir la planification et la délibération, la valeur probante de cet élément relevant de la compétence du jury. Aucune erreur révisable ou injustice matérielle n'a été démontrée concernant la responsabilité des parties ou le déroulement des plaidoiries.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Ouï-dire / déclarations antérieures (KGB)",
+"Appel",
 "Jury",
-"Homicide / meurtre",
-"Appel"
+"Violence conjugale",
+"Homicide / meurtre"
 ],
-"sujets_cle": "b39718103ac4a520987170d989"
+"sujets_cle": "b39718103a0474897a190d6832",
+"en": {
+"questions": "Were the jury instructions properly given regarding the common design exception under R. v. Carter? Did the jury charge or the admission of circumstantial evidence relating to a Trackimo tracking device contain reversible errors that would warrant setting aside the first degree murder convictions and ordering a new trial?",
+"faits": "Mr. Vilme was convicted of first degree murder following a joint jury trial. He appealed the convictions on multiple grounds, challenging the admissibility and use of evidence regarding a Trackimo tracking device, the jury instructions on the co-conspirators' exception to the hearsay rule, and the overall fairness of the charge to the jury.",
+"motifs": "The Court of Appeal applied a functional approach in reviewing the jury charge, concluding that the trial judge properly explained the three-step Carter framework without causing confusion. Furthermore, the tracking device evidence was admissible as probative of planning and deliberation, leaving its weight for the jury to decide. No reversible error or miscarriage of justice was demonstrated regarding party liability or the closing addresses.",
+"resultat": "The appeals are dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3318,7 +3379,7 @@
 "reference": "2026 ONCA 941",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeal). Éléments de contexte : conviction and sentence appeal; whether conviction appeal should be dismissed and leave to appeal sentence granted; eight offences arising from intimate partner violence, resisting arrest and breaches.",
+"resume": "M. Breton a été déclaré coupable de huit infractions découlant de violence entre partenaires intimes, de résistance à son arrestation et de bris de conditions. Il interjette appel de ses déclarations de culpabilité et conteste sa désignation à titre de délinquant dangereux ainsi que la peine d'emprisonnement à durée indéterminée qui lui a été infligée. Il reproche notamment au juge d'avoir mal évalué la preuve confirmative et d'avoir refusé de se récuser alors qu'il l'avait déjà condamné par le passé pour des faits impliquant la même plaignante.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca941/2026onca941.html",
 "source": "CanLII",
 "archive": true,
@@ -3328,24 +3389,32 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeal — Conviction and sentence appeal — Whether conviction appeal should be dismissed and leave to appeal sentence granted — Eight offences arising from intimate partner violence, resisting arrest and breaches — Dangerous offender designation and indeterminate sentence challenged — Conviction appeal dismissed, leave granted but sentence appeal dismissed | Evidence — Credibility and reliability — Confirmatory evidence — Whether trial judge erred in assessing complainant’s reliability and corroboration — Hand-written note treated as physical evidence, not inadmissible prior consistent statement, narrative as circumstantial evidence exception — Post-offence conduct reliance limited and contextual — Conviction appeal dismissed | Procedure — Judicial impartiality — Recusal — Whether trial judge should have recused for reasonable apprehension of bias — Prior sentencing of same accused involving same complainant and probation order — Strong presumption of impartiality, no recollection and submissions invited — No reviewable error in declining recusal — Conviction appeal dismissed | Criminal and statutory offences — Sentencing — Dangerous offender and indeterminate sentence — Whether ss. 753(1)(a)(i) and (ii) criteria met and indeterminate sentence justified — Weight to institutional records and expert evidence, including forensic psychiatrist and treating psychiatrist — Reasons sufficient for appellate review — Leave to appeal sentence granted,…",
-"questions": "",
-"resultat": "",
+"questions": "Le juge de première instance a-t-il commis une erreur dans son appréciation de la crédibilité et de la fiabilité de la plaignante, a-t-il erré en refusant de se récuser pour crainte raisonnable de parti pris et la désignation de délinquant dangereux assortie d'une peine à durée indéterminée était-elle justifiée?",
+"resultat": "L'appel de la déclaration de culpabilité est rejeté; la permission d'en appeler de la peine est accordée, mais l'appel de la peine est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeal). Éléments de contexte : conviction and sentence appeal; whether conviction appeal should be dismissed and leave to appeal sentence granted; eight offences arising from intimate partner violence, resisting arrest and breaches.",
-"motifs": "Whether ss. 753(1)(a)(i) and (ii) criteria met and indeterminate sentence justified.",
+"faits": "M. Breton a été déclaré coupable de huit infractions découlant de violence entre partenaires intimes, de résistance à son arrestation et de bris de conditions. Il interjette appel de ses déclarations de culpabilité et conteste sa désignation à titre de délinquant dangereux ainsi que la peine d'emprisonnement à durée indéterminée qui lui a été infligée. Il reproche notamment au juge d'avoir mal évalué la preuve confirmative et d'avoir refusé de se récuser alors qu'il l'avait déjà condamné par le passé pour des faits impliquant la même plaignante.",
+"motifs": "La Cour d'appel rejette l'appel de la déclaration de culpabilité en concluant que le juge n'a commis aucune erreur révisable dans l'évaluation de la preuve et qu'il n'y avait pas de crainte raisonnable de parti pris, la forte présomption d'impartialité n'ayant pas été renversée. En matière de peine, la Cour accorde la permission d'en appeler, mais rejette l'appel : les motifs du juge d'instance sont suffisants pour permettre un contrôle d'appel et l'imposition d'une peine à durée indéterminée est justifiée au regard des critères des sous-alinéas 753(1)a)(i) et (ii) du Code criminel, de la preuve expertale et des dossiers institutionnels.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Bris de conditions (145)",
 "Crédibilité (W.(D.))",
 "Expert",
+"Appel",
 "Récusation",
 "Violence conjugale",
 "Peine (principes)",
 "Délinquants dangereux",
-"Sentence – violence conjugale",
-"Appel"
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103ae5ae4d662edd9c0c"
+"sujets_cle": "b39718103a7e68c35322765e0f",
+"en": {
+"questions": "Did the trial judge err in assessing the complainant's credibility and reliability, in declining to recuse himself for a reasonable apprehension of bias, and in imposing a dangerous offender designation with an indeterminate sentence?",
+"faits": "Mr. Breton was convicted of eight offences arising from intimate partner violence, resisting arrest, and breaches. He appeals his convictions and challenges his designation as a dangerous offender along with the indeterminate sentence imposed. He argues, among other things, that the trial judge erred in assessing confirmatory evidence and in refusing to recuse himself despite having previously sentenced him for matters involving the same complainant.",
+"motifs": "The Court of Appeal dismisses the conviction appeal, holding that the trial judge made no reviewable error in evaluating the evidence and that there was no reasonable apprehension of bias, as the strong presumption of impartiality was not rebutted. Regarding the sentence, the Court grants leave to appeal but dismisses the appeal: the trial judge's reasons are sufficient for appellate review, and the indeterminate sentence is justified under ss. 753(1)(a)(i) and (ii) of the Criminal Code based on expert evidence and institutional records.",
+"resultat": "The conviction appeal is dismissed; leave to appeal sentence is granted, but the sentence appeal is dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
@@ -3353,7 +3422,7 @@
 "reference": "2026 ONCA 940",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (criminal appeals). Éléments de contexte : convictions for sexual assault and aggravated assault; appeal from convictions entered in the Ontario Court of Justice; credibility and reliability findings reviewed in upholding guilt beyond a reasonable doubt.",
+"resume": "M. Hall a été reconnu coupable d'agression sexuelle et de voies de fait graves devant la Cour de justice de l'Ontario. Il interjette appel de ces déclarations de culpabilité en contestant l'analyse de la crédibilité effectuée par le juge du procès ainsi que le refus de suspendre l'une des accusations. La preuve révélait notamment l'existence d'un coup donné du revers de la main lors des événements.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca940/2026onca940.html",
 "source": "CanLII",
 "archive": true,
@@ -3363,23 +3432,30 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Criminal appeals — Convictions for sexual assault and aggravated assault — Appeal from convictions entered in the Ontario Court of Justice — Credibility and reliability findings reviewed in upholding guilt beyond a reasonable doubt — Photographs of injuries and demeanour cited as support — Appeal dismissed | Evidence — Credibility — W.(D.) analysis — Whether disbelief of the appellant was used as a makeweight for guilt, contrary to R. v. O’Connor (C.A.) — Trial judge’s references to “unbelievable narrative” and “fabrication” read in context — No distinct finding of fabrication, no reasonable doubt — Appeal dismissed | Procedure — Reasons for decision — Sufficiency of reasons — Whether R. v. J.J.R.D. was relied on to structure the R. v. W.(D.) analysis, contrary to R. v. Berg — J.J.R.D. characterised as a sufficiency of reasons case — Not used to resolve a credibility contest — Appeal dismissed | Criminal and statutory offences — Multiple convictions — Kienapple — Whether assault conviction should be conditionally stayed as the same delict as sexual assault under Kienapple v. The Queen — Evidence of a “backhanded” strike treated as a distinct wrong — Separate conviction warranted, no conditional stay — Appeal dismissed",
-"questions": "",
-"resultat": "",
+"questions": "Le juge de première instance a-t-il commis une erreur dans son analyse de la crédibilité selon l'arrêt R. c. W.(D.), dans la suffisance de ses motifs, ou en refusant d'ordonner un arrêt conditionnel des procédures quant aux voies de fait en vertu du principe Kienapple?",
+"resultat": "L'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (criminal appeals). Éléments de contexte : convictions for sexual assault and aggravated assault; appeal from convictions entered in the Ontario Court of Justice; credibility and reliability findings reviewed in upholding guilt beyond a reasonable doubt.",
-"motifs": "Jurisprudence appliquée : R. v. O’Connor (C.A.); R. v. W.(D.) analysis; R. v. Berg; Kienapple v. The Queen.",
+"faits": "M. Hall a été reconnu coupable d'agression sexuelle et de voies de fait graves devant la Cour de justice de l'Ontario. Il interjette appel de ces déclarations de culpabilité en contestant l'analyse de la crédibilité effectuée par le juge du procès ainsi que le refus de suspendre l'une des accusations. La preuve révélait notamment l'existence d'un coup donné du revers de la main lors des événements.",
+"motifs": "La Cour d'appel conclut que les références du juge du procès à un « récit incroyable » et à une « fabrication » doivent être lues dans leur contexte et n'ont pas servi indûment à établir la culpabilité hors de tout doute raisonnable. L'arrêt R. c. J.J.R.D. a correctement été qualifié de décision portant sur la suffisance des motifs et n'a pas été utilisé pour trancher un concours de crédibilité. Enfin, le coup donné du revers de la main constitue un acte fautif distinct de l'agression sexuelle, ce qui justifie une déclaration de culpabilité séparée et exclut l'application d'un arrêt conditionnel selon l'arrêt Kienapple.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
 "Charte 8 (fouilles, perquisitions, mandats)",
 "Crédibilité (W.(D.))",
 "Dossiers de tiers (O'Connor/Mills)",
+"Appel",
 "Autrefois acquit / convict, Kienapple",
 "Voies de fait",
-"Agression sexuelle",
-"Appel"
+"Agression sexuelle"
 ],
-"sujets_cle": "b39718103a86099e4b2e242626"
+"sujets_cle": "b39718103abb59085840c0bc35",
+"en": {
+"questions": "Did the trial judge err in assessing credibility under the R. v. W.(D.) framework, in the sufficiency of the reasons, or in refusing to enter a conditional stay on the assault charge under the Kienapple principle?",
+"faits": "Mr. Hall was convicted of sexual assault and aggravated assault in the Ontario Court of Justice. He appeals these convictions, challenging the trial judge's credibility assessment and the refusal to apply the Kienapple principle. The evidence notably revealed a backhanded strike delivered during the event.",
+"motifs": "The Court of Appeal holds that the trial judge's references to an \"unbelievable narrative\" and \"fabrication\" must be read in context and were not impermissibly used as a makeweight for guilt beyond a reasonable doubt. Additionally, R. v. J.J.R.D. was properly characterized as a decision on the sufficiency of reasons and was not used to resolve a credibility contest. Finally, the backhanded strike constituted a distinct wrong from the sexual assault, warranting a separate conviction and precluding a conditional stay under Kienapple.",
+"resultat": "Appeal dismissed."
+},
+"ia_libre": "gemini-3.6-flash"
 },
 {
 "col": "decisions",
