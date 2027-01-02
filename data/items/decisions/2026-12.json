@@ -3463,7 +3463,7 @@
 "reference": "2026 NSCA 99",
 "tribunal": "Cour d'appel de la Nouvelle-Écosse",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (sentencing). Éléments de contexte : proportionality and moral blameworthiness; failure to address no sexual purpose and motive within proportionality analysis; conditional Sentence Order set aside.",
+"resume": "M. Ciappara a plaidé coupable à des infractions criminelles dans un dossier comportant un exposé conjoint des faits, un rapport présentenciel ainsi que des déclarations de la victime contenant des allégations non prouvées. Il n'existait aucun but ni motif d'ordre sexuel à l'égard des gestes reprochés. Une ordonnance d'emprisonnement avec sursis lui a initialement été imposée en première instance.",
 "url": "https://www.canlii.org/en/ns/nsca/doc/2026/2026nsca99/2026nsca99.html",
 "source": "CanLII",
 "archive": true,
@@ -3473,21 +3473,30 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Sentencing — Proportionality and moral blameworthiness — Whether sentencing judge erred by elevating objective gravity over moral blameworthiness — Failure to address no sexual purpose and motive within proportionality analysis — Reliance on R. v. Friesen examined in light of unique facts — Conditional Sentence Order set aside | Evidence — Sentencing — Victim Impact Statements — Whether Victim Impact Statements including unproven allegations distorted assessment of harm — Criminal Code, s. 722(8) relevance and obligation to disregard irrelevant content — Lasting harm messaging and factual grounding in issue — Sentence reassessed on appeal | Procedure — Sentencing appeal — Error in principle — Whether guilty plea and acceptance of responsibility were wrongly discounted as “not significantly mitigating” — Presentence Report characterisation considered against Agreed Statement of Facts — Impact of mitigation analysis on proportionality and fit sentence — Appeal allowed | Criminal and statutory offences — Sentencing appeal — Fitness of sentence — Whether sentence was demonstrably unfit requiring appellate intervention — Errors in principle affecting proportionality, parity, and individualized assessment — Appellate sentencing afresh and deference principles applied — Suspended sentence with two years’ probation substituted",
-"questions": "",
-"resultat": "",
+"questions": "Le juge de première instance a-t-il commis des erreurs de principe, notamment en privilégiant la gravité objective sur la responsabilité morale, en tenant compte d'allégations non prouvées dans les déclarations de la victime et en minimisant l'effet atténuant du plaidoyer de culpabilité, rendant la peine manifestement non indiquée?",
+"resultat": "L'appel est accueilli, l'ordonnance d'emprisonnement avec sursis est annulée et une sentence suspendue assortie de deux ans de probation y est substituée.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (sentencing). Éléments de contexte : proportionality and moral blameworthiness; failure to address no sexual purpose and motive within proportionality analysis; conditional Sentence Order set aside.",
-"motifs": "Whether sentencing judge erred by elevating objective gravity over moral blameworthiness. Jurisprudence appliquée : R. v. Friesen examined in light of unique facts.",
+"faits": "M. Ciappara a plaidé coupable à des infractions criminelles dans un dossier comportant un exposé conjoint des faits, un rapport présentenciel ainsi que des déclarations de la victime contenant des allégations non prouvées. Il n'existait aucun but ni motif d'ordre sexuel à l'égard des gestes reprochés. Une ordonnance d'emprisonnement avec sursis lui a initialement été imposée en première instance.",
+"motifs": "La Cour d'appel détermine que le premier juge a commis des erreurs de principe en omettant de prendre en compte l'absence de but sexuel dans son analyse de la proportionnalité, en appliquant inadéquatement l'arrêt R. c. Friesen et en faussant l'évaluation du préjudice à la lumière du paragraphe 722(8) du Code criminel. De plus, le juge a erré en écartant à tort le plaidoyer de culpabilité et la prise de responsabilité comme n'étant pas significativement atténuants. Ces erreurs ayant compromis la proportionnalité, la parité et le caractère individualisé de la sanction, la cour intervient pour réévaluer la peine.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Appel",
 "Plaidoyers",
 "Remise",
+"Violence conjugale",
 "Peine (principes)",
 "Sursis",
-"Appel"
+"Sentence – violence conjugale"
 ],
-"sujets_cle": "b39718103a644246b74ca0ea29"
+"sujets_cle": "b39718103adbd088db82ee38c8",
+"en": {
+"questions": "Did the sentencing judge commit errors in principle, notably by elevating objective gravity over moral blameworthiness, considering unproven allegations in victim impact statements, and wrongly discounting the guilty plea as mitigating, thereby rendering the sentence demonstrably unfit?",
+"faits": "Mr. Ciappara pleaded guilty to criminal offences based on an Agreed Statement of Facts, a presentence report, and victim impact statements containing unproven allegations. There was no sexual purpose or motive in the underlying conduct. A conditional sentence order was initially imposed at first instance.",
+"motifs": "The Court of Appeal held that the sentencing judge erred in principle by failing to address the absence of a sexual purpose within the proportionality analysis, misapplying R. v. Friesen, and distorting the assessment of harm contrary to s. 722(8) of the Criminal Code. Additionally, the judge erred in discounting the guilty plea and acceptance of responsibility as not significantly mitigating in light of the Agreed Statement of Facts and the presentence report. Because these errors undermined proportionality, parity, and individualized sentencing, appellate intervention was required to sentence afresh.",
+"resultat": "The appeal is allowed, the conditional sentence order is set aside, and a suspended sentence with two years' probation is substituted."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
@@ -3495,7 +3504,7 @@
 "reference": "2026 NSCA 97",
 "tribunal": "Cour d'appel de la Nouvelle-Écosse",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de procedure (appeal procedure). Éléments de contexte : civil Procedure Rules, Rule 91.12; whether time should be extended to file a Motion for Date and Directions; failure to schedule motion within eighty days after notice of appeal.",
+"resume": "M. Beder a déposé un avis d'appel, mais a omis de programmer la requête pour fixation de date et directives dans le délai prescrit de quatre-vingts jours. Près d'un an s'est écoulé sans diligence de sa part pour mettre l'appel en état. Il a ensuite présenté une requête afin d'obtenir une prorogation de délai.",
 "url": "https://www.canlii.org/en/ns/nsca/doc/2026/2026nsca97/2026nsca97.html",
 "source": "CanLII",
 "archive": true,
@@ -3511,11 +3520,11 @@
 ],
 "historique_v": 2,
 "source_resume": "Procedure — Appeal procedure — Perfecting appeal — Civil Procedure Rules, Rule 91.12 — Whether time should be extended to file a Motion for Date and Directions — Failure to schedule motion within eighty days after notice of appeal — Delay of almost one year and lack of diligence considered — Extension of time refused — Motion dismissed | Procedure — Appeals — Dismissal for non-compliance — Civil Procedure Rules, Rule 91 and Rule 91.20 — Whether failure to perfect permits dismissal by a single judge in Chambers — Appellant did not take steps to perfect appeal — Authority in R. v. Cummings applied to criminal appeal — Leave application and appeal dismissed — Appeal dismissed | Criminal and statutory offences — Criminal appeals — Leave to appeal — R. v. Pottie — Whether appellant demonstrated exceptional circumstances or clear error by summary conviction appeal court — Leave to appeal granted sparingly and limited to errors of law — Appellant did not identify arguable grounds engaging Pottie criteria — Leave to appeal denied — Leave to appeal denied | Procedure — Extensions of time — Interests of justice — Rice v. Rice, MacCallum v. Langille Estates — Whether interests of justice favoured extension considering length of delay, reasons, prejudice, merit, and good faith — Court rejected financial explanation and found intentional abandonment — No engagement with appeal merits — Interests of justice not met — Motion dismissed",
-"questions": "",
-"resultat": "",
+"questions": "Y a-t-il lieu d'accorder une prorogation de délai pour déposer une requête pour fixation de date et directives, et convient-il d'accorder l'autorisation d'appel ou de rejeter l'appel pour défaut de mise en état?",
+"resultat": "La requête en prorogation de délai et la demande d'autorisation d'appel sont rejetées, et l'appel est rejeté.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de procedure (appeal procedure). Éléments de contexte : civil Procedure Rules, Rule 91.12; whether time should be extended to file a Motion for Date and Directions; failure to schedule motion within eighty days after notice of appeal.",
-"motifs": "Jurisprudence appliquée : R. v. Cummings applied to criminal appeal; R. v. Pottie; Rice v. Rice; MacCallum v. Langille Estates.",
+"faits": "M. Beder a déposé un avis d'appel, mais a omis de programmer la requête pour fixation de date et directives dans le délai prescrit de quatre-vingts jours. Près d'un an s'est écoulé sans diligence de sa part pour mettre l'appel en état. Il a ensuite présenté une requête afin d'obtenir une prorogation de délai.",
+"motifs": "La Cour a conclu que l'intérêt de la justice ne justifiait pas une prorogation de délai compte tenu de la longueur du retard, du rejet des explications d'ordre financier, d'un abandon intentionnel et de l'absence d'examen du bien-fondé de l'appel. De plus, l'autorisation d'appel a été refusée puisque M. Beder n'a pas démontré de circonstances exceptionnelles ou d'erreur manifeste de droit commise par la cour d'appel des déclarations de culpabilité par procédure sommaire selon les critères applicables. En application des règles de procédure et de la jurisprudence, le défaut de mise en état permet à un juge seul siégeant en cabinet de rejeter la demande d'autorisation ainsi que l'appel.",
 "domaine": "criminel",
 "route": false,
 "chaine": [
@@ -3528,7 +3537,14 @@
 "sujets": [
 "Appel"
 ],
-"sujets_cle": "b39718103a3c083c17aa72414d"
+"sujets_cle": "b39718103a0ef98414431b9990",
+"en": {
+"questions": "Should an extension of time be granted to file a Motion for Date and Directions, and should leave to appeal be granted or the appeal dismissed for failure to perfect?",
+"faits": "Mr. Beder filed a notice of appeal but failed to schedule a Motion for Date and Directions within the prescribed eighty-day period. Nearly a year elapsed without diligence on his part to perfect the appeal. He then brought a motion seeking an extension of time.",
+"motifs": "The Court concluded that the interests of justice did not favour an extension of time considering the length of the delay, the rejection of his financial explanation, an intentional abandonment, and the failure to engage with the merits of the appeal. Furthermore, leave to appeal was denied because Mr. Beder failed to demonstrate exceptional circumstances or a clear error of law by the summary conviction appeal court under the governing criteria. Pursuant to the rules of procedure and applicable authority, the failure to perfect permits a single judge in Chambers to dismiss both the application for leave and the appeal.",
+"resultat": "The motion for an extension of time and the application for leave to appeal are dismissed, and the appeal is dismissed."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
@@ -3536,7 +3552,7 @@
 "reference": "2026 NSCA 100",
 "tribunal": "Cour d'appel de la Nouvelle-Écosse",
 "date": "2026-12-17",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : sexual assault and assault convictions; trial judge misapprehension of the evidence acknowledged; whether misapprehension could be fatal to conviction.",
+"resume": "M. Thomas a été déclaré coupable d'agression sexuelle et de voies de fait. Une erreur d'appréciation de la preuve commise par le juge de première instance a été reconnue, mais les parties sont en désaccord sur la question de savoir si cette erreur est fatale pour les déclarations de culpabilité. Une requête a été présentée afin de proroger le délai pour déposer un avis d'appel incident visant ces condamnations.",
 "url": "https://www.canlii.org/en/ns/nsca/doc/2026/2026nsca100/2026nsca100.html",
 "source": "CanLII",
 "archive": true,
@@ -3546,19 +3562,26 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Appeals — Conviction appeal — Sexual assault and assault convictions — Trial judge misapprehension of the evidence acknowledged — Whether misapprehension could be fatal to conviction — Dispute over impact on conviction to be resolved on appeal — Publication ban under Criminal Code, s. 486.4 noted — Motion granted | Procedure — Appeals — Extension of time — Notice of Cross-Appeal — Whether it is in the interests of justice to extend time to appeal conviction — Test for extension applied, citing R. v. Beder — Fairness and opportunity for panel review emphasised — Time to file Notice of Cross-Appeal extended — Extension granted",
-"questions": "",
-"resultat": "",
+"questions": "Convient-il, dans l'intérêt de la justice, d'accorder une prorogation de délai pour déposer un avis d'appel incident contestant des déclarations de culpabilité? L'impact de l'erreur d'appréciation de la preuve reconnue chez le juge de première instance justifie-t-il la tenue d'un examen en appel?",
+"resultat": "La requête est accueillie et la prorogation du délai pour déposer l'avis d'appel incident est accordée.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (appeals). Éléments de contexte : sexual assault and assault convictions; trial judge misapprehension of the evidence acknowledged; whether misapprehension could be fatal to conviction.",
-"motifs": "Jurisprudence appliquée : R. v. Beder.",
+"faits": "M. Thomas a été déclaré coupable d'agression sexuelle et de voies de fait. Une erreur d'appréciation de la preuve commise par le juge de première instance a été reconnue, mais les parties sont en désaccord sur la question de savoir si cette erreur est fatale pour les déclarations de culpabilité. Une requête a été présentée afin de proroger le délai pour déposer un avis d'appel incident visant ces condamnations.",
+"motifs": "La Cour applique le critère régissant la prorogation de délai en citant l'arrêt R. c. Beder et conclut qu'il est dans l'intérêt de la justice d'accorder la mesure demandée. Elle met l'accent sur l'équité procédurale et sur la nécessité de permettre à une formation de juges de trancher en appel le litige entourant les conséquences de l'erreur d'appréciation de la preuve. Une ordonnance de non-publication en vertu de l'article 486.4 du Code criminel est également signalée.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
+"Appel",
 "Voies de fait",
-"Agression sexuelle",
-"Appel"
+"Agression sexuelle"
 ],
-"sujets_cle": "b39718103afd4ac78edbb41b45"
+"sujets_cle": "b39718103a164ba53e970e8178",
+"en": {
+"questions": "Is it in the interests of justice to grant an extension of time to file a Notice of Cross-Appeal against convictions? Does the trial judge's acknowledged misapprehension of the evidence warrant having its impact on the convictions resolved on appeal?",
+"faits": "Mr. Thomas was convicted of sexual assault and assault. A misapprehension of the evidence by the trial judge was acknowledged, but the parties dispute whether it is fatal to the convictions. A motion was brought seeking an extension of time to file a Notice of Cross-Appeal challenging these convictions.",
+"motifs": "Applying the test for an extension of time and citing R. v. Beder, the Court found that granting the extension was in the interests of justice. The Court emphasized fairness and the opportunity for a panel to review and resolve the dispute regarding the impact of the misapprehension of evidence on the convictions. A publication ban under section 486.4 of the Criminal Code was also noted.",
+"resultat": "The motion is granted and the extension of time to file the Notice of Cross-Appeal is granted."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
@@ -3566,7 +3589,7 @@
 "reference": "2026 ONCA 949",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-16",
-"resume": "Le tribunal se prononce en matière d’appel de la peine (norme d’intervention). Éléments de contexte : peine manifestement non indiquée comme seuil d’intervention; latitude du juge qui prononce la peine; conduite avec les capacités affaiblies causant des lésions corporelles.",
+"resume": "M. Navas-Garcia a été déclaré coupable de conduite avec les capacités affaiblies causant des lésions corporelles. Le tribunal lui a imposé une peine avec sursis comportant des conditions punitives de détention à domicile, sans exception pour des visites conjugales, ainsi qu'une interdiction de conduire. Il a interjeté appel de cette sentence en invoquant notamment sa sévérité et des conséquences collatérales pour son époux.",
 "url": "https://www.canlii.org/fr/on/onca/doc/2026/2026onca949/2026onca949.html",
 "source": "CanLII",
 "archive": true,
@@ -3576,11 +3599,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Procédure — Appel de la peine — Norme d’intervention — R. c. Lacasse — Erreur de droit ou erreur de principe ayant une incidence — Peine manifestement non indiquée comme seuil d’intervention — La cour d’appel pouvait-elle modifier la peine imposée ? — Latitude du juge qui prononce la peine — Appel rejeté | Infractions criminelles et réglementaires — Détermination de la peine — Peine avec sursis — Conduite avec les capacités affaiblies causant des lésions corporelles — Détention à domicile, conditions punitives — Refus d’une exception pour visites conjugales — Le refus rend-il la peine trop sévère et punitive ? — Interdiction de conduire maintenue — Appel rejeté | Preuve — Détermination de la peine — Rapport pré-sentenciel — Conséquences collatérales alléguées pour l’époux — Aucune preuve à l’appui, mention brève au rapport pré-sentenciel — La cour pouvait-elle retenir des conséquences collatérales sans preuve ? — Argument écarté faute d’éléments probants — Appel rejeté",
-"questions": "La cour d’appel pouvait-elle modifier la peine imposée? Le refus rend-il la peine trop sévère et punitive? La cour pouvait-elle retenir des conséquences collatérales sans preuve?",
-"resultat": "Appel rejeté; Peine avec sursis; Interdiction de conduire maintenue",
+"questions": "Le juge qui prononce la peine a-t-il commis une erreur de principe en refusant une exception pour visites conjugales dans le cadre d'une peine avec sursis? La cour pouvait-elle retenir des conséquences collatérales pour l'époux sans preuve à l'appui? La peine imposée était-elle manifestement non indiquée?",
+"resultat": "L'appel de la peine est rejeté et l'interdiction de conduire est maintenue.",
 "dispositions": "",
-"faits": "Le tribunal se prononce en matière d’appel de la peine (norme d’intervention). Éléments de contexte : peine manifestement non indiquée comme seuil d’intervention; latitude du juge qui prononce la peine; conduite avec les capacités affaiblies causant des lésions corporelles.",
-"motifs": "Erreur de droit ou erreur de principe ayant une incidence. Argument écarté faute d’éléments probants. Jurisprudence appliquée : R. c. Lacasse.",
+"faits": "M. Navas-Garcia a été déclaré coupable de conduite avec les capacités affaiblies causant des lésions corporelles. Le tribunal lui a imposé une peine avec sursis comportant des conditions punitives de détention à domicile, sans exception pour des visites conjugales, ainsi qu'une interdiction de conduire. Il a interjeté appel de cette sentence en invoquant notamment sa sévérité et des conséquences collatérales pour son époux.",
+"motifs": "Selon les critères de l'arrêt R. c. Lacasse, une cour d'appel ne peut modifier une peine qu'en présence d'une erreur de droit, d'une erreur de principe ayant une incidence ou d'une peine manifestement non indiquée, eu égard à la latitude accordée au juge du fond. En l'espèce, le refus d'une exception pour des visites conjugales ne rend pas la peine indûment sévère ou punitive. Enfin, la simple mention brève au rapport pré-sentenciel, sans preuve additionnelle, ne permettait pas de retenir l'existence de conséquences collatérales pour l'époux.",
 "domaine": "criminel",
 "route": true,
 "sujets": [
@@ -3592,7 +3615,14 @@
 "Ordonnances accessoires",
 "Sentence – facultés affaiblies causant des lésions"
 ],
-"sujets_cle": "b39718103a0a9c33ceac01ebfa"
+"sujets_cle": "b39718103a85dfd8697619941d",
+"en": {
+"questions": "Did the sentencing judge commit an error in principle by refusing an exception for spousal visits under a conditional sentence? Could the court consider collateral consequences for the spouse without supporting evidence? Was the sentence manifestly unfit?",
+"faits": "Mr. Navas-Garcia was convicted of impaired driving causing bodily harm. The court imposed a conditional sentence with punitive conditions of house arrest, without an exception for spousal visits, as well as a driving prohibition. He appealed the sentence, alleging among other things that it was overly punitive and caused collateral consequences for his spouse.",
+"motifs": "Under the framework in R. v. Lacasse, an appellate court may only intervene if there is an error of law, an impactful error of principle, or a manifestly unfit sentence, recognizing the sentencing judge's latitude. In this case, refusing an exception for spousal visits did not render the sentence overly harsh or punitive. Furthermore, the argument alleging collateral consequences for the spouse was dismissed for lack of evidentiary support, as a brief mention in the pre-sentence report was insufficient.",
+"resultat": "The sentence appeal is dismissed and the driving prohibition is maintained."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
@@ -3600,7 +3630,7 @@
 "reference": "2026 ONCA 933",
 "tribunal": "Cour d'appel de l'Ontario",
 "date": "2026-12-16",
-"resume": "Le tribunal se prononce en matière de criminal and statutory offences (homicide). Éléments de contexte : second degree murder; appeal from convictions and sentence for double homicide; self defence and provocation rejected at trial.",
+"resume": "M. Daley a été déclaré coupable de deux chefs d'accusation de meurtre au deuxième degré pour un double homicide, ses moyens de légitime défense et de provocation ayant été rejetés au procès. Dans le cadre de l'enquête, des policiers ont procédé à une entrée sans mandat pour effectuer une vérification de bien-être, l'ont menotté et ont recueilli des déclarations ainsi que des échantillons d'ADN. M. Daley a interjeté appel de ses déclarations de culpabilité et de sa peine, invoquant des violations de la Charte, sollicitant l'admission d'une nouvelle preuve d'expert et contestant la période d'inadmissibilité à la libération conditionnelle.",
 "url": "https://www.canlii.org/en/on/onca/doc/2026/2026onca933/2026onca933.html",
 "source": "CanLII",
 "archive": true,
@@ -3610,11 +3640,11 @@
 "historique": [],
 "historique_v": 2,
 "source_resume": "Criminal and statutory offences — Homicide — Second degree murder — Appeal from convictions and sentence for double homicide — Self defence and provocation rejected at trial — Charter ground, fresh evidence motion, and sentence appeal advanced — Conviction appeal dismissed and sentence appeal dismissed | Rights and freedoms — Charter — Search and seizure — Canadian Charter of Rights and Freedoms, s. 8 and s. 24(2) — Whether warrantless police entry for a “wellness check” was lawful — Handcuffing during entry found unreasonable, sealing blood vial held not to engage s. 8 — Statements and DNA evidence not excluded — Conviction appeal dismissed | Evidence — Fresh evidence — Expert opinion — Whether neurologist opinion that Appellant suffered a concussion should be admitted as fresh evidence — Palmer v. The Queen and Truscott (Re) criteria applied, tactical decision at trial considered — White Burgess threshold assumed, cogency rejected given trial record — Fresh evidence not admitted | Procedure — Sentencing appeal — Parole ineligibility — Whether sentencing judge erred in declining to consider conditions of pre-sentence custody absent a Charter challenge, in light of R. v. Lamba — Appellate deference to factual findings on custody conditions — Multiple murder range discussed with R. v. Husbands and R. v. MacKinnon — Leave granted but sentence appeal dismissed",
-"questions": "",
-"resultat": "",
+"questions": "L'entrée policière sans mandat pour une « vérification du bien-être » et le menottage de l'accusé ont-ils violé l'article 8 de la Charte de manière à justifier l'exclusion des déclarations et de la preuve d'ADN en vertu du paragraphe 24(2)? L'opinion d'un neurologue selon laquelle M. Daley a subi une commotion cérébrale doit-elle être admise à titre de nouvelle preuve en appel? Le juge de première instance a-t-il commis une erreur dans la détermination de la période d'inadmissibilité à la libération conditionnelle, notamment en refusant de considérer les conditions de détention provisoire en l'absence de contestation fondée sur la Charte?",
+"resultat": "L'appel de la déclaration de culpabilité est rejeté; l'autorisation d'en appeler de la peine est accordée, mais l'appel de la peine est rejeté.",
 "dispositions": "Charter ground, fresh evidence motion, and sentence appeal advanced; Charter",
-"faits": "Le tribunal se prononce en matière de criminal and statutory offences (homicide). Éléments de contexte : second degree murder; appeal from convictions and sentence for double homicide; self defence and provocation rejected at trial.",
-"motifs": "Jurisprudence appliquée : Palmer v. The Queen and Truscott (Re) criteria applied; R. v. Lamba; R. v. Husbands and R. v. MacKinnon.",
+"faits": "M. Daley a été déclaré coupable de deux chefs d'accusation de meurtre au deuxième degré pour un double homicide, ses moyens de légitime défense et de provocation ayant été rejetés au procès. Dans le cadre de l'enquête, des policiers ont procédé à une entrée sans mandat pour effectuer une vérification de bien-être, l'ont menotté et ont recueilli des déclarations ainsi que des échantillons d'ADN. M. Daley a interjeté appel de ses déclarations de culpabilité et de sa peine, invoquant des violations de la Charte, sollicitant l'admission d'une nouvelle preuve d'expert et contestant la période d'inadmissibilité à la libération conditionnelle.",
+"motifs": "La Cour d'appel conclut que, bien que le menottage lors de l'entrée ait été déraisonnable et que le scellement d'une fiole de sang ne mette pas en jeu l'article 8 de la Charte, l'exclusion des déclarations et des éléments de preuve d'ADN n'était pas justifiée en vertu du paragraphe 24(2). En appliquant les critères des arrêts Palmer et Truscott (Re) et en tenant compte des décisions tactiques prises au procès, le tribunal refuse d'admettre l'opinion d'expert du neurologue en raison de son manque de force probante au vu du dossier. Enfin, la Cour maintient la période d'inadmissibilité à la libération conditionnelle, confirmant qu'elle s'inscrit dans la fourchette applicable aux meurtres multiples établie par la jurisprudence et réitérant la déférence due aux conclusions factuelles du juge quant aux conditions de détention provisoire à la lumière de l'arrêt Lamba.",
 "domaine": "criminel",
 "route": false,
 "sujets": [
@@ -3622,13 +3652,21 @@
 "Charte 24(2) (exclusion de la preuve)",
 "ADN",
 "Expert",
+"Appel",
+"Légitime défense",
 "Provocation (232)",
 "Homicide / meurtre",
 "Peine (principes)",
-"Crédit pour détention présentencielle",
-"Appel"
+"Crédit pour détention présentencielle"
 ],
-"sujets_cle": "b39718103ae2c6d65daf5702fd"
+"sujets_cle": "b39718103a35cd8c81249a257d",
+"en": {
+"questions": "Did the warrantless police entry for a \"wellness check\" and the handcuffing of the accused violate section 8 of the Charter so as to warrant the exclusion of statements and DNA evidence under subsection 24(2)? Should a neurologist's expert opinion stating that Mr. Daley suffered a concussion be admitted as fresh evidence on appeal? Did the sentencing judge err in determining the period of parole ineligibility, specifically by declining to consider pre-sentence custody conditions in the absence of a Charter challenge?",
+"faits": "Mr. Daley was convicted of two counts of second degree murder in relation to a double homicide, after his defences of self-defence and provocation were rejected at trial. During the investigation, police officers made a warrantless entry to conduct a wellness check, handcuffed him, and obtained statements along with DNA evidence. Mr. Daley appealed his convictions and sentence, raising Charter grounds, seeking the admission of fresh expert evidence, and challenging the period of parole ineligibility.",
+"motifs": "The Court of Appeal held that, although handcuffing during entry was unreasonable and sealing a blood vial did not engage section 8 of the Charter, exclusion of the statements and DNA evidence was not warranted under subsection 24(2). Applying the Palmer and Truscott (Re) framework and considering tactical decisions at trial, the court declined to admit the neurologist's opinion due to a lack of cogency on the trial record. Finally, the Court upheld the period of parole ineligibility, finding it fit within the established range for multiple murders and reiterating appellate deference to the sentencing judge's factual findings regarding pre-sentence custody conditions in light of R. v. Lamba.",
+"resultat": "Conviction appeal dismissed; leave to appeal sentence granted, but sentence appeal dismissed."
+},
+"ia_libre": "gemini-3.7-flash"
 },
 {
 "col": "decisions",
